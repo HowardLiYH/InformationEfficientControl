@@ -62,3 +62,18 @@ Forward search means looking for subsequent work that cites or directly extends 
 ## What remains uncertain
 
 No application has yet supplied a measured limitation that survives the strongest classical methods under a fixed, defensible contract. Several proof dependencies and exact reproduction settings remain unresolved. Those are reasons to continue study and seek scientific review, not reasons to announce a new algorithm. The repository records **zero verified new contributions** and **zero full published-experiment reproductions**.
+
+## R2A targeted update — 2026-12-01
+
+The R1 reading-depth column above remains a historical record. R2A updates only the authorized informativity proof chain, the named 2026 noise-model preprint and one direct proof dependency; no new unrestricted literature search was conducted. R2A is a mathematical reproduction phase, not a novelty claim.
+
+| Source | Exact inspected version | R2A depth and outcome |
+|---|---|---|
+| Data Informativity | 1908.00468v3, 2020-01-10; TAC 2020 | Lemma 15 and Thms 16–17 independently reconstructed in the notes; published Example 19 arithmetic checked |
+| Original matrix S-lemma | 2006.00870v2, 2020-12-09; TAC 67(1), 162–175 (2022) | Relevant Thms 5–7, 9, 11, 13–14 inspected; matrix reductions reconstructed, scalar S-lemma retained as an explicit dependency; original generalized-Slater assumptions preserved |
+| Quadratic matrix inequalities | [2203.12959v3](https://arxiv.org/abs/2203.12959v3), 2023-02-21; SIAM JCO 61(4), 2251–2281 (2023), DOI [10.1137/22M1486807](https://doi.org/10.1137/22M1486807) | Direct dependency of tutorial/book: relevant theorem statements, strict/Finsler proofs and control reduction inspected; reconstructed through the matching book appendix route; not a full audit of the paper |
+| Informativity tutorial | 2302.10488v1, 2023-02-21; IEEE Control Systems 43(6), 32–66 (2023) | Thms 13–15 mapped to book A.17/A.20/A.23 and 2023 QMI results; matrix proof chain reconstructed |
+| Data-based linear systems and control theory | Edition 1, July 2025; SHA-pinned PDF | Assumption 3.12, Lemma 3.16, Thm 6.25 and Appendix A proof chain reconstructed; scalar S-lemma/Dines and basic linear algebra explicitly imported |
+| Generalized Frobenius noise | [2606.28557v1](https://arxiv.org/abs/2606.28557v1), 2026-06-26; preprint | Noise definitions, Lemmas 1,4–5, Thms 1–2 proof arguments, Thms 3–4 specialization and §VI-D comparison inspected; rank-one action argument written out; no new-model implementation or experiment |
+
+See [the proof-dependency matrix](../mathematics/R2A/PROOF_DEPENDENCY_MATRIX.md), [targeted 2026 comparison](R2A_NOISE_MODEL_UPDATE.md) and [R2A source fingerprints](R2A_SOURCE_MANIFEST.json). The no-Slater version needed for the book is supplied by the **later 2023 QMI paper**, not by silently dropping assumptions from the original 2020 preprint. No full published numerical experiment has been reproduced in R2A.

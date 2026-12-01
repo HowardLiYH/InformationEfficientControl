@@ -1,6 +1,16 @@
 # Research objectives and scope
 
-Status: R1 foundational study complete for scientific review. Date: 2026-12-01.
+Status: R2A mathematical reproduction complete for scientific review. Date: 2026-12-01.
+
+## Current phase: R2A
+
+The accepted R1 snapshot is `adccb3c8962847cced188996b493b25aa73e540b`. The [R2A authorization](../governance/R2A_AUTHORIZATION.md) supersedes the former R2 prohibition only for established-proof reconstruction, small certificate verification and the named 2026 noise-model review plus direct proof dependencies. R2A has its own 600 scientific CPU-second ceiling, one worker and one numerical thread. Its [ledger](../results/R2A/RESOURCE_LEDGER.md) includes failures. No candidate method, benchmark campaign, full TOPLE/Active Informativity reproduction, historical-project continuation or public release is authorized.
+
+Completed scope: exact Theorems 16–17, relevant S-lemma variants, book edition 1 Theorem 6.25, transparent certificate code, 20 fixtures and study materials. The next satisfactory-control study is **proposed only**. Stop at the committed R2A snapshot for scientific review.
+
+## Accepted R1 scope (historical record)
+
+The following R1-specific objectives and prohibitions describe that frozen phase; the explicit R2A authorization above is the sole later exception.
 
 The principal specialization is information acquisition for control, with particular attention to closed-loop identifiability, task-dependent accuracy and constrained operation. The aim is personal mathematical understanding sufficient to formulate a consequential problem; algorithm production is not an objective of R1.
 

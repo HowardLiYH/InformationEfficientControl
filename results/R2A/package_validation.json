@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-01",
+  "r1_commit": "adccb3c8962847cced188996b493b25aa73e540b",
+  "protected_artifact_hashes_match": true,
+  "changed_R1_paths": [
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    "decision.md",
+    "literature/CONTEMPORARY_REVIEW.md",
+    "literature/REFERENCES.bib",
+    "research/DECISION_LOG.md",
+    "research/OBJECTIVES_SCOPE.md",
+    "research/PROGRESS.md",
+    "scripts/verify_preservation.py"
+  ],
+  "allowed_R1_paths_only": true,
+  "primary_source_hashes_checked": [
+    "data-book-ed1",
+    "informativity-tutorial-v1",
+    "informativity-v3",
+    "matrix-slemma-v2",
+    "frobenius-noise-v1",
+    "qmi-2023-v3"
+  ],
+  "local_source_cache_unavailable": [],
+  "markdown_files_checked": 12,
+  "python_AST_files_checked": 7,
+  "errors": []
+}

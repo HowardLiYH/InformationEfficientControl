@@ -39,3 +39,19 @@ Complete the R1 package, maintain private visibility, commit and push the author
 ## R1-07 — Private repository verified, 2026-12-01
 
 Created `HowardLiYH/InformationEfficientControl` as private and uploaded the complete R1 package on `codex/r1-foundations`. GitHub's reported initial package commit matched local commit `715042942adf032ad772ac81ca16c73eeeb4ef4e`; visibility was verified as PRIVATE. This closure update records completed delivery status and does not add scientific work. The final delivered commit includes this entry. Stop before R2.
+
+## R2A-01 — Mathematical reproduction authorized, 2026-12-01
+
+The user accepted R1 and authorized exact/noisy data-informativity proof reproduction, established-certificate numerical fixtures and the named generalized-Frobenius-noise dependency review. Work continues on `codex/r2a-informativity` from frozen R1. Budget: 600 additional scientific CPU-seconds, one numerical thread, one worker. No novel method, full TOPLE/Active Informativity reproduction, broad search or public release is authorized. Historical evidence and previous stopping decisions remain unchanged.
+
+## R2A-02 — Resolve the correct matrix S-lemma dependency
+
+2026-12-01. The original 2006.00870v2 result uses generalized Slater for its necessity direction. Book edition 1 Theorem 6.25 instead uses Appendix A.23, equivalent to 2203.12959v3 Corollary 4.13. Read that direct dependency and reconstruct the kernel/compactness plus degenerate Finsler branches. Preserve the scalar S-lemma/Dines/separation foundations as explicit imported dependencies. This resolves a proof-chain gap; it is not a new theorem.
+
+## R2A-03 — Retain numerical boundaries and fix diagnostic capture
+
+2026-12-01. Execute the 20 fixed fixtures serially under the new CPU ledger. The first run passed 20 tests and failed one because conditioning metadata was discarded on a pre-solver validation exception. Preserve its output and patch only the capture path, then repeat the same fixtures. Final run: 21 tests passed. Keep marginal `infeasible_inaccurate`, deliberately truncated `optimal_inaccurate`, genuine infeasible and rank-tolerance indeterminate cases. No favorable-case filtering or benchmark changes. Total scientific CPU: 1.879902 seconds, including failure.
+
+## R2A-04 — Close the phase without promoting novelty
+
+2026-12-01. Exact-data Theorems 16–17, the relevant matrix S-lemma chain and book Theorem 6.25 are reconstructed with explicit dependencies. Deliver study exercises/solutions, source-pinned targeted 2026 comparison and transparent numerical checks. The 2026 noise model is not implemented. Historical evidence and R1 artifacts remain unchanged. Recommend satisfactory-control certification only as a separately authorized foundational study; no new contribution or application gap is established. Keep the repository private and stop at the committed R2A review snapshot.

@@ -1,0 +1,127 @@
+.....................                                                    [100%]
+21 passed in 0.01s
+{
+  "fixture_count": 20,
+  "classifications": [
+    {
+      "name": "exact_scalar_right_inverse",
+      "status": null,
+      "classification": null,
+      "exception": null
+    },
+    {
+      "name": "published_example19_right_inverse",
+      "status": null,
+      "classification": null,
+      "exception": null
+    },
+    {
+      "name": "published_example19_lmi",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "moore_penrose_unstable",
+      "status": null,
+      "classification": null,
+      "exception": null
+    },
+    {
+      "name": "alternative_right_inverse_stable",
+      "status": null,
+      "classification": null,
+      "exception": null
+    },
+    {
+      "name": "exact_unstable",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "exact_boundary",
+      "status": "infeasible_inaccurate",
+      "classification": "indeterminate",
+      "exception": null
+    },
+    {
+      "name": "exact_zero_data",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "noisy_scalar_stable",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "noisy_scalar_zero_noise",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "noisy_scalar_boundary",
+      "status": "infeasible_inaccurate",
+      "classification": "indeterminate",
+      "exception": null
+    },
+    {
+      "name": "noisy_scalar_unstable",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "matrix_clarabel_1e8",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "matrix_clarabel_1e10",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "matrix_scs_1e6",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "matrix_scs_one_iteration",
+      "status": "optimal_inaccurate",
+      "classification": "indeterminate",
+      "exception": null
+    },
+    {
+      "name": "matrix_singular_radius",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "matrix_infeasible_large_radius",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "matrix_ill_conditioned_units",
+      "status": null,
+      "classification": "indeterminate",
+      "exception": "ValueError"
+    },
+    {
+      "name": "matrix_restored_units",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    }
+  ]
+}

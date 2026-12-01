@@ -1,0 +1,154 @@
+....................F                                                    [100%]
+=================================== FAILURES ===================================
+___________ test_recorded_solver_candidates_and_unfavorable_statuses ___________
+
+    def test_recorded_solver_candidates_and_unfavorable_statuses():
+        rows={r['name']:r['result'] for r in json.loads((Path(os.environ['IEC_R2A_RUN_DIR'])/'fixtures.json').read_text())}
+        required=['published_example19_lmi','noisy_scalar_stable','noisy_scalar_zero_noise',
+                  'matrix_clarabel_1e8','matrix_clarabel_1e10','matrix_singular_radius','matrix_restored_units']
+        for name in required:
+            r=rows[name]
+            assert r.get('classification')=='numerically_accepted_candidate',(name,r)
+            assert r['P_min_eigenvalue']>0
+            if 'K' in r:
+                assert r['gain_recovery_residual']<1e-8
+        for name in ['exact_unstable','exact_boundary','exact_zero_data','noisy_scalar_boundary',
+                     'noisy_scalar_unstable','matrix_infeasible_large_radius']:
+            assert rows[name]['classification']!='numerically_accepted_candidate',(name,rows[name])
+        low=rows['matrix_scs_one_iteration']
+        assert low['classification']=='indeterminate'
+        assert low['raw_status'] in ('optimal_inaccurate','infeasible_inaccurate','unbounded_inaccurate','user_limit')
+        assert rows['matrix_clarabel_1e10']['recovered_gain_bound']['strictly_below_one']
+>       assert rows['matrix_ill_conditioned_units']['nominal_data_condition']>1e5
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'nominal_data_condition'
+
+tests/test_r2a_certificates.py:157: KeyError
+=========================== short test summary info ============================
+FAILED tests/test_r2a_certificates.py::test_recorded_solver_candidates_and_unfavorable_statuses
+1 failed, 20 passed in 0.08s
+{
+  "fixture_count": 20,
+  "classifications": [
+    {
+      "name": "exact_scalar_right_inverse",
+      "status": null,
+      "classification": null,
+      "exception": null
+    },
+    {
+      "name": "published_example19_right_inverse",
+      "status": null,
+      "classification": null,
+      "exception": null
+    },
+    {
+      "name": "published_example19_lmi",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "moore_penrose_unstable",
+      "status": null,
+      "classification": null,
+      "exception": null
+    },
+    {
+      "name": "alternative_right_inverse_stable",
+      "status": null,
+      "classification": null,
+      "exception": null
+    },
+    {
+      "name": "exact_unstable",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "exact_boundary",
+      "status": "infeasible_inaccurate",
+      "classification": "indeterminate",
+      "exception": null
+    },
+    {
+      "name": "exact_zero_data",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "noisy_scalar_stable",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "noisy_scalar_zero_noise",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "noisy_scalar_boundary",
+      "status": "infeasible_inaccurate",
+      "classification": "indeterminate",
+      "exception": null
+    },
+    {
+      "name": "noisy_scalar_unstable",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "matrix_clarabel_1e8",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "matrix_clarabel_1e10",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "matrix_scs_1e6",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "matrix_scs_one_iteration",
+      "status": "optimal_inaccurate",
+      "classification": "indeterminate",
+      "exception": null
+    },
+    {
+      "name": "matrix_singular_radius",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "matrix_infeasible_large_radius",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "matrix_ill_conditioned_units",
+      "status": null,
+      "classification": "indeterminate",
+      "exception": "ValueError"
+    },
+    {
+      "name": "matrix_restored_units",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    }
+  ]
+}

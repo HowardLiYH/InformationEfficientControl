@@ -1,6 +1,6 @@
 # Progress checklist
 
-Updated: 2026-12-01. Status: R1 complete for scientific review. Private repository created and uploaded; R2 not started.
+Updated: 2026-12-01. Status: R1 accepted; R2A complete for scientific review. Private repository created and uploaded; R2 not started.
 
 - [x] Read and preserve the explicit R1 authorization and contemporary amendment.
 - [x] Recover the governing lifecycle from its hash-verified historical copy.
@@ -32,5 +32,19 @@ Updated: 2026-12-01. Status: R1 complete for scientific review. Private reposito
 
 - [ ] Full published-experiment reproduction — not authorized.
 - [ ] Candidate method development/training — not authorized.
-- [ ] R2 — not authorized.
+- [ ] R2 beyond the explicitly authorized R2A scope — not authorized.
 - [ ] Public release — not authorized.
+
+## R2A — authorized 2026-12-01, complete for review
+
+R1 is accepted and frozen at `adccb3c8962847cced188996b493b25aa73e540b`. The new authorization supersedes the earlier R2 prohibition only for the narrow R2A phase.
+
+- [x] Read and preserve the R2A authorization; create an independent continuation branch.
+- [x] Reconstruct exact-data necessity, sufficiency and LMI equivalence.
+- [x] Reconstruct the relevant matrix S-lemma variants and document dependencies.
+- [x] Reconstruct book Theorem 6.25 with the exact edition and notation.
+- [x] Implement and audit established numerical certificates under the new resource ledger.
+- [x] Review only the named 2026 noise-model update and direct proof dependencies.
+- [x] Prepare exercises, separate solutions, proof map and supervisor questions.
+- [x] Verify frozen evidence and private repository visibility.
+- [x] Package the R2A continuation commit for scientific review; stop before any extension.

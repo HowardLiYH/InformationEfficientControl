@@ -6,13 +6,28 @@ Principal research workspace for Yuhao Li's study of how much information a phys
 
 ## Scientific status
 
-**R1 foundational study complete for scientific review · 2026-12-01 · private repository.**
+**R2A mathematical reproduction complete for scientific review · 2026-12-01 · private repository.**
 
-The selected specialization is **Q1: constrained information acquisition for control**. The review does not establish a defensible new theorem or algorithm gap. No novel method, original theorem, verified new scientific contribution or full published-experiment reproduction is claimed. The next recommendation is mathematical reproduction of informativity results, followed by application and supervisor review. **R2 has not started.**
+R1 was accepted and frozen at [`adccb3c8962847cced188996b493b25aa73e540b`](https://github.com/HowardLiYH/InformationEfficientControl/tree/adccb3c8962847cced188996b493b25aa73e540b). R2A reconstructs established exact-data informativity and noisy quadratic-stabilization certificates, with explicit proof dependencies and small numerical verification fixtures. **No novel algorithm, original theorem or new scientific contribution is claimed.**
 
-Read the [scientific decision](decision.md), [novelty assessment](research/NOVELTY_ASSESSMENT.md) and [progress checklist](research/PROGRESS.md) first. The repository preserves negative findings and uncertainty as part of the scientific record.
+Read the [R2A review](research/R2A_REVIEW.md), [current decision](decision.md) and [progress checklist](research/PROGRESS.md). The next recommendation is a separately authorized study of satisfactory-control certification and application/supervisor review. No extension is approved by this recommendation.
 
-## Study package
+## R2A study package
+
+| Material | Purpose |
+|---|---|
+| [Study route and proof-dependency map](mathematics/R2A/PROOF_DEPENDENCY_MATRIX.md) | Prerequisites, exact theorem versions, proof status and supervisor questions |
+| [Exact-data informativity](mathematics/R2A/EXACT_DATA_INFORMATIVITY.md) | Both directions of Theorems 16–17, rank/nullspace reasoning and worked examples |
+| [Matrix S-lemma](mathematics/R2A/MATRIX_S_LEMMA.md) | Schur complements, lifting, strictness, kernel conditions and the no-Slater extension |
+| [Noisy informativity](mathematics/R2A/NOISY_INFORMATIVITY.md) | Complete reduction for book edition 1, Theorem 6.25; historical versus future uncertainty |
+| [Exercises](mathematics/R2A/EXERCISES.md) / [separate solutions](mathematics/R2A/SOLUTIONS.md) | Fifteen mathematical reconstruction exercises |
+| [2026 noise-model update](literature/R2A_NOISE_MODEL_UPDATE.md) | Targeted generalized-Frobenius preprint comparison; no new-model implementation |
+| [Implementation](src/information_efficient_control/certificates.py) / [tests](tests/test_r2a_certificates.py) | Transparent established certificates with pinned numerical dependencies |
+| [Fixture diagnostics](results/R2A/README.md) / [CPU ledger](results/R2A/RESOURCE_LEDGER.md) | 20 fixtures; 21 checks passed; failed run and indeterminate outcomes retained |
+
+The central matrix reductions are reconstructed; scalar S-lemma/Dines/separation and basic linear-algebra foundations remain explicitly imported. Floating-point candidates are distinguished from analytic universal certificates. See the [run instructions](results/R2A/README.md) and [source fingerprints](literature/R2A_SOURCE_MANIFEST.json).
+
+## Accepted R1 study package
 
 | Material | Purpose |
 |---|---|
@@ -33,12 +48,12 @@ The [bibliography](literature/REFERENCES.bib) and [source fingerprints](literatu
 
 Learning Allocation and Options A–D remain concluded and unchanged. The [snapshot index](references/HISTORICAL_SNAPSHOTS.md) provides exact commits, comparative findings and links to reusable numerical infrastructure. Their complete experimental archives are not copied.
 
-The completed [Joint Problem Discovery Report — PDF](reports/joint-review/Joint_Problem_Discovery_Report.pdf) and [HTML](reports/joint-review/Joint_Problem_Discovery_Report.html) are preserved byte-for-byte. It includes the application and benchmark review, initially safe-control-gym and PDEControlGym. Later R1 literature findings are recorded separately. [Preservation verification](references/preservation_after.json) confirms seven pinned trees and the prior worktree states.
+The completed [Joint Problem Discovery Report — PDF](reports/joint-review/Joint_Problem_Discovery_Report.pdf) and [HTML](reports/joint-review/Joint_Problem_Discovery_Report.html) are preserved byte-for-byte. It includes the application and benchmark review, initially safe-control-gym and PDEControlGym. Later R1 and R2A findings are recorded separately. [R2A preservation verification](results/R2A/historical_preservation.json) confirms seven pinned trees and the prior worktree states; the original R1 verification is retained.
 
 ## Governance and claim discipline
 
-The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The [R1 authorization](governance/R1_AUTHORIZATION.md), [contemporary amendment](governance/R1_AMENDMENT.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern this phase. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
+The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The [R2A authorization](governance/R2A_AUTHORIZATION.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern the current phase. The accepted [R1 authorization](governance/R1_AUTHORIZATION.md) and [contemporary amendment](governance/R1_AMENDMENT.md) remain part of its history. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
 
 Use separate labels for **established mathematics**, **educational derivations**, **verified arithmetic fixtures**, **reproduced published experiments**, **original hypotheses**, **unproved conjectures** and **verified new contributions**. Passing a fixture is not a new theorem or a full reproduction.
 
-R1 permitted reading, derivation and small fixtures within 600 scientific CPU-seconds, one configured numerical thread and one worker. No training, candidate algorithms, broad benchmark campaign or historical continuation was performed. Full reproduction and R2 require separate authorization. Public release remains subject to later scientific and author review.
+R1 permitted reading, derivation and small fixtures within 600 scientific CPU-seconds, one configured numerical thread and one worker. No training, candidate algorithms, broad benchmark campaign or historical continuation was performed. R2A separately authorized the bounded proof and certificate work documented above. Full published-experiment reproduction and any extension beyond R2A require separate authorization. Public release remains subject to later scientific and author review.

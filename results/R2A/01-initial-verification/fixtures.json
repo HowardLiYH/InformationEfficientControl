@@ -1,0 +1,1711 @@
+[
+  {
+    "name": "exact_scalar_right_inverse",
+    "reference": "Infinite line a-b=1/2; K=-1,F=1/2.",
+    "result": {
+      "G": [
+        [
+          1.0
+        ]
+      ],
+      "K": [
+        [
+          -1.0
+        ]
+      ],
+      "F": [
+        [
+          0.5
+        ]
+      ],
+      "right_inverse_residual": 0.0,
+      "consistency_residual": 1.6653345369377348e-16,
+      "spectral_radius": 0.5,
+      "numerically_stable_right_inverse": true,
+      "P": [
+        [
+          1.3333333333333333
+        ]
+      ],
+      "lyapunov_min_eigenvalue": 1.0
+    }
+  },
+  {
+    "name": "published_example19_right_inverse",
+    "reference": "Data Informativity Example 19: rho=sqrt(3)/2.",
+    "result": {
+      "G": [
+        [
+          1.0,
+          -0.5
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "K": [
+        [
+          -1.0,
+          -0.5
+        ]
+      ],
+      "F": [
+        [
+          0.5,
+          -0.5
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "right_inverse_residual": 0.0,
+      "consistency_residual": 1.076401158743041e-15,
+      "spectral_radius": 0.8660254037844386,
+      "numerically_stable_right_inverse": true,
+      "P": [
+        [
+          3.151515151515152,
+          0.12121212121212123
+        ],
+        [
+          0.12121212121212123,
+          5.696969696969697
+        ]
+      ],
+      "lyapunov_min_eigenvalue": 1.0
+    }
+  },
+  {
+    "name": "published_example19_lmi",
+    "reference": "Established Thm17 recovers a rank-deficient informative certificate.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 7,
+      "solve_seconds": 0.005786541,
+      "requested_margin": 1e-06,
+      "consistency_residual": 1.076401158743041e-15,
+      "state_singular_values": [
+        1.2807764064044151,
+        0.7807764064044151
+      ],
+      "stacked_rank": 2,
+      "rank_tolerance_rule": "NumPy default: max(shape)*eps*largest_singular_value",
+      "classification": "numerically_accepted_candidate",
+      "P": [
+        [
+          0.33505412904657733,
+          0.016847496763321205
+        ],
+        [
+          0.016847496763321205,
+          0.6649458709534225
+        ]
+      ],
+      "Y": [
+        [
+          0.32663038066489053,
+          -0.31562543871341786
+        ],
+        [
+          0.016847496763317763,
+          0.664945870953451
+        ]
+      ],
+      "tau": 0.05912275567970066,
+      "P_min_eigenvalue": 0.3341959635841959,
+      "P_condition": 1.9922563674173872,
+      "P_equality_residual": 4.2298459265529394e-14,
+      "LMI_min_eigenvalue": 0.05912275559973347,
+      "recovered": {
+        "G": [
+          [
+            0.9999999999999238,
+            -0.5000000000000399
+          ],
+          [
+            -1.2446571687133324e-14,
+            1.0000000000000433
+          ]
+        ],
+        "K": [
+          [
+            -0.9999999999999114,
+            -0.5000000000000034
+          ]
+        ],
+        "F": [
+          [
+            0.49999999999996503,
+            -0.5000000000000308
+          ],
+          [
+            0.9999999999999114,
+            0.5000000000000034
+          ]
+        ],
+        "right_inverse_residual": 9.564224186109776e-14,
+        "consistency_residual": 1.076401158743041e-15,
+        "spectral_radius": 0.8660254037844216,
+        "numerically_stable_right_inverse": true,
+        "P": [
+          [
+            3.151515151514921,
+            0.12121212121199304
+          ],
+          [
+            0.12121212121199303,
+            5.6969696969684875
+          ]
+        ],
+        "lyapunov_min_eigenvalue": 0.9999999999999996
+      }
+    }
+  },
+  {
+    "name": "moore_penrose_unstable",
+    "reference": "Moore-Penrose right inverse F=516/305 > 1.",
+    "result": {
+      "G": [
+        [
+          0.40983606557377045
+        ],
+        [
+          0.49180327868852447
+        ]
+      ],
+      "K": [
+        [
+          0.49180327868852447
+        ]
+      ],
+      "F": [
+        [
+          1.6918032786885242
+        ]
+      ],
+      "right_inverse_residual": 2.220446049250313e-16,
+      "consistency_residual": 2.220446049250313e-16,
+      "spectral_radius": 1.6918032786885242,
+      "numerically_stable_right_inverse": false,
+      "P": null,
+      "lyapunov_min_eigenvalue": null
+    }
+  },
+  {
+    "name": "alternative_right_inverse_stable",
+    "reference": "G=[61/25,-6/5],F=0,K=-6/5.",
+    "result": {
+      "G": [
+        [
+          2.44
+        ],
+        [
+          -1.2
+        ]
+      ],
+      "K": [
+        [
+          -1.2
+        ]
+      ],
+      "F": [
+        [
+          0.0
+        ]
+      ],
+      "right_inverse_residual": 0.0,
+      "consistency_residual": 2.220446049250313e-16,
+      "spectral_radius": 0.0,
+      "numerically_stable_right_inverse": true,
+      "P": [
+        [
+          1.0
+        ]
+      ],
+      "lyapunov_min_eigenvalue": 1.0
+    }
+  },
+  {
+    "name": "exact_unstable",
+    "reference": "Contains uncontrollable plant a=1.2,b=0; no strict certificate.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "infeasible",
+      "error": null,
+      "warnings": [],
+      "iterations": 8,
+      "solve_seconds": 6.079e-05,
+      "requested_margin": 1e-06,
+      "consistency_residual": 0.0,
+      "state_singular_values": [
+        1.0
+      ],
+      "stacked_rank": 1,
+      "rank_tolerance_rule": "NumPy default: max(shape)*eps*largest_singular_value",
+      "classification": "infeasible_at_requested_margin"
+    }
+  },
+  {
+    "name": "exact_boundary",
+    "reference": "Contains uncontrollable plant a=1.0,b=0; no strict certificate.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "infeasible_inaccurate",
+      "error": null,
+      "warnings": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "iterations": 30,
+      "solve_seconds": 0.000120877,
+      "requested_margin": 1e-06,
+      "consistency_residual": 0.0,
+      "state_singular_values": [
+        1.0
+      ],
+      "stacked_rank": 1,
+      "rank_tolerance_rule": "NumPy default: max(shape)*eps*largest_singular_value",
+      "classification": "indeterminate"
+    }
+  },
+  {
+    "name": "exact_zero_data",
+    "reference": "Unrestricted class includes a=2,b=0; no stabilizer.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "infeasible",
+      "error": null,
+      "warnings": [],
+      "iterations": 6,
+      "solve_seconds": 4.0249e-05,
+      "requested_margin": 1e-06,
+      "consistency_residual": 0.0,
+      "state_singular_values": [
+        0.0
+      ],
+      "stacked_rank": 0,
+      "rank_tolerance_rule": "NumPy default: max(shape)*eps*largest_singular_value",
+      "classification": "infeasible_at_requested_margin"
+    }
+  },
+  {
+    "name": "noisy_scalar_stable",
+    "reference": "a in [0.5-eta,0.5+eta], b arbitrary; only K=0, stable iff eta<0.5. eta=0.2",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 7,
+      "solve_seconds": 0.000169874,
+      "requested_margin": 1e-06,
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.04000000000000001
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1.2422009102316162e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            0.0
+          ],
+          "estimated_kernel_dimension": 1,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.04000000000000001
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "fixed_zero_gain": true,
+      "N": [
+        [
+          -0.21,
+          0.5,
+          0.0
+        ],
+        [
+          0.5,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "classification": "numerically_accepted_candidate",
+      "P": [
+        [
+          0.4999991936869056
+        ]
+      ],
+      "L": [
+        [
+          0.0
+        ]
+      ],
+      "beta": 0.21000000008354092,
+      "tau": 0.2100000001208427,
+      "P_min_eigenvalue": 0.4999991936869056,
+      "P_condition": 1.0,
+      "LMI_min_eigenvalue": -4.2420700713047134e-11,
+      "LMI_scale": 1.0,
+      "relative_negative_residual": 4.2420700713047134e-11,
+      "K": [
+        [
+          0.0
+        ]
+      ],
+      "gain_recovery_residual": 0.0,
+      "schur_min_eigenvalue": -4.2420700713047134e-11,
+      "unbounded_direction_residual": 0.0,
+      "formal_certificate": false,
+      "interpretation": "Floating-point candidate only; analytic witnesses or validated arithmetic needed for formal universality."
+    }
+  },
+  {
+    "name": "noisy_scalar_zero_noise",
+    "reference": "a in [0.5-eta,0.5+eta], b arbitrary; only K=0, stable iff eta<0.5. eta=0.0",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 8,
+      "solve_seconds": 0.000112042,
+      "requested_margin": 1e-06,
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0
+          ],
+          "generalized_slater_at_tolerance": false,
+          "ordinary_slater_at_tolerance": false
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1.2500000000000003e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            0.0
+          ],
+          "estimated_kernel_dimension": 1,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0
+          ],
+          "generalized_slater_at_tolerance": false,
+          "ordinary_slater_at_tolerance": false
+        }
+      },
+      "fixed_zero_gain": true,
+      "N": [
+        [
+          -0.25,
+          0.5,
+          0.0
+        ],
+        [
+          0.5,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "classification": "numerically_accepted_candidate",
+      "P": [
+        [
+          0.49999979710508596
+        ]
+      ],
+      "L": [
+        [
+          0.0
+        ]
+      ],
+      "beta": 0.2500000000111871,
+      "tau": 0.25000000001638095,
+      "P_min_eigenvalue": 0.49999979710508596,
+      "P_condition": 1.0,
+      "LMI_min_eigenvalue": -5.634750333068094e-12,
+      "LMI_scale": 1.0,
+      "relative_negative_residual": 5.634750333068094e-12,
+      "K": [
+        [
+          0.0
+        ]
+      ],
+      "gain_recovery_residual": 0.0,
+      "schur_min_eigenvalue": -5.6347225774812154e-12,
+      "unbounded_direction_residual": 0.0,
+      "formal_certificate": false,
+      "interpretation": "Floating-point candidate only; analytic witnesses or validated arithmetic needed for formal universality."
+    }
+  },
+  {
+    "name": "noisy_scalar_boundary",
+    "reference": "a in [0.5-eta,0.5+eta], b arbitrary; only K=0, stable iff eta<0.5. eta=0.5",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "infeasible_inaccurate",
+      "error": null,
+      "warnings": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "iterations": 200,
+      "solve_seconds": 0.001408929,
+      "requested_margin": 1e-06,
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.25
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1.2071067811865475e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            0.0
+          ],
+          "estimated_kernel_dimension": 1,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.25
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "fixed_zero_gain": true,
+      "N": [
+        [
+          0.0,
+          0.5,
+          0.0
+        ],
+        [
+          0.5,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "classification": "indeterminate"
+    }
+  },
+  {
+    "name": "noisy_scalar_unstable",
+    "reference": "a in [0.5-eta,0.5+eta], b arbitrary; only K=0, stable iff eta<0.5. eta=0.6",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "infeasible",
+      "error": null,
+      "warnings": [],
+      "iterations": 9,
+      "solve_seconds": 0.000119628,
+      "requested_margin": 1e-06,
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.36
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1.1920107094279171e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            0.0
+          ],
+          "estimated_kernel_dimension": 1,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.36
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "fixed_zero_gain": true,
+      "N": [
+        [
+          0.10999999999999999,
+          0.5,
+          0.0
+        ],
+        [
+          0.5,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "classification": "infeasible_at_requested_margin"
+    }
+  },
+  {
+    "name": "matrix_clarabel_1e8",
+    "reference": "Fixed two-state trajectory; analytic norm bound. One-iteration solve is an intentional solver-status diagnostic. Large radius includes A=I,B=0.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-08,
+        "tol_gap_rel": 1e-08,
+        "tol_feas": 1e-08,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 9,
+      "solve_seconds": 0.000404083,
+      "requested_margin": 1e-06,
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0004,
+            0.0004
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 3.414113571765907e-10,
+          "lower_eigenvalues": [
+            -2.618033988749895,
+            -1.0,
+            -0.38196601125010515
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0003999999999997339,
+            0.00039999999999995595
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "fixed_zero_gain": false,
+      "N": [
+        [
+          -0.9996,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9996,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          -2.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -1.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "classification": "numerically_accepted_candidate",
+      "P": [
+        [
+          1.0000000001643474,
+          1.2792509156728234e-21
+        ],
+        [
+          1.2792509156728234e-21,
+          0.3819660113721956
+        ]
+      ],
+      "L": [
+        [
+          -9.729809177288744e-11,
+          1.2719688140097724e-21
+        ]
+      ],
+      "beta": 0.38156601165052845,
+      "tau": 0.3815660116863739,
+      "P_min_eigenvalue": 0.3819660113721956,
+      "P_condition": 2.6180339883433414,
+      "LMI_min_eigenvalue": -2.2743928903397498e-10,
+      "LMI_scale": 2.999999999917306,
+      "relative_negative_residual": 7.581309634674809e-11,
+      "K": [
+        [
+          -9.729809175689675e-11,
+          3.3300575869689315e-21
+        ]
+      ],
+      "gain_recovery_residual": 0.0,
+      "schur_min_eigenvalue": -2.2743874572390831e-10,
+      "unbounded_direction_residual": 0.0,
+      "formal_certificate": false,
+      "interpretation": "Floating-point candidate only; analytic witnesses or validated arithmetic needed for formal universality.",
+      "coordinate_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "nominal_data_condition": 2.6180339887498953,
+      "analytic_K_zero_bound": {
+        "nominal": 0.7071067811865475,
+        "uncertainty": 0.028284271247461905,
+        "upper_bound": 0.7353910524340094,
+        "strictly_below_one": true
+      },
+      "recovered_gain_bound": {
+        "nominal": 0.6180339887978821,
+        "uncertainty": 0.03236067977563389,
+        "upper_bound": 0.6503946685735159,
+        "strictly_below_one": true
+      }
+    }
+  },
+  {
+    "name": "matrix_clarabel_1e10",
+    "reference": "Fixed two-state trajectory; analytic norm bound. One-iteration solve is an intentional solver-status diagnostic. Large radius includes A=I,B=0.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-10,
+        "tol_gap_rel": 1e-10,
+        "tol_feas": 1e-10,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 10,
+      "solve_seconds": 0.000412087,
+      "requested_margin": 1e-06,
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0004,
+            0.0004
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 3.414113571765907e-10,
+          "lower_eigenvalues": [
+            -2.618033988749895,
+            -1.0,
+            -0.38196601125010515
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0003999999999997339,
+            0.00039999999999995595
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "fixed_zero_gain": false,
+      "N": [
+        [
+          -0.9996,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9996,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          -2.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -1.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "classification": "numerically_accepted_candidate",
+      "P": [
+        [
+          1.0000000000093332,
+          1.921091188495765e-23
+        ],
+        [
+          1.921091188495765e-23,
+          0.38196601126593127
+        ]
+      ],
+      "L": [
+        [
+          -4.152218488473618e-12,
+          1.9190517128650956e-23
+        ]
+      ],
+      "beta": 0.3815660112571717,
+      "tau": 0.3815660112576724,
+      "P_min_eigenvalue": 0.38196601126593127,
+      "P_condition": 2.6180339886658555,
+      "LMI_min_eigenvalue": -1.0825451225681167e-11,
+      "LMI_scale": 3.000000000002577,
+      "relative_negative_residual": 3.6084837418906227e-12,
+      "K": [
+        [
+          -4.152218488434865e-12,
+          5.0241426102622415e-23
+        ]
+      ],
+      "gain_recovery_residual": 2.938735877055719e-39,
+      "schur_min_eigenvalue": -1.0825451225681167e-11,
+      "unbounded_direction_residual": 0.0,
+      "formal_certificate": false,
+      "interpretation": "Floating-point candidate only; analytic witnesses or validated arithmetic needed for formal universality.",
+      "coordinate_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "nominal_data_condition": 2.6180339887498953,
+      "analytic_K_zero_bound": {
+        "nominal": 0.7071067811865475,
+        "uncertainty": 0.028284271247461905,
+        "upper_bound": 0.7353910524340094,
+        "strictly_below_one": true
+      },
+      "recovered_gain_bound": {
+        "nominal": 0.6180339887598144,
+        "uncertainty": 0.03236067977461288,
+        "upper_bound": 0.6503946685344273,
+        "strictly_below_one": true
+      }
+    }
+  },
+  {
+    "name": "matrix_scs_1e6",
+    "reference": "Fixed two-state trajectory; analytic norm bound. One-iteration solve is an intentional solver-status diagnostic. Large radius includes A=I,B=0.",
+    "result": {
+      "solver": "SCS",
+      "options": {
+        "eps": 1e-06,
+        "max_iters": 3000
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 750,
+      "solve_seconds": 0.00603125,
+      "requested_margin": 1e-06,
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0004,
+            0.0004
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 3.414113571765907e-10,
+          "lower_eigenvalues": [
+            -2.618033988749895,
+            -1.0,
+            -0.38196601125010515
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0003999999999997339,
+            0.00039999999999995595
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "fixed_zero_gain": false,
+      "N": [
+        [
+          -0.9996,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9996,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          -2.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -1.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "classification": "numerically_accepted_candidate",
+      "P": [
+        [
+          1.0000000000087046,
+          1.2142818440287742e-16
+        ],
+        [
+          1.2142818440287742e-16,
+          0.3819660112209344
+        ]
+      ],
+      "L": [
+        [
+          3.4649973491912084e-12,
+          5.049249820360937e-17
+        ]
+      ],
+      "beta": 0.38156601124246065,
+      "tau": 0.38156601124911144,
+      "P_min_eigenvalue": 0.3819660112209344,
+      "P_condition": 2.6180339889726234,
+      "LMI_min_eigenvalue": -1.734005042239431e-11,
+      "LMI_scale": 2.9999999999876135,
+      "relative_negative_residual": 5.780016807488635e-12,
+      "K": [
+        [
+          3.464997349161047e-12,
+          1.3219107648293627e-16
+        ]
+      ],
+      "gain_recovery_residual": 6.162975822039155e-33,
+      "schur_min_eigenvalue": -1.7340392268316526e-11,
+      "unbounded_direction_residual": 0.0,
+      "formal_certificate": false,
+      "interpretation": "Floating-point candidate only; analytic witnesses or validated arithmetic needed for formal universality.",
+      "coordinate_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "nominal_data_condition": 2.6180339887498953,
+      "analytic_K_zero_bound": {
+        "nominal": 0.7071067811865475,
+        "uncertainty": 0.028284271247461905,
+        "upper_bound": 0.7353910524340094,
+        "strictly_below_one": true
+      },
+      "recovered_gain_bound": {
+        "nominal": 0.6180339887236053,
+        "uncertainty": 0.0323606797762623,
+        "upper_bound": 0.6503946684998676,
+        "strictly_below_one": true
+      }
+    }
+  },
+  {
+    "name": "matrix_scs_one_iteration",
+    "reference": "Fixed two-state trajectory; analytic norm bound. One-iteration solve is an intentional solver-status diagnostic. Large radius includes A=I,B=0.",
+    "result": {
+      "solver": "SCS",
+      "options": {
+        "eps": 1e-06,
+        "max_iters": 1
+      },
+      "raw_status": "optimal_inaccurate",
+      "error": null,
+      "warnings": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "iterations": 1,
+      "solve_seconds": 9.125e-06,
+      "requested_margin": 1e-06,
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0004,
+            0.0004
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 3.414113571765907e-10,
+          "lower_eigenvalues": [
+            -2.618033988749895,
+            -1.0,
+            -0.38196601125010515
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0003999999999997339,
+            0.00039999999999995595
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "fixed_zero_gain": false,
+      "N": [
+        [
+          -0.9996,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9996,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          -2.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -1.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "classification": "indeterminate",
+      "P": [
+        [
+          3.014728398617026,
+          0.0
+        ],
+        [
+          0.0,
+          2.4271308939531613
+        ]
+      ],
+      "L": [
+        [
+          0.9999965621783837,
+          0.0
+        ]
+      ],
+      "beta": 5.253629833186381,
+      "tau": 7.44839261338523,
+      "P_min_eigenvalue": 2.4271308939531613,
+      "P_condition": 1.242095515378992,
+      "LMI_min_eigenvalue": -2.7027612400735572,
+      "LMI_scale": 3.457269366323469,
+      "relative_negative_residual": 0.7817618338913895,
+      "K": [
+        [
+          0.3317036992908288,
+          0.0
+        ]
+      ],
+      "gain_recovery_residual": 1.1102230246251565e-16,
+      "schur_min_eigenvalue": -2.7119376787852163,
+      "unbounded_direction_residual": 0.0,
+      "formal_certificate": false,
+      "interpretation": "Floating-point candidate only; analytic witnesses or validated arithmetic needed for formal universality.",
+      "coordinate_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "nominal_data_condition": 2.6180339887498953,
+      "analytic_K_zero_bound": {
+        "nominal": 0.7071067811865475,
+        "uncertainty": 0.028284271247461905,
+        "upper_bound": 0.7353910524340094,
+        "strictly_below_one": true
+      },
+      "recovered_gain_bound": {
+        "nominal": 0.8972686687647031,
+        "uncertainty": 0.020000000000000004,
+        "upper_bound": 0.9172686687647031,
+        "strictly_below_one": true
+      }
+    }
+  },
+  {
+    "name": "matrix_singular_radius",
+    "reference": "Fixed two-state trajectory; analytic norm bound. One-iteration solve is an intentional solver-status diagnostic. Large radius includes A=I,B=0.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 10,
+      "solve_seconds": 0.00043475,
+      "requested_margin": 1e-06,
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0,
+            0.0004
+          ],
+          "generalized_slater_at_tolerance": false,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 3.4142135623730946e-10,
+          "lower_eigenvalues": [
+            -2.618033988749895,
+            -1.0,
+            -0.38196601125010515
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            -2.220446049250313e-16,
+            0.00039999999999995595
+          ],
+          "generalized_slater_at_tolerance": false,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "fixed_zero_gain": false,
+      "N": [
+        [
+          -0.9996,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          -2.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -1.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "classification": "numerically_accepted_candidate",
+      "P": [
+        [
+          1.0000000000218137,
+          2.9760648841703532e-28
+        ],
+        [
+          2.9760648841703532e-28,
+          0.38185543966795726
+        ]
+      ],
+      "L": [
+        [
+          9.217870153118047e-12,
+          1.9828057173609395e-28
+        ]
+      ],
+      "beta": 0.3818554396574274,
+      "tau": 0.3818554396577992,
+      "P_min_eigenvalue": 0.38185543966795726,
+      "P_condition": 2.6187920771571687,
+      "LMI_min_eigenvalue": -7.0643841864659255e-12,
+      "LMI_scale": 2.999999999990094,
+      "relative_negative_residual": 2.3547947288297507e-12,
+      "K": [
+        [
+          9.217870152916972e-12,
+          5.192555902981655e-28
+        ]
+      ],
+      "gain_recovery_residual": 0.0,
+      "schur_min_eigenvalue": -7.0644094742547784e-12,
+      "unbounded_direction_residual": 0.0,
+      "formal_certificate": false,
+      "interpretation": "Floating-point candidate only; analytic witnesses or validated arithmetic needed for formal universality.",
+      "coordinate_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "nominal_data_condition": 2.6180339887498953,
+      "analytic_K_zero_bound": {
+        "nominal": 0.7071067811865475,
+        "uncertainty": 0.028284271247461905,
+        "upper_bound": 0.7353910524340094,
+        "strictly_below_one": true
+      },
+      "recovered_gain_bound": {
+        "nominal": 0.6179445279793547,
+        "uncertainty": 0.03236536467960087,
+        "upper_bound": 0.6503098926589556,
+        "strictly_below_one": true
+      }
+    }
+  },
+  {
+    "name": "matrix_infeasible_large_radius",
+    "reference": "Fixed two-state trajectory; analytic norm bound. One-iteration solve is an intentional solver-status diagnostic. Large radius includes A=I,B=0.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "infeasible",
+      "error": null,
+      "warnings": [],
+      "iterations": 6,
+      "solve_seconds": 0.00028725,
+      "requested_margin": 1e-06,
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 9e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            9.0,
+            9.0
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 8.187637313168925e-10,
+          "lower_eigenvalues": [
+            -2.618033988749895,
+            -1.0,
+            -0.38196601125010515
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            9.0,
+            9.0
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "fixed_zero_gain": false,
+      "N": [
+        [
+          8.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          8.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          -2.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -1.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "classification": "infeasible_at_requested_margin",
+      "coordinate_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "nominal_data_condition": 2.6180339887498953,
+      "analytic_K_zero_bound": {
+        "nominal": 0.7071067811865475,
+        "uncertainty": 4.242640687119286,
+        "upper_bound": 4.949747468305834,
+        "strictly_below_one": false
+      }
+    }
+  },
+  {
+    "name": "matrix_ill_conditioned_units",
+    "reference": "Fixed two-state trajectory; analytic norm bound. One-iteration solve is an intentional solver-status diagnostic. Large radius includes A=I,B=0.",
+    "result": {
+      "classification": "indeterminate",
+      "exception": "ValueError",
+      "message": "Noise class or data consistency fails the numerical Pi check.",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl/scripts/verify_r2a.py\", line 29, in record\n    row['result'] = function()\n                    ^^^^^^^^^^\n  File \"/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl/scripts/verify_r2a.py\", line 98, in <lambda>\n    lambda kwargs=kwargs: matrix_case(**kwargs))\n                          ^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl/scripts/verify_r2a.py\", line 77, in matrix_case\n    result=solve_noisy_lmi(transform@xm,transform@xp,u,phi,solver=solver,tolerance=tolerance,max_iterations=max_iterations)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl/src/information_efficient_control/certificates.py\", line 181, in solve_noisy_lmi\n    raise ValueError('Noise class or data consistency fails the numerical Pi check.')\nValueError: Noise class or data consistency fails the numerical Pi check.\n"
+    }
+  },
+  {
+    "name": "matrix_restored_units",
+    "reference": "Fixed two-state trajectory; analytic norm bound. One-iteration solve is an intentional solver-status diagnostic. Large radius includes A=I,B=0.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 10,
+      "solve_seconds": 0.000415041,
+      "requested_margin": 1e-06,
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0004,
+            0.0004
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 3.414113571765907e-10,
+          "lower_eigenvalues": [
+            -2.618033988749895,
+            -1.0,
+            -0.38196601125010515
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0003999999999997339,
+            0.00039999999999995595
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "fixed_zero_gain": false,
+      "N": [
+        [
+          -0.9996,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9996,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          -2.0,
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -1.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "classification": "numerically_accepted_candidate",
+      "P": [
+        [
+          1.0000000000093332,
+          1.921091188495765e-23
+        ],
+        [
+          1.921091188495765e-23,
+          0.38196601126593127
+        ]
+      ],
+      "L": [
+        [
+          -4.152218488473618e-12,
+          1.9190517128650956e-23
+        ]
+      ],
+      "beta": 0.3815660112571717,
+      "tau": 0.3815660112576724,
+      "P_min_eigenvalue": 0.38196601126593127,
+      "P_condition": 2.6180339886658555,
+      "LMI_min_eigenvalue": -1.0825451225681167e-11,
+      "LMI_scale": 3.000000000002577,
+      "relative_negative_residual": 3.6084837418906227e-12,
+      "K": [
+        [
+          -4.152218488434865e-12,
+          5.0241426102622415e-23
+        ]
+      ],
+      "gain_recovery_residual": 2.938735877055719e-39,
+      "schur_min_eigenvalue": -1.0825451225681167e-11,
+      "unbounded_direction_residual": 0.0,
+      "formal_certificate": false,
+      "interpretation": "Floating-point candidate only; analytic witnesses or validated arithmetic needed for formal universality.",
+      "coordinate_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "nominal_data_condition": 2.6180339887498953,
+      "analytic_K_zero_bound": {
+        "nominal": 0.7071067811865475,
+        "uncertainty": 0.028284271247461905,
+        "upper_bound": 0.7353910524340094,
+        "strictly_below_one": true
+      },
+      "recovered_gain_bound": {
+        "nominal": 0.6180339887598144,
+        "uncertainty": 0.03236067977461288,
+        "upper_bound": 0.6503946685344273,
+        "strictly_below_one": true
+      }
+    }
+  }
+]
