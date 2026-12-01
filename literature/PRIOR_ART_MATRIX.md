@@ -1,0 +1,22 @@
+# Prior art by scientific claim
+
+Read with the [source/version register](CONTEMPORARY_REVIEW.md) and [theorem comparison](THEOREM_COMPARISON.md). This table evaluates claims, not keyword combinations. “Partially addressed” describes a difference in contracts; it does not certify an open problem.
+
+| Potential contribution | Closest established result | Established scope | Residual issue and classification |
+|---|---|---|---|
+| Determine when data suffice for control without identifying every parameter | I20 Thm. 16/17; IB25 Thm. 6.25/7.14 | Necessary/sufficient exact-data stabilization; noisy common-quadratic stabilization; satisfactory LQR | **Already established** at this level of generality |
+| Stop when every consistent model admits the returned controller | Informativity definition plus any valid simultaneous uncertainty set | On the coverage event, a robust certificate is correct at the chosen stopping time | **Equivalent reformulation** if only the containment implication is offered; finite stopping/efficiency are separate |
+| Learn task-sensitive directions instead of minimizing model error uniformly | W21 task Hessian, B.1–B.6; classical weighted OED | Smooth local task, full-state stable LTI, energy budget; matching leading statistical difficulty | **Already established**; renaming the Hessian “control information” adds no result |
+| Minimize experimentation cost subject to adequate control quality | B06 Thms. 1–3 and later least-costly literature | Closed-loop asymptotic PEM, disturbance rejection, power/duration cost | **Already established** in that contract; hard finite-sample operational constraints are **partially addressed under different assumptions** by L23/GP26 |
+| Select inputs to improve noisy-data controller certificates | AI26 Thm. 2; older online informative-input design | Conditional robust SDP improvement with full-rank startup; exact-data minimal-length input design in SE25 | **Already established** as an objective; universal feasibility/finite hitting time is not supplied, but no new extension is yet justified |
+| Acquire information under operational restrictions | L23, SL26, HU26, GP26 | Robust MPC with excitation; exact safe-query learnability; nonlinear estimation with penalties; robust contingency branch | **Partially addressed under different assumptions**. “Safe active learning” alone is not a novel problem |
+| Use stopping to reduce sample cost | HE26 Thm. 3.5; OS26 Thm. 3.1; SE25 Thm. 8 | Finite-hypothesis delta-correct testing; Bayesian finite-horizon optimal stopping; shortest exact identification | **Already established** in several distinct senses. A new sense must specify the loss, model class and cost |
+| Prove indistinguishable models require excitation when controllers conflict | Standard likelihood-ratio/change-of-measure methods; K16; HE26; W21 | Testing reductions and instance-dependent lower bounds | The educational two-plant example here is **equivalent standard reasoning**, not an original theorem |
+| Achieve finite-confidence, near-minimum safe acquisition for approximate control in a physical application | Overlaps all preceding rows | No single reviewed theorem was shown to match every proposed condition simultaneously | **Unsupported or insufficiently defined as a contribution**: no established application contract or complete closest-proof audit. Missing a theorem in this review is not proof that it is absent |
+| Claim partial observation makes the entire problem new | Classical innovation/subspace identification and estimation; I23 noisy input/output work; HU26 | Output-based identification/control and state–parameter uncertainty already studied | **Unsupported**. A specific estimator/constraint failure must be demonstrated first |
+
+## Strongest existing solutions that a future study must respect
+
+For exact or bounded-noise LTI data, start with informativity/robust LMI certificates and structured parameter estimation. For smooth unconstrained task design, TOPLE is a strong theoretical comparator, with isotropic and optimal identification designs retained. For operational safety, begin with robust adaptive/tube MPC and existing experiment-design methods. For sequential correctness, use validated confidence sequences or likelihood-ratio tests. For Bayesian objectives, specify the belief-state decision problem before comparing approximations.
+
+No single method is declared strongest across incompatible information contracts. None of these rows authorizes implementing a combined method in R1.
