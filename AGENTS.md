@@ -1,6 +1,6 @@
 # Research instructions
 
-Read `governance/R1_AUTHORIZATION.md`, `research/OBJECTIVES_SCOPE.md`, `research/PROGRESS.md` and `decision.md` before scientific work. The user's current authorization prevails over historical lifecycle examples.
+Read `governance/R1_AUTHORIZATION.md`, `governance/R1_AMENDMENT.md`, `research/OBJECTIVES_SCOPE.md`, `research/PROGRESS.md` and `decision.md` before scientific work. The user's current authorization prevails over historical lifecycle examples.
 
 - Execute only R1 literature study, derivations, analytical calculations and small verification fixtures. Do not execute the reproduction plan or R2 without separate authorization.
 - Maximum cumulative R1 allowance: 600 CPU-seconds, one numerical thread and one scientific worker. No GPU, paid service, subagent scientific delegation, training or benchmark campaign. Preserve the resource ledger across chats.

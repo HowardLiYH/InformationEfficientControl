@@ -1,6 +1,6 @@
 # Progress checklist
 
-Updated: 2026-12-01. Scientific status: R1 package complete for review; private repository delivery being finalized.
+Updated: 2026-12-01. Status: R1 complete for scientific review. Private repository created and uploaded; R2 not started.
 
 - [x] Read and preserve the explicit R1 authorization and contemporary amendment.
 - [x] Recover the governing lifecycle from its hash-verified historical copy.
@@ -17,8 +17,8 @@ Updated: 2026-12-01. Scientific status: R1 package complete for review; private 
 - [x] Complete novelty assessment and reading priorities; promote no original question.
 - [x] Reconcile bibliography and primary-text fingerprints.
 - [x] Verify historical preservation, authorization hashes, pinned file links and document structure.
-- [ ] Create/verify private GitHub repository, commit and push all permitted artifacts.
-- [ ] Return exact committed snapshot and stop for scientific review.
+- [x] Create/verify private GitHub repository, commit and push all permitted artifacts.
+- [x] Close R1 and prepare the exact committed snapshot for scientific review; stop before R2.
 
 ## Remaining scientific study, not incomplete delivery promises
 

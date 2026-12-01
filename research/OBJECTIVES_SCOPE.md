@@ -1,6 +1,6 @@
 # Research objectives and scope
 
-Status: R1 foundational study. Date: 2026-12-01.
+Status: R1 foundational study complete for scientific review. Date: 2026-12-01.
 
 The principal specialization is information acquisition for control, with particular attention to closed-loop identifiability, task-dependent accuracy and constrained operation. The aim is personal mathematical understanding sufficient to formulate a consequential problem; algorithm production is not an objective of R1.
 
@@ -10,6 +10,7 @@ The principal specialization is information acquisition for control, with partic
 2. Derive the requested foundations with dimensions, causal information sets, conditions, counterexamples and small numerical checks.
 3. Specify one published numerical reproduction, source availability, ambiguities, CPU requirements, outputs and fairness conditions. Do not run it.
 4. Assess at most two narrowly stated mathematical opportunities; preserve the possibility that none warrants a contribution.
+5. Include data informativity and the mandatory contemporary literature through 2026-12-01, with theorem/proof comparisons, version deduplication and explicit reading limits under the R1 amendment.
 
 ## Evidence taxonomy
 
