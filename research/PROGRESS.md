@@ -1,6 +1,6 @@
 # Progress checklist
 
-Updated: 2026-12-01. Status: R1 accepted; R2A complete for scientific review. Private repository created and uploaded; R2 not started.
+Updated: 2026-12-01. Status: R1 and R2A accepted; R2B complete for scientific review. Repository private.
 
 - [x] Read and preserve the explicit R1 authorization and contemporary amendment.
 - [x] Recover the governing lifecycle from its hash-verified historical copy.
@@ -22,7 +22,7 @@ Updated: 2026-12-01. Status: R1 accepted; R2A complete for scientific review. Pr
 
 ## Remaining scientific study, not incomplete delivery promises
 
-- General matrix S-lemma proof and all TOPLE technical dependencies are not independently reconstructed.
+- R2A reconstructs the relevant matrix S-lemma chain; scalar separation foundations and all TOPLE technical dependencies are not independently reconstructed.
 - Two Lu–Cannon proof-audit questions and earlier-paper dependencies remain open for review.
 - Original TOPLE numerical code/settings are incomplete; a faithful reproduction is not yet execution-ready.
 - No selected physical application has established a limitation surviving the strongest existing methods.
@@ -32,7 +32,7 @@ Updated: 2026-12-01. Status: R1 accepted; R2A complete for scientific review. Pr
 
 - [ ] Full published-experiment reproduction — not authorized.
 - [ ] Candidate method development/training — not authorized.
-- [ ] R2 beyond the explicitly authorized R2A scope — not authorized.
+- [ ] R2C or any extension beyond the completed R2B scope — not authorized.
 - [ ] Public release — not authorized.
 
 ## R2A — authorized 2026-12-01, complete for review
@@ -48,3 +48,16 @@ R1 is accepted and frozen at `adccb3c8962847cced188996b493b25aa73e540b`. The new
 - [x] Prepare exercises, separate solutions, proof map and supervisor questions.
 - [x] Verify frozen evidence and private repository visibility.
 - [x] Package the R2A continuation commit for scientific review; stop before any extension.
+
+## R2B — authorized 2026-12-01, complete for scientific review
+
+- [x] Read and preserve authorization; branch from accepted R2A and fingerprint its evidence.
+- [x] Reconstruct exact satisfactory LQR and its LMI, with exact-optimality comparison.
+- [x] Reconstruct one noisy-data performance certificate and distinguish other guarantees.
+- [x] Complete targeted required-source and relative-performance literature review.
+- [x] Derive absolute-versus-relative certificates and analytic separating examples.
+- [x] Verify small performance fixtures under the separate 600 CPU-second ledger.
+- [x] Prepare exercises, separate solutions, proof map and a two-page supervisor brief.
+- [x] Close the research-boundary assessment and verify preservation/private visibility; package the authorized continuation commit for the review stop.
+
+R2B final verification: 19 tests/23 fixtures, two retained runs, 1.686574 scientific CPU seconds. Zero promoted original questions. Known-delay journal proof equivalence and selected imported dependencies remain explicit reading limits; these do not trigger an automatic next phase.

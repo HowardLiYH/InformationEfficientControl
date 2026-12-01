@@ -1,16 +1,18 @@
 # Research objectives and scope
 
-Status: R2A mathematical reproduction complete for scientific review. Date: 2026-12-01.
+Status: R2B complete for scientific review. Date: 2026-12-01.
 
-## Current phase: R2A
+## Current phase: R2B, completed
 
-The accepted R1 snapshot is `adccb3c8962847cced188996b493b25aa73e540b`. The [R2A authorization](../governance/R2A_AUTHORIZATION.md) supersedes the former R2 prohibition only for established-proof reconstruction, small certificate verification and the named 2026 noise-model review plus direct proof dependencies. R2A has its own 600 scientific CPU-second ceiling, one worker and one numerical thread. Its [ledger](../results/R2A/RESOURCE_LEDGER.md) includes failures. No candidate method, benchmark campaign, full TOPLE/Active Informativity reproduction, historical-project continuation or public release is authorized.
+Accepted R1: `adccb3c8962847cced188996b493b25aa73e540b`. Accepted R2A: `26ed94a42c3fb012acc00baefc7c62cac9055e92`. Their scientific evidence remains unchanged. The [R2B authorization](../governance/R2B_AUTHORIZATION.md) permitted established satisfactory-control proofs, a selected noisy-performance certificate, targeted literature and small fixtures only, with a separate 600 scientific CPU-second cap, one worker and one configured numerical thread.
 
-Completed scope: exact Theorems 16–17, relevant S-lemma variants, book edition 1 Theorem 6.25, transparent certificate code, 20 fixtures and study materials. The next satisfactory-control study is **proposed only**. Stop at the committed R2A snapshot for scientific review.
+Completed scope: exact satisfactory LQR, original noisy common-storage H2 certificate, absolute-versus-relative comparison, bounded primary-source audit, 23 fixtures, final 19 tests and a two-page supervisor brief. Total scientific CPU: 1.686574 seconds. No original question, theorem or algorithm is promoted. Recommend a focused physical-requirement/comparator discussion, not automatic extension of the foundational sequence. Stop at the committed R2B snapshot for scientific review. No R2C, candidate development, full TOPLE/Active Informativity reproduction, benchmark campaign, historical continuation or public release is authorized.
+
+The prior [R2A authorization](../governance/R2A_AUTHORIZATION.md) and [review](R2A_REVIEW.md) remain historical records of the accepted exact/noisy stabilization phase. Their recommendations do not independently authorize later work.
 
 ## Accepted R1 scope (historical record)
 
-The following R1-specific objectives and prohibitions describe that frozen phase; the explicit R2A authorization above is the sole later exception.
+The following R1-specific objectives and prohibitions describe that frozen phase; the explicit R2A and R2B authorizations are the bounded later exceptions.
 
 The principal specialization is information acquisition for control, with particular attention to closed-loop identifiability, task-dependent accuracy and constrained operation. The aim is personal mathematical understanding sufficient to formulate a consequential problem; algorithm production is not an objective of R1.
 

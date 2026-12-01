@@ -55,3 +55,25 @@ The user accepted R1 and authorized exact/noisy data-informativity proof reprodu
 ## R2A-04 — Close the phase without promoting novelty
 
 2026-12-01. Exact-data Theorems 16–17, the relevant matrix S-lemma chain and book Theorem 6.25 are reconstructed with explicit dependencies. Deliver study exercises/solutions, source-pinned targeted 2026 comparison and transparent numerical checks. The 2026 noise model is not implemented. Historical evidence and R1 artifacts remain unchanged. Recommend satisfactory-control certification only as a separately authorized foundational study; no new contribution or application gap is established. Keep the repository private and stop at the committed R2A review snapshot.
+
+## R2B-01 — Accept R2A and bound the performance study
+
+2026-12-01. User accepts R2A at 26ed94a42c3fb012acc00baefc7c62cac9055e92 and authorizes only the R2B performance-certificate reproduction, targeted review and small fixtures. Create a separate continuation branch and 600 CPU-second ledger. Preserve R1/R2A evidence and all historical repositories; no R2C, new algorithm or benchmark campaign.
+
+## R2B-02 — Select the noisy performance contract and preserve its assumptions
+
+2026-12-01. Reconstruct book ed.1 Theorem7.14/Corollary7.15 and original 2006.00870v2 Theorem17/Remark18. Keep state storage distinct from its inverse, original negative-definite historical-noise block and generalized Slater explicit, and common-storage necessity separate from unrestricted robust performance. The final source audit added the missing explicit Phi22 strict-negativity guard in the new R2B module and a regression test. No R2A code was changed and no fixture data/threshold was adjusted.
+
+## R2B-03 — Retain solver boundaries and source-reading limits
+
+2026-12-01. Initial run: 18 tests/23 fixtures; final run after the guard: 19 tests/23 fixtures. Both succeeded as test runs, while solver errors, inaccurate statuses, infeasible problems and an out-of-contract Slater case remain visible. Total scientific CPU: 1.686574 seconds. Single-thread limits were configured; Apple Accelerate did not expose an independently inspectable pool. Rational and norm-bound universal examples are separate from floating-point candidates.
+
+The known-delay final publisher PDF was inaccessible; inspect the preprint and journal metadata/available text, record the unresolved necessity dependency and dimension issue without treating them as a research gap. Relative-performance comparisons include true-plant robust SLS, nominal-oracle robust regret and plant-specific scenario regret. Check norm-versus-squared-cost normalization before comparing results.
+
+## R2B-04 — Stop foundational expansion; promote zero original questions
+
+2026-12-01. No application evidence yet establishes that the retained S1 conjunction needs a new contribution. The absence of a verified theorem matching every clause is not novelty evidence. Recommend a focused supervisor discussion about the physical requirement, comparator and adequacy of existing absolute/relative certificates. Deliver the six-part memorandum, two-page brief, study materials and source-pinned diagnostics. No R2C, algorithm, benchmark or historical continuation follows automatically. Keep the repository private, verify preservation, commit the bounded package and stop for scientific review.
+
+## R2B-05 — Preservation and private delivery checks
+
+2026-12-01. Read-only historical verification confirms all seven pinned trees across five prior repositories,54 present source hashes and three expected absences are unchanged. Accepted R1/R2A branches remain at their exact hashes; GitHub visibility is PRIVATE. The new package is delivered on `codex/r2b-performance`, preserving the earlier default branch and accepted snapshots. The final source/test hashes match the final numerical run. Both pages of the supervisor PDF were rendered and visually checked. Commit and push the authorized R2B package, verify the resulting remote hash, and stop for scientific review.

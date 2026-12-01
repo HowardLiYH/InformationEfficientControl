@@ -1,17 +1,13 @@
-# R2A scientific decision
+# R2B scientific decision
 
-**R2A mathematical reproduction complete for scientific review. Stop before any extension.**
+**R2B complete for scientific review. Promote no new research question and stop automatic foundational expansion.**
 
-Date: 2026-12-01. Repository remains private. R1 was accepted at [`adccb3c8962847cced188996b493b25aa73e540b`](https://github.com/HowardLiYH/InformationEfficientControl/tree/adccb3c8962847cced188996b493b25aa73e540b); its [original decision](https://github.com/HowardLiYH/InformationEfficientControl/blob/adccb3c8962847cced188996b493b25aa73e540b/decision.md) and all historical stopping decisions remain unchanged.
+Date: 2026-12-01. Repository remains private. R1 is accepted at `adccb3c8962847cced188996b493b25aa73e540b`; R2A is accepted at `26ed94a42c3fb012acc00baefc7c62cac9055e92`. Their [R1 decision](https://github.com/HowardLiYH/InformationEfficientControl/blob/adccb3c8962847cced188996b493b25aa73e540b/decision.md) and [R2A decision](https://github.com/HowardLiYH/InformationEfficientControl/blob/26ed94a42c3fb012acc00baefc7c62cac9055e92/decision.md) remain pinned history. All five historical projects retain their stopping decisions.
 
-## Decision
+Existing theory supplies satisfactory-control and common-storage robust-performance certificates. Relative-performance theory also exists with substantive true-plant, nominal-oracle and scenario formulations. R2B separates their assumptions and reconstructs the selected proof chains; it does not establish that S1 warrants a new contribution.
 
-Accept the R2A package as a completed, bounded reproduction **for scientific review**. It reconstructs established informativity proof chains, identifies the correct no-Slater matrix S-lemma dependency, and verifies small certificate implementations. No novel algorithm, original theorem or verified new scientific contribution is promoted.
+The [scientific memorandum](research/R2B_REVIEW.md) answers the six research-boundary questions. The [two-page supervisor brief](research/SUPERVISOR_DISCUSSION_BRIEF.pdf) proposes a focused discussion and a bounded existing-method adequacy comparison for review only. First decide which physical requirement needs a relative guarantee and whether strong existing methods meet it. Do not manufacture a new method from unmatched keywords or an unverified proof dependency.
 
-The [R2A review](research/R2A_REVIEW.md) records proof status, assumptions, limits and recommendations. The final numerical run passed 21 checks across 20 fixtures; the initial reporting failure and all infeasible/inaccurate/indeterminate cases are retained. Total recorded R2A scientific CPU was 1.879902 seconds. Numerical candidates are distinguished from analytic universal certificates.
+Final verification: 19 tests across 23 fixed fixtures;1.686574 total scientific CPU seconds over two retained runs. All inaccurate, infeasible and indeterminate outcomes remain. The [resource ledger](results/R2B/RESOURCE_LEDGER.md) and [proof map](mathematics/R2B/PROOF_DEPENDENCY_MATRIX.md) distinguish measured checks from formal mathematical evidence and imported foundations.
 
-A separately authorized study of satisfactory-control certification is justified as the next educational step, followed by application and supervisor review. Stabilization alone does not encode operational quality, constraints or safe information acquisition. Existing satisfactory-control and performance-certification results must be understood before an original problem is proposed.
-
-## Authorization boundary
-
-The [R2A authorization](governance/R2A_AUTHORIZATION.md) covered only this mathematical reproduction and small verification phase. The recommendation above does not authorize continuation. No further algorithmic/experimental development, full TOPLE or Active Informativity reproduction, A–D continuation, Learning Allocation development or public release is approved. Return the committed private snapshot and stop for scientific review.
+The [R2B authorization](governance/R2B_AUTHORIZATION.md) covered only the delivered proof/literature/fixture package. No R2C, novel algorithm, further experiment, full TOPLE/Active Informativity reproduction, benchmark change, historical continuation or public release is authorized. Unused CPU allowance does not authorize continuation. Return the committed private snapshot and stop for scientific review.

@@ -1,0 +1,145 @@
+..................                                                       [100%]
+18 passed in 0.04s
+{
+  "fixture_count": 23,
+  "outcomes": [
+    {
+      "name": "known_plant_stable_but_not_near_optimal",
+      "status": null,
+      "classification": null,
+      "exception": null
+    },
+    {
+      "name": "exact_rank_def_satisfactory",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "exact_rank_def_insufficient",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "exact_rank_def_boundary",
+      "status": null,
+      "classification": "indeterminate",
+      "exception": null
+    },
+    {
+      "name": "exact_zero_initial",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "exact_stable_too_costly",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "exact_stable_satisfactory",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "exact_matrix_satisfactory",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "exact_matrix_insufficient",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "exact_identified_satisfactory",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "exact_identified_below_optimum",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "noisy_scalar_satisfactory",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "noisy_scalar_insufficient",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "noisy_scalar_boundary",
+      "status": "infeasible_inaccurate",
+      "classification": "indeterminate",
+      "exception": null
+    },
+    {
+      "name": "noisy_scalar_no_slater_scope",
+      "status": null,
+      "classification": "indeterminate",
+      "exception": "ValueError"
+    },
+    {
+      "name": "noisy_matrix_clarabel_1e8",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "noisy_matrix_clarabel_1e10",
+      "status": "optimal",
+      "classification": "numerically_accepted_candidate",
+      "exception": null
+    },
+    {
+      "name": "noisy_matrix_scs_1e6",
+      "status": "optimal_inaccurate",
+      "classification": "indeterminate",
+      "exception": null
+    },
+    {
+      "name": "noisy_matrix_scs_one_iteration",
+      "status": "optimal_inaccurate",
+      "classification": "indeterminate",
+      "exception": null
+    },
+    {
+      "name": "noisy_matrix_below_nominal_optimum",
+      "status": "infeasible",
+      "classification": "infeasible_at_requested_margin",
+      "exception": null
+    },
+    {
+      "name": "analytic_noisy_scalar_witness",
+      "status": null,
+      "classification": null,
+      "exception": null
+    },
+    {
+      "name": "analytic_noisy_matrix_witness",
+      "status": null,
+      "classification": null,
+      "exception": null
+    },
+    {
+      "name": "absolute_vs_relative_finite_horizon",
+      "status": null,
+      "classification": null,
+      "exception": null
+    }
+  ]
+}

@@ -6,13 +6,30 @@ Principal research workspace for Yuhao Li's study of how much information a phys
 
 ## Scientific status
 
-**R2A mathematical reproduction complete for scientific review · 2026-12-01 · private repository.**
+**R2B satisfactory-control reproduction complete for scientific review · 2026-12-01 · private repository.**
 
-R1 was accepted and frozen at [`adccb3c8962847cced188996b493b25aa73e540b`](https://github.com/HowardLiYH/InformationEfficientControl/tree/adccb3c8962847cced188996b493b25aa73e540b). R2A reconstructs established exact-data informativity and noisy quadratic-stabilization certificates, with explicit proof dependencies and small numerical verification fixtures. **No novel algorithm, original theorem or new scientific contribution is claimed.**
+R1 is accepted at [`adccb3c8962847cced188996b493b25aa73e540b`](https://github.com/HowardLiYH/InformationEfficientControl/tree/adccb3c8962847cced188996b493b25aa73e540b), and R2A at [`26ed94a42c3fb012acc00baefc7c62cac9055e92`](https://github.com/HowardLiYH/InformationEfficientControl/tree/26ed94a42c3fb012acc00baefc7c62cac9055e92). Their evidence and all historical stopping decisions are preserved. **No novel algorithm, original theorem or verified new contribution is claimed.**
 
-Read the [R2A review](research/R2A_REVIEW.md), [current decision](decision.md) and [progress checklist](research/PROGRESS.md). The next recommendation is a separately authorized study of satisfactory-control certification and application/supervisor review. No extension is approved by this recommendation.
+R2B reconstructs established satisfactory-LQR and noisy common-storage H2 certificates, separates absolute performance from plant-wise excess cost and safety, and compares the relevant relative-performance prior art. **Zero new research questions are promoted.** The recommendation is a focused supervisor discussion about one physical requirement and the adequacy of existing methods; no automatic R2C or further foundational expansion.
 
-## R2A study package
+Start with the [R2B scientific review](research/R2B_REVIEW.md), the [two-page supervisor brief](research/SUPERVISOR_DISCUSSION_BRIEF.pdf) ([Markdown](research/SUPERVISOR_DISCUSSION_BRIEF.md)), [current decision](decision.md) and [progress checklist](research/PROGRESS.md).
+
+## R2B study package
+
+| Material | Purpose |
+|---|---|
+| [Satisfactory control](mathematics/R2B/SATISFACTORY_CONTROL.md) | Cost equation, telescoping, exact-data necessity/sufficiency, LMI and exact-optimality distinction |
+| [Noisy performance certificates](mathematics/R2B/PERFORMANCE_CERTIFICATES.md) | Selected Theorem 17 proof/LMI, uncertainty meanings, H-infinity/delay/Active Informativity survey |
+| [Absolute versus relative regret](mathematics/R2B/ABSOLUTE_VS_RELATIVE_REGRET.md) | Matched-plant upper/lower bounds, different minimax policies, theorem-level comparisons |
+| [Proof dependencies](mathematics/R2B/PROOF_DEPENDENCY_MATRIX.md) | Reconstructed arguments, imported results and unresolved reading limits |
+| [Exercises](mathematics/R2B/EXERCISES.md) / [solutions](mathematics/R2B/SOLUTIONS.md) | Twelve focused reconstruction exercises |
+| [Targeted literature register](literature/R2B_TARGETED_REVIEW.md) / [source pins](literature/R2B_SOURCE_MANIFEST.json) | Nine primary texts, exact versions, access limits and bounded search record |
+| [Implementation](src/information_efficient_control/performance.py) / [tests](tests/test_r2b_performance.py) | Established performance certificates, reusing unchanged R2A infrastructure |
+| [Diagnostics](results/R2B/README.md) / [CPU ledger](results/R2B/RESOURCE_LEDGER.md) | 23 fixtures; final 19 tests passed; 1.686574 total scientific CPU seconds; all outcomes retained |
+
+The selected exact/noisy proof chains are reconstructed with explicit dependencies. Numerical candidates are distinguished from analytic universal examples. The known-delay final journal proof was not fully accessible; selected SLS/robust-analysis/scenario foundations remain imported. Completion means a bounded review package, not personal mastery or a fully reproduced published experiment.
+
+## Accepted R2A study package
 
 | Material | Purpose |
 |---|---|
@@ -48,12 +65,12 @@ The [bibliography](literature/REFERENCES.bib) and [source fingerprints](literatu
 
 Learning Allocation and Options A–D remain concluded and unchanged. The [snapshot index](references/HISTORICAL_SNAPSHOTS.md) provides exact commits, comparative findings and links to reusable numerical infrastructure. Their complete experimental archives are not copied.
 
-The completed [Joint Problem Discovery Report — PDF](reports/joint-review/Joint_Problem_Discovery_Report.pdf) and [HTML](reports/joint-review/Joint_Problem_Discovery_Report.html) are preserved byte-for-byte. It includes the application and benchmark review, initially safe-control-gym and PDEControlGym. Later R1 and R2A findings are recorded separately. [R2A preservation verification](results/R2A/historical_preservation.json) confirms seven pinned trees and the prior worktree states; the original R1 verification is retained.
+The completed [Joint Problem Discovery Report — PDF](reports/joint-review/Joint_Problem_Discovery_Report.pdf) and [HTML](reports/joint-review/Joint_Problem_Discovery_Report.html) are preserved byte-for-byte. It includes the application and benchmark review, initially safe-control-gym and PDEControlGym. Later R1, R2A and R2B findings are recorded separately. [R2B preservation verification](results/R2B/historical_preservation.json) confirms seven pinned trees and the prior worktree states; the original R1 verification is retained.
 
 ## Governance and claim discipline
 
-The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The [R2A authorization](governance/R2A_AUTHORIZATION.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern the current phase. The accepted [R1 authorization](governance/R1_AUTHORIZATION.md) and [contemporary amendment](governance/R1_AMENDMENT.md) remain part of its history. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
+The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The [R2B authorization](governance/R2B_AUTHORIZATION.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern the current phase. The accepted [R2A authorization](governance/R2A_AUTHORIZATION.md) remains preserved. The accepted [R1 authorization](governance/R1_AUTHORIZATION.md) and [contemporary amendment](governance/R1_AMENDMENT.md) remain part of its history. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
 
 Use separate labels for **established mathematics**, **educational derivations**, **verified arithmetic fixtures**, **reproduced published experiments**, **original hypotheses**, **unproved conjectures** and **verified new contributions**. Passing a fixture is not a new theorem or a full reproduction.
 
-R1 permitted reading, derivation and small fixtures within 600 scientific CPU-seconds, one configured numerical thread and one worker. No training, candidate algorithms, broad benchmark campaign or historical continuation was performed. R2A separately authorized the bounded proof and certificate work documented above. Full published-experiment reproduction and any extension beyond R2A require separate authorization. Public release remains subject to later scientific and author review.
+R1 permitted reading, derivation and small fixtures within 600 scientific CPU-seconds, one configured numerical thread and one worker. No training, candidate algorithms, broad benchmark campaign or historical continuation was performed. R2A separately authorized the bounded proof and certificate work documented above. R2B separately authorized the bounded performance-certificate work above under its own 600-second ceiling. Full published-experiment reproduction and any extension beyond R2B require separate authorization. Stop for scientific review. Public release remains subject to later scientific and author review.

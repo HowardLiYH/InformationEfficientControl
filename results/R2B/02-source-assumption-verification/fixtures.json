@@ -1,0 +1,1794 @@
+[
+  {
+    "name": "known_plant_stable_but_not_near_optimal",
+    "analytic_reference": "K=0 cost=100/19; DARE root (0.81+sqrt(0.81^2+4))/2.",
+    "result": {
+      "K_zero_cost": {
+        "S_cost": [
+          [
+            5.263157894736843
+          ]
+        ],
+        "spectral_radius": 0.9,
+        "lyapunov_equation_residual": 0.0,
+        "trace_cost": 5.263157894736843,
+        "initial_cost": 5.263157894736843
+      },
+      "optimal": {
+        "S_cost": [
+          [
+            1.48389990267865
+          ]
+        ],
+        "spectral_radius": 0.36233344146816693,
+        "lyapunov_equation_residual": 0.0,
+        "trace_cost": 1.48389990267865,
+        "initial_cost": 1.48389990267865,
+        "K_opt": [
+          [
+            -0.5376665585318331
+          ]
+        ],
+        "S_dare": [
+          [
+            1.4838999026786497
+          ]
+        ],
+        "DARE_residual": 2.220446049250313e-16
+      },
+      "absolute_threshold": 6.0,
+      "relative_threshold": 0.1
+    }
+  },
+  {
+    "name": "exact_rank_def_satisfactory",
+    "analytic_reference": "a-b=1/2; only common K=-1; J(x0)=8*x0^2/3.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 8,
+      "solve_seconds": 0.001305125,
+      "theorem": "Book ed.1 Corollary 7.15",
+      "gamma": 3.0,
+      "x0": [
+        1.0
+      ],
+      "requested_margin": 1e-06,
+      "stacked_rank": 1,
+      "classification": "numerically_accepted_candidate",
+      "formal_certificate": false,
+      "Y": [
+        [
+          0.34747170357438
+        ]
+      ],
+      "Theta": [
+        [
+          0.3474717035734716
+        ]
+      ],
+      "tau": 0.012719117720497466,
+      "Y_min_eigenvalue": 0.34747170357438,
+      "Y_condition": 1.0,
+      "LMI_min_eigenvalue": 0.012719117665585802,
+      "initial_LMI_min_eigenvalue": 0.01271911772499209,
+      "data_equality_residual": 9.083844787483031e-13,
+      "S_storage": [
+        [
+          2.877932187608881
+        ]
+      ],
+      "G": [
+        [
+          0.9999999999973858
+        ]
+      ],
+      "K": [
+        [
+          -0.9999999999973858
+        ]
+      ],
+      "F": [
+        [
+          0.4999999999986929
+        ]
+      ],
+      "right_inverse_residual": 2.614242156084856e-12,
+      "gain_recovery_residual": 0.0,
+      "storage_min_eigenvalue": 0.15844914071565097,
+      "initial_cost_upper": 2.877932187608881,
+      "direct_cost": {
+        "S_cost": [
+          [
+            2.666666666655048
+          ]
+        ],
+        "spectral_radius": 0.4999999999986929,
+        "lyapunov_equation_residual": 0.0,
+        "trace_cost": 2.666666666655048,
+        "initial_cost": 2.666666666655048
+      }
+    }
+  },
+  {
+    "name": "exact_rank_def_insufficient",
+    "analytic_reference": "a-b=1/2; only common K=-1; J(x0)=8*x0^2/3.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "infeasible",
+      "error": null,
+      "warnings": [],
+      "iterations": 10,
+      "solve_seconds": 0.000186001,
+      "theorem": "Book ed.1 Corollary 7.15",
+      "gamma": 2.5,
+      "x0": [
+        1.0
+      ],
+      "requested_margin": 1e-06,
+      "stacked_rank": 1,
+      "classification": "infeasible_at_requested_margin",
+      "formal_certificate": false
+    }
+  },
+  {
+    "name": "exact_rank_def_boundary",
+    "analytic_reference": "a-b=1/2; only common K=-1; J(x0)=8*x0^2/3.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": null,
+      "error": "Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.",
+      "warnings": [],
+      "iterations": null,
+      "solve_seconds": null,
+      "theorem": "Book ed.1 Corollary 7.15",
+      "gamma": 2.6666666666666665,
+      "x0": [
+        1.0
+      ],
+      "requested_margin": 1e-06,
+      "stacked_rank": 1,
+      "classification": "indeterminate",
+      "formal_certificate": false
+    }
+  },
+  {
+    "name": "exact_zero_initial",
+    "analytic_reference": "a-b=1/2; only common K=-1; J(x0)=8*x0^2/3.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 8,
+      "solve_seconds": 0.00012929,
+      "theorem": "Book ed.1 Corollary 7.15",
+      "gamma": 1.0,
+      "x0": [
+        0.0
+      ],
+      "requested_margin": 1e-06,
+      "stacked_rank": 1,
+      "classification": "numerically_accepted_candidate",
+      "formal_certificate": false,
+      "Y": [
+        [
+          0.1860737954098391
+        ]
+      ],
+      "Theta": [
+        [
+          0.18607379540983957
+        ]
+      ],
+      "tau": 0.04972185706734457,
+      "Y_min_eigenvalue": 0.1860737954098391,
+      "Y_condition": 1.0,
+      "LMI_min_eigenvalue": 0.049721857075170836,
+      "initial_LMI_min_eigenvalue": 0.1860737954098391,
+      "data_equality_residual": 4.718447854656915e-16,
+      "S_storage": [
+        [
+          5.37421187006713
+        ]
+      ],
+      "G": [
+        [
+          1.0000000000000024
+        ]
+      ],
+      "K": [
+        [
+          -1.0000000000000024
+        ]
+      ],
+      "F": [
+        [
+          0.5000000000000012
+        ]
+      ],
+      "right_inverse_residual": 2.4424906541753444e-15,
+      "gain_recovery_residual": 2.7755575615628914e-17,
+      "storage_min_eigenvalue": 2.030658902550336,
+      "initial_cost_upper": 0.0,
+      "direct_cost": {
+        "S_cost": [
+          [
+            2.6666666666666776
+          ]
+        ],
+        "spectral_radius": 0.5000000000000012,
+        "lyapunov_equation_residual": 0.0,
+        "trace_cost": 2.6666666666666776,
+        "initial_cost": 0.0
+      }
+    }
+  },
+  {
+    "name": "exact_stable_too_costly",
+    "analytic_reference": "a=.9,b unrestricted; only common K=0; J=100/19.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "infeasible",
+      "error": null,
+      "warnings": [],
+      "iterations": 12,
+      "solve_seconds": 0.00015625,
+      "theorem": "Book ed.1 Corollary 7.15",
+      "gamma": 5.0,
+      "x0": [
+        1.0
+      ],
+      "requested_margin": 1e-06,
+      "stacked_rank": 1,
+      "classification": "infeasible_at_requested_margin",
+      "formal_certificate": false
+    }
+  },
+  {
+    "name": "exact_stable_satisfactory",
+    "analytic_reference": "a=.9,b unrestricted; only common K=0; J=100/19.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 9,
+      "solve_seconds": 0.000124125,
+      "theorem": "Book ed.1 Corollary 7.15",
+      "gamma": 6.0,
+      "x0": [
+        1.0
+      ],
+      "requested_margin": 1e-06,
+      "stacked_rank": 1,
+      "classification": "numerically_accepted_candidate",
+      "formal_certificate": false,
+      "Y": [
+        [
+          0.1686678059019503
+        ]
+      ],
+      "Theta": [
+        [
+          0.16866780590199526
+        ]
+      ],
+      "tau": 0.0019470372396707836,
+      "Y_min_eigenvalue": 0.1686678059019503,
+      "Y_condition": 1.0,
+      "LMI_min_eigenvalue": 0.0019470371989339515,
+      "initial_LMI_min_eigenvalue": 0.0019470373091729513,
+      "data_equality_residual": 4.496403249731884e-14,
+      "S_storage": [
+        [
+          5.928813709602165
+        ]
+      ],
+      "G": [
+        [
+          1.0000000000002665
+        ]
+      ],
+      "K": [
+        [
+          0.0
+        ]
+      ],
+      "F": [
+        [
+          0.9000000000002398
+        ]
+      ],
+      "right_inverse_residual": 2.6645352591003757e-13,
+      "gain_recovery_residual": 0.0,
+      "storage_min_eigenvalue": 0.12647460482185213,
+      "initial_cost_upper": 5.928813709602165,
+      "direct_cost": {
+        "S_cost": [
+          [
+            5.263157894748801
+          ]
+        ],
+        "spectral_radius": 0.9000000000002398,
+        "lyapunov_equation_residual": 0.0,
+        "trace_cost": 5.263157894748801,
+        "initial_cost": 5.263157894748801
+      }
+    }
+  },
+  {
+    "name": "exact_matrix_satisfactory",
+    "analytic_reference": "Published Example19 data, educational cost extension S=[[100,4],[4,49]]/11, x0=e1, J=100/11.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 10,
+      "solve_seconds": 0.003640833,
+      "theorem": "Book ed.1 Corollary 7.15",
+      "gamma": 10.0,
+      "x0": [
+        1.0,
+        0.0
+      ],
+      "requested_margin": 1e-06,
+      "stacked_rank": 2,
+      "classification": "numerically_accepted_candidate",
+      "formal_certificate": false,
+      "Y": [
+        [
+          0.10172860998865307,
+          -0.007335737465775824
+        ],
+        [
+          -0.007335737465775824,
+          0.20792023233714527
+        ]
+      ],
+      "Theta": [
+        [
+          0.10539647872164687,
+          -0.11129585363430157
+        ],
+        [
+          -0.0073357374657149225,
+          0.2079202323370125
+        ]
+      ],
+      "tau": 0.0014534357075548768,
+      "Y_min_eigenvalue": 0.10122425130852293,
+      "Y_condition": 2.0590381091781547,
+      "LMI_min_eigenvalue": 0.001453435685380916,
+      "initial_LMI_min_eigenvalue": 0.0014534357544939216,
+      "data_equality_residual": 2.007488011547227e-13,
+      "S_storage": [
+        [
+          9.85514958548324,
+          0.3477044500788532
+        ],
+        [
+          0.34770445007885314,
+          4.821804291444865
+        ]
+      ],
+      "G": [
+        [
+          1.0000000000010598,
+          -0.4999999999997371
+        ],
+        [
+          5.540345605899171e-13,
+          0.999999999999381
+        ]
+      ],
+      "K": [
+        [
+          -1.0000000000016138,
+          -0.49999999999964395
+        ]
+      ],
+      "F": [
+        [
+          0.5000000000003914,
+          -0.4999999999997138
+        ],
+        [
+          1.0000000000016138,
+          0.49999999999964395
+        ]
+      ],
+      "right_inverse_residual": 1.5746761693061892e-12,
+      "gain_recovery_residual": 0.0,
+      "storage_min_eigenvalue": 0.07535418579409178,
+      "initial_cost_upper": 9.85514958548324,
+      "direct_cost": {
+        "S_cost": [
+          [
+            9.090909090946077,
+            0.36363636363373747
+          ],
+          [
+            0.36363636363373747,
+            4.454545454553786
+          ]
+        ],
+        "spectral_radius": 0.8660254037847495,
+        "lyapunov_equation_residual": 8.3820000221454525e-16,
+        "trace_cost": 13.545454545499863,
+        "initial_cost": 9.090909090946077
+      }
+    }
+  },
+  {
+    "name": "exact_matrix_insufficient",
+    "analytic_reference": "Published Example19 data, educational cost extension S=[[100,4],[4,49]]/11, x0=e1, J=100/11.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "infeasible",
+      "error": null,
+      "warnings": [],
+      "iterations": 14,
+      "solve_seconds": 0.000821166,
+      "theorem": "Book ed.1 Corollary 7.15",
+      "gamma": 9.0,
+      "x0": [
+        1.0,
+        0.0
+      ],
+      "requested_margin": 1e-06,
+      "stacked_rank": 2,
+      "classification": "infeasible_at_requested_margin",
+      "formal_certificate": false
+    }
+  },
+  {
+    "name": "exact_identified_satisfactory",
+    "analytic_reference": "Contiguous data for a=.9,b=1; known-plant DARE optimum about 1.484.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 8,
+      "solve_seconds": 0.000124666,
+      "theorem": "Book ed.1 Corollary 7.15",
+      "gamma": 1.6,
+      "x0": [
+        1.0
+      ],
+      "requested_margin": 1e-06,
+      "stacked_rank": 2,
+      "classification": "numerically_accepted_candidate",
+      "formal_certificate": false,
+      "Y": [
+        [
+          0.6450427611031435
+        ]
+      ],
+      "Theta": [
+        [
+          0.9636433951343115
+        ],
+        [
+          -0.35400070447907567
+        ]
+      ],
+      "tau": 0.01437615913759359,
+      "Y_min_eigenvalue": 0.6450427611031435,
+      "Y_condition": 1.0,
+      "LMI_min_eigenvalue": 0.014376159184927588,
+      "initial_LMI_min_eigenvalue": 0.014376159007763055,
+      "data_equality_residual": 1.1102230246251565e-16,
+      "S_storage": [
+        [
+          1.550284818776686
+        ]
+      ],
+      "G": [
+        [
+          1.4939217261911466
+        ],
+        [
+          -0.548801917990163
+        ]
+      ],
+      "K": [
+        [
+          -0.548801917990163
+        ]
+      ],
+      "F": [
+        [
+          0.35119808200983704
+        ]
+      ],
+      "right_inverse_residual": 1.1102230246251565e-16,
+      "gain_recovery_residual": 0.0,
+      "storage_min_eigenvalue": 0.057889000161202964,
+      "initial_cost_upper": 1.550284818776686,
+      "direct_cost": {
+        "S_cost": [
+          [
+            1.484251229597748
+          ]
+        ],
+        "spectral_radius": 0.35119808200983704,
+        "lyapunov_equation_residual": 0.0,
+        "trace_cost": 1.484251229597748,
+        "initial_cost": 1.484251229597748
+      }
+    }
+  },
+  {
+    "name": "exact_identified_below_optimum",
+    "analytic_reference": "Contiguous data for a=.9,b=1; known-plant DARE optimum about 1.484.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "infeasible",
+      "error": null,
+      "warnings": [],
+      "iterations": 9,
+      "solve_seconds": 0.000141001,
+      "theorem": "Book ed.1 Corollary 7.15",
+      "gamma": 1.4,
+      "x0": [
+        1.0
+      ],
+      "requested_margin": 1e-06,
+      "stacked_rank": 2,
+      "classification": "infeasible_at_requested_margin",
+      "formal_certificate": false
+    }
+  },
+  {
+    "name": "noisy_scalar_satisfactory",
+    "analytic_reference": "a in [.5-eta,.5+eta], b unrestricted; K=0, worst cost 1/(1-(.5+eta)^2). eta=0.2",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 15,
+      "solve_seconds": 0.00034517,
+      "theorem": "2006.00870v2 Theorem 17 and Remark 18",
+      "gamma_squared": 2.0,
+      "E": [
+        [
+          1.0
+        ]
+      ],
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.04000000000000001
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1.2422009102316162e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            0.0
+          ],
+          "estimated_kernel_dimension": 1,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.04000000000000001
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "requested_margin": 1e-06,
+      "fixed_zero_gain": true,
+      "classification": "numerically_accepted_candidate",
+      "formal_certificate": false,
+      "Y": [
+        [
+          0.5020194442727449
+        ]
+      ],
+      "L": [
+        [
+          0.0
+        ]
+      ],
+      "Z": [
+        [
+          1.9919547169708505
+        ]
+      ],
+      "alpha": 3.528313299519754,
+      "beta": 0.00804528267126584,
+      "tau": 0.008045282643325411,
+      "Y_min_eigenvalue": 0.5020194442727449,
+      "Y_condition": 1.0,
+      "LMI_min_eigenvalue": -1.1510674762503902e-10,
+      "LMI_scale": 4.535008672202506,
+      "output_block_min_eigenvalue": 0.19063513233190782,
+      "trace_block_min_eigenvalue": 1.2100889106360594e-11,
+      "trace_Z": 1.9919547169708505,
+      "trace_gap": 0.00804528302914953,
+      "S_storage": [
+        [
+          1.9919547169107348
+        ]
+      ],
+      "K": [
+        [
+          0.0
+        ]
+      ],
+      "gain_recovery_residual": 0.0,
+      "storage_performance_upper": 1.9919547169107348,
+      "G_min_eigenvalue": 0.24999592184482927,
+      "schur_min_eigenvalue": -3.062249590026583e-10
+    }
+  },
+  {
+    "name": "noisy_scalar_insufficient",
+    "analytic_reference": "a in [.5-eta,.5+eta], b unrestricted; K=0, worst cost 1/(1-(.5+eta)^2). eta=0.2",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "infeasible",
+      "error": null,
+      "warnings": [],
+      "iterations": 12,
+      "solve_seconds": 0.000305541,
+      "theorem": "2006.00870v2 Theorem 17 and Remark 18",
+      "gamma_squared": 1.9,
+      "E": [
+        [
+          1.0
+        ]
+      ],
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.04000000000000001
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1.2422009102316162e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            0.0
+          ],
+          "estimated_kernel_dimension": 1,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.04000000000000001
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "requested_margin": 1e-06,
+      "fixed_zero_gain": true,
+      "classification": "infeasible_at_requested_margin",
+      "formal_certificate": false
+    }
+  },
+  {
+    "name": "noisy_scalar_boundary",
+    "analytic_reference": "a in [.5-eta,.5+eta], b unrestricted; K=0, worst cost 1/(1-(.5+eta)^2). eta=0.2",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "infeasible_inaccurate",
+      "error": null,
+      "warnings": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "iterations": 200,
+      "solve_seconds": 0.003066171,
+      "theorem": "2006.00870v2 Theorem 17 and Remark 18",
+      "gamma_squared": 1.9607843137254901,
+      "E": [
+        [
+          1.0
+        ]
+      ],
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.04000000000000001
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1.2422009102316162e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            0.0
+          ],
+          "estimated_kernel_dimension": 1,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.04000000000000001
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "requested_margin": 1e-06,
+      "fixed_zero_gain": true,
+      "classification": "indeterminate",
+      "formal_certificate": false
+    }
+  },
+  {
+    "name": "noisy_scalar_no_slater_scope",
+    "analytic_reference": "a in [.5-eta,.5+eta], b unrestricted; K=0, worst cost 1/(1-(.5+eta)^2). eta=0.0",
+    "result": {
+      "classification": "indeterminate",
+      "exception": "ValueError",
+      "message": "Outside selected original Theorem 17 generalized-Slater necessity contract.",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl/scripts/verify_r2b.py\", line 27, in record\n    try: row['result']=function()\n                       ^^^^^^^^^^\n  File \"/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl/scripts/verify_r2b.py\", line 68, in <lambda>\n    lambda budget=budget,eta=eta:solve_noisy_h2([[1]],[[.5]],[[0]],np.diag([eta**2,-1]),c,d,budget,fixed_zero_gain=True))\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl/src/information_efficient_control/performance.py\", line 144, in solve_noisy_h2\n    raise ValueError('Outside selected original Theorem 17 generalized-Slater necessity contract.')\nValueError: Outside selected original Theorem 17 generalized-Slater necessity contract.\n"
+    }
+  },
+  {
+    "name": "noisy_matrix_clarabel_1e8",
+    "analytic_reference": "Same fixed nilpotent two-state trajectory, radius .02; nominal optimal squared H2 cost=3. One-iteration SCS is a status-handling diagnostic.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-08,
+        "tol_gap_rel": 1e-08,
+        "tol_feas": 1e-08,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 18,
+      "solve_seconds": 0.001945206,
+      "theorem": "2006.00870v2 Theorem 17 and Remark 18",
+      "gamma_squared": 4.0,
+      "E": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0004,
+            0.0004
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 3.414113571765907e-10,
+          "lower_eigenvalues": [
+            -2.618033988749895,
+            -1.0,
+            -0.38196601125010515
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0003999999999997339,
+            0.00039999999999995595
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "requested_margin": 1e-06,
+      "fixed_zero_gain": false,
+      "classification": "numerically_accepted_candidate",
+      "formal_certificate": false,
+      "Y": [
+        [
+          0.7651005338280712,
+          4.558365684944795e-15
+        ],
+        [
+          4.558365684944795e-15,
+          0.38692281748073276
+        ]
+      ],
+      "L": [
+        [
+          3.9384406148224196e-08,
+          -3.0183619336435766e-15
+        ]
+      ],
+      "Z": [
+        [
+          1.307017783115203,
+          -1.5398070613859358e-14
+        ],
+        [
+          -1.5398070613859358e-14,
+          2.584494779184319
+        ]
+      ],
+      "alpha": 32.191723150188665,
+      "beta": 0.10848743626389476,
+      "tau": 0.10848743529497883,
+      "Y_min_eigenvalue": 0.38692281748073276,
+      "Y_condition": 1.9773983318163195,
+      "LMI_min_eigenvalue": 2.6150684251466484e-09,
+      "LMI_scale": 109.97861249565977,
+      "output_block_min_eigenvalue": 0.10848743570072554,
+      "trace_block_min_eigenvalue": 5.80948684940604e-10,
+      "trace_Z": 3.891512562299522,
+      "trace_gap": 0.10848743770047786,
+      "S_storage": [
+        [
+          1.3070177784305586,
+          -1.539807093725434e-14
+        ],
+        [
+          -1.539807093725434e-14,
+          2.584494774722858
+        ]
+      ],
+      "K": [
+        [
+          5.147611902865882e-08,
+          -7.800941252168085e-15
+        ]
+      ],
+      "gain_recovery_residual": 3.944304526105059e-31,
+      "storage_performance_upper": 3.891512553153417,
+      "G_min_eigenvalue": 0.17972170696407008,
+      "schur_min_eigenvalue": 6.693781507420778e-09,
+      "known_nominal_optimum": {
+        "S_cost": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0
+          ]
+        ],
+        "spectral_radius": 2.2968054802945328e-33,
+        "lyapunov_equation_residual": 0.0,
+        "trace_cost": 3.0,
+        "initial_cost": 1.0,
+        "K_opt": [
+          [
+            -0.0,
+            -2.2968054802945328e-33
+          ]
+        ],
+        "S_dare": [
+          [
+            1.0,
+            6.8904164408836e-33
+          ],
+          [
+            6.8904164408836e-33,
+            2.0000000000000004
+          ]
+        ],
+        "DARE_residual": 4.440892098500626e-16
+      },
+      "nominal_cost": {
+        "S_cost": [
+          [
+            1.000000000000008,
+            -1.2046866033091316e-21
+          ],
+          [
+            -1.2046866033091316e-21,
+            2.000000000000008
+          ]
+        ],
+        "spectral_radius": 0.00022688349219462557,
+        "lyapunov_equation_residual": 0.0,
+        "trace_cost": 3.000000000000016
+      },
+      "independent_uniform_storage_check": {
+        "nominal_margin": 0.2774769962922996,
+        "uncertainty_loss_upper": 0.05331450904711149,
+        "uniform_margin_lower": 0.2241624872451881,
+        "trace_storage": 3.891512553153417,
+        "strictly_positive": true
+      }
+    }
+  },
+  {
+    "name": "noisy_matrix_clarabel_1e10",
+    "analytic_reference": "Same fixed nilpotent two-state trajectory, radius .02; nominal optimal squared H2 cost=3. One-iteration SCS is a status-handling diagnostic.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-10,
+        "tol_gap_rel": 1e-10,
+        "tol_feas": 1e-10,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "optimal",
+      "error": null,
+      "warnings": [],
+      "iterations": 19,
+      "solve_seconds": 0.00222096,
+      "theorem": "2006.00870v2 Theorem 17 and Remark 18",
+      "gamma_squared": 4.0,
+      "E": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0004,
+            0.0004
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 3.414113571765907e-10,
+          "lower_eigenvalues": [
+            -2.618033988749895,
+            -1.0,
+            -0.38196601125010515
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0003999999999997339,
+            0.00039999999999995595
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "requested_margin": 1e-06,
+      "fixed_zero_gain": false,
+      "classification": "numerically_accepted_candidate",
+      "formal_certificate": false,
+      "Y": [
+        [
+          0.7651005254451317,
+          5.126538540149789e-15
+        ],
+        [
+          5.126538540149789e-15,
+          0.38692281849666266
+        ]
+      ],
+      "L": [
+        [
+          1.0155909739452738e-08,
+          -1.2148297166785282e-14
+        ]
+      ],
+      "Z": [
+        [
+          1.307017792792745,
+          -1.7317347973932066e-14
+        ],
+        [
+          -1.7317347973932066e-14,
+          2.5844947680202432
+        ]
+      ],
+      "alpha": 32.18729391522232,
+      "beta": 0.10848743916728543,
+      "tau": 0.10848743915398239,
+      "Y_min_eigenvalue": 0.38692281849666266,
+      "Y_condition": 1.9773983049586696,
+      "LMI_min_eigenvalue": -2.8636194883416513e-11,
+      "LMI_scale": 109.96349097337186,
+      "output_block_min_eigenvalue": 0.1084874391591582,
+      "trace_block_min_eigenvalue": 1.0860480530299543e-11,
+      "trace_Z": 3.8915125608129886,
+      "trace_gap": 0.10848743918701143,
+      "S_storage": [
+        [
+          1.3070177927510962,
+          -1.7317347974549085e-14
+        ],
+        [
+          -1.7317347974549085e-14,
+          2.5844947679368393
+        ]
+      ],
+      "K": [
+        [
+          1.3273954731038878e-08,
+          -3.1397210642771913e-14
+        ]
+      ],
+      "gain_recovery_residual": 1.5777218104420236e-30,
+      "storage_performance_upper": 3.8915125606879357,
+      "G_min_eigenvalue": 0.17972171140871496,
+      "schur_min_eigenvalue": -7.324333911453495e-11,
+      "known_nominal_optimum": {
+        "S_cost": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0
+          ]
+        ],
+        "spectral_radius": 2.2968054802945328e-33,
+        "lyapunov_equation_residual": 0.0,
+        "trace_cost": 3.0,
+        "initial_cost": 1.0,
+        "K_opt": [
+          [
+            -0.0,
+            -2.2968054802945328e-33
+          ]
+        ],
+        "S_dare": [
+          [
+            1.0,
+            6.8904164408836e-33
+          ],
+          [
+            6.8904164408836e-33,
+            2.0000000000000004
+          ]
+        ],
+        "DARE_residual": 4.440892098500626e-16
+      },
+      "nominal_cost": {
+        "S_cost": [
+          [
+            1.0000000000000007,
+            -1.2502954748555051e-21
+          ],
+          [
+            -1.250295474855505e-21,
+            2.0000000000000004
+          ]
+        ],
+        "spectral_radius": 0.00011521265006350747,
+        "lyapunov_equation_residual": 2.220446049250313e-16,
+        "trace_cost": 3.000000000000001
+      },
+      "independent_uniform_storage_check": {
+        "nominal_margin": 0.27747697518574316,
+        "uncertainty_loss_upper": 0.05331450961721857,
+        "uniform_margin_lower": 0.2241624655685246,
+        "trace_storage": 3.8915125606879357,
+        "strictly_positive": true
+      }
+    }
+  },
+  {
+    "name": "noisy_matrix_scs_1e6",
+    "analytic_reference": "Same fixed nilpotent two-state trajectory, radius .02; nominal optimal squared H2 cost=3. One-iteration SCS is a status-handling diagnostic.",
+    "result": {
+      "solver": "SCS",
+      "options": {
+        "eps": 1e-06,
+        "max_iters": 4000
+      },
+      "raw_status": "optimal_inaccurate",
+      "error": null,
+      "warnings": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "iterations": 4000,
+      "solve_seconds": 0.041786708,
+      "theorem": "2006.00870v2 Theorem 17 and Remark 18",
+      "gamma_squared": 4.0,
+      "E": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0004,
+            0.0004
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 3.414113571765907e-10,
+          "lower_eigenvalues": [
+            -2.618033988749895,
+            -1.0,
+            -0.38196601125010515
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0003999999999997339,
+            0.00039999999999995595
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "requested_margin": 1e-06,
+      "fixed_zero_gain": false,
+      "classification": "indeterminate",
+      "formal_certificate": false,
+      "Y": [
+        [
+          0.7647816287569338,
+          1.3793481821265383e-13
+        ],
+        [
+          1.3793481821265383e-13,
+          0.38704282194825435
+        ]
+      ],
+      "L": [
+        [
+          -1.3315725273641377e-14,
+          1.016674414474636e-13
+        ]
+      ],
+      "Z": [
+        [
+          1.307795077434502,
+          -6.509068539832224e-13
+        ],
+        [
+          -6.509068539832224e-13,
+          2.583688837063401
+        ]
+      ],
+      "alpha": 31.91988174999405,
+      "beta": 0.10832028057316323,
+      "tau": 0.10847926546528361,
+      "Y_min_eigenvalue": 0.38704282194825435,
+      "Y_condition": 1.9759612771198252,
+      "LMI_min_eigenvalue": -9.283568880131822e-05,
+      "LMI_scale": 109.05060900200813,
+      "output_block_min_eigenvalue": 0.10861897447559964,
+      "trace_block_min_eigenvalue": -5.996726136136578e-07,
+      "trace_Z": 3.8914839144979028,
+      "trace_gap": 0.10851608550209724,
+      "S_storage": [
+        [
+          1.3075627896885902,
+          -4.659909071287188e-13
+        ],
+        [
+          -4.659909071287187e-13,
+          2.583693439827428
+        ]
+      ],
+      "K": [
+        [
+          -1.741114688557676e-14,
+          2.6267750151185707e-13
+        ]
+      ],
+      "gain_recovery_residual": 1.262177448353619e-29,
+      "storage_performance_upper": 3.891256229516018,
+      "G_min_eigenvalue": 0.17989068907282532,
+      "schur_min_eigenvalue": -0.00023765738069999684,
+      "known_nominal_optimum": {
+        "S_cost": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0
+          ]
+        ],
+        "spectral_radius": 2.2968054802945328e-33,
+        "lyapunov_equation_residual": 0.0,
+        "trace_cost": 3.0,
+        "initial_cost": 1.0,
+        "K_opt": [
+          [
+            -0.0,
+            -2.2968054802945328e-33
+          ]
+        ],
+        "S_dare": [
+          [
+            1.0,
+            6.8904164408836e-33
+          ],
+          [
+            6.8904164408836e-33,
+            2.0000000000000004
+          ]
+        ],
+        "DARE_residual": 4.440892098500626e-16
+      },
+      "nominal_cost": {
+        "S_cost": [
+          [
+            1.0,
+            -1.372054968707753e-26
+          ],
+          [
+            -1.3720549687077526e-26,
+            2.0
+          ]
+        ],
+        "spectral_radius": 1.3195130497868053e-07,
+        "lyapunov_equation_residual": 2.8698592549372254e-42,
+        "trace_cost": 3.0
+      },
+      "independent_uniform_storage_check": {
+        "nominal_margin": 0.27613065013883786,
+        "uncertainty_loss_upper": 0.053335988963482205,
+        "uniform_margin_lower": 0.22279466117535565,
+        "trace_storage": 3.891256229516018,
+        "strictly_positive": true
+      }
+    }
+  },
+  {
+    "name": "noisy_matrix_scs_one_iteration",
+    "analytic_reference": "Same fixed nilpotent two-state trajectory, radius .02; nominal optimal squared H2 cost=3. One-iteration SCS is a status-handling diagnostic.",
+    "result": {
+      "solver": "SCS",
+      "options": {
+        "eps": 1e-06,
+        "max_iters": 1
+      },
+      "raw_status": "optimal_inaccurate",
+      "error": null,
+      "warnings": [
+        "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+      ],
+      "iterations": 1,
+      "solve_seconds": 2.2583e-05,
+      "theorem": "2006.00870v2 Theorem 17 and Remark 18",
+      "gamma_squared": 4.0,
+      "E": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0004,
+            0.0004
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 3.414113571765907e-10,
+          "lower_eigenvalues": [
+            -2.618033988749895,
+            -1.0,
+            -0.38196601125010515
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0003999999999997339,
+            0.00039999999999995595
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "requested_margin": 1e-06,
+      "fixed_zero_gain": false,
+      "classification": "indeterminate",
+      "formal_certificate": false,
+      "Y": [
+        [
+          0.5667350602400938,
+          0.0
+        ],
+        [
+          0.0,
+          0.5667350602400938
+        ]
+      ],
+      "L": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "Z": [
+        [
+          0.9819562247233208,
+          0.0
+        ],
+        [
+          0.0,
+          0.9819562247233208
+        ]
+      ],
+      "alpha": 0.07985045423224726,
+      "beta": 1.2635113771083901,
+      "tau": 3.676088206389716,
+      "Y_min_eigenvalue": 0.5667350602400938,
+      "Y_condition": 1.0,
+      "LMI_min_eigenvalue": -0.6366029015693943,
+      "LMI_scale": 1.4802413727474133,
+      "output_block_min_eigenvalue": 0.17664003320596147,
+      "trace_block_min_eigenvalue": -0.24697808379645095,
+      "trace_Z": 1.9639124494466416,
+      "trace_gap": 2.0360875505533587,
+      "S_storage": [
+        [
+          1.7644929176895394,
+          0.0
+        ],
+        [
+          0.0,
+          1.7644929176895394
+        ]
+      ],
+      "K": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "gain_recovery_residual": 0.0,
+      "storage_performance_upper": 3.528985835379079,
+      "G_min_eigenvalue": 0.24554643173475105,
+      "schur_min_eigenvalue": -1.2384652182851614,
+      "known_nominal_optimum": {
+        "S_cost": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0
+          ]
+        ],
+        "spectral_radius": 2.2968054802945328e-33,
+        "lyapunov_equation_residual": 0.0,
+        "trace_cost": 3.0,
+        "initial_cost": 1.0,
+        "K_opt": [
+          [
+            -0.0,
+            -2.2968054802945328e-33
+          ]
+        ],
+        "S_dare": [
+          [
+            1.0,
+            6.8904164408836e-33
+          ],
+          [
+            6.8904164408836e-33,
+            2.0000000000000004
+          ]
+        ],
+        "DARE_residual": 4.440892098500626e-16
+      },
+      "nominal_cost": {
+        "S_cost": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0
+          ]
+        ],
+        "spectral_radius": 0.0,
+        "lyapunov_equation_residual": 0.0,
+        "trace_cost": 3.0
+      },
+      "independent_uniform_storage_check": {
+        "nominal_margin": -1.0,
+        "uncertainty_loss_upper": 0.0712855138746574,
+        "uniform_margin_lower": -1.0712855138746573,
+        "trace_storage": 3.528985835379079,
+        "strictly_positive": false
+      }
+    }
+  },
+  {
+    "name": "noisy_matrix_below_nominal_optimum",
+    "analytic_reference": "Same fixed nilpotent two-state trajectory, radius .02; nominal optimal squared H2 cost=3. One-iteration SCS is a status-handling diagnostic.",
+    "result": {
+      "solver": "CLARABEL",
+      "options": {
+        "tol_gap_abs": 1e-09,
+        "tol_gap_rel": 1e-09,
+        "tol_feas": 1e-09,
+        "max_iter": 200,
+        "max_threads": 1
+      },
+      "raw_status": "infeasible",
+      "error": null,
+      "warnings": [],
+      "iterations": 15,
+      "solve_seconds": 0.001692292,
+      "theorem": "2006.00870v2 Theorem 17 and Remark 18",
+      "gamma_squared": 2.9,
+      "E": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "Pi_checks": {
+        "Phi": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 1e-10,
+          "lower_eigenvalues": [
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0004,
+            0.0004
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        },
+        "N": {
+          "valid_at_tolerance": true,
+          "tolerance": 1e-10,
+          "scaled_cutoff": 3.414113571765907e-10,
+          "lower_eigenvalues": [
+            -2.618033988749895,
+            -1.0,
+            -0.38196601125010515
+          ],
+          "estimated_kernel_dimension": 0,
+          "kernel_residual": 0.0,
+          "schur_eigenvalues": [
+            0.0003999999999997339,
+            0.00039999999999995595
+          ],
+          "generalized_slater_at_tolerance": true,
+          "ordinary_slater_at_tolerance": true
+        }
+      },
+      "requested_margin": 1e-06,
+      "fixed_zero_gain": false,
+      "classification": "infeasible_at_requested_margin",
+      "formal_certificate": false,
+      "known_nominal_optimum": {
+        "S_cost": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.0
+          ]
+        ],
+        "spectral_radius": 2.2968054802945328e-33,
+        "lyapunov_equation_residual": 0.0,
+        "trace_cost": 3.0,
+        "initial_cost": 1.0,
+        "K_opt": [
+          [
+            -0.0,
+            -2.2968054802945328e-33
+          ]
+        ],
+        "S_dare": [
+          [
+            1.0,
+            6.8904164408836e-33
+          ],
+          [
+            6.8904164408836e-33,
+            2.0000000000000004
+          ]
+        ],
+        "DARE_residual": 4.440892098500626e-16
+      }
+    }
+  },
+  {
+    "name": "analytic_noisy_scalar_witness",
+    "analytic_reference": "Rational storage and multiplier witness for the whole compatible strip.",
+    "result": {
+      "S": 1.98,
+      "Y": 0.5050505050505051,
+      "L": 0,
+      "Z": 1.99,
+      "alpha": 3.5,
+      "beta": 0.001,
+      "LMI_min_eigenvalue": 0.0,
+      "worst_exact_cost": 1.9607843137254901,
+      "uniform_storage_margin": 0.009800000000000031,
+      "cost_budget": 2.0,
+      "universal_basis": "Exact interval endpoint calculation, not plant sampling."
+    }
+  },
+  {
+    "name": "analytic_noisy_matrix_witness",
+    "analytic_reference": "S=diag(1.1,2.5),K=0; uniform residual lower bound .055, trace S=3.6<4.",
+    "result": {
+      "nominal_margin": 0.10000000000000009,
+      "uncertainty_loss_upper": 0.045000000000000005,
+      "uniform_margin_lower": 0.055000000000000084,
+      "trace_storage": 3.6,
+      "strictly_positive": true
+    }
+  },
+  {
+    "name": "absolute_vs_relative_finite_horizon",
+    "analytic_reference": "Analytic minimizers -1/2 for max cost and -1/4 for max excess; distinct tests.",
+    "result": {
+      "H": 1,
+      "x0": 1.0,
+      "Q": 1.0,
+      "R": 1.0,
+      "Qf": 1.0,
+      "w_uniform_support": [
+        -0.1,
+        0.1
+      ],
+      "variance": 0.0033333333333333335,
+      "complete_prior": [
+        {
+          "A": 0,
+          "B": 1
+        },
+        {
+          "A": 1,
+          "B": 1
+        }
+      ],
+      "prior_status": "Compact educational prior, not an asserted physical application or unrestricted data-consistent class.",
+      "policies": {
+        "absolute_minimax": {
+          "K": -0.5,
+          "plant_costs": [
+            1.5033333333333334,
+            1.5033333333333334
+          ],
+          "plant_optima": [
+            1.0033333333333334,
+            1.5033333333333334
+          ],
+          "worst_absolute": 1.5033333333333334,
+          "worst_excess": 0.5,
+          "decoupled_upper_minus_lower": 0.5,
+          "absolute_threshold_pass": true,
+          "relative_threshold_pass": false,
+          "constraints_proven_for_entire_gain_class": "For a in {0,1}, k in [-1,0], |w|<=.1: x1 in [-1.1,1.1] subset [-2,2]; u0 in [-1,0]."
+        },
+        "regret_minimax": {
+          "K": -0.25,
+          "plant_costs": [
+            1.1283333333333334,
+            1.6283333333333334
+          ],
+          "plant_optima": [
+            1.0033333333333334,
+            1.5033333333333334
+          ],
+          "worst_absolute": 1.6283333333333334,
+          "worst_excess": 0.125,
+          "decoupled_upper_minus_lower": 0.625,
+          "absolute_threshold_pass": false,
+          "relative_threshold_pass": true,
+          "constraints_proven_for_entire_gain_class": "For a in {0,1}, k in [-1,0], |w|<=.1: x1 in [-1.1,1.1] subset [-2,2]; u0 in [-1,0]."
+        }
+      },
+      "verification": "Exact quadratics on the complete two-plant set; no sampling approximation."
+    }
+  }
+]

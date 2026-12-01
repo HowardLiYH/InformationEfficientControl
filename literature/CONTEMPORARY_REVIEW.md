@@ -77,3 +77,7 @@ The R1 reading-depth column above remains a historical record. R2A updates only 
 | Generalized Frobenius noise | [2606.28557v1](https://arxiv.org/abs/2606.28557v1), 2026-06-26; preprint | Noise definitions, Lemmas 1,4–5, Thms 1–2 proof arguments, Thms 3–4 specialization and §VI-D comparison inspected; rank-one action argument written out; no new-model implementation or experiment |
 
 See [the proof-dependency matrix](../mathematics/R2A/PROOF_DEPENDENCY_MATRIX.md), [targeted 2026 comparison](R2A_NOISE_MODEL_UPDATE.md) and [R2A source fingerprints](R2A_SOURCE_MANIFEST.json). The no-Slater version needed for the book is supplied by the **later 2023 QMI paper**, not by silently dropping assumptions from the original 2020 preprint. No full published numerical experiment has been reproduced in R2A.
+
+## R2B targeted supplement — 2026-12-01
+
+The accepted R1 entries above remain historical. The [R2B targeted review](R2B_TARGETED_REVIEW.md) adds the required suboptimal-LQR/known-delay sources and robust relative-performance comparisons, with exact versions, theorem contracts and reading limits. [Nine source fingerprints](R2B_SOURCE_MANIFEST.json) identify the inspected PDFs. No R1-wide search was repeated; R2B promotes zero original questions.
