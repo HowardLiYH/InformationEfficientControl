@@ -1,0 +1,11 @@
+# DAC1 source pins
+
+[Manifest](SOURCE_MANIFEST.json) records exact upstream revisions, Git blob checks and SHA256. NGC source is `youzunzhi/ngc-latent-manifold@1312d35b62d7f643af494ae3954c10725cfab1ca`; stable-worldmodel is the author's declared `4506b1a40c4e9feacdac4150903480afe101639f`. Existing model/CEM/NGC/history implementations remain in prior source directories; do not duplicate their experimental archives.
+
+New PushT environment/utils copies are unchanged except any explicitly recorded terminal-newline normalization. The selective package bootstrap bypasses imports of unused discrete environments; it executes the pinned continuous PushT implementation. Its native physics dependencies match the author pins: pygame2.6.1, pymunk7.3.0, shapely2.1.2. Other CPU-port Python/numerical-library versions differ from the GPU author environment and remain a reproduction limitation.
+
+The official checkpoint revision/hash and mapped-source manifest are preserved in [access evidence](../../results/DAC1/01-source-access/access.json). Complete original-action/metadata column hashes were verified against the mirror integrity manifest; selected source images have retained hashes. The original13.1-GB compressed archive was not downloaded. The mirror's lossless-origin claim is an attestation, not an independent full-archive equality proof. Mirror train/eval labels are transport partitions, not certified checkpoint-training holdouts.
+
+The source rest-start and exact contact-replay wrappers preserve native physics. `evaluate.py` documents three executed frames, five-action blocks and25-step replanning. The source observations may differ slightly from CPU rerenders; retain that diagnostic rather than changing observations or physics to force equality. New NGC nodes are a faithful recipe reconstruction from real source observations, not recovery of an authors' stored graph.
+
+Licenses and unchanged reusable implementations: [NGC MIT license](../ApplicationBridge/ngc/LICENSE), [AB1 runtime manifest](../AB1/RUNTIME_MANIFEST.json), [author graph](../ApplicationBridge/ngc/ngc/graph.py), [author cost](../ApplicationBridge/ngc/ngc/cost.py), [author node selection](../AB2/ngc/ngc/nodes.py), [author history](../AB4/ngc/history.py).

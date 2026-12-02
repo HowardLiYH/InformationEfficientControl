@@ -208,3 +208,6 @@ Document the residual-diagnostic amendment before replay: inspect every solve's 
 ## AB2-05 — close the scientific phase and deliver to main
 
 Seventeen successful scientific runs, 45 solves, 405,000 candidate action/cost records, 557.160866/1800 CPU seconds. All numerical checks pass; 3/30 calibrated finite-pool envelopes improve on the trivial observed range, without population certification. Preserve historical science and failed historical checks; original projects remain read-only. Deliver five reports, all evidence and updated provenance to private main without a pre-push permission request. No AB3/original method or public release follows automatically.
+# DAC1 entry — 2026-12-02
+
+Accept AB4 at `47bbc9e25ba28aff628a8d771c65a9f86ecc14b9`; close TwoRoom. The user authorizes one frozen-world-model PushT calibration prototype conditional on physical decision headroom, under a fresh 1,800 scientific CPU-second ceiling. Preserve source history, native thresholds, complete contact replay, full NGC graph and 300×30 CEM budget. Source-order episode identities and the headroom contract were committed before local planner outcomes. The pre-outcome clarification corrects a cost-direction wording error and specifies uncertainty scales; no outcomes motivated it. No theorem or algorithm is claimed novel. Private main delivery is authorized.

@@ -1,3 +1,19 @@
+# DAC1 active — decision-aware calibration on PushT
+
+- [x] Accept AB4 and close TwoRoom; preserve all historical evidence.
+- [x] Freeze offset100 source-episode split and common-shortlist headroom/prototype contract before outcomes.
+- [x] Pin official checkpoint, source simulator, action statistics and legitimate selective source access.
+- [x] Verify native success, effective actions, exact contact replay and three-frame history; measure complete CEM CPU cost.
+- [ ] Finish all prospective source inputs and full source-defined 5,000-node NGC reconstruction.
+- [ ] Execute eight-context development headroom gate before deciding whether to fit.
+- [ ] Conditional: fit/calibrate the two matched regressions, freeze artifacts and evaluate independent source episodes.
+- [ ] Record actual results, uncertainty limitations, targeted prior-art assessment and contribution decision.
+- [ ] Verify historical preservation; commit/push private main; stop for scientific review.
+
+The access timeout and initial package-bootstrap failure are retained and charged. They do not alter pair selection or scientific thresholds.
+
+## Preserved AB4 progress
+
 # AB4 complete for scientific review
 
 - [x] Freeze source-order selection and independent-audit rules.

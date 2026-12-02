@@ -1,4 +1,8 @@
-# AB4 scope conclusion
+# DAC1 current scope
+
+The user accepts AB4 and authorizes decision-aware calibration on original PushT long-offset contexts, within a new 1,800 scientific CPU-second ceiling, one numerical worker/thread and the existing5-GiB reserve. The world model remains frozen. Only lightweight residual fitting and context calibration may follow the prospectively frozen physical-headroom gate. Private main commits/pushes are authorized. Preserve all historical evidence and return the bounded result for review; no automatic architecture or next phase. See [authorization](../governance/DAC1_AUTHORIZATION.md) and [contract](DAC1/EXPERIMENTAL_CONTRACT.md).
+
+## Preserved AB4 scope conclusion
 
 The principal program remains control-relevant decision reliability in latent world models. AB4 closes the bounded TwoRoom empirical attribution study: established NGC resolves the selected offset 75 failures after baseline consolidation. Preserve the validated pipeline and the unsolved published cases without manufacturing a new method. No new application, original method, more episodes or AB5 is authorized automatically. See [the final decision](AB4/SCIENTIFIC_DECISION.md).
 

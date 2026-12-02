@@ -1,0 +1,101 @@
+[
+  {
+    "path": "references/DAC1/pusht_replay.py",
+    "repository": "youzunzhi/ngc-latent-manifold",
+    "commit": "1312d35b62d7f643af494ae3954c10725cfab1ca",
+    "source_path": "evaluation/pusht_replay.py",
+    "upstream_git_blob": "a6e939e48d0dcd1e2c50ebc74ead9be6061d1498",
+    "sha256": "571b932fb02ddfe4b2eba2b7e331c32db0a5e563014e08d52a39c5b8a9191712",
+    "exact": true
+  },
+  {
+    "path": "references/DAC1/rest_start.py",
+    "repository": "youzunzhi/ngc-latent-manifold",
+    "commit": "1312d35b62d7f643af494ae3954c10725cfab1ca",
+    "source_path": "evaluation/rest_start.py",
+    "upstream_git_blob": "95d7bc25e3e90b211a11341fa3b092152837fac9",
+    "sha256": "e8927a0063f56c73714f070c965cda3a6e5a9e9d7d305b1203860ab0b59b05a3",
+    "exact": true
+  },
+  {
+    "path": "references/DAC1/evaluate.py",
+    "repository": "youzunzhi/ngc-latent-manifold",
+    "commit": "1312d35b62d7f643af494ae3954c10725cfab1ca",
+    "source_path": "scripts/evaluate.py",
+    "upstream_git_blob": "b392bad920bd37ef84523b672672b3e81067c73e",
+    "sha256": "10d0a4039706a36abcb1b642e1e286aed157f4789ee89bb6207dbdacb7aef373",
+    "exact": true
+  },
+  {
+    "path": "references/DAC1/pusht.yaml",
+    "repository": "youzunzhi/ngc-latent-manifold",
+    "commit": "1312d35b62d7f643af494ae3954c10725cfab1ca",
+    "source_path": "configs/pusht.yaml",
+    "upstream_git_blob": "b29b50f3e038c99ab9dd5b5b866da381eda34246",
+    "sha256": "3094ce68c486e72d534afb0b148df750ae01aaa841a338afc7b8c153d9391cc6",
+    "exact": true
+  },
+  {
+    "path": "references/DAC1/ngc-pyproject.toml",
+    "repository": "youzunzhi/ngc-latent-manifold",
+    "commit": "1312d35b62d7f643af494ae3954c10725cfab1ca",
+    "source_path": "pyproject.toml",
+    "upstream_git_blob": "31d9fe6b31e63644973dec99f196e8b8a04ccfa4",
+    "sha256": "71d3dde1ec7666e4e047cd3f48c2f50119c7bd4ad0e4d45cadb86465cba2ee20",
+    "exact": true
+  },
+  {
+    "path": "references/DAC1/runtime/stable_worldmodel/envs/pusht/env.py",
+    "repository": "galilai-group/stable-worldmodel",
+    "commit": "4506b1a40c4e9feacdac4150903480afe101639f",
+    "source_path": "stable_worldmodel/envs/pusht/env.py",
+    "upstream_git_blob": "a17acf08fb8d26f52b5fbdc6044716e0d6cf784c",
+    "sha256": "92d2b684e3ba494703f9f8012116b29b4a93ac13cd556f3c6388c28da9a0214f",
+    "exact": true,
+    "final_newline_only": false
+  },
+  {
+    "path": "references/DAC1/runtime/stable_worldmodel/envs/pusht/__init__.py",
+    "repository": "galilai-group/stable-worldmodel",
+    "commit": "4506b1a40c4e9feacdac4150903480afe101639f",
+    "source_path": "stable_worldmodel/envs/pusht/__init__.py",
+    "upstream_git_blob": "4e6bcd5ad8b18c70a12b7f2d719a511ec1d1c091",
+    "sha256": "c768c825b639f73e5b99ba5b3ec46d08b299cb5748b92693ac3fd9205eda48f1",
+    "exact": true,
+    "final_newline_only": false
+  },
+  {
+    "path": "references/DAC1/runtime/stable_worldmodel/envs/utils.py",
+    "repository": "galilai-group/stable-worldmodel",
+    "commit": "4506b1a40c4e9feacdac4150903480afe101639f",
+    "source_path": "stable_worldmodel/envs/utils.py",
+    "upstream_git_blob": "565b2abf16ed6c73a91c1a329d5007077afc8507",
+    "sha256": "2e5d98a5c13227cba6f5574bf72b6eab149ee5b3783df0481b8d240f34047f56",
+    "exact": true,
+    "final_newline_only": false
+  },
+  {
+    "path": "references/DAC1/offset25-seed0.json",
+    "repository": "youzunzhi/ngc-latent-manifold",
+    "commit": "1312d35b62d7f643af494ae3954c10725cfab1ca",
+    "source_path": "pairs/pusht/offset25-seed0.json",
+    "sha256": "3b2ade2a281bc64e44cc9dc62404af776824bdc0e0115c78c460b244d5a2c96c",
+    "exact": true
+  },
+  {
+    "path": "references/DAC1/offset50-seed0.json",
+    "repository": "youzunzhi/ngc-latent-manifold",
+    "commit": "1312d35b62d7f643af494ae3954c10725cfab1ca",
+    "source_path": "pairs/pusht/offset50-seed0.json",
+    "sha256": "8ae6e2d8fdb6f8c6444e37579a988be117f696d5e445eeba8bdc8a367232db74",
+    "exact": true
+  },
+  {
+    "path": "references/DAC1/offset100-seed0.json",
+    "repository": "youzunzhi/ngc-latent-manifold",
+    "commit": "1312d35b62d7f643af494ae3954c10725cfab1ca",
+    "source_path": "pairs/pusht/offset100-seed0.json",
+    "sha256": "f39e8394a3335f7debb343c330a1756f4450338643a98b785eda6d975394650d",
+    "exact": true
+  }
+]

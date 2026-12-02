@@ -4,7 +4,28 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. The current question is whether learned representations retain information needed for downstream control, and whether the predictor and planner use that information reliably. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Current result — AB4 complete for scientific review
+## Current investigation — DAC1 PushT decision calibration
+
+AB4 is accepted at `47bbc9e25ba28aff628a8d771c65a9f86ecc14b9`; the bounded TwoRoom study is closed. DAC1 tests whether correcting action-relative prediction costs improves physical selection with a **frozen PushT encoder and predictor**. This is an authorized candidate-method investigation, with no novelty claim. Its [prospective contract](research/DAC1/EXPERIMENTAL_CONTRACT.md), [pre-outcome clarifications](research/DAC1/PRE_OUTCOME_CLARIFICATIONS.md) and [authorization](governance/DAC1_AUTHORIZATION.md) govern the new 1,800 CPU-second allowance.
+
+First compare predicted, center-repaired, response-repaired and realized latent costs on common physical candidate replays. Only if the frozen headroom gate passes, fit small pointwise and action-relative residual regressions, calibrate uncertainty on separate source episodes, and compare against established L2/NGC and pessimistic-score selection. World-model training overlap and adaptive shortlist coverage remain explicit limitations. All deployed controllers preserve effective-action consistency, best retention and published executed history. Progress and failures are retained in the [ledger](results/DAC1/runs.jsonl).
+
+```mermaid
+flowchart LR
+  O[Images and executed action history] --> W[Frozen encoder and predictor]
+  W --> C[Source CEM and L2 or NGC scores]
+  C --> S[Best preserved and fixed shortlist]
+  S --> R[Raw or calibrated selector]
+  R --> X[Native PushT execution]
+  X --> O
+  S -. development and calibration only .-> D[Complete-state simulator replays]
+  D --> E[Encode actual outcomes]
+  E --> F[Lightweight residual fit and context calibration]
+  F --> R
+  D --> P[Evaluator-only physical metrics]
+```
+
+## Accepted result — AB4
 
 On four new offset-75 physical pairs, **B1-best succeeds on 2/4 and NGC-B1-best on 4/4**. Both B1 failures are resolved by the established NGC readout under the same one-frame action-consistent best-retention controller. NGC also uses fewer steps and shorter paths on each selected pair; four pairs and one seed do not establish a population-level advantage. No new method or theorem is selected.
 
@@ -110,6 +131,7 @@ The history branch above records a reviewed protocol distinction; it was not use
 | AB2 | Action-interface audit and matched original/effective-action/bounded CEM diagnostics | Complete; 557.160866 CPU seconds; all authorized results committed to main |
 | AB3 entry gate | Consolidate best-retention baselines, reconstruct and compare NGC, select a contribution | Complete; 1,044.872257 CPU seconds; no original method justified by tested success failures |
 | AB4 | Independent audit and published offset 75 investigation | Complete: 298.994461 CPU s; NGC 4/4, B1-best 2/4; bounded attribution study closed |
+| DAC1 | Frozen PushT candidate-cost calibration, headroom gate, conditional small prototype | Authorized, in progress; separate 1,800 CPU-second ceiling; no world-model training |
 | AB5 | Correctness/originality audit, manuscript and author/public-release review | Conditional; not authorized |
 
 AB1 tests whether an actual decision error remains after accounting for the existing model, cost and optimizer. It must preserve the published configuration or explicitly identify the one justified fallback. Small prospective pair/candidate subsets are development diagnostics, not full published-evaluation reproductions. The [AB1 authorization](governance/AB1_AUTHORIZATION.md) and [continuity instruction](governance/AB1_CONTINUITY.md) governed AB1; the accepted AB0 findings below remain historical evidence. The completed AB4 authorization and current review stop are linked above.

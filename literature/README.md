@@ -1,3 +1,9 @@
+# Current targeted register — DAC1
+
+[DAC1 targeted verification](DAC1_TARGETED_VERIFICATION.md) compares the requested latent-world-model papers, NGC/directed reachability, paired estimation, conformal MPC and recent conformal regret refinement at statement/method level. The candidate is an empirical application hypothesis; its mathematical ingredients are established. The [mathematical note](../mathematics/DAC1_CALIBRATION.md) states the exact conditional coverage and regret premises. No algorithmic or theorem novelty is asserted.
+
+## Preserved AB4 register
+
 # Current targeted register — AB4
 
 [AB4 targeted verification](AB4_TARGETED_VERIFICATION.md) checks released long-offset outcomes, checkpoint distinctions, executed-history conventions and existing prediction/graph limitations. [Mathematical provenance](MATHEMATICAL_PROVENANCE.md#applicationbridge-ab4--reused-mathematics-and-independent-references) classifies every reused substantive statement; no theorem or method is promoted. Source manifests and frozen raw records support the bounded contribution decision.
