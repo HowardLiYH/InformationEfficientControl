@@ -4,7 +4,11 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. The current question is whether learned representations retain information needed for downstream control, and whether the predictor and planner use that information reliably. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Current result — AB2 complete; private main
+## Current phase — AB3 entry gate
+
+Consolidate established best-candidate retention in actual closed-loop B1/B2 episodes; verify NGC reconstruction feasibility before selecting a contribution. The [prospective contract](research/AB3/EXPERIMENTAL_CONTRACT.md) fixes comparisons, diagnostics and the separate 1,800 CPU-second limit. No original method implementation is authorized. Work continues directly on private main.
+
+## Accepted result — AB2
 
 All research branches are integrated into `main`, the default branch. Future authorized deliverables are committed and pushed there directly without a pre-push inspection request. Frozen snapshots and scientific phase limits remain preserved.
 

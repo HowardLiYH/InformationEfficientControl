@@ -1,3 +1,9 @@
+# Current phase: AB3 entry gate authorized
+
+Read governance/AB3_ENTRY_AUTHORIZATION.md and research/AB3/EXPERIMENTAL_CONTRACT.md. Execute only established best-retention baseline consolidation and a justified bounded NGC feasibility/comparison within a new 1,800 scientific CPU-second ledger, one worker/thread and 5-GiB storage reserve. No original method implementation or training. Preserve AB2 and every prior scientific artifact. Work and push directly on private main without pre-push approval. Complete the evidence and one contribution-selection proposal, then stop for scientific review.
+
+## Historical phase instructions
+
 # AB2 complete; authorized work pushes directly to main
 
 All scientific AB2 execution is complete: 17 runs, 557.160866 scientific CPU seconds. Only delivery/integrity/commit/push maintenance remains. Do not launch further planner/model/simulator/learner execution, AB3 or an original-method branch without a subsequent scientific authorization. Keep private and preserve all historical scientific evidence. See research/AB2/SCIENTIFIC_DECISION.md.

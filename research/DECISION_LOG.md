@@ -1,3 +1,7 @@
+# AB3 entry decisions
+
+- AB3-01 (2026-12-02): accepted AB2; authorize established best retention and conditional NGC, with a separate 1,800 CPU-second ledger. Fixed ten old cells; optional next two pairs selected before outcomes. No original method execution.
+
 # Scientific decision log
 
 ## 2026-12-01 — R1 authorization and workspace

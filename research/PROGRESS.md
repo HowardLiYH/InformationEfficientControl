@@ -1,3 +1,14 @@
+# Current progress — AB3 entry gate
+
+- [x] Accept AB2 and freeze the matched consolidation contract.
+- [ ] Verify baseline comparability and execute ten matched best-retention cells.
+- [ ] Audit faithful NGC reconstruction and execute only if feasible.
+- [ ] Apply the prospective resource gate to optional pairs 5–6.
+- [ ] Complete residual attribution, targeted provenance and one contribution proposal.
+- [ ] Verify preservation, update roadmap and push private main.
+
+## Preserved AB2 progress
+
 # Current progress — AB2
 
 - [x] All research branches integrated into private main; direct pushes authorized.
