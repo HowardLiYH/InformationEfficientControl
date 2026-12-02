@@ -78,8 +78,14 @@ for cohort in ['old','new']:
         summary.append({'cohort':cohort,'method':method,'successes':sum(r['success'] for r in cells),'episodes':len(cells),
                         'mean_terminal_error_px':float(np.mean([r['physical_terminal_error_px'] for r in cells])),
                         'mean_steps_all_episodes':float(np.mean([r['steps'] for r in cells])),
+                        'mean_steps_successful_episodes':float(np.mean([r['steps'] for r in cells if r['success']])) if any(r['success'] for r in cells) else None,
                         'solve_count':len(ss),'mean_initial_prediction_error':float(np.mean([s['selected_latent_error'] for s in ss if s['replan']==0])),
                         'mean_solve_prediction_error':float(np.mean([s['selected_latent_error'] for s in ss])),
+                        'mean_search_cpu_seconds_per_solve':float(np.mean([s['search_cpu_seconds'] for s in ss])),
+                        'search_cpu_seconds_total':float(sum(s['search_cpu_seconds'] for s in ss)),
+                        'episode_and_diagnostic_cpu_seconds_total':float(sum(r['execution_and_diagnostic_cpu_seconds'] for r in cells)),
+                        'mean_recorded_optimization_residual':float(np.mean([s['stored_optimization_residual'] for s in ss])),
+                        'maximum_recorded_optimization_residual':float(max(s['stored_optimization_residual'] for s in ss)),
                         'nonvacuous_own_pool_bounds':sum(s['bound_nonvacuous'] for s in ss)})
 report={'summary':summary,'episodes':episodes,'solves':solves,'comparability':comparability,
         'reversal_witnesses':witnesses,'calibration_reused_without_refit':cal,
@@ -97,11 +103,13 @@ for pair in sorted({r['pair'] for r in episodes}):
         lines.append('| '+f'{pair} / {seed}'+' | '+' | '.join(values)+' |')
 (OUT/'episode-table.md').write_text('\n'.join(lines)+'\n')
 pairs=sorted({r['pair'] for r in episodes});methods=['B1-mean','B1-best','B2-mean','B2-best']
-counts=np.array([[sum(r['success'] for r in episodes if r['pair']==pair and r['method']==method) for method in methods] for pair in pairs])
-fig,ax=plt.subplots(figsize=(7,4.6));ax.imshow(counts,vmin=0,vmax=2,cmap='YlGn')
+plot_episodes=episodes+[json.loads(p.read_text()) for p in (ROOT/'results/AB3').glob('*/ngc-cell.json')]
+if any(r['method']=='NGC-B1-best' for r in plot_episodes):methods.append('NGC-B1-best')
+counts=np.array([[sum(r['success'] for r in plot_episodes if r['pair']==pair and r['method']==method) for method in methods] for pair in pairs])
+fig,ax=plt.subplots(figsize=(8,4.6));ax.imshow(counts,vmin=0,vmax=2,cmap='YlGn')
 for y in range(len(pairs)):
-    for x in range(4):ax.text(x,y,f'{counts[y,x]}/2',ha='center',va='center',color='#17282e',fontsize=13)
-ax.set_xticks(range(4),['B1 mean','B1 best','B2 mean','B2 best'])
+    for x in range(len(methods)):ax.text(x,y,f'{counts[y,x]}/2',ha='center',va='center',color='#17282e',fontsize=13)
+ax.set_xticks(range(len(methods)),[m.replace('-',' ') for m in methods])
 ax.set_yticks(range(len(pairs)),[f'Pair {p}'+(' (new)' if p>=5 else '') for p in pairs]);ax.set_title('Actual closed-loop successes by source pair')
 if len(pairs)>5:ax.axhline(4.5,color='#26363f',linewidth=1.5)
 fig.text(.5,.02,'Two planner seeds per pair; source-distribution diagnostics, not certified training holdouts.',ha='center',fontsize=8)

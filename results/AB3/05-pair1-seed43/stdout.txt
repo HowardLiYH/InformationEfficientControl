@@ -1,0 +1,5 @@
+CEM solve time: 10.0639 seconds
+SOLVE 1 43 B1-best 0 selection {'kind': 'sample', 'iteration': 15, 'candidate': 215} success True
+EPISODE {"method": "B1-best", "pair": 1, "planner_seed": 43, "success": true, "steps": 21, "physical_terminal_error_px": 11.617547988891602, "execution_and_diagnostic_cpu_seconds": 10.378292, "execution_and_diagnostic_wall_seconds": 10.461948415992083}
+SOLVE 1 43 B2-best 0 selection {'kind': 'sample', 'iteration': 28, 'candidate': 70} success True
+EPISODE {"method": "B2-best", "pair": 1, "planner_seed": 43, "success": true, "steps": 17, "physical_terminal_error_px": 14.025800704956055, "execution_and_diagnostic_cpu_seconds": 10.008932000000001, "execution_and_diagnostic_wall_seconds": 10.093877000006614}

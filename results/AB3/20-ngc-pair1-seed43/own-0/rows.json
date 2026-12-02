@@ -1,0 +1,92 @@
+[
+  {
+    "label": "iteration0-candidate0",
+    "distance_px": 40.866634368896484,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 339.13690185546875,
+    "raw_score": 354.17572021484375,
+    "effective_score": 354.17572021484375,
+    "raw_latent_error": 3.9970924854278564,
+    "effective_latent_error": 3.9970924854278564,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "iteration0-candidate1",
+    "distance_px": 38.691890716552734,
+    "terminal_success": false,
+    "any_step_success": true,
+    "first_success_step": 8,
+    "actual_score": 332.37261962890625,
+    "raw_score": 334.8380432128906,
+    "effective_score": 345.2210998535156,
+    "raw_latent_error": 16.770532608032227,
+    "effective_latent_error": 4.2586798667907715,
+    "saturation": {
+      "count": 12.0,
+      "count_above_1e6_tolerance": 12.0,
+      "max_excess": 1.359346628189087,
+      "mean_excess": 0.12518267333507538
+    }
+  },
+  {
+    "label": "iteration0-candidate2",
+    "distance_px": 50.00226974487305,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 326.07904052734375,
+    "raw_score": 358.9752197265625,
+    "effective_score": 346.16094970703125,
+    "raw_latent_error": 11.708999633789062,
+    "effective_latent_error": 3.971940279006958,
+    "saturation": {
+      "count": 14.0,
+      "count_above_1e6_tolerance": 14.0,
+      "max_excess": 1.393310785293579,
+      "mean_excess": 0.15754522383213043
+    }
+  },
+  {
+    "label": "fitted-mean",
+    "distance_px": 3.0216493606567383,
+    "terminal_success": true,
+    "any_step_success": true,
+    "first_success_step": 16,
+    "actual_score": 52.797027587890625,
+    "raw_score": 322.5538330078125,
+    "effective_score": 61.65552520751953,
+    "raw_latent_error": 17.746776580810547,
+    "effective_latent_error": 2.2764077186584473,
+    "saturation": {
+      "count": 15.0,
+      "count_above_1e6_tolerance": 15.0,
+      "max_excess": 1.0664186477661133,
+      "mean_excess": 0.13684706389904022
+    }
+  },
+  {
+    "label": "deployed",
+    "distance_px": 0.32317304611206055,
+    "terminal_success": true,
+    "any_step_success": true,
+    "first_success_step": 16,
+    "actual_score": 0.33361372351646423,
+    "raw_score": 199.08984375,
+    "effective_score": 4.7244181632995605,
+    "raw_latent_error": 14.400343894958496,
+    "effective_latent_error": 2.3265647888183594,
+    "saturation": {
+      "count": 18.0,
+      "count_above_1e6_tolerance": 18.0,
+      "max_excess": 1.55155611038208,
+      "mean_excess": 0.18030861020088196
+    }
+  }
+]

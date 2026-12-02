@@ -1,3 +1,17 @@
+# Current decision — AB3 complete
+
+B1-best and NGC-B1-best solve all ten old and all four prospective new cells. B2-best retains failures with evidence of inferior finite-search minima. Prediction errors and ranking reversals do not establish a necessary new representation contribution. No original method is selected or implemented.
+
+The [AB3 decision](research/AB3/SCIENTIFIC_DECISION.md) closes 39 runs at 1,044.872257 CPU seconds. The [single proposal](research/AB3/CONTRIBUTION_PROPOSAL.md) is independent empirical attribution/validation in the same LeWM/NGC framework, conditional on scientific review; no next phase starts automatically. Keep private, preserve all historical evidence and push authorized deliverables directly to main.
+
+## Preserved earlier decisions
+
+# Current decision — AB3 entry gate in progress
+
+The required matched best-retention comparison is complete: B1-best solves all ten old cells; B2-best solves eight. Complete the source-pinned NGC reconstruction/comparison and the prospective optional-case resource gate before contribution selection. No original method is authorized or justified by these interim counts.
+
+## Preserved AB2 and earlier decisions
+
 # Current decision — AB2 complete on main
 
 Keep the latent decision-reliability program. Effective-action scoring improves the four prospective pairs but not the development fixture. Exact saved-candidate witnesses isolate an established CEM return-selection limitation; readout/prediction limitations remain and NGC is unexecuted. Original method development is premature. See [AB2 scientific decision](research/AB2/SCIENTIFIC_DECISION.md) and [results](research/AB2/BASELINE_RESULTS.md). Authorized deliverables commit/push directly to private main; no separate pre-push review is required. AB3 has not started.

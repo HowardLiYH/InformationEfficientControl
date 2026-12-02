@@ -1,3 +1,15 @@
+# Current scope — AB3 scientific execution closed
+
+Maintain control-relevant decision reliability in latent world models as the principal direction. AB3 completed established baseline consolidation, faithful source-graph reconstruction, matched actual NGC episodes and two prospectively selected additional pairs. No original method or representation-learning necessity is established. The next concrete proposal is a conditional independent attribution/validation study, not a new architecture or foundational branch.
+
+39 runs used 1,044.872257 of 1,800 additional scientific CPU seconds; no training/GPU/paid service. Only administrative integrity and authorized private-main delivery remain in this phase. Subsequent scientific execution requires review and new authorization. Historical scopes below are preserved records.
+
+# Current scope — AB3 entry gate
+
+Established baseline consolidation, conditional faithful NGC comparison, residual attribution and one contribution-selection proposal. A separate 1,800 scientific CPU-second ledger, one numerical worker/thread and 5-GiB reserve apply. One asynchronous I/O event loop may retrieve public source byte ranges; model and numerical work remain serial. No training, original method implementation, benchmark alteration or public release. See governance/AB3_ENTRY_AUTHORIZATION.md and research/AB3/EXPERIMENTAL_CONTRACT.md.
+
+## Preserved earlier scope
+
 # Current scope — AB2 complete
 
 Control-relevant decision reliability in latent world models remains principal. AB2 completed source-consistent action and matched CEM diagnostics, using a frozen model and original physical task. The measured returned-mean issue has established remedies; no unmet original contribution or representation insufficiency is established. See [decision](AB2/SCIENTIFIC_DECISION.md). One proposed baseline-consolidation question is recorded; AB3/training is not executed or automatically authorized. All branches are integrated into private main and permitted deliverables push directly there.

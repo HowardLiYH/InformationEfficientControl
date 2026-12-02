@@ -1,0 +1,122 @@
+{
+  "all_checks_passed": true,
+  "administrative_only": true,
+  "accepted_AB2": "1dd9e59664db93586153c7fdf75446b89b2eca34",
+  "preserved_prior_files": 2699,
+  "mismatches": [],
+  "scientific_runs": 39,
+  "scientific_cpu_seconds": 1044.8722569999998,
+  "failed_or_interrupted_runs": [
+    {
+      "run": "12-ngc-source-access-pilot",
+      "exit_code": -15
+    },
+    {
+      "run": "15-ngc-full-source-graph",
+      "exit_code": -15
+    }
+  ],
+  "all_attempts_retained_and_assessed": true,
+  "per_run_source_hash_checks": 737,
+  "prospective_contracts_unchanged": true,
+  "checkpoint_hash_matches_AB1": true,
+  "historical_repositories": [
+    {
+      "label": "A",
+      "commit": "53e488cfdececcd63d1f654b583be960df7d4681",
+      "head": "53e488cfdececcd63d1f654b583be960df7d4681",
+      "status": "",
+      "pinned_tree": "2cec8e612a19a9d8e8fc23e59541d00d23390bbb",
+      "file_checks": 10
+    },
+    {
+      "label": "B",
+      "commit": "5f327fbf7ff6ce6af32b8ee3d103c51a68710077",
+      "head": "5f327fbf7ff6ce6af32b8ee3d103c51a68710077",
+      "status": "",
+      "pinned_tree": "460056707e59fc2e3968b942acc18ae1db8c1382",
+      "file_checks": 12
+    },
+    {
+      "label": "C",
+      "commit": "acd1b2e7aebb28251c5d3add3be04aea011bd52e",
+      "head": "acd1b2e7aebb28251c5d3add3be04aea011bd52e",
+      "status": "",
+      "pinned_tree": "b36adca53be40ae0b85bf0218697548387dabb4e",
+      "file_checks": 9
+    },
+    {
+      "label": "D",
+      "commit": "c7ee5ce522b042b984f947137699b51e2fbddafe",
+      "head": "c7ee5ce522b042b984f947137699b51e2fbddafe",
+      "status": "",
+      "pinned_tree": "d635d66afa8642270e1034968ca9b446d9cb4830",
+      "file_checks": 11
+    },
+    {
+      "label": "P0-presentation",
+      "commit": "8896559d23775da319b65a696d29b44327c3a20f",
+      "head": "715770a5028d3692b2598f9def7c4a1a89720c8b",
+      "status": "",
+      "pinned_tree": "d468b47cbff4ce428f5cec1f146fa3bd3f8e25ba",
+      "file_checks": 5
+    },
+    {
+      "label": "P0-evidence",
+      "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+      "head": "715770a5028d3692b2598f9def7c4a1a89720c8b",
+      "status": "",
+      "pinned_tree": "b3a13e53b983a93e49149f4bce982e36e80b8cb7",
+      "file_checks": 5
+    },
+    {
+      "label": "P0-manuscript",
+      "commit": "c0b89ad685f168218290ad292a7917e042325b90",
+      "head": "715770a5028d3692b2598f9def7c4a1a89720c8b",
+      "status": "",
+      "pinned_tree": "68c5498399afa5461e786185bed2dfbc55cde0b1",
+      "file_checks": 5
+    }
+  ],
+  "source_copies": [
+    {
+      "path": "references/AB3/ngc/configs/tworoom.yaml",
+      "exact_git_blob": true,
+      "final_newline_only": false
+    },
+    {
+      "path": "references/AB3/ngc/experiments/plan.py",
+      "exact_git_blob": true,
+      "final_newline_only": false
+    },
+    {
+      "path": "references/AB3/ngc/experiments/supplementary.example.yaml",
+      "exact_git_blob": true,
+      "final_newline_only": false
+    },
+    {
+      "path": "references/AB3/ngc/scripts/build_nodes.py",
+      "exact_git_blob": true,
+      "final_newline_only": false
+    },
+    {
+      "path": "references/AB3/ngc/pairs/tworoom/offset50-seed0.json",
+      "exact_git_blob": false,
+      "final_newline_only": true
+    },
+    {
+      "path": "references/AB3/ngc/pairs/tworoom/offset75-seed0.json",
+      "exact_git_blob": false,
+      "final_newline_only": true
+    },
+    {
+      "path": "references/AB3/ngc/analysis/physical.py",
+      "exact_git_blob": true,
+      "final_newline_only": false
+    }
+  ],
+  "relative_links_checked": 224,
+  "free_bytes": 9749598208,
+  "branch": "main",
+  "claim_limit": "Integrity and local verification, not independent scientific or originality review."
+}

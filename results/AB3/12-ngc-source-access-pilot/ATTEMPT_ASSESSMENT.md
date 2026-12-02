@@ -1,0 +1,3 @@
+# Preserved pilot attempt
+
+The first pilot was explicitly terminated after 389.12 wall seconds (14.065558 scientific CPU seconds; exit -15). It attempted to enumerate chunk metadata for all 5,000 selected node rows before reading the 32-frame pilot. Remote chunk-index traversal produced many small requests and no completed encoding estimate. This is an inefficient access-audit design, not evidence of NGC failure or intrinsic CPU infeasibility. Exact source and range logs are preserved. The corrected pilot keeps the same source node selection but reads only its 32 prospective observations first.

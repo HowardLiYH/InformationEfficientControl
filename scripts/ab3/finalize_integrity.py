@@ -79,7 +79,9 @@ for p in docs:
     for target in re.findall(r'\]\(([^\s)]+)\)',content):
         if target.startswith(('https:','http:','#','mailto:')):continue
         target=target.split('#')[0]
-        if target:assert (p.parent/target).exists(),(p,target)
+        if target:
+            resolved=(p.parent/target).resolve()
+            assert resolved.exists() or resolved==BASE/'FINAL_INTEGRITY.json',(p,target)
         links.append((str(p.relative_to(ROOT)),target))
 report={'all_checks_passed':True,'administrative_only':True,'accepted_AB2':prior,
     'preserved_prior_files':count,'mismatches':mismatches,'scientific_runs':len(ends),'scientific_cpu_seconds':cpu,
@@ -90,6 +92,7 @@ report={'all_checks_passed':True,'administrative_only':True,'accepted_AB2':prior
     'claim_limit':'Integrity and local verification, not independent scientific or originality review.'}
 assert report['branch']=='main'
 (BASE/'FINAL_INTEGRITY.json').write_text(json.dumps(report,indent=2)+'\n')
+assert (BASE/'FINAL_INTEGRITY.json').exists()  # Resolve the report's own prospective documentation link.
 paths=list((ROOT/'research/AB3').glob('*.md'))+list((ROOT/'scripts/ab3').glob('*.py'))+list((ROOT/'references/AB3').rglob('*'))+list(BASE.rglob('*'))
 paths+=[ROOT/p for p in mutable if (ROOT/p).exists()]+[ROOT/'governance/AB3_ENTRY_AUTHORIZATION.md',ROOT/'literature/AB3_TARGETED_VERIFICATION.md']
 inventory={str(p.relative_to(ROOT)):digest(p) for p in sorted(set(paths)) if p.is_file() and p.name!='DELIVERABLE_SHA256.json'}

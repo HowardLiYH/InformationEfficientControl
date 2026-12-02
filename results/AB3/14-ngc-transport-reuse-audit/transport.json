@@ -1,0 +1,68 @@
+[
+  {
+    "split": "train",
+    "request": 0,
+    "cdn_reuse": false,
+    "status": 206,
+    "range_valid": true,
+    "cached_bytes_match": true,
+    "bytes": 262144,
+    "wall_seconds": 3.0970446249993984,
+    "host": "us.aws.cdn.hf.co"
+  },
+  {
+    "split": "train",
+    "request": 1,
+    "cdn_reuse": true,
+    "status": 206,
+    "range_valid": true,
+    "cached_bytes_match": true,
+    "bytes": 262144,
+    "wall_seconds": 0.47546887502539903,
+    "host": "us.aws.cdn.hf.co"
+  },
+  {
+    "split": "train",
+    "request": 2,
+    "cdn_reuse": true,
+    "status": 206,
+    "range_valid": true,
+    "cached_bytes_match": true,
+    "bytes": 262144,
+    "wall_seconds": 0.7519405419880059,
+    "host": "us.aws.cdn.hf.co"
+  },
+  {
+    "split": "eval",
+    "request": 0,
+    "cdn_reuse": false,
+    "status": 206,
+    "range_valid": true,
+    "cached_bytes_match": true,
+    "bytes": 262144,
+    "wall_seconds": 3.0219972920021974,
+    "host": "us.aws.cdn.hf.co"
+  },
+  {
+    "split": "eval",
+    "request": 1,
+    "cdn_reuse": true,
+    "status": 206,
+    "range_valid": true,
+    "cached_bytes_match": true,
+    "bytes": 262144,
+    "wall_seconds": 0.5034365000028629,
+    "host": "us.aws.cdn.hf.co"
+  },
+  {
+    "split": "eval",
+    "request": 2,
+    "cdn_reuse": true,
+    "status": 206,
+    "range_valid": true,
+    "cached_bytes_match": true,
+    "bytes": 262144,
+    "wall_seconds": 0.7170151250029448,
+    "host": "us.aws.cdn.hf.co"
+  }
+]

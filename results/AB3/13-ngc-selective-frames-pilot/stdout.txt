@@ -1,0 +1,61 @@
+PILOT NODE 0 episode 1 pixel max 1
+PILOT NODE 161 episode 317 pixel max 1
+PILOT NODE 322 episode 643 pixel max 1
+PILOT NODE 483 episode 967 pixel max 1
+PILOT NODE 645 episode 1277 pixel max 1
+PILOT NODE 806 episode 1615 pixel max 1
+PILOT NODE 967 episode 1918 pixel max 1
+PILOT NODE 1128 episode 2254 pixel max 1
+PILOT NODE 1290 episode 2577 pixel max 1
+PILOT NODE 1451 episode 2877 pixel max 1
+PILOT NODE 1612 episode 3187 pixel max 1
+PILOT NODE 1773 episode 3516 pixel max 1
+PILOT NODE 1935 episode 3840 pixel max 1
+PILOT NODE 2096 episode 4167 pixel max 1
+PILOT NODE 2257 episode 4470 pixel max 1
+PILOT NODE 2418 episode 4783 pixel max 1
+PILOT NODE 2580 episode 5108 pixel max 1
+PILOT NODE 2741 episode 5424 pixel max 1
+PILOT NODE 2902 episode 5744 pixel max 1
+PILOT NODE 3063 episode 6068 pixel max 1
+PILOT NODE 3225 episode 6397 pixel max 1
+PILOT NODE 3386 episode 6729 pixel max 1
+PILOT NODE 3547 episode 7084 pixel max 1
+PILOT NODE 3708 episode 7417 pixel max 1
+PILOT NODE 3870 episode 7731 pixel max 1
+PILOT NODE 4031 episode 8030 pixel max 1
+PILOT NODE 4192 episode 8345 pixel max 1
+PILOT NODE 4353 episode 8713 pixel max 1
+PILOT NODE 4515 episode 9045 pixel max 1
+PILOT NODE 4676 episode 9347 pixel max 1
+PILOT NODE 4837 episode 9651 pixel max 1
+PILOT NODE 4999 episode 9996 pixel max 1
+{
+  "source_revision": "6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a",
+  "source_episode_count": 10000,
+  "original_rows": 920809,
+  "clip_count": 730809,
+  "training_clip_count": 657729,
+  "excluded_episode_count": 290,
+  "node_count": 5000,
+  "distinct_episodes": 5000,
+  "node_seed": 0,
+  "training_seed": 3072,
+  "full_metadata_chunk_enumeration_omitted": true,
+  "source_sample_function_sha256": "d1f16a07acbfdc579e6877e9e4c9d66f301cc67128439adcd323bc701b5c126b",
+  "training_split_function_sha256": "739da42fab8ce07e3fcedcf869548c32f89877077874ae0c8461764d4d65d526",
+  "pilot_new_range_bytes": 21757952,
+  "estimated_5000_new_range_bytes": 3399680000.0,
+  "pilot_access_cpu_seconds": 7.971343,
+  "pilot_access_wall_seconds": 261.1101295420085,
+  "pilot_encode_cpu_seconds": 0.507161,
+  "pilot_encode_wall_seconds": 0.5268855829781387,
+  "batch_vs_single_max_error": 5.841255187988281e-06,
+  "pilot_count": 32,
+  "pilot_max_render_difference": 1,
+  "estimated_5000_encoding_cpu_seconds": 79.24390625,
+  "estimated_5000_access_cpu_seconds": 1245.5223437500001,
+  "estimated_5000_access_wall_seconds": 40798.45774093883,
+  "free_bytes": 10939379712,
+  "all_pilot_checks_passed": true
+}

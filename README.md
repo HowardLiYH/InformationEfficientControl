@@ -4,9 +4,29 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. The current question is whether learned representations retain information needed for downstream control, and whether the predictor and planner use that information reliably. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Current phase — AB3 entry gate
+## Current result — AB3 entry gate complete
 
-Consolidate established best-candidate retention in actual closed-loop B1/B2 episodes; verify NGC reconstruction feasibility before selecting a contribution. The [prospective contract](research/AB3/EXPERIMENTAL_CONTRACT.md) fixes comparisons, diagnostics and the separate 1,800 CPU-second limit. No original method implementation is authorized. Work continues directly on private main.
+Established best-candidate retention and the published NGC cost resolve binary success on every tested cell through B1-best and through NGC-B1-best. No original method is selected or implemented. The [contribution proposal](research/AB3/CONTRIBUTION_PROPOSAL.md) specifies one conditional independent attribution/validation study in this same framework; it is not an execution authorization or an originality-certified paper contribution.
+
+| Controller | Ten previously observed cells | Four prospective additional cells |
+|---|---:|---:|
+| B1 mean / best | 8/10 / **10/10** | 3/4 / **4/4** |
+| B2 mean / best | 6/10 / 8/10 | 0/4 / 1/4 |
+| NGC in B1-best | **10/10** | **4/4** |
+
+All twenty initial searches reproduce accepted AB2 exactly; eight new mean/best initial comparisons also match. Fifty new actual episodes and 64 solves are preserved. The complete 5,000-node NGC graph was reconstructed from verified source observations with the official frozen checkpoint. This is a new graph reconstruction and a controlled one-frame NGC-cost comparison, not recovery of the authors' artifact or reproduction of their full history protocol. Source-distribution cases are not certified checkpoint-training holdouts.
+
+Residual prediction errors and B2 ranking reversals remain, but neither establishes necessary representation loss. NGC has fewer mean steps than B1-best in both cohorts; no uniform physical superiority is claimed. The existing local NGC bound is inconclusive on all 70 diagnostic queries despite successful controller episodes. These are bounded empirical findings, not a general result about world models.
+
+| AB3 deliverable | Purpose |
+|---|---|
+| [Complete matched results](research/AB3/MATCHED_BASELINE_RESULTS.md) | Every episode, prediction/residual metrics and computational costs |
+| [NGC reconstruction](research/AB3/NGC_FEASIBILITY.md) | Verified source access, full graph and protocol distinctions |
+| [Residual attribution](research/AB3/RESIDUAL_FAILURE_ATTRIBUTION.md) | Search coverage, prediction, readout and uncertainty limits |
+| [Contribution selection](research/AB3/CONTRIBUTION_PROPOSAL.md) / [decision](research/AB3/SCIENTIFIC_DECISION.md) | One conditional empirical proposal; no original-method entry |
+| [Evidence](results/AB3/README.md) / [resource ledger](results/AB3/RESOURCE_LEDGER.md) | 39 runs; **1,044.872257 / 1,800 scientific CPU seconds** |
+
+The [frozen contract](research/AB3/EXPERIMENTAL_CONTRACT.md), [implementation](research/AB3/BASELINE_IMPLEMENTATION.md), [attribution framework](research/AB3/ATTRIBUTION_FRAMEWORK.md) and [targeted prior-art register](literature/AB3_TARGETED_VERIFICATION.md) distinguish established ingredients, verified execution and untested generalization. Scientific execution is closed for review. No training, GPU, paid service or original-method branch was used. Authorized work commits and pushes directly to private main; historical science remains unchanged.
 
 ## Accepted result — AB2
 
@@ -46,12 +66,12 @@ flowchart LR
   P --> U[9000 candidate action sequences]
   U --> A[Exact effective-action transform]
   A --> W[Frozen latent predictor]
-  W --> C[Predicted terminal latent cost]
+  W --> C[Predicted terminal L2 or published NGC cost]
   C --> P
   C --> R[Retain all scored candidates]
   P --> M[Score final fitted mean]
   M --> R
-  R --> B[Select minimum predicted cost]
+  R --> B[Mean reference or recorded minimum]
   B --> X[Execute up to 25 physical steps]
   X --> O
   U -. evaluator only .-> S[Independent simulator replay]
@@ -61,7 +81,7 @@ flowchart LR
   C --> D[Prediction and readout diagnostics]
   Z --> D
   J --> D
-  G[Published NGC source and observations] -. feasibility gate .-> C
+  G[Reconstructed 5000-node source NGC graph] -. fixed readout option .-> C
 ```
 
 Simulator state and physical costs are evaluator-only information. All baselines share the original observation interface; the AB2 contract isolates action-consistent scoring and established bounded sampling. For the same action sequences, compare predicted and realized latents, both latent costs, and physical performance. Use candidate-level errors, local readout margins and finite-candidate performance comparisons to distinguish prediction mismatch, readout calibration, representation ambiguity and optimization limitations. A correlation or a failed sufficient condition is not causal attribution. No new encoder, decoder, readout or learner is introduced in AB1.
@@ -71,8 +91,8 @@ Simulator state and physical costs are evaluator-only information. All baselines
 | AB0 | Select the application; audit released outcomes and mathematical/source assumptions | Accepted at `b43b2fcf7c94aebd08633f50233798f5df908283` |
 | AB1 | Verify access and execute bounded frozen-model planning-query/simulator diagnostics | Accepted at `e158036fad35a61f6b5258cf4f8e2e041935075b`; one development pair |
 | AB2 | Action-interface audit and matched original/effective-action/bounded CEM diagnostics | Complete; 557.160866 CPU seconds; all authorized results committed to main |
-| AB3 entry gate | Consolidate best-retention baselines, audit NGC, select a contribution | Authorized and in progress; no original method implementation |
-| AB4 | Independently validate the resulting claim under a frozen evaluation contract | Conditional; not authorized |
+| AB3 entry gate | Consolidate best-retention baselines, reconstruct and compare NGC, select a contribution | Complete; 1,044.872257 CPU seconds; no original method justified by tested success failures |
+| AB4 | Independently validate the established-method attribution in the same framework | One conditional proposal; not authorized or launched |
 | AB5 | Correctness/originality audit, manuscript and author/public-release review | Conditional; not authorized |
 
 AB1 tests whether an actual decision error remains after accounting for the existing model, cost and optimizer. It must preserve the published configuration or explicitly identify the one justified fallback. Small prospective pair/candidate subsets are development diagnostics, not full published-evaluation reproductions. The [AB1 authorization](governance/AB1_AUTHORIZATION.md) and [continuity instruction](governance/AB1_CONTINUITY.md) govern this phase; the accepted AB0 findings below remain historical evidence.
@@ -196,7 +216,7 @@ The completed [Joint Problem Discovery Report — PDF](reports/joint-review/Join
 
 ## Governance and claim discipline
 
-The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The completed [AB2 authorization](governance/AB2_AUTHORIZATION.md), [main workflow](governance/MAIN_WORKFLOW.md), [permanent provenance requirement](governance/MATHEMATICAL_PRIOR_ART_REQUIREMENT.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern the current status. The [R3A authorization](governance/R3A_AUTHORIZATION.md), [sustained-research amendment](governance/R3A_AMENDMENT.md) and [latent-connection amendment](governance/R3A_LATENT_CONNECTION_AMENDMENT.md) remain historical records. The [R2B authorization](governance/R2B_AUTHORIZATION.md) remains preserved. The accepted [R2A authorization](governance/R2A_AUTHORIZATION.md) remains preserved. The accepted [R1 authorization](governance/R1_AUTHORIZATION.md) and [contemporary amendment](governance/R1_AMENDMENT.md) remain part of its history. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
+The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The completed [AB3 authorization](governance/AB3_ENTRY_AUTHORIZATION.md), preserved [AB2 authorization](governance/AB2_AUTHORIZATION.md), [main workflow](governance/MAIN_WORKFLOW.md), [permanent provenance requirement](governance/MATHEMATICAL_PRIOR_ART_REQUIREMENT.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern the current status. The [R3A authorization](governance/R3A_AUTHORIZATION.md), [sustained-research amendment](governance/R3A_AMENDMENT.md) and [latent-connection amendment](governance/R3A_LATENT_CONNECTION_AMENDMENT.md) remain historical records. The [R2B authorization](governance/R2B_AUTHORIZATION.md) remains preserved. The accepted [R2A authorization](governance/R2A_AUTHORIZATION.md) remains preserved. The accepted [R1 authorization](governance/R1_AUTHORIZATION.md) and [contemporary amendment](governance/R1_AMENDMENT.md) remain part of its history. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
 
 Use separate labels for **established mathematics**, **educational derivations**, **verified arithmetic fixtures**, **reproduced published experiments**, **original hypotheses**, **unproved conjectures** and **verified new contributions**. Passing a fixture is not a new theorem or a full reproduction.
 

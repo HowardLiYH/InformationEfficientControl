@@ -1,0 +1,31 @@
+{
+  "mode": "NGC",
+  "seed": 42,
+  "solve_cpu_seconds": 12.592086,
+  "solve_wall_seconds": 12.765594957978465,
+  "predicted_score": 14.936864852905273,
+  "sampled_minimum_score": 3.412986993789673,
+  "signed_return_minus_sample_min": 11.5238778591156,
+  "optimization_residual": 11.5238778591156,
+  "samples": 9000,
+  "saturation": {
+    "count": 19.0,
+    "count_above_1e6_tolerance": 19.0,
+    "max_excess": 1.42838454246521,
+    "mean_excess": 0.11635363847017288
+  },
+  "selection": {
+    "kind": "sample",
+    "iteration": 11,
+    "candidate": 166
+  },
+  "selected_recorded_score": 3.412986993789673,
+  "selected_audit_score": 3.4129884243011475,
+  "audit_difference": 1.430511474609375e-06,
+  "audit_within_AB2_tolerance": true,
+  "selected_optimization_residual": 0.0,
+  "planning_and_return_cpu_seconds": 12.710182,
+  "planning_and_return_wall_seconds": 12.890067083004396,
+  "selection_scoring_sequences": 9001,
+  "extra_audit_sequences": 1
+}

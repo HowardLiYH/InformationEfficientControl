@@ -1,3 +1,11 @@
+# AB3 completed — stop for scientific review
+
+All AB3 scientific execution is closed: 39 runs, 1,044.872257 / 1,800 scientific CPU seconds. B1-best and controlled NGC-B1-best each succeed on ten old and four new cells. No original method is selected. Read research/AB3/SCIENTIFIC_DECISION.md and research/AB3/CONTRIBUTION_PROPOSAL.md before future work. Only integrity/documentation/private-main commit and push remain authorized in this phase. No new controller run, training, learner, original method or AB4 execution follows from unused CPU.
+
+Continue committing and pushing authorized work directly to private main without redundant pre-push approval. Scientific authorization and public-release review remain separate. Preserve every prior scientific snapshot and all five previous repositories.
+
+## Preserved AB3 entry instructions
+
 # Current phase: AB3 entry gate authorized
 
 Read governance/AB3_ENTRY_AUTHORIZATION.md and research/AB3/EXPERIMENTAL_CONTRACT.md. Execute only established best-retention baseline consolidation and a justified bounded NGC feasibility/comparison within a new 1,800 scientific CPU-second ledger, one worker/thread and 5-GiB storage reserve. No original method implementation or training. Preserve AB2 and every prior scientific artifact. Work and push directly on private main without pre-push approval. Complete the evidence and one contribution-selection proposal, then stop for scientific review.

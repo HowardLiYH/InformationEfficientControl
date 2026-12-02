@@ -1,0 +1,92 @@
+[
+  {
+    "label": "iteration0-candidate0",
+    "distance_px": 20.39655113220215,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 421.6962890625,
+    "raw_score": 434.3133544921875,
+    "effective_score": 434.31329345703125,
+    "raw_latent_error": 2.8727004528045654,
+    "effective_latent_error": 2.872701644897461,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "iteration0-candidate1",
+    "distance_px": 46.035343170166016,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 344.36785888671875,
+    "raw_score": 350.21697998046875,
+    "effective_score": 350.2170104980469,
+    "raw_latent_error": 4.399163722991943,
+    "effective_latent_error": 4.399162292480469,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "iteration0-candidate2",
+    "distance_px": 29.14029884338379,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 382.25213623046875,
+    "raw_score": 391.89483642578125,
+    "effective_score": 391.89483642578125,
+    "raw_latent_error": 5.121912956237793,
+    "effective_latent_error": 5.121922492980957,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "fitted-mean",
+    "distance_px": 38.543392181396484,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 314.17376708984375,
+    "raw_score": 328.08319091796875,
+    "effective_score": 328.08319091796875,
+    "raw_latent_error": 3.3463563919067383,
+    "effective_latent_error": 3.3463547229766846,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "deployed",
+    "distance_px": 50.62980270385742,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 334.51751708984375,
+    "raw_score": 310.2513427734375,
+    "effective_score": 310.2513732910156,
+    "raw_latent_error": 7.901932239532471,
+    "effective_latent_error": 7.901941776275635,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  }
+]

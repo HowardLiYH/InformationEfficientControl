@@ -1,0 +1,9 @@
+# Evaluator-only attribution refinement
+
+Written after the ten required best-retention cells and before any NGC planning or optional-pair outcomes. Preserve all primary metrics and the original AB2 calibration unchanged.
+
+TwoRoom success uses a 16-px Euclidean goal threshold, but the published NGC physical-distance diagnostic uses a path through the doorway. Add the pinned author's `analysis/physical.py::door_path` as a **secondary descriptive proxy**, applied only to already saved simulator states. It uses the wall center line x=112, an agent-center crossing interval y in [42,56], and a 141-point discretization. It is not asserted to be an exact optimal-control value function for the finite-thickness collision model. Do not use it to select actions, fit a new readout or change success criteria.
+
+A reversal against straight-line terminal distance can coexist with useful progress around a wall. Report separately: prediction-to-realized-cost reversals, realized-cost-to-Euclidean-distance reversals, realized-cost-to-doorway-distance reversals, and actual full-episode outcomes. A one-horizon terminal surrogate is also distinct from the benchmark's first-hit episode success.
+
+If NGC runs, apply the existing ApplicationBridge §5 local-regularity test to its recorded predicted/realized terminal latents. With fixed goal and graph, compare observed latent error with the conservative half-minimum of the local/graph switch margin and the fourth/fifth-anchor distance gap. This reuses a previously proved standard consequence; it is not a new theorem. Use float64 Euclidean geometry for the mathematical margin calculation and distinguish it from the author's float32 cost arithmetic. Observed simulator error is retrospective, not an online uncertainty set or a calibrated coverage guarantee. Failure of this sufficient condition does not establish practical instability. No new controller or simulator query is authorized by this saved-data analysis.

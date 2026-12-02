@@ -1,0 +1,46 @@
+{
+  "pairs": [
+    {
+      "pair_id": 5,
+      "episode_id": 277,
+      "start_step": 54,
+      "goal_step": 79,
+      "local_episode": 245,
+      "mirror_split": "train",
+      "offset": 22356,
+      "length": 82,
+      "input_sha256": "a4d21b45f0dadd19558a22eb859463f00e5e89418906bef1f9fac03776070302",
+      "physical_start": [
+        111.20275115966797,
+        47.54348373413086
+      ],
+      "physical_goal": [
+        150.08984375,
+        94.39857482910156
+      ],
+      "checkpoint_training_holdout_verified": false
+    },
+    {
+      "pair_id": 6,
+      "episode_id": 329,
+      "start_step": 29,
+      "goal_step": 54,
+      "local_episode": 283,
+      "mirror_split": "train",
+      "offset": 25878,
+      "length": 66,
+      "input_sha256": "a6251f39a763fdc15714f5bc28e8dd6dcff3d45a5cb6e1f43af5fe17479ca908",
+      "physical_start": [
+        135.17135620117188,
+        44.35663604736328
+      ],
+      "physical_goal": [
+        81.3873062133789,
+        31.31281280517578
+      ],
+      "checkpoint_training_holdout_verified": false
+    }
+  ],
+  "pair_source_sha256": "cb7d10a1aea3487223e7305f95ae5ee3f5a34c2e7453404241850f83e1676716",
+  "model_training_overlap": "Not certified held out. Mirror splits are not original checkpoint training membership."
+}

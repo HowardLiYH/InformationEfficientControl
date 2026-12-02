@@ -1,0 +1,35 @@
+# AB3 entry gate: prospective baseline consolidation contract
+
+Frozen before any AB3 scientific execution, 2026-12-02. Accepted AB2: `1dd9e59664db93586153c7fdf75446b89b2eca34`. Work directly on private main. This phase consolidates established methods; it does not implement an original research method.
+
+## Fixed primary comparison
+
+Reuse the ten AB2 cells: pairs 0–4 from NGC `1312d35b62d7f643af494ae3954c10725cfab1ca`, `pairs/tworoom/offset25-seed0.json`, planner seeds 42 and 43. AB2 mean-return B1/B2 full episodes are immutable reference arms. Execute B1-best and B2-best as actual controllers, with independent simulator trajectories and fresh planning at their own visited replan states. Pair 0 is development; pairs 1–4 are now previously observed diagnostic cases, not new prospective validation. None is a certified checkpoint-training holdout.
+
+Preserve the AB2 checkpoint, source RGB goal, scaler and exact effective-action mapping, current-image observation interface, source dynamics and 16-px strict success threshold. Each episode stops at first success or 50 physical steps. Each solve uses five blocks of five distinct 2D actions, 300 candidates × 30 iterations, 30 elites. No warm-start tail remains. B1 keeps the original Gaussian CEM recurrence; B2 keeps the independently checked PETS bounded recurrence. RNG state carries across replans and resets by method/episode. No privileged state, physical cost or simulator result may affect action selection.
+
+Let S be all 9,000 scored sequences and m the final fitted mean. Deploy argmin over S union {m} using recorded predicted costs, with mean preferred on exact ties and otherwise the earliest iteration/candidate. Score m once after search, as AB2 already does. Independently re-query the selected sequence once to retain its terminal latent and audit numerical agreement; this diagnostic call cannot revise selection. Thus 9,001 selection scores and one additional verification score per solve (9,002 total before evaluator-only diagnostics). Preserve every sampled sequence/cost, mean and selected sequence. No candidate is inserted into the search or carried into another iteration. This is attributed best retention, not full iCEM or a novel optimizer.
+
+For every initial solve, compare all 9,000 sequences/costs and final mean against its AB2 record. Require bitwise-equal actions and costs within atol 1e-4, rtol 1e-5; report maxima and exact equality separately. Check checkpoint/input hashes and immutable runtime. Divergent later states are expected; never reuse AB2 second-replan actions as a new controller rollout.
+
+## Diagnostics and attribution
+
+Record full episode state/image/effective-action traces, success, first-success step, terminal physical error, solve and episode CPU/wall times. At every replan replay a fixed five-sequence diagnostic set: first-iteration candidates 0–2, the fitted mean, and the selected plan. These are evaluator-only, execute the complete 25-step horizon, and distinguish terminal from any-step success. Save predicted/actual terminal latents and costs, physical distance, strict/tolerance-aware saturation, and exact agreement with deployed prefixes. Report prediction error, selected-minus-mean predicted change, and optimization residual against all sampled candidates plus mean. Physical regret is measured only against the diagnostic subset; full sampled-pool physical regret remains unmeasured. Reuse the frozen AB2 affine calibration without refitting. A sampled-set argmin has zero recorded optimization residual by construction, not globally optimal physical control.
+
+Use matched initial-context comparisons and within-replan counterfactual sequences to distinguish model prediction error, realized-latent readout reversals and optimizer selection. Uncertainty is not calibrated merely by observed prediction error; representation ambiguity remains unestablished without equal-representation/incompatible-decision evidence. A failure in a finite CEM pool may still be due to search coverage. Do not imply linear LQR guarantees apply here.
+
+## Additional cases, selected now
+
+If the resource gate permits, use exactly pairs 5 and 6 (source episodes 277 and 329, starts 54 and 29), seeds 42 and 43, with all four mean/best arms. These are the next source-file entries, chosen before their outcomes. No replacement or enlargement based on results. Execute only after the required ten-cell comparison and NGC feasibility audit, if worst-case reservation for the four cells (4 × 160 CPU seconds) plus 100 seconds for final analysis fits the remaining global allowance. Otherwise document omission. Extract/gate original source slices, using the AB2 state/pixel tolerances; no benchmark changes. Keep new and previously observed cohorts separate.
+
+## NGC reconstruction gate
+
+Inspect the pinned author recipe and selective access to the mapped original observations. The published official-checkpoint recipe uses 5,000 nodes, training clip fraction .9/seed 3072, frameskip 5, four frames per clip, node seed 0, mutual k=15, four query anchors, and excludes the evaluation episodes across offsets 25/50/75. Retain those settings. Reconstruct metadata/sampling faithfully and audit a small outcome-independent access/encoding pilot before acquiring all nodes. Extrapolate CPU, transfer/storage and source fidelity; do not claim impossibility solely because upstream scripts use CUDA. CPU adaptation must be identified and checked. A rebuilt graph is not the recovered author artifact.
+
+Reserve at least 100 CPU seconds for final analysis; prioritize the required comparison. If a complete graph and bounded comparison fit, freeze a supplementary NGC contract before its first outcome, specifying whether it isolates the readout at one-frame history or follows published three-frame/executed-action history. Include a matched L2 arm for any changed history/action interface; do not attribute bundled changes to readout. If exact source reconstruction or compute/storage is unavailable, retain the access evidence and published NGC results. Do not reduce graph size or alter task to manufacture feasibility or failure. No new benchmark search.
+
+## Resource discipline and stopping rule
+
+Separate additional allowance: 1,800 scientific CPU seconds, one serial worker and one numerical thread, >=5 GiB free storage. All scientific imports, pilots, failures, extraction, scoring, simulation, analysis and plots are charged. Per-run source snapshots and reservations precede execution; no overwritten labels. Initial primary reserve: 10 × 90 seconds plus 100 for gates/analysis; remaining allowance supports NGC and only then the fixed optional cohort. Reserve by observed costs and conservative caps, never by favorable outcomes. Administrative source reading, hashes, documentation and Git delivery do not execute scientific models.
+
+After consolidation, propose one evidence-backed mechanism only if a residual survives applicable established solutions. Otherwise state the remaining evidence requirement. Preserve failures and limits; commit/push permitted deliverables to main and stop before original-method implementation.

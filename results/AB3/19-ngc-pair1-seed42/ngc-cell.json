@@ -1,0 +1,56 @@
+{
+  "method": "NGC-B1-best",
+  "pair": 1,
+  "planner_seed": 42,
+  "success": true,
+  "steps": 9,
+  "physical_terminal_error_px": 12.472536087036133,
+  "solves": [
+    {
+      "mode": "NGC",
+      "seed": 42,
+      "solve_cpu_seconds": 12.300176,
+      "solve_wall_seconds": 12.36801854101941,
+      "predicted_score": 6.596972942352295,
+      "sampled_minimum_score": 2.1462302207946777,
+      "signed_return_minus_sample_min": 4.450742721557617,
+      "optimization_residual": 4.450742721557617,
+      "samples": 9000,
+      "saturation": {
+        "count": 13.0,
+        "count_above_1e6_tolerance": 13.0,
+        "max_excess": 0.5521968603134155,
+        "mean_excess": 0.05538874492049217
+      },
+      "selection": {
+        "kind": "sample",
+        "iteration": 1,
+        "candidate": 173
+      },
+      "selected_recorded_score": 2.1462302207946777,
+      "selected_audit_score": 2.146231174468994,
+      "audit_difference": 9.5367431640625e-07,
+      "audit_within_AB2_tolerance": true,
+      "selected_optimization_residual": 0.0,
+      "planning_and_return_cpu_seconds": 12.411065,
+      "planning_and_return_wall_seconds": 12.483191292005358,
+      "selection_scoring_sequences": 9001,
+      "extra_audit_sequences": 1
+    }
+  ],
+  "execution_and_diagnostic_cpu_seconds": 12.650506,
+  "execution_and_diagnostic_wall_seconds": 12.724183457990875,
+  "history_len": 1,
+  "effective_candidate_actions": true,
+  "selection_uses_simulator": false,
+  "all_executed_prefix_replays_exact": true,
+  "same_initial_draws_as_L2": true,
+  "graph_record": "results/AB3/16-ngc-source-graph-prefetch/graph.json",
+  "source_cost_sha256": "1ed49bb4dc2e2b22c86fb4b25f415c319062246c5ee1525b503c13e63b184f5a",
+  "input_sha256": "f7c61446d58b1db44e86e2a3e03c2c495dd5358cbb545882a2611ff9821dfd66",
+  "diagnostic_forward_sequences_per_solve": 10,
+  "additional_objective_only_scores_per_solve": 10,
+  "numerical_threads": 1,
+  "interop_threads": 1,
+  "workers": 1
+}

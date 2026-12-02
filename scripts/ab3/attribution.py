@@ -25,6 +25,8 @@ for row in analysis['solves']:
                      'actual_cost_doorway_spearman':float(spearmanr(c,distances).statistic),
                      'deployed_doorway_regret_px':float(distances[k]-distances.min()),
                      'readout_reversal_indices':[i for i in range(k) if c[k]<c[i] and distances[k]>distances[i]],
+                     'euclidean_readout_reversal_indices':[i for i in range(k) if c[k]<c[i] and data['distances'][k]>data['distances'][i]],
+                     'failed_selection_successful_alternative_indices':[i for i in range(k) if not data['success_flags'][k].any() and data['success_flags'][i].any()],
                      'prediction_reversal_indices':[i for i in range(k) if p[k]<p[i] and c[k]>c[i]]})
 
 ngc=[];geometry=[];ngc_cells=[]
@@ -87,12 +89,31 @@ for cohort in ['old','new']:
     if cells:summaries.append({'cohort':cohort,'episodes':len(cells),'successes':sum(c['success'] for c in cells),
                                'solve_count':sum(len(c['solves']) for c in cells),
                                'mean_steps':float(np.mean([c['steps'] for c in cells])),
+                               'mean_steps_successful_episodes':float(np.mean([c['steps'] for c in cells if c['success']])) if any(c['success'] for c in cells) else None,
+                               'mean_initial_prediction_error':float(np.mean([r['selected_latent_error'] for r in ngc if (r['pair']<5)==(cohort=='old') and r['replan']==0])),
+                               'mean_solve_prediction_error':float(np.mean([r['selected_latent_error'] for r in ngc if (r['pair']<5)==(cohort=='old')])),
+                               'mean_search_cpu_seconds_per_solve':float(np.mean([r['solve_cpu_seconds'] for c in cells for r in c['solves']])),
+                               'episode_and_diagnostic_cpu_seconds_total':float(sum(c['execution_and_diagnostic_cpu_seconds'] for c in cells)),
+                               'maximum_recorded_optimization_residual':max(r['selected_optimization_residual'] for c in cells for r in c['solves']),
                                'mean_terminal_error_px':float(np.mean([c['physical_terminal_error_px'] for c in cells]))})
+diagnostic_summary=[]
+for cohort in ['old','new']:
+    for method in ['B1-mean','B1-best','B2-mean','B2-best','NGC-B1-best']:
+        selected=[r for r in (ngc if method.startswith('NGC') else physical) if (r['pair']<5)==(cohort=='old') and (method.startswith('NGC') or r['method']==method)]
+        if not selected:continue
+        diagnostic_summary.append({'cohort':cohort,'method':method,'solves':len(selected),
+            'with_prediction_reversal':sum(bool(r['prediction_reversal_indices']) for r in selected),
+            'with_euclidean_readout_reversal':sum(bool(r['readout_euclidean_reversal_indices' if method.startswith('NGC') else 'euclidean_readout_reversal_indices']) for r in selected),
+            'with_doorway_readout_reversal':sum(bool(r['readout_doorway_reversal_indices' if method.startswith('NGC') else 'readout_reversal_indices']) for r in selected),
+            'failed_selected_replay_with_successful_alternative':sum(bool(r['failed_selection_successful_alternative_indices']) for r in selected)})
 report={'physical_proxy':'Unchanged author door_path; discretized center-line proxy, not exact finite-thickness control value',
+        'diagnostic_summary':diagnostic_summary,
         'classical_proxy_diagnostics':physical,'NGC_summary':summaries,'NGC_cells':ngc_cells,'NGC_query_diagnostics':ngc,
         'NGC_local_geometry':geometry,'initial_B1_B2_cross_search_comparisons':comparisons,
         'geometry_summary':{'query_count':len(geometry),'sufficient_condition_passes':sum(r['local_sufficient_condition_passed'] for r in geometry),
                             'branch_changes':sum(not r['same_branch'] for r in geometry),'anchor_set_changes':sum(not r['same_anchor_set'] for r in geometry),
+                            'maximum_float32_float64_predicted_cost_difference':max((r['float32_vs_float64_predicted_difference'] for r in geometry),default=0.),
+                            'maximum_float32_float64_actual_cost_difference':max((r['float32_vs_float64_actual_difference'] for r in geometry),default=0.),
                             'cost_change_exceeds_latent_error':sum(r['cost_change_exceeds_latent_error'] for r in geometry)},
         'guarantee_limit':'Retrospective actual latent error; no online coverage, global physical guarantee or originality claim.'}
 # Undefined correlations (all ties) are explicit nulls.

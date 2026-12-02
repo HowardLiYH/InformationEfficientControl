@@ -1,11 +1,15 @@
-# Current progress — AB3 entry gate
+# Current progress — AB3 complete for scientific review
 
-- [x] Accept AB2 and freeze the matched consolidation contract.
-- [ ] Verify baseline comparability and execute ten matched best-retention cells.
-- [ ] Audit faithful NGC reconstruction and execute only if feasible.
-- [ ] Apply the prospective resource gate to optional pairs 5–6.
-- [ ] Complete residual attribution, targeted provenance and one contribution proposal.
-- [ ] Verify preservation, update roadmap and push private main.
+- [x] Accept AB2 and freeze the matched consolidation contract before outcomes.
+- [x] Execute all ten best-retention cells and verify twenty exact initial-search matches.
+- [x] Reconstruct all 5,000 NGC graph nodes and execute ten controlled matched episodes.
+- [x] Pass prospective resource gates; execute four additional cells for all five arms.
+- [x] Complete saved-query attribution, continuous targeted provenance and one conditional contribution proposal.
+- [x] Verify all 50 new episodes / 64 solves; finish 39 runs at 1,044.872257 scientific CPU seconds.
+- [x] Package reports, complete preservation checks and prepare authorized private-main delivery.
+- [ ] Further independent validation or original-method development — requires scientific review and new authorization.
+
+[Decision](AB3/SCIENTIFIC_DECISION.md) · [matched results](AB3/MATCHED_BASELINE_RESULTS.md) · [single proposal](AB3/CONTRIBUTION_PROPOSAL.md).
 
 ## Preserved AB2 progress
 

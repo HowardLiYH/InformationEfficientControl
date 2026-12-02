@@ -73,6 +73,14 @@ for cp in sorted(base.glob('*/ngc-cell.json')):
     reference=next(d/f'B1-best/solve-0/iteration-00.npz' for d in base.glob(f'*-pair{ep["pair"]}-seed{ep["planner_seed"]}') if (d/'B1-best/solve-0/iteration-00.npz').exists())
     assert np.array_equal(np.load(reference)['actions'],np.load(cp.parent/'solve-0/iteration-00.npz')['actions'])
 
+classic_cells=[json.loads(p.read_text()) for p in base.glob('*/cell.json')]
+ngc_cells=[json.loads(p.read_text()) for p in base.glob('*/ngc-cell.json')]
+keys={(c['pair'],c['planner_seed']) for c in classic_cells}
+assert len(keys)==len(classic_cells)==14
+assert keys=={(p,s) for p in range(7) for s in (42,43)}
+assert len(ngc_cells)==14 and {(c['pair'],c['planner_seed']) for c in ngc_cells}==keys
+assert len(checks)==50
+
 comparability=[json.loads(p.read_text()) for p in base.glob('*/B*-best/solve-0/AB2_comparability.json')]
 assert len(comparability)==20 and all(r['all_9000_actions_bitwise_equal'] and r['all_costs_bitwise_equal'] and r['mean_actions_bitwise_equal'] for r in comparability)
 graph=json.loads(next(base.glob('*/graph.json')).read_text());cache=ROOT/graph['graph_cache_path']
@@ -83,6 +91,7 @@ assert np.all(np.diag(g['graph_distance'])==0)
 assert hashlib.sha256(g['nodes'].tobytes()).hexdigest()==graph['node_latents_sha256']
 assert hashlib.sha256(g['graph_distance'].tobytes()).hexdigest()==graph['graph_distance_float32_sha256']
 report={'checks_passed':True,'episode_checks':checks,'query_accounting':calls,
+    'query_totals':{k:sum(r[k] for r in calls) for k in ['search_sequences','mean_sequences','selected_audit_sequences','diagnostic_prediction_sequences','diagnostic_simulator_sequences','ngc_stored_latent_objective_scores']},
     'AB2_initial_comparisons':comparability,'NGC_requery_comparisons':ngc_discrepancies,
     'graph_shape_symmetry_finiteness_hash_checks_passed':True,
     'no_new_model_simulator_or_controller_queries':True,

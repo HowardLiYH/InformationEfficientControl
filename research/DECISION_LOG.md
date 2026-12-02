@@ -1,6 +1,15 @@
 # AB3 entry decisions
 
 - AB3-01 (2026-12-02): accepted AB2; authorize established best retention and conditional NGC, with a separate 1,800 CPU-second ledger. Fixed ten old cells; optional next two pairs selected before outcomes. No original method execution.
+- AB3-02: all ten required cells completed. B1 mean/best successes 8/10 versus 10/10; B2 mean/best 6/10 versus 8/10. All twenty initial searches reproduce AB2 exactly. Later replans use each controller’s own visited states. These are previously observed diagnostics, not fresh validation.
+- AB3-03: source NGC sampling and 32-frame CPU encoding pilot passed. Preserve the interrupted full metadata audit and serial-access build; resume identical nodes using verified CDN reuse and four asynchronous I/O connections, one scientific process/thread. No graph downscaling or outcome-driven resampling.
+- AB3-04: freeze the controlled one-frame NGC comparison before its outcomes. Add the author doorway-distance proxy and existing local-readout margin test as secondary saved-query diagnostics; preserve primary metrics and calibration.
+
+- AB3-05: complete the 5,000-node official-checkpoint/source-observation NGC graph, with no component bridges. Graph/access attempts use 265.151918 CPU seconds, including both retained interruptions. Execute the fixed ten-cell controlled NGC comparison: 10/10 successes; published history/action differences remain explicit.
+- AB3-06: resource gates pass before new-case execution. Additional pairs 5–6 remain exactly the prospectively selected cases. B1 mean/best succeeds 3/4 versus 4/4, B2 mean/best 0/4 versus 1/4, and NGC 4/4. No case replacement or outcome-driven enlargement.
+- AB3-07: residual B2 search gaps and prediction/readout reversals are descriptive, not necessary representation failures. The existing local NGC condition passes 0/70 saved queries; all NGC episodes succeed. Both cost-change-over-error events concern unselected means. No new theorem, uncertainty coverage or nonlinear guarantee is claimed.
+- AB3-08: targeted source inspection finds substantial candidate-ranking/horizon overlap with lewm-resolution-collapse. Together with iCEM/PETS/NGC and established mathematical ingredients, this rules out originality claims for the ingredients. Select one conditional independent empirical-attribution proposal, not an original method or paper-certified result.
+- AB3-09: close all scientific execution after 39 runs, 1,044.872257 CPU seconds, 50 new actual episodes and 64 solves. Final selection/prefix/graph checks pass. Package preservation/provenance records and push private main directly; return for scientific review before further development.
 
 # Scientific decision log
 

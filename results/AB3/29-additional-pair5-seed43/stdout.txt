@@ -1,0 +1,12 @@
+CEM solve time: 9.7929 seconds
+SOLVE 5 43 B1-mean 0 selection None success True
+EPISODE {"method": "B1-mean", "pair": 5, "planner_seed": 43, "success": true, "steps": 21, "physical_terminal_error_px": 15.115338325500488, "execution_and_diagnostic_cpu_seconds": 10.058076, "execution_and_diagnostic_wall_seconds": 10.085139666014584}
+CEM solve time: 10.0396 seconds
+SOLVE 5 43 B1-best 0 selection {'kind': 'sample', 'iteration': 29, 'candidate': 226} success True
+EPISODE {"method": "B1-best", "pair": 5, "planner_seed": 43, "success": true, "steps": 23, "physical_terminal_error_px": 11.50660228729248, "execution_and_diagnostic_cpu_seconds": 10.251189999999998, "execution_and_diagnostic_wall_seconds": 10.374167125002714}
+SOLVE 5 43 B2-mean 0 selection None success False
+SOLVE 5 43 B2-mean 1 selection None success False
+EPISODE {"method": "B2-mean", "pair": 5, "planner_seed": 43, "success": false, "steps": 50, "physical_terminal_error_px": 60.018009185791016, "execution_and_diagnostic_cpu_seconds": 20.231247, "execution_and_diagnostic_wall_seconds": 20.50184362498112}
+SOLVE 5 43 B2-best 0 selection {'kind': 'sample', 'iteration': 20, 'candidate': 155} success False
+SOLVE 5 43 B2-best 1 selection {'kind': 'sample', 'iteration': 11, 'candidate': 210} success False
+EPISODE {"method": "B2-best", "pair": 5, "planner_seed": 43, "success": false, "steps": 50, "physical_terminal_error_px": 57.8462028503418, "execution_and_diagnostic_cpu_seconds": 20.328522, "execution_and_diagnostic_wall_seconds": 20.469015874987235}

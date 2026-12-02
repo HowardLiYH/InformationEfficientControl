@@ -12,6 +12,12 @@ The pilot chooses 32 evenly spaced node indices before encoding or outcomes. Eac
 
 Graph construction imports the author's `build_graph` unchanged: mutual 15-nearest-neighbor links, Euclidean edge weights, shortest inter-component bridges and all-pairs shortest paths. Query evaluation imports the unchanged float32 `NGCCost`, using four anchors and its direct-versus-graph branch. No physical positions are used in graph construction, edge selection or deployed action selection.
 
+## Completed graph checks
+
+The complete graph has 5,000 nodes and no component bridges. All graph distances are finite, symmetric and zero on the diagonal. Maximum pilot/full-batch encoding difference is 1.8656254e-5, within the frozen tolerance. Run 16 charges 225.636025 CPU seconds and 4,105.9067 wall seconds, dominated by network retrieval; its graph-build/compression segment takes 14.353024 CPU seconds. Runs 12–16 together charge 265.151918 CPU seconds, including both interrupted attempts. The resumed build transfers 1,943,535,616 additional byte-range bytes. The full resource ledger also includes earlier access traffic and cached ranges.
+
+[Graph record](../../results/AB3/16-ngc-source-graph-prefetch/graph.json) · [node latents](../../results/AB3/16-ngc-source-graph-prefetch/nodes.npz) · [source selection](../../results/AB3/13-ngc-selective-frames-pilot/node-selection.json). The graph-distance float32 SHA-256 is `af9b3b68e42d2207993512eea14b36ceafa9ef09c59926464636c478ab715166`.
+
 ## Access engineering and retained attempts
 
 Run 12 first tried to enumerate pixel-chunk metadata for all 5,000 nodes before the pilot; this was unnecessarily slow and was explicitly interrupted. Run 13 instead completed the same fixed sampling with a small selective pilot. Run 14 verified public-CDN connection reuse against known cached byte ranges, including exact Content-Range, length and byte equality. Run 15 encoded the first 288 nodes with serial transport before an explicit interruption. Run 16 retains those completed batches unchanged and continues the identical selection with four asynchronous HTTP connections in one I/O event loop. There is one scientific worker/process and one numerical thread throughout; the four connections do not run four encoders or planners.

@@ -1,0 +1,237 @@
+{
+  "pair": 6,
+  "planner_seed": 43,
+  "cohort": "new-source-cases",
+  "episodes": [
+    {
+      "method": "B1-mean",
+      "pair": 6,
+      "planner_seed": 43,
+      "success": true,
+      "steps": 17,
+      "physical_terminal_error_px": 13.941238403320312,
+      "solves": [
+        {
+          "mode": "B1",
+          "seed": 43,
+          "solve_cpu_seconds": 9.611063000000001,
+          "solve_wall_seconds": 9.65303399998811,
+          "predicted_score": 116.7635498046875,
+          "sampled_minimum_score": 15.675562858581543,
+          "signed_return_minus_sample_min": 101.08798694610596,
+          "optimization_residual": 101.08798694610596,
+          "samples": 9000,
+          "saturation": {
+            "count": 8.0,
+            "count_above_1e6_tolerance": 8.0,
+            "max_excess": 3.8236117362976074,
+            "mean_excess": 0.1599506437778473
+          },
+          "method": "B1-mean",
+          "selection_scoring_sequences": 9001,
+          "extra_audit_sequences": 0
+        }
+      ],
+      "execution_and_diagnostic_cpu_seconds": 9.898372,
+      "execution_and_diagnostic_wall_seconds": 9.951514582993696
+    },
+    {
+      "method": "B1-best",
+      "pair": 6,
+      "planner_seed": 43,
+      "success": true,
+      "steps": 22,
+      "physical_terminal_error_px": 15.425308227539062,
+      "solves": [
+        {
+          "mode": "B1",
+          "seed": 43,
+          "solve_cpu_seconds": 9.791615999999998,
+          "solve_wall_seconds": 9.971434125007363,
+          "predicted_score": 116.7635498046875,
+          "sampled_minimum_score": 15.675562858581543,
+          "signed_return_minus_sample_min": 101.08798694610596,
+          "optimization_residual": 101.08798694610596,
+          "samples": 9000,
+          "saturation": {
+            "count": 8.0,
+            "count_above_1e6_tolerance": 8.0,
+            "max_excess": 3.8236117362976074,
+            "mean_excess": 0.1599506437778473
+          },
+          "method": "B1-best",
+          "selection": {
+            "kind": "sample",
+            "iteration": 23,
+            "candidate": 81
+          },
+          "mean_predicted_score": 116.7635498046875,
+          "selected_recorded_score": 15.675562858581543,
+          "selected_audit_score": 15.675559043884277,
+          "selected_minus_mean": -101.08798694610596,
+          "selected_optimization_residual": 0.0,
+          "planning_and_return_cpu_seconds": 9.911581,
+          "planning_and_return_wall_seconds": 10.09455558299669,
+          "selection_scoring_sequences": 9001,
+          "extra_audit_sequences": 1,
+          "selected_saturation": {
+            "count": 8.0,
+            "count_above_1e6_tolerance": 8.0,
+            "max_excess": 5.5206074714660645,
+            "mean_excess": 0.24258260428905487
+          }
+        }
+      ],
+      "execution_and_diagnostic_cpu_seconds": 10.13686,
+      "execution_and_diagnostic_wall_seconds": 10.321401875000447
+    },
+    {
+      "method": "B2-mean",
+      "pair": 6,
+      "planner_seed": 43,
+      "success": false,
+      "steps": 50,
+      "physical_terminal_error_px": 56.596439361572266,
+      "solves": [
+        {
+          "mode": "B2",
+          "seed": 43,
+          "solve_cpu_seconds": 9.669398000000001,
+          "solve_wall_seconds": 9.789459833991714,
+          "predicted_score": 239.84414672851562,
+          "sampled_minimum_score": 239.5146026611328,
+          "signed_return_minus_sample_min": 0.3295440673828125,
+          "optimization_residual": 0.3295440673828125,
+          "samples": 9000,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          },
+          "method": "B2-mean",
+          "selection_scoring_sequences": 9001,
+          "extra_audit_sequences": 0
+        },
+        {
+          "mode": "B2",
+          "seed": 43,
+          "solve_cpu_seconds": 9.581952000000001,
+          "solve_wall_seconds": 9.678752583015012,
+          "predicted_score": 239.49803161621094,
+          "sampled_minimum_score": 35.379058837890625,
+          "signed_return_minus_sample_min": 204.1189727783203,
+          "optimization_residual": 204.1189727783203,
+          "samples": 9000,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          },
+          "method": "B2-mean",
+          "selection_scoring_sequences": 9001,
+          "extra_audit_sequences": 0
+        }
+      ],
+      "execution_and_diagnostic_cpu_seconds": 19.872204,
+      "execution_and_diagnostic_wall_seconds": 20.12614616600331
+    },
+    {
+      "method": "B2-best",
+      "pair": 6,
+      "planner_seed": 43,
+      "success": true,
+      "steps": 42,
+      "physical_terminal_error_px": 14.480237007141113,
+      "solves": [
+        {
+          "mode": "B2",
+          "seed": 43,
+          "solve_cpu_seconds": 9.766585999999997,
+          "solve_wall_seconds": 9.820529542019358,
+          "predicted_score": 239.84414672851562,
+          "sampled_minimum_score": 239.5146026611328,
+          "signed_return_minus_sample_min": 0.3295440673828125,
+          "optimization_residual": 0.3295440673828125,
+          "samples": 9000,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          },
+          "method": "B2-best",
+          "selection": {
+            "kind": "sample",
+            "iteration": 25,
+            "candidate": 150
+          },
+          "mean_predicted_score": 239.84414672851562,
+          "selected_recorded_score": 239.5146026611328,
+          "selected_audit_score": 239.51461791992188,
+          "selected_minus_mean": -0.3295440673828125,
+          "selected_optimization_residual": 0.0,
+          "planning_and_return_cpu_seconds": 9.884949000000006,
+          "planning_and_return_wall_seconds": 9.94044362497516,
+          "selection_scoring_sequences": 9001,
+          "extra_audit_sequences": 1,
+          "selected_saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "mode": "B2",
+          "seed": 43,
+          "solve_cpu_seconds": 9.926657999999996,
+          "solve_wall_seconds": 10.428431334003108,
+          "predicted_score": 238.57901000976562,
+          "sampled_minimum_score": 33.50511932373047,
+          "signed_return_minus_sample_min": 205.07389068603516,
+          "optimization_residual": 205.07389068603516,
+          "samples": 9000,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          },
+          "method": "B2-best",
+          "selection": {
+            "kind": "sample",
+            "iteration": 0,
+            "candidate": 125
+          },
+          "mean_predicted_score": 238.57901000976562,
+          "selected_recorded_score": 33.50511932373047,
+          "selected_audit_score": 33.50508499145508,
+          "selected_minus_mean": -205.07389068603516,
+          "selected_optimization_residual": 0.0,
+          "planning_and_return_cpu_seconds": 10.052644999999998,
+          "planning_and_return_wall_seconds": 10.556101166992448,
+          "selection_scoring_sequences": 9001,
+          "extra_audit_sequences": 1,
+          "selected_saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "execution_and_diagnostic_cpu_seconds": 20.38863,
+      "execution_and_diagnostic_wall_seconds": 20.947950999980094
+    }
+  ],
+  "input_sha256": "a6251f39a763fdc15714f5bc28e8dd6dcff3d45a5cb6e1f43af5fe17479ca908",
+  "numerical_threads": 1,
+  "interop_threads": 1,
+  "worker_count": 1,
+  "selection_uses_simulator": false,
+  "all_executed_prefix_replays_exact": true,
+  "diagnostic_forward_sequences_per_solve": 10,
+  "diagnostic_physical_sequences_per_solve": 5
+}
