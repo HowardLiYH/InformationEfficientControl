@@ -1,0 +1,67 @@
+{
+  "checkpoint_revision": "22b330c28c27ead4bfd1888615af1340e3fe9052",
+  "checkpoint_sha256": "48938400ae3464c9680731287f583a9cb516f55a8ec64ea13a91be47fb15b607",
+  "checkpoint_bytes": 72290721,
+  "original_dataset_revision": "655cd446b9929369d7d406001da85c15d1457850",
+  "mirror_revision": "6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a",
+  "dependencies": {
+    "pymunk": false,
+    "pygame": false,
+    "cv2": true,
+    "shapely": false,
+    "torch": true,
+    "h5py": true,
+    "hdf5plugin": true
+  },
+  "files": [
+    {
+      "url": "https://huggingface.co/api/models/quentinll/lewm-pusht",
+      "path": "model-info.json",
+      "sha256": "1464e3039ed58cf9de703ee7ee2370827eedf835944c5224147796cfc9cddcb4",
+      "bytes": 662
+    },
+    {
+      "url": "https://huggingface.co/api/models/quentinll/lewm-pusht/tree/22b330c28c27ead4bfd1888615af1340e3fe9052?recursive=true&expand=false",
+      "path": "model-tree.json",
+      "sha256": "b2adfaf7a6ac17c450de3cbbc93d32b713b300e46aec6d2ceaab30d9f5efae10",
+      "bytes": 588
+    },
+    {
+      "url": "https://huggingface.co/quentinll/lewm-pusht/resolve/22b330c28c27ead4bfd1888615af1340e3fe9052/config.json",
+      "path": "model-config.json",
+      "sha256": "2564086e961e7b5c7c04dffc451091115b389a590645ff19653c64fd0bc16e09",
+      "bytes": 1313
+    },
+    {
+      "url": "https://huggingface.co/api/datasets/quentinll/lewm-pusht",
+      "path": "original-dataset-info.json",
+      "sha256": "ea6e9ac56c7d00daf9bbc66d6605b8cf492806590c3f61ac1fc495fef2a67252",
+      "bytes": 598
+    },
+    {
+      "url": "https://huggingface.co/api/datasets/quentinll/lewm-pusht/tree/655cd446b9929369d7d406001da85c15d1457850?recursive=true&expand=false",
+      "path": "original-dataset-tree.json",
+      "sha256": "a937385559f06c58259847eca48456eb5c36445c67dc365aee66352dd341221f",
+      "bytes": 511
+    },
+    {
+      "url": "https://huggingface.co/datasets/PeterLiZijia/nfwm/resolve/6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a/datasets/pusht/split_manifest.json",
+      "path": "split-manifest.json",
+      "sha256": "4404f77ba81163ea32427b268852e51d16af4c6916bf3ef2483b6a5fbeb75bc7",
+      "bytes": 194794
+    },
+    {
+      "url": "https://huggingface.co/datasets/PeterLiZijia/nfwm/resolve/6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a/datasets/pusht/eval_manifest.json",
+      "path": "eval-manifest.json",
+      "sha256": "fad8803a331dd094285edfc4f521207f326a85286998d047201793fc84ceb23a",
+      "bytes": 2365
+    },
+    {
+      "url": "https://huggingface.co/datasets/PeterLiZijia/nfwm/resolve/6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a/datasets/_manifests/logical_integrity.json",
+      "path": "logical-integrity.json",
+      "sha256": "f8f125e38a4125292abb98530d4e3eff8dda9af7932a0901d633e85385278cb3",
+      "bytes": 38556
+    }
+  ],
+  "free_bytes": 7916101632
+}

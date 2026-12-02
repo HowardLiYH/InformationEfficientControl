@@ -1,3 +1,9 @@
+# Current phase: DAC1 authorized
+
+Read governance/DAC1_AUTHORIZATION.md and research/DAC1/ENTRY_CONTRACT.md. New bounded PushT candidate-calibration investigation:1,800 scientific CPU seconds, one worker/thread,5-GiB reserve, frozen world model; lightweight calibration fitting only after a development headroom gate. Preserve all earlier science; private-main commits/pushes authorized. Complete evidence and return for review. No TwoRoom reopening.
+
+## Preserved AB4 stop
+
 # AB4 scientific execution closed — stop for review
 
 16 retained runs, 298.994461 / 1,800 scientific CPU seconds. B1-best succeeds 2/4 and controlled one-frame NGC-B1-best 4/4 on the fixed new offset 75 cases. Independent AB3/source-history mechanics audits passed. No original contribution or next application is selected. Read research/AB4/SCIENTIFIC_DECISION.md. Only integrity/documentation/private-main commit and push remain authorized; no new scientific worker, controller episode, training, method, arbitrary TwoRoom extension or AB5 follows from unused CPU. Preserve all prior snapshots and repositories. Direct private-main push remains authorized without pre-push inspection.
