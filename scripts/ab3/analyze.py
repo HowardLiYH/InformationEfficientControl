@@ -13,6 +13,9 @@ ROOT=Path(__file__).resolve().parents[2];OUT=Path(os.environ['IEC_AB3_RUN_DIR'])
 cal=json.loads((ROOT/'results/AB2/05-development-calibration/calibration.json').read_text())
 slope,intercept=cal['slope'],cal['intercept']
 episodes=[];solves=[];comparability=[];witnesses=[]
+def correlation(x,y):
+    if np.ptp(x)==0 or np.ptp(y)==0:return None
+    return float(spearmanr(x,y).statistic)
 for phase in ['AB2','AB3']:
     for cp in sorted((ROOT/f'results/{phase}').glob('*/cell.json')):
         cell=json.loads(cp.read_text());pair,seed=cell['pair'],cell['planner_seed']
@@ -36,8 +39,8 @@ for phase in ['AB2','AB3']:
                    'selected_predicted_score':float(p[selected]),'selected_actual_score':float(c[selected]),
                    'selected_terminal_distance_px':float(data['distances'][selected]),
                    'selected_any_step_success':bool(data['success_flags'][selected].any()),
-                   'spearman_predicted_actual':float(spearmanr(p,c).statistic),
-                   'spearman_actual_physical':float(spearmanr(c,j).statistic),
+                   'spearman_predicted_actual':correlation(p,c),
+                   'spearman_actual_physical':correlation(c,j),
                    'finite_subset_physical_regret':regret,'calibration_error':alpha,'prediction_score_error':e,
                    'subset_optimization_residual':delta,'bound':bound,'range':float(np.ptp(j)),
                    'bound_nonvacuous':bool(bound<float(np.ptp(j))),

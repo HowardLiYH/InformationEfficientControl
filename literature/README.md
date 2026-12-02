@@ -1,3 +1,9 @@
+# Current targeted register — AB3
+
+[AB3 targeted verification](AB3_TARGETED_VERIFICATION.md) covers established best-candidate retention, source-defined NGC reconstruction, local readout conditions and closely related LeWM candidate-ranking work. It supports the current baseline-consolidation evidence and contribution-selection decision. No new theorem or method is promoted.
+
+## Preserved earlier registers
+
 # Current targeted register — AB1
 
 [AB1 targeted verification](AB1_TARGETED_VERIFICATION.md) checks only source action handling, existing simulator-oracle evaluation, bounded CEM and the mathematical ingredients used on actual records. [Mathematical provenance](MATHEMATICAL_PROVENANCE.md#applicationbridge-ab1--applied-results) distinguishes standard consequences, descriptive execution evidence and unresolved follow-up. No original contribution is claimed.

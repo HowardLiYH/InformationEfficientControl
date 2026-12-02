@@ -48,7 +48,7 @@ with torch.inference_mode():
                             recorded_score=recorded_score,audit_score=audit_score,effective_model_actions=effective(plan))
         (sd/'selection.json').write_text(json.dumps(record,indent=2)+'\n');solves.append(record)
         if replan==0:
-            reference=next((ROOT/'results/AB3').glob(f'*-pair{a.pair}-seed{a.seed}'))/'B1-best/solve-0/iteration-00.npz'
+            reference=next(d/'B1-best/solve-0/iteration-00.npz' for d in (ROOT/'results/AB3').glob(f'*-pair{a.pair}-seed{a.seed}') if (d/'B1-best/solve-0/iteration-00.npz').exists())
             assert np.array_equal(np.load(reference)['actions'],np.load(sd/'iteration-00.npz')['actions'])
         plans=np.concatenate([first[0],mean[None],plan[None]])
         diagnostic(model,state,goal,image,goal_image,plans,OUT/f'own-{replan}',
