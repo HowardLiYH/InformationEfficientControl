@@ -1,3 +1,9 @@
+# Current decision — execute fixed LGP3 validation
+
+Run P0/P1/P2 unchanged on pairs93–95 after access and provenance checks. Keep recipe-fitting disjointness separate from validation/model-selection independence. No outcome-driven tuning or stage6. [Contract](research/LGP3/EXPERIMENTAL_CONTRACT.md).
+
+## Preserved earlier phase records
+
 # Current decision — retain PRISM-guided baselines; review before further work
 
 LGP2 is complete. P0 achieves0/3 native successes, P1 and P2 each1/3 on different cases; neither guidance rule dominates. Retain both attributed proposal baselines and prioritize training-disjoint independent validation before selecting one or advancing to stage6. Prediction and NGC readout mismatches remain, and the final failed case has no successful inspected25-action candidate; this does not prove horizon insufficiency or require a new representation. No new method/theorem or stage6 implementation is selected. [Scientific report](research/LGP2/SCIENTIFIC_REPORT.md) · [corrected results](research/LGP2/RESULTS.md).

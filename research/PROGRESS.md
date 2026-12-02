@@ -1,3 +1,9 @@
+# Active progress — LGP3
+
+[Checklist](LGP3/PROGRESS.md): verify access/alias fix, freeze cases, complete nine actual episodes, audit and report under one new1800-CPU-second cap.
+
+## Preserved earlier phase records
+
 # Completed progress — LGP2 stage5
 
 All nine controllers complete; P0/P1/P2 successes0/3,1/3,1/3. Independent audit and additive prior-diagnostic correction complete, old evidence preserved, scientific CPU1,218.429386 /1,800. [Checklist](LGP2/PROGRESS.md) · [report](LGP2/SCIENTIFIC_REPORT.md). Return for review; stage6 and extra validation are not automatically authorized.

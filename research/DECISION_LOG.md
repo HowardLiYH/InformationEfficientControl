@@ -1,3 +1,13 @@
+# LGP3-02 — access and semantic regression passed
+
+Six bounded source observations retrieved; all three graph exclusions pass. Diagnostic ownership fix reproduces old P1 all9000 samples/scores, final mean, shortlist, retained action and RNG exactly, while original prior tensors remain unchanged. Pre-evaluation CPU19.469410 seconds. Freeze all scientific sources, inputs and contract before new local outcomes; proceed to the fixed nine-episode evaluation.
+
+# LGP3-01 — prospective validation contract
+
+User fixes pairs93–95 with seed42 and unchanged P0/P1/P2. Source identity and existing graph exclusions pass; recipe disjointness concerns gradient fitting only. Preserve validation-selection and normalization caveats. Freeze the diagnostic-only clone fix and verify old P1 search before new outcomes.
+
+## Preserved earlier phase records
+
 # LGP2 final decision — 2026-12-02
 
 LGP2-07: Explicit resume verified pair24 P1 from its saved25-action prefix; completed P0 was not rerun. The remaining prospective comparisons completed within the same budget.

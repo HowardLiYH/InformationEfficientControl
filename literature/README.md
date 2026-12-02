@@ -1,3 +1,9 @@
+# LGP3 targeted split verification
+
+[Primary-source fitting, validation and checkpoint-selection audit](LGP3_TARGETED_VERIFICATION.md). No new theorem or algorithm claim.
+
+## Preserved earlier phase records
+
 # LGP2 final targeted verification
 
 [PRISM source and mathematical provenance](LGP2_TARGETED_VERIFICATION.md) · [completed empirical assessment](../research/LGP2/SCIENTIFIC_REPORT.md). Established proposal guidance shows mixed finite-sample improvement; no new theorem or algorithm is claimed. Source formula, mean-versus-fusion CEM evidence, released-artifact limitations and corrected diagnostics are distinguished.

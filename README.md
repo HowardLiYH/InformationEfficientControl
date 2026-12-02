@@ -4,6 +4,12 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
+## Active LGP3 — recipe-disjoint case validation
+
+Accept LGP2 at381de8ba48ecc0dcbdc4605c5b9aae962523aff9. Run the unchanged P0/P1/P2 controllers on prospectively fixed original PushT pairs93–95, planner seed42, within a new1800-CPU-second budget. These source episodes are outside the published prior-gradient-fitting range but inside its validation range; checkpoint selection and full-dataset action normalization prevent a certified independence claim. Preserve weights, NGC, CEM, history and native task. Prior diagnostic tensors are copied prospectively without changing deployed semantics.
+
+[Contract](research/LGP3/EXPERIMENTAL_CONTRACT.md) · [checklist](research/LGP3/PROGRESS.md) · [split/provenance verification](literature/LGP3_TARGETED_VERIFICATION.md). Complete all three cells continuously, then return for review. Stage6 remains conditional and unimplemented; no new scoring model or training is authorized.
+
 ## Completed stage 5 — PRISM-guided candidate generation
 
 **All nine matched controller episodes are complete.** Full NGC-best succeeds0/3, PRISM mean initialization1/3 and PRISM Gaussian-product initialization1/3. The guided methods succeed on different cases; neither dominates, and all fail the third case. Preserve both as attributed baselines and prioritize training-disjoint validation before choosing one or advancing to stage6.
