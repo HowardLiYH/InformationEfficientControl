@@ -1,6 +1,8 @@
-# Current progress — LGP1 continuous stages2–4
+# Current progress — LGP1 stages 2–4 complete
 
-[Detailed checklist](LGP1/PROGRESS.md). Literature/contract verification is complete, matched grouped heads are fitted, and search integration is undergoing verification. Complete all prospectively specified controller comparisons regardless of unfavorable preliminary fit results, subject to correctness and the cumulative resource cap. Stages5–6 remain conditional assessments, not execution authority.
+All five controllers completed both prospective episodes, with every method achieving 0/2 native successes. SPO+ fitting and search integration are implemented and verified; negative and mixed outcomes are preserved. Ten successful scientific runs used 1,370.488316 CPU seconds. Independent checks and historical-preservation audit passed. PRISM proposal guidance is assessed as a conditional next option; stage 5 implementation and stage 6 training remain unexecuted. Return for scientific review after the complete continuous cycle.
+
+[Report and decision](LGP1/SCIENTIFIC_REPORT.md) · [completed six-stage checklist](LGP1/PROGRESS.md).
 
 ## Preserved literature-review progress
 

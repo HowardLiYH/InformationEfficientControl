@@ -2,6 +2,8 @@
 
 [Source/proof register](LGP1_TARGETED_VERIFICATION.md) records the implemented SPO+ specialization and TRM-inspired integration boundary. No original method/theorem claim.
 
+The completed [LGP1 report](../research/LGP1/SCIENTIFIC_REPORT.md) records negative and mixed controller outcomes, without treating an established loss as a novel contribution. [Conditional PRISM/DemoProp inspection](../research/LGP1/CONDITIONAL_REFERENCES.md) pins source compatibility and unresolved artifact checks; stage 6 remains deferred. No prior, retrieval system or value learner was executed.
+
 ## Preserved literature-review index
 
 # Post-DAC3 literature-guided improvement review

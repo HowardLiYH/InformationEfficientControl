@@ -5,6 +5,12 @@
 - LGP1-03: fit both losses on143 historical pools/21 groups. Both select lambda1; SPO+ development regret is worse than SE. This does not cancel evaluation.
 - LGP1-04: formula/oracle, small dual, inherited-CEM and actual integrated-score bridge checks pass. Freeze coefficients and sources before new outcomes. Adaptation, not TRM reproduction.
 
+- LGP1-05: freeze and push fitted/deployed sources at `00a0becff9ba0a070d0fe8939d2c173ef7517e6e` before new outcomes. Preserve the first complete five-arm cell at `e99a280bcba2ae4c2a4fad73dc52577759c9f98b` and continue directly.
+- LGP1-06: complete all ten episodes without case replacement or arm omission. Every controller has 0/2 native successes. SE-search has severe excursions on both cases; SPO-search on one. SPO-rerank's small pair-21 improvement does not transfer to pair 22.
+- LGP1-07: separate correct best retention, misleading learned scores and limited physical candidate availability. All 75 distinct replayed shortlists lack native-success trajectories; this is not full-search coverage or a reachability claim. Learned-score mean selected regret exceeds NGC on common pools for each source case, including the NGC-generator subset.
+- LGP1-08: independent component scores, all 80 execution prefixes and 35,290 source-native state checks pass. All 10,360 prior protected blobs and frozen model/graph/head/source hashes are unchanged. Close ten successful runs at 1,370.488316 CPU seconds.
+- LGP1-09: retain NGC-best and the verified infrastructure; no demonstrated new contribution. Recommend PRISM proposal guidance only as the next option for scientific review, with exact compatibility checks and mean-only/fusion comparison unresolved. Stage 6 remains deferred; no conditional implementation/training was launched. Return after the completed stage-4 cycle.
+
 ## Preserved earlier decisions
 
 # Literature-only follow-up decisions — 2026-12-02

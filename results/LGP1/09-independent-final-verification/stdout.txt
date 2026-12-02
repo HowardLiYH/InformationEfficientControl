@@ -1,0 +1,61 @@
+{
+  "all_checks_passed": true,
+  "episodes": [
+    {
+      "pair": 21,
+      "method": "NGC-best",
+      "success": false
+    },
+    {
+      "pair": 21,
+      "method": "SE-rerank",
+      "success": false
+    },
+    {
+      "pair": 21,
+      "method": "SPO-rerank",
+      "success": false
+    },
+    {
+      "pair": 21,
+      "method": "SE-search",
+      "success": false
+    },
+    {
+      "pair": 21,
+      "method": "SPO-search",
+      "success": false
+    },
+    {
+      "pair": 22,
+      "method": "NGC-best",
+      "success": false
+    },
+    {
+      "pair": 22,
+      "method": "SE-rerank",
+      "success": false
+    },
+    {
+      "pair": 22,
+      "method": "SPO-rerank",
+      "success": false
+    },
+    {
+      "pair": 22,
+      "method": "SE-search",
+      "success": false
+    },
+    {
+      "pair": 22,
+      "method": "SPO-search",
+      "success": false
+    }
+  ],
+  "solves": 80,
+  "source_native_state_checks": 35290,
+  "max_independent_head_error": 5.329070518200751e-15,
+  "reused_initial_ngc_searches": 4,
+  "all_frozen_files_unchanged": true,
+  "claim": "Independent arithmetic and source-conformance checks, not an external replication."
+}

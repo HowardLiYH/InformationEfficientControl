@@ -1,6 +1,8 @@
-# Current decision — complete the authorized LGP1 cycle
+# Current decision — LGP1 stages 2–4 complete; return for review
 
-The user authorized stages2–4 together: matched SPO+/squared-error fitting, fixed-score search integration and actual five-arm control evaluation. The contract and fitted methods are frozen before new outcomes. Unfavorable development results do not gate execution. Complete both prospective source episodes under the cumulative1,800-CPU-second cap, then return for scientific review. Assess PRISM/DemoProp and longer-term value/hierarchy conditionally; do not implement stages5–6 automatically. [Checklist](research/LGP1/PROGRESS.md).
+The full prospective five-arm comparison is complete: every controller achieved 0/2 native successes. Neither head demonstrates a reliable improvement over NGC-best. Search integration exposes large score errors and excursions; limited replayed-candidate availability also remains. Retain NGC-best and the verified infrastructure, preserve all negative and mixed evidence, and do not promote this adaptation as a novel or effective method.
+
+The specific conditional next option is PRISM-inspired proposal guidance while retaining the established objective, subject to exact artifact/interface/supervision checks and scientific review. Mean-only and uncertainty-weighted initialization must be distinguished. No stage 5 implementation, stage 6 training, extra case, retuning or world-model change follows automatically from the unused budget. All stages 2–4 ran continuously; this stop is the user-requested stage-4 review boundary. [Report](research/LGP1/SCIENTIFIC_REPORT.md) · [checklist](research/LGP1/PROGRESS.md).
 
 ## Preserved literature-only decision
 

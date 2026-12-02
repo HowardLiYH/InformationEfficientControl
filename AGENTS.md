@@ -1,6 +1,10 @@
-# Current phase — LGP1 authorized
+# LGP1 stages 2–4 complete — scientific review boundary
 
-Read governance/LGP1_AUTHORIZATION.md and research/LGP1/EXPERIMENTAL_CONTRACT.md. The user supersedes the literature-only stop with lightweight SPO+/squared-error fitting and matched search-integration experiments. Maximum new scientific CPU 1,800 seconds; one worker/thread, 5-GiB reserve. Freeze fit and new episodes before evaluation. Preserve DAC1–DAC3 and every earlier scientific artifact. Direct private-main commit/push authorized. No world-model retraining or automatic next phase.
+Read research/LGP1/SCIENTIFIC_REPORT.md and governance/LGP1_CONTINUOUS_EXECUTION_AMENDMENT.md. The complete five-arm, two-source-episode evaluation is finished; every controller has 0/2 native successes. Ten successful scientific runs used 1,370.488316 / 1,800 CPU seconds. All checks passed and old scientific evidence is unchanged. Only administrative integrity, documentation and user-authorized private-main commit/push remain for this delivery. Return for scientific review now. No extra fit, model/simulator/planner run, case expansion, retuning, prior loading, proposal implementation, value learning or hierarchy follows from unused resources. Stages 5–6 are conditional, not automatically authorized. Preserve the frozen code, fitted artifact, all results and historical repositories.
+
+## Preserved LGP1 entry instructions
+
+The user authorized stages 2–4 as one continuous cycle: lightweight SPO+/squared-error fitting and matched search-integration experiments, 1,800 scientific CPU seconds, one worker/thread and a 5-GiB reserve. No intermediate review stop or efficacy gate; freeze fitting and source episodes before evaluation, preserve earlier science and commit/push directly to private main. This authorized cycle is now complete.
 
 ## Preserved literature-only instructions
 

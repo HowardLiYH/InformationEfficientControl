@@ -1,0 +1,543 @@
+{
+  "all_checks_passed": true,
+  "episodes": [
+    {
+      "pair": 21,
+      "method": "NGC-best",
+      "success": false
+    },
+    {
+      "pair": 21,
+      "method": "SE-rerank",
+      "success": false
+    },
+    {
+      "pair": 21,
+      "method": "SPO-rerank",
+      "success": false
+    },
+    {
+      "pair": 21,
+      "method": "SE-search",
+      "success": false
+    },
+    {
+      "pair": 21,
+      "method": "SPO-search",
+      "success": false
+    },
+    {
+      "pair": 22,
+      "method": "NGC-best",
+      "success": false
+    },
+    {
+      "pair": 22,
+      "method": "SE-rerank",
+      "success": false
+    },
+    {
+      "pair": 22,
+      "method": "SPO-rerank",
+      "success": false
+    },
+    {
+      "pair": 22,
+      "method": "SE-search",
+      "success": false
+    },
+    {
+      "pair": 22,
+      "method": "SPO-search",
+      "success": false
+    }
+  ],
+  "solves": 80,
+  "source_native_state_checks": 35290,
+  "max_independent_head_error": 5.329070518200751e-15,
+  "reused_initial_ngc_searches": 4,
+  "all_frozen_files_unchanged": true,
+  "checks": [
+    {
+      "pair": 21,
+      "method": "NGC-best",
+      "replan": 0,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "NGC-best",
+      "replan": 1,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "NGC-best",
+      "replan": 2,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "NGC-best",
+      "replan": 3,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "NGC-best",
+      "replan": 4,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "NGC-best",
+      "replan": 5,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "NGC-best",
+      "replan": 6,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "NGC-best",
+      "replan": 7,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-rerank",
+      "replan": 0,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-rerank",
+      "replan": 1,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-rerank",
+      "replan": 2,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-rerank",
+      "replan": 3,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-rerank",
+      "replan": 4,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-rerank",
+      "replan": 5,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-rerank",
+      "replan": 6,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-rerank",
+      "replan": 7,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-rerank",
+      "replan": 0,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-rerank",
+      "replan": 1,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-rerank",
+      "replan": 2,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-rerank",
+      "replan": 3,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-rerank",
+      "replan": 4,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-rerank",
+      "replan": 5,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-rerank",
+      "replan": 6,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-rerank",
+      "replan": 7,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-search",
+      "replan": 0,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-search",
+      "replan": 1,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-search",
+      "replan": 2,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-search",
+      "replan": 3,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-search",
+      "replan": 4,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-search",
+      "replan": 5,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-search",
+      "replan": 6,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SE-search",
+      "replan": 7,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-search",
+      "replan": 0,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-search",
+      "replan": 1,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-search",
+      "replan": 2,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-search",
+      "replan": 3,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-search",
+      "replan": 4,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-search",
+      "replan": 5,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-search",
+      "replan": 6,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 21,
+      "method": "SPO-search",
+      "replan": 7,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "NGC-best",
+      "replan": 0,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "NGC-best",
+      "replan": 1,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "NGC-best",
+      "replan": 2,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "NGC-best",
+      "replan": 3,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "NGC-best",
+      "replan": 4,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "NGC-best",
+      "replan": 5,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "NGC-best",
+      "replan": 6,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "NGC-best",
+      "replan": 7,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-rerank",
+      "replan": 0,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-rerank",
+      "replan": 1,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-rerank",
+      "replan": 2,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-rerank",
+      "replan": 3,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-rerank",
+      "replan": 4,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-rerank",
+      "replan": 5,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-rerank",
+      "replan": 6,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-rerank",
+      "replan": 7,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-rerank",
+      "replan": 0,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-rerank",
+      "replan": 1,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-rerank",
+      "replan": 2,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-rerank",
+      "replan": 3,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-rerank",
+      "replan": 4,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-rerank",
+      "replan": 5,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-rerank",
+      "replan": 6,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-rerank",
+      "replan": 7,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-search",
+      "replan": 0,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-search",
+      "replan": 1,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-search",
+      "replan": 2,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-search",
+      "replan": 3,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-search",
+      "replan": 4,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-search",
+      "replan": 5,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-search",
+      "replan": 6,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SE-search",
+      "replan": 7,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-search",
+      "replan": 0,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-search",
+      "replan": 1,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-search",
+      "replan": 2,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-search",
+      "replan": 3,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-search",
+      "replan": 4,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-search",
+      "replan": 5,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-search",
+      "replan": 6,
+      "all_checks_passed": true
+    },
+    {
+      "pair": 22,
+      "method": "SPO-search",
+      "replan": 7,
+      "all_checks_passed": true
+    }
+  ],
+  "claim": "Independent arithmetic and source-conformance checks, not an external replication."
+}

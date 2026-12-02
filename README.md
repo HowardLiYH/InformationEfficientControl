@@ -4,20 +4,36 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Current cycle — decision-focused fitting and search-integrated planning
+## Completed cycle — SPO+ fitting, search integration and matched evaluation
 
-LGP1 executes stages2–4 continuously under one additional1,800-scientific-CPU-second budget. Five matched arms separate squared-error versus SPO+ fitting and final-shortlist versus CEM-integrated use, with full NGC-best as reference. Two new source episodes are prospectively fixed. Frozen world model, native PushT goal, action consistency, best retention and history remain unchanged. This is an attributed lightweight adaptation, not a TRM reproduction or novel loss.
+**Stages 2–4 are complete. Neither fitted head demonstrated a reliable improvement over full NGC-best.** All five controllers ran both prospectively selected PushT offset-100 episodes; every method achieved **0/2 native successes** within 200 actions. Squared-error search integration deteriorated severely on both cases, and SPO+ search integration on one. All negative and mixed evidence is preserved. This is established SPO+ reuse and a lightweight adaptation motivated by TRM, not a faithful TRM reproduction or novel algorithm.
 
-| Stage | Roadmap | Execution policy |
+| Controller | Pair 21 terminal M | Pair 22 terminal M | Native successes |
+|---|---:|---:|---:|
+| NGC-best | 5.778 | 4.135 | 0/2 |
+| SE reranking | 9.691 | 5.643 | 0/2 |
+| SPO+ reranking | 5.564 | 8.783 | 0/2 |
+| SE search integration | 321.941 | 333.909 | 0/2 |
+| SPO+ search integration | 280.625 | 7.483 | 0/2 |
+
+M is the native joint position/orientation goal margin; lower is better and success requires M < 1. CEM retained the best scored candidate correctly, while learned scores sometimes predicted a near-goal outcome for a physically very poor plan. None of the 75 distinct replayed shortlists contained a native-success trajectory. That coverage statement concerns 16 replayed candidates per query, not every model-scored plan or all possible replanning policies. Two source episodes and one seed do not establish a population result or representation insufficiency.
+
+**Retain NGC-best and the verified comparison infrastructure.** PRISM-inspired proposal guidance merits conditional scientific review while retaining the established objective; its released prior is not yet verified as compatible or deployed. Value learning and hierarchy remain deferred. Ten successful scientific runs used **1,370.488316 / 1,800 CPU seconds**, one worker/thread. All 80 execution prefixes, 35,290 native-state checks and frozen artifacts passed independent arithmetic/source-conformance verification; all earlier scientific evidence remains unchanged.
+
+[Scientific report and decision](research/LGP1/SCIENTIFIC_REPORT.md) · [all outcomes](research/LGP1/RESULTS.md) · [fitted method](research/LGP1/METHOD_AND_VERIFICATION.md) · [evidence and resources](results/LGP1/README.md) · [targeted provenance](literature/LGP1_TARGETED_VERIFICATION.md).
+
+| Stage | Roadmap | Status and execution policy |
 |---|---|---|
-| 1 | Literature and implementation-contract verification | Substantially complete; targeted verification continues |
-| 2 | SPO+ decision-focused fitting | Authorized; grouped development fitting complete |
-| 3 | TRM-inspired search-integrated scoring | Authorized; implementation and correctness checks |
-| 4 | Actual matched closed-loop evaluation | Authorized; complete the frozen comparisons, then scientific review |
-| 5 | PRISM-inspired proposal guidance | Conditional assessment only; no automatic implementation |
-| 6 | Long-horizon value learning or hierarchical planning | Conditional assessment only; no automatic training |
+| 1 | Literature and implementation-contract verification | Complete for this cycle; targeted verification accompanied implementation |
+| 2 | SPO+ decision-focused fitting | Complete, including grouped development validation |
+| 3 | TRM-inspired search-integrated scoring | Complete, including implementation checks and source distinctions |
+| 4 | Actual matched closed-loop evaluation | Complete: all ten episodes, attribution and independent audit; return for scientific review |
+| 5 | PRISM-inspired proposal guidance | Compatibility and relevance assessed; implementation not started or automatically authorized |
+| 6 | Long-horizon value learning or hierarchical planning | Relevance assessed; deferred, with no automatic training |
 
-No review stop between stages2–4. Negative fitting results do not gate evaluation. Only correctness, execution blockers or resource exhaustion can stop the bounded cycle early. [Contract](research/LGP1/EXPERIMENTAL_CONTRACT.md) · [checklist](research/LGP1/PROGRESS.md) · [continuous-execution amendment](governance/LGP1_CONTINUOUS_EXECUTION_AMENDMENT.md).
+Stages 2–4 ran continuously under the same cumulative budget; unfavorable fitting did not gate evaluation. No intermediate scientific-review stop was introduced. The stage-4 review boundary now applies. [Contract](research/LGP1/EXPERIMENTAL_CONTRACT.md) · [completed checklist](research/LGP1/PROGRESS.md) · [continuous-execution amendment](governance/LGP1_CONTINUOUS_EXECUTION_AMENDMENT.md).
+
+### Evaluated architecture
 
 ```mermaid
 flowchart LR
