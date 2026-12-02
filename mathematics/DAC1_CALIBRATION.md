@@ -78,6 +78,14 @@ The maximizers for different j need not coincide. The selected action therefore 
 
 This is a **standard consequence**, not a new theorem: distance-to-anchor functions are1-Lipschitz; the same distance-envelope construction underlies McShane–Whitney extension. Heinonen, *Lectures on Lipschitz Analysis*, §2.2, Theorem2.3 and its proof, p.5, was inspected through the indexed primary university text. The1934 McShane publisher PDF was inaccessible, so no claim of inspecting that original proof is made. This clarification changes the interpretation, not the predeclared selector or radius.
 
+## DAC-M6: the published workload proxy is not native goal distance
+
+Let a(x) be the pusher position, b(x) the T centroid, and D(x,g) the RMS displacement of corresponding block points. The source proxy is h(x,g)=||a(x)-b(x)||+D(x,g). Substitution at the exact target gives h(g,g)=||a(g)-b(g)||, because D(g,g)=0. This is generally positive, so h does not satisfy the zero-diagonal property of a distance to the supplied goal. Lower h need not mean smaller native joint position/angle error. The explicit pair5 witness is recorded in the native-goal audit; it does not prove representation ambiguity.
+
+Classification: **standard consequence of the published definition**, not a new counterexample theorem. Primary provenance is the pinned author `analysis/physical.py`, `distance`, `tee_centroids` and `block_displacement`; the native `PushT.eval_state` defines the different success criterion. Direct substitution fully establishes the conclusion. Our use of h as the development gate was prospectively fixed, but this post-hoc validity check limits that gate's scientific interpretation. The gate and its raw outcome remain unchanged.
+
 ## Empirical hypothesis and falsification
 
 The testable hypothesis is that fitting within-context differences, followed by independently calibrated nonuniform pairwise bounds, improves physical decisions beyond matched pointwise and pessimistic-score correction. Oracle headroom is necessary evidence for this chosen residual target, not sufficient evidence of learnability. Failure of the frozen development gate, failure to generalize ranking/regret, lack of physical improvement, or excessive cost falsifies the corresponding bounded claim. No architecture change follows automatically.
+
+Final empirical status: the frozen8-context proxy gate failed; post-hoc native errors slightly improved under realized-NGC selection. No fitting/evaluation followed. The hypothesis remains unresolved for meaningful native closed-loop improvement. See the scientific report.

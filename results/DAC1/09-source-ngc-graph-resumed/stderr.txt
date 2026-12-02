@@ -1,0 +1,23 @@
+2026-12-02 11:50:58.750 | INFO     | None:vit_hf:152 - Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+Traceback (most recent call last):
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/dac1/graph.py", line 52, in <module>
+    images,rounds=fetch_images(files,remotes,batch)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/dac1/range_batch.py", line 29, in fetch_images
+    for r in remotes.values():r.collect=False;prefetch(r,r.missing)
+                                              ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/dac1/prefetch.py", line 36, in prefetch
+    asyncio.run(_fetch(remote,starts))
+  File "/opt/anaconda3/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/asyncio/base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/dac1/prefetch.py", line 13, in _fetch
+    assert shutil.disk_usage(remote.cache).free>=5*1024**3+size
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

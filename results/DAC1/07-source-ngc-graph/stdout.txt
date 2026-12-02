@@ -1,0 +1,6 @@
+SOURCE train (2102324, 224, 224, 3) (6, 224, 224, 3)
+SOURCE eval (234412, 224, 224, 3) (6, 224, 224, 3)
+GRAPH {"nodes": 32, "cpu_seconds": 3.9305389999999996, "encoding_cpu_seconds": 0.5886179999999994, "wall_seconds": 57.95632050000131, "transferred": 18350080, "free_bytes": 6414958592}
+GRAPH {"nodes": 64, "cpu_seconds": 5.351768, "encoding_cpu_seconds": 1.2100639999999991, "wall_seconds": 105.04650916700484, "transferred": 34340864, "free_bytes": 6393823232}
+GRAPH {"nodes": 96, "cpu_seconds": 6.680031, "encoding_cpu_seconds": 1.785524999999998, "wall_seconds": 150.86375679200864, "transferred": 49020928, "free_bytes": 6377779200}
+GRAPH {"nodes": 128, "cpu_seconds": 8.088671, "encoding_cpu_seconds": 2.412171999999998, "wall_seconds": 200.31971362500917, "transferred": 65011712, "free_bytes": 6370299904}

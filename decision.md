@@ -1,3 +1,9 @@
+# DAC1 final decision — mixed headroom; prototype not advanced
+
+The frozen8-context PushT proxy gate failed: realized-NGC selection improves the proxy on1/8 contexts and worsens its mean. Native errors improve slightly, and the workload proxy is not zero at the exact goal. This limits the negative interpretation. No learner was fitted, no calibration coverage measured and no new method validated. Preserve the verified PushT pipeline and all evidence; stop for scientific review. A goal-aligned prospective headroom contract is the specific remaining evidence requirement, not an automatic next campaign. [Full report and decision](research/DAC1/SCIENTIFIC_REPORT.md).
+
+## Preserved AB4 and earlier decisions
+
 # AB4 final decision — bounded TwoRoom attribution complete
 
 Existing NGC-B1-best resolves all four selected offset 75 cases, including both B1-best failures. Limited independent validation and source-history mechanics checks passed. No original method is justified; no full published-protocol performance reproduction is claimed. Stop after authorized private-main delivery for scientific review. No next application is selected and no additional campaign follows from unused CPU. [Decision](research/AB4/SCIENTIFIC_DECISION.md) · [evidence](research/AB4/MATCHED_RESULTS.md).

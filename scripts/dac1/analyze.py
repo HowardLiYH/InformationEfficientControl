@@ -10,7 +10,15 @@ development=[]
 for key in dev[0]['selections']:
     values=[r['selected_physical'][key] for r in dev]
     development.append(dict(selector=key,mean_physical=float(np.mean(values)),native_25step_hits=sum(r['selected_native_success'][key] for r in dev),physical_values=values))
+
 summary['development']=development
+attribution=[]
+for ctx in dev:
+    d=np.load(gatepath.parent/f'pair-{ctx["pair"]}'/'labels.npz');scores=d['predicted_scores'];actual=d['actual_scores'];physical=d['physical'];i=ctx['selections']['ngc_predicted'];j=ctx['selections']['ngc_realized'];ii,jj=np.triu_indices(16,1);mask=actual[ii]!=actual[jj];order=np.argsort(scores,kind='stable');span=max(float(np.ptp(actual)),1e-8)
+    attribution.append(dict(pair=ctx['pair'],source_episode=ctx['source_episode'],predicted_index=i,realized_index=j,physical_oracle_index=int(np.argmin(physical)),predicted_selected_physical=float(physical[i]),realized_selected_physical=float(physical[j]),physical_shortlist_min=float(physical.min()),predicted_latent_regret=float(actual[i]-actual.min()),oracle_latent_regret=0.,pair_sign_accuracy=float((np.sign(scores[ii]-scores[jj])[mask]==np.sign(actual[ii]-actual[jj])[mask]).mean()),prediction_to_realized_spearman=float(spearmanr(scores,actual).statistic),predicted_physical_spearman=ctx['predicted_physical_spearman'],realized_physical_spearman=ctx['realized_physical_spearman'],best_in_top3_normalized_regret=float((actual[order[:3]].min()-actual.min())/span),elite_mean_top3_normalized_regret=float((actual[order[:3]].mean()-np.sort(actual)[:3].mean())/span),native_success_candidates=ctx['native_success_candidates'],latent_prediction_error_mean=ctx['latent_prediction_error_mean']))
+summary['development_attribution']=attribution
+summary['development_attribution_aggregate']=dict(mean_physical_shortlist_min=float(np.mean([r['physical_shortlist_min'] for r in attribution])),mean_predicted_latent_regret=float(np.mean([r['predicted_latent_regret'] for r in attribution])),mean_prediction_to_realized_spearman=float(np.mean([r['prediction_to_realized_spearman'] for r in attribution])),mean_pair_sign_accuracy=float(np.mean([r['pair_sign_accuracy'] for r in attribution])),mean_predicted_physical_spearman=float(np.mean([r['predicted_physical_spearman'] for r in attribution])),mean_realized_physical_spearman=float(np.mean([r['realized_physical_spearman'] for r in attribution])),native_success_candidates=sum(r['native_success_candidates'] for r in attribution),shortlist_candidates=128,independent_context_units=8)
+
 evaluation=[];coverage=[]
 freeze=ROOT/'research/DAC1/FITTED_ARTIFACT_FREEZE.json'
 if freeze.exists():
@@ -40,6 +48,10 @@ summary['claim_unit']='source episode / matched pair; all candidate queries and 
 (OUT/'summary.json').write_text(json.dumps(summary,indent=2)+'\n')
 lines=['# DAC1 measured results','', 'These are bounded source-episode diagnostics, not a complete benchmark reproduction. Oracle25-step hits are not actual closed-loop controller successes.','', '## Frozen development headroom gate','', '```json',json.dumps(gate,indent=2),'```','', '| Score/repair on common NGC shortlist | Mean physical proxy (px) | Native hits within25 steps /8 |','|---|---:|---:|']
 for r in development:lines.append(f'| {r["selector"]} | {r["mean_physical"]:.3f} | {r["native_25step_hits"]} |')
+
+lines+=['','## All development contexts','','| Pair | Predicted selection physical | Realized selection physical | Physical shortlist minimum | Predicted latent regret | Pair sign accuracy | Realized-cost/physical Spearman |','|---:|---:|---:|---:|---:|---:|---:|']
+for r in attribution:lines.append(f'| {r["pair"]} | {r["predicted_selected_physical"]:.3f} | {r["realized_selected_physical"]:.3f} | {r["physical_shortlist_min"]:.3f} | {r["predicted_latent_regret"]:.4f} | {r["pair_sign_accuracy"]:.3f} | {r["realized_physical_spearman"]:.3f} |')
+lines+=['','The physical shortlist minimum is an evaluator-only oracle, not a deployable baseline. The L2 rows above rescore the same NGC shortlist; they are not independent L2-CEM controller outcomes. All128 candidate plans remain dependent within their8 source contexts.','', '```json',json.dumps(summary['development_attribution_aggregate'],indent=2),'```']
 if evaluation:
     lines+=['','## Independent initial-context shortlist evaluation','','| Pair | Selector | Pair accuracy | Latent regret | Physical proxy | Native25-step hit | Elite-mean regret |','|---:|---|---:|---:|---:|---:|---:|']
     for r in evaluation:lines.append(f'| {r["pair"]} | {r["method"]} | {r["candidate_pair_accuracy"]:.3f} | {r["selected_latent_regret"]:.3f} | {r["selected_physical"]:.3f} | {int(r["native_25step_hit"])} | {r["elite_mean_top3_regret"]:.3f} |')

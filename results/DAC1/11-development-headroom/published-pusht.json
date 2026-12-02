@@ -1,0 +1,544 @@
+{
+  "archive_sha256": "e3fe9c98353d064b56ee260620070c2719831227a5da5fa5806ce6d82f08ab4f",
+  "checkpoint": "author project checkpoint; not official released LeWM",
+  "summary": [
+    {
+      "offset": 25,
+      "method": "l2",
+      "source_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "outcomes": 900,
+      "successes": 815
+    },
+    {
+      "offset": 25,
+      "method": "ngc",
+      "source_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "outcomes": 900,
+      "successes": 821
+    },
+    {
+      "offset": 50,
+      "method": "l2",
+      "source_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "outcomes": 900,
+      "successes": 390
+    },
+    {
+      "offset": 50,
+      "method": "ngc",
+      "source_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "outcomes": 900,
+      "successes": 568
+    },
+    {
+      "offset": 100,
+      "method": "l2",
+      "source_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "outcomes": 900,
+      "successes": 115
+    },
+    {
+      "offset": 100,
+      "method": "ngc",
+      "source_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "outcomes": 900,
+      "successes": 251
+    }
+  ],
+  "files": [
+    {
+      "source": "results/ladder/pusht/l2-offset100-seed0-planner42.json",
+      "offset": 100,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 14,
+      "sha256": "06a8689b22ef5cf9fa1b9369cde108846989050ea06ae2eae46b957ac7c82467"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset100-seed0-planner43.json",
+      "offset": 100,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 12,
+      "sha256": "fb17568922384d61ad4abb7cc80507fb8446c3f67637f6da97820028971ce55e"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset100-seed0-planner44.json",
+      "offset": 100,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 13,
+      "sha256": "df970d1152e1dfce9755c9f6aa86761f7663dbca7829dd9e9c18ac9399b8d84c"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset100-seed1-planner42.json",
+      "offset": 100,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 15,
+      "sha256": "40d0dee637d8c3ff147554daa604c2add4a6ca8f72f1e16bb9a4bae1aa231311"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset100-seed1-planner43.json",
+      "offset": 100,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 13,
+      "sha256": "f22e8536f5d1203810d1c92cbd357c24d32817ed10f0a37600cc66c3494cf689"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset100-seed1-planner44.json",
+      "offset": 100,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 11,
+      "sha256": "2a99fa01ebfe7ead7ab31f48cf39c59e98072488eb76424245c242cc087388d0"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset100-seed2-planner42.json",
+      "offset": 100,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 10,
+      "sha256": "c3cfe7c716ed55978635b7d660efaf95e89b8ecf331541a4a31cbe4cc7c2a5b6"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset100-seed2-planner43.json",
+      "offset": 100,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 15,
+      "sha256": "ba420c0a7560c51d75cd9d989a10ba22c2d024a93f58144c795a598282b4ed0a"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset100-seed2-planner44.json",
+      "offset": 100,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 12,
+      "sha256": "bde89d96b7730b55d8c9fba423e2f7a308668e64ed0021859c91065b2aaaa7c5"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset25-seed0-planner42.json",
+      "offset": 25,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 90,
+      "sha256": "2733e3bf2d0262e97a1600aad767d8a0ec04a96644e375e8f2f33b82d20d4c59"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset25-seed0-planner43.json",
+      "offset": 25,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 88,
+      "sha256": "db6e1d464a38e5476bb78ee220d41e0decebeb54ae90c5d3f49a30ecf3be9ef8"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset25-seed0-planner44.json",
+      "offset": 25,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 88,
+      "sha256": "43a5cf873b3360f30a106a55ee32ab51566b7fdfbaca950b6288605539976e15"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset25-seed1-planner42.json",
+      "offset": 25,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 94,
+      "sha256": "d34e934068e1264145575014d72b5d53d17ed00425b0ec47958ac29b92e29107"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset25-seed1-planner43.json",
+      "offset": 25,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 94,
+      "sha256": "153363b0adc04d0b23bf63be6657e657b476fe9ec134a0b20661e3e230977091"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset25-seed1-planner44.json",
+      "offset": 25,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 92,
+      "sha256": "60894fafcec64c06b5197f3307765df1e04f3006f7ae02827d2eacc23647a996"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset25-seed2-planner42.json",
+      "offset": 25,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 91,
+      "sha256": "454e428fef5b595de1593fb7f453fa65614eea0b01e6fd439dceb3f8afd7e9e8"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset25-seed2-planner43.json",
+      "offset": 25,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 87,
+      "sha256": "f38852e21826b8dcda22478f8d82bc9016ca72af5d231535e9fccdd2aa1aef6d"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset25-seed2-planner44.json",
+      "offset": 25,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 91,
+      "sha256": "d8491b45c78d34b5ad712ae74a050855be4b6395b77865b36e335089fffdb43b"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset50-seed0-planner42.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 43,
+      "sha256": "998afbddbdf9d76fa8c040c4d708a4fa791d7285be9e1ed77197619c40231efd"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset50-seed0-planner43.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 49,
+      "sha256": "84ad45c183eb9b8a6efdfacbae9587aa82a582ca3fa9e4c748263526402665c8"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset50-seed0-planner44.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 46,
+      "sha256": "20be608907c356e7f9d51233926f51829ac8b2236a07e38726d41d05af90188b"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset50-seed1-planner42.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 47,
+      "sha256": "604150fb20d4a680bd3511ad70688acd4f46b72a36292f3b7c2c793b97e868be"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset50-seed1-planner43.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 43,
+      "sha256": "2582eeb42363b1681f01a3bf89be3d2d68e67086e05ed897c73dee6ab9d7baf8"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset50-seed1-planner44.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 46,
+      "sha256": "e8cdfe14e687dc38203b77872b16a17d09aa4924f30a82b6664d0333390333a2"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset50-seed2-planner42.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 38,
+      "sha256": "50e3d90ed754cc166c788484677cd4b2824c895604209c3e2c188136ce0bb8ae"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset50-seed2-planner43.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 37,
+      "sha256": "6d5c8c0d353d29dd206ef8c69768a0b08e1dce1a99e53bb3b3b7fb5fa896133d"
+    },
+    {
+      "source": "results/ladder/pusht/l2-offset50-seed2-planner44.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 41,
+      "sha256": "26436c00659f27665edb8554ae8a08c4dcbe9ac5557256204502eb92b5e4f6c0"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset100-seed0-planner42.json",
+      "offset": 100,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 28,
+      "sha256": "fb39d6e9d77fa6c612876c4c6a9a4f646c23e518f77af595d68d91695fa30c75"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset100-seed0-planner43.json",
+      "offset": 100,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 27,
+      "sha256": "bbc32e6b61caa6af9379b16b92a06394fab6f7ae7fa041641cd4f5608447335c"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset100-seed0-planner44.json",
+      "offset": 100,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 30,
+      "sha256": "29ca1cb0d27a7e0554e2b0669ba6b9516e0af9f90ac4ad1f47a394dacf166d97"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset100-seed1-planner42.json",
+      "offset": 100,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 29,
+      "sha256": "dcae7b506d75db3df07d47da161a5b4659f709b0b9941e901bf68237b8fbf9f9"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset100-seed1-planner43.json",
+      "offset": 100,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 31,
+      "sha256": "8678b37584f5091b59b2eb157b1e765ebcef4dfd1dcdc5f73f0344b3daef6458"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset100-seed1-planner44.json",
+      "offset": 100,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 30,
+      "sha256": "45aba365c758cbc7f6d515d6f1c5036440cd76bd2597fa90749e69ab03537d17"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset100-seed2-planner42.json",
+      "offset": 100,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 23,
+      "sha256": "addcb7193f100e98239694af68f207443b63ddbff81fd171cd1dd7d48971d9c2"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset100-seed2-planner43.json",
+      "offset": 100,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 26,
+      "sha256": "60f774bbc5c2ccdd52f376ef68244fc59464896b8b3982a3627b3ab9fef296a8"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset100-seed2-planner44.json",
+      "offset": 100,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 27,
+      "sha256": "45c6cf8682b3ac89f38d149431adff633f0b73d09b86cc4cb8502744df6db9f2"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset25-seed0-planner42.json",
+      "offset": 25,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 88,
+      "sha256": "259deed682c1f83131ea6292dff44d2174f2193907786eaaad4387e05d7e3cfa"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset25-seed0-planner43.json",
+      "offset": 25,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 88,
+      "sha256": "31b74a522b2e479133c7193cd0a80ebacdd9bfe583d1897debe67d08a32d1fad"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset25-seed0-planner44.json",
+      "offset": 25,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 91,
+      "sha256": "2230d5854eb2054e7e36927064db0a726869b95a118ca18e86b4053ef83c84af"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset25-seed1-planner42.json",
+      "offset": 25,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 94,
+      "sha256": "de5e89572b787839100578af844ba6e87809caabcbca77fd345cbdea1aa862af"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset25-seed1-planner43.json",
+      "offset": 25,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 94,
+      "sha256": "f831fa1eee53afe28adb77933cd505e0611a3214c163b513b6e20406f37458c9"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset25-seed1-planner44.json",
+      "offset": 25,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 96,
+      "sha256": "43726c2f428c161abcecb8e6cd317492111637ac9503cbcf4d30c6351c8aec9e"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset25-seed2-planner42.json",
+      "offset": 25,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 89,
+      "sha256": "3df8b7b7576c2bc5731534a7982af7d42c5ff9932101e865cd549954161fd710"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset25-seed2-planner43.json",
+      "offset": 25,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 90,
+      "sha256": "2ee42b357413aa6348e49977393ce151a24a969e890c61fdb42384eefea1b118"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset25-seed2-planner44.json",
+      "offset": 25,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 91,
+      "sha256": "be3a6f414eac3c9142ed0a355a66009c6e8dfc41bedee0f6e37f898865356c59"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset50-seed0-planner42.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 61,
+      "sha256": "3e66661291cae05065300df5edf6b831e628f23ec8be59bf77eb9749a57cbc46"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset50-seed0-planner43.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 68,
+      "sha256": "438181952fd1eff6ab13a914e65de2fb1380617abab73e4eddbe6b6252baeb0f"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset50-seed0-planner44.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 59,
+      "sha256": "cedb46eb0cadaab4da5ebc02535a62e7163cc16c80bb93d301637a88f5f9eae2"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset50-seed1-planner42.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 66,
+      "sha256": "cf4466d5ef112f3438d11e579401e9a669e39db51d2a950a5428a81cbcfa464f"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset50-seed1-planner43.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 65,
+      "sha256": "9ea14192a83059409de91ed66a241f2d4c018ccdffc19df8dc57ae819178f161"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset50-seed1-planner44.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 66,
+      "sha256": "41d0c63203e3800ff88a7fdc4278cc9a68658766df4a25f8517258fefc8ccbba"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset50-seed2-planner42.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 61,
+      "sha256": "119d8ad336c98fddf488216594c7a0cb42a4d625e88f1de8eb44f7584059d6de"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset50-seed2-planner43.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 65,
+      "sha256": "cf90b0a983a4dfe6b6cb1880433cc22daf04d4143e20b4db3e5f1c473d2d60d0"
+    },
+    {
+      "source": "results/ladder/pusht/ngc-offset50-seed2-planner44.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 57,
+      "sha256": "3f47d4356d56b2e540f1297d8659aeb0d87ae3553f1dac5b772b50ff5060cb2f"
+    }
+  ],
+  "official_checkpoint_raw_outcomes_present": false,
+  "local_pair_selection_unchanged": true
+}

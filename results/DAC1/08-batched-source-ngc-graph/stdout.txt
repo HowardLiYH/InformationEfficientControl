@@ -1,0 +1,13 @@
+SOURCE train (2102324, 224, 224, 3) (6, 224, 224, 3)
+SOURCE eval (234412, 224, 224, 3) (6, 224, 224, 3)
+GRAPH {"nodes": 32, "cpu_seconds": 2.508274, "encoding_cpu_seconds": 0, "wall_seconds": 4.622017375018913, "transferred": 0, "free_bytes": 6352736256}
+GRAPH {"nodes": 64, "cpu_seconds": 2.5634889999999997, "encoding_cpu_seconds": 0, "wall_seconds": 4.678185208002105, "transferred": 0, "free_bytes": 6352334848}
+GRAPH {"nodes": 96, "cpu_seconds": 2.6159109999999997, "encoding_cpu_seconds": 0, "wall_seconds": 4.7315340420173015, "transferred": 0, "free_bytes": 6351941632}
+GRAPH {"nodes": 128, "cpu_seconds": 2.667581, "encoding_cpu_seconds": 0, "wall_seconds": 4.784342500002822, "transferred": 0, "free_bytes": 6351568896}
+GRAPH {"nodes": 160, "cpu_seconds": 4.038215, "encoding_cpu_seconds": 0.5756329999999998, "wall_seconds": 23.65996200000518, "transferred": 10223616, "free_bytes": 6355849216}
+GRAPH {"nodes": 192, "cpu_seconds": 5.464163999999999, "encoding_cpu_seconds": 1.1591899999999997, "wall_seconds": 45.16948395801592, "transferred": 26738688, "free_bytes": 6340894720}
+GRAPH {"nodes": 224, "cpu_seconds": 6.967699999999999, "encoding_cpu_seconds": 1.785813, "wall_seconds": 65.11331170800258, "transferred": 42991616, "free_bytes": 6336983040}
+GRAPH {"nodes": 256, "cpu_seconds": 8.445402999999999, "encoding_cpu_seconds": 2.3425400000000005, "wall_seconds": 87.76913804200012, "transferred": 61603840, "free_bytes": 6337855488}
+GRAPH {"nodes": 288, "cpu_seconds": 9.794969, "encoding_cpu_seconds": 2.906294999999999, "wall_seconds": 110.2575716249994, "transferred": 80216064, "free_bytes": 6334816256}
+GRAPH {"nodes": 320, "cpu_seconds": 11.116534, "encoding_cpu_seconds": 3.475878999999998, "wall_seconds": 128.85329545801505, "transferred": 95682560, "free_bytes": 6326296576}
+GRAPH {"nodes": 352, "cpu_seconds": 12.657106, "encoding_cpu_seconds": 4.107426999999999, "wall_seconds": 152.69327512499876, "transferred": 114294784, "free_bytes": 6321577984}

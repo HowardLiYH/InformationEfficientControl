@@ -1,6 +1,6 @@
 # Current targeted register — DAC1
 
-[DAC1 targeted verification](DAC1_TARGETED_VERIFICATION.md) compares the requested latent-world-model papers, NGC/directed reachability, paired estimation, conformal MPC and recent conformal regret refinement at statement/method level. The candidate is an empirical application hypothesis; its mathematical ingredients are established. The [mathematical note](../mathematics/DAC1_CALIBRATION.md) states the exact conditional coverage and regret premises. No algorithmic or theorem novelty is asserted.
+[DAC1 targeted verification](DAC1_TARGETED_VERIFICATION.md) compares the requested latent-world-model papers, NGC/directed reachability, paired estimation, conformal MPC and recent conformal regret refinement at statement/method level. The candidate remains an unresolved physical-control hypothesis: the frozen proxy gate failed, native-error means improved slightly, and no fitting/evaluation followed. Its mathematical ingredients are established. The [mathematical note](../mathematics/DAC1_CALIBRATION.md) states the exact conditional coverage and regret premises. No algorithmic or theorem novelty is asserted.
 
 ## Preserved AB4 register
 

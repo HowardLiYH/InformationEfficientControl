@@ -42,8 +42,12 @@ assert digest(ROOT/'cache/DAC1/pusht-official/weights.pt')=='48938400ae3464c9680
 source_copies=[]
 for row in json.loads((ROOT/'references/DAC1/SOURCE_MANIFEST.json').read_text()):
     p=ROOT/row['path'];raw=p.read_bytes();assert digest(p)==row['sha256']
-    exact=blob(raw)==row['upstream_git_blob']
-    newline_only=any(blob(raw.rstrip(b'\n')+b'\n'*n)==row['upstream_git_blob'] for n in range(4))
+    expected=row.get('upstream_git_blob')
+    if expected is None:
+        source_raw=subprocess.check_output(['git','-C','/private/tmp/iec-applicationbridge/ngc','show',row['commit']+':'+row['source_path']])
+        expected=blob(source_raw)
+    exact=blob(raw)==expected
+    newline_only=any(blob(raw.rstrip(b'\n')+b'\n'*n)==expected for n in range(4))
     assert exact or newline_only,row
     source_copies.append({'path':row['path'],'exact_git_blob':exact,'final_newline_only':not exact})
 
@@ -76,7 +80,7 @@ for p in docs:
         target=target.split('#')[0]
         if target:
             resolved=(p.parent/target).resolve()
-            assert resolved.exists() or resolved==BASE/'FINAL_INTEGRITY.json',(p,target)
+            assert resolved.exists() or resolved in {BASE/'FINAL_INTEGRITY.json',BASE/'DELIVERABLE_SHA256.json'},(p,target)
         links.append((str(p.relative_to(ROOT)),target))
 report={'all_checks_passed':True,'administrative_only':True,'accepted_AB4':prior,
     'preserved_prior_files':count,'mismatches':mismatches,'scientific_runs':len(ends),'scientific_cpu_seconds':cpu,
@@ -88,7 +92,7 @@ report={'all_checks_passed':True,'administrative_only':True,'accepted_AB4':prior
 assert report['branch']=='main'
 (BASE/'FINAL_INTEGRITY.json').write_text(json.dumps(report,indent=2)+'\n')
 assert (BASE/'FINAL_INTEGRITY.json').exists()  # Resolve the report's own prospective documentation link.
-paths=list((ROOT/'research/DAC1').glob('*.md'))+list((ROOT/'scripts/dac1').glob('*.py'))+list((ROOT/'references/DAC1').rglob('*'))+list(BASE.rglob('*'))
+paths=list((ROOT/'research/DAC1').glob('*'))+list((ROOT/'scripts/dac1').glob('*.py'))+list((ROOT/'references/DAC1').rglob('*'))+list(BASE.rglob('*'))
 paths+=[ROOT/'mathematics/DAC1_CALIBRATION.md']
 paths+=[ROOT/p for p in mutable if (ROOT/p).exists()]+[ROOT/'governance/DAC1_AUTHORIZATION.md',ROOT/'literature/DAC1_TARGETED_VERIFICATION.md']
 inventory={str(p.relative_to(ROOT)):digest(p) for p in sorted(set(paths)) if p.is_file() and p.name!='DELIVERABLE_SHA256.json'}

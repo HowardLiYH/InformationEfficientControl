@@ -1,6 +1,6 @@
 # Implementation and matched information
 
-Before the development headroom gate, code for the conditional fitting/evaluation path is a prepared, unexecuted draft. Its presence is not evidence of a fitted method or successful experiment. Execution remains gated in the scripts.
+Final status: the development gate failed. Code for the conditional fitting/evaluation path remains a prepared, unexecuted draft. No fitted weights, calibrated radii, coverage results or closed-loop prototype outcomes exist. Execution remains gated in the scripts.
 
 All calibration alternatives share the same NGC proposer and shortlist at a matched context. For actual evaluation controllers, the initial solve can be reused from the prospective initial-context diagnostic: require an identical hash of all planner inputs, reuse the exact stored candidates/scores, and restore the saved CEM random-generator state for subsequent replans. Each controller still executes its selected actions in its own native simulator and replans at its own visited states. No post-hoc success substitutes for a controller outcome. Record actual new forward calls separately from the standalone logical9,001 calls per solve. The separate L2 search is not relabeled as the same proposal distribution.
 
@@ -9,3 +9,5 @@ The author physical proxy measures pusher-to-T-centroid distance plus RMS block 
 HDF5 chunk-info enumeration proved slow with this CPU library/archive. Direct indexed reads returned the remaining prospective inputs. For the full source graph, asynchronous prefetch retries genuine HDF5 reads only after missing byte ranges have been fetched and checked (HTTP206, exact Content-Range, exact lengths). It never supplies synthetic bytes. Transport was checked bitwise against saved direct reads and fresh indexed reads. Maximum16 simultaneous I/O connections use one process/event loop; neural/numerical computation remains one worker/thread. Only reproducible new DAC1 transport blocks are evicted; all scientific records persist.
 
 The checkpoint and graph are shared prerequisites for all methods; the two regressions use identical development outcomes and calibration contexts. No physical-state feature enters the fit or selector. Physical outcomes can affect only the predeclared development headroom decision and evaluation reports. The source-order evaluation episodes are independent of the lightweight fit's episode set, but are not certified world-model-training holdouts.
+
+The physical-proxy gate is preserved, but its scientific interpretation is qualified by the post-hoc native-goal audit: workload is not distance to the supplied goal. The proposed common-initial-search reuse and full-history deployed comparisons were not executed.

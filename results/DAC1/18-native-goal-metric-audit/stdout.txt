@@ -1,0 +1,363 @@
+{
+  "post_hoc": true,
+  "new_rollouts": 0,
+  "frozen_gate_unchanged": true,
+  "rows": [
+    {
+      "pair": 0,
+      "physical_proxy_at_exact_goal": 94.20834890456202,
+      "selections": {
+        "ngc_predicted": {
+          "index": 0,
+          "native_joint_position_error": 124.06098570519401,
+          "native_angular_error": 2.168663263320923,
+          "physical_proxy": 181.74234483171583,
+          "any_step_native_hit": false
+        },
+        "ngc_center": {
+          "index": 1,
+          "native_joint_position_error": 121.09805352146766,
+          "native_angular_error": 2.168663263320923,
+          "physical_proxy": 186.436700371825,
+          "any_step_native_hit": false
+        },
+        "ngc_response": {
+          "index": 5,
+          "native_joint_position_error": 122.28428917211967,
+          "native_angular_error": 2.168663263320923,
+          "physical_proxy": 182.80660643537328,
+          "any_step_native_hit": false
+        },
+        "ngc_realized": {
+          "index": 5,
+          "native_joint_position_error": 122.28428917211967,
+          "native_angular_error": 2.168663263320923,
+          "physical_proxy": 182.80660643537328,
+          "any_step_native_hit": false
+        },
+        "physical_proxy_oracle": {
+          "index": 0,
+          "native_joint_position_error": 124.06098570519401,
+          "native_angular_error": 2.168663263320923,
+          "physical_proxy": 181.74234483171583,
+          "any_step_native_hit": false
+        }
+      }
+    },
+    {
+      "pair": 1,
+      "physical_proxy_at_exact_goal": 42.0570586450043,
+      "selections": {
+        "ngc_predicted": {
+          "index": 0,
+          "native_joint_position_error": 63.12704810021972,
+          "native_angular_error": 2.685438424348831,
+          "physical_proxy": 183.36550656137018,
+          "any_step_native_hit": false
+        },
+        "ngc_center": {
+          "index": 3,
+          "native_joint_position_error": 57.15228143659272,
+          "native_angular_error": 2.685438424348831,
+          "physical_proxy": 183.50574917106985,
+          "any_step_native_hit": false
+        },
+        "ngc_response": {
+          "index": 3,
+          "native_joint_position_error": 57.15228143659272,
+          "native_angular_error": 2.685438424348831,
+          "physical_proxy": 183.50574917106985,
+          "any_step_native_hit": false
+        },
+        "ngc_realized": {
+          "index": 3,
+          "native_joint_position_error": 57.15228143659272,
+          "native_angular_error": 2.685438424348831,
+          "physical_proxy": 183.50574917106985,
+          "any_step_native_hit": false
+        },
+        "physical_proxy_oracle": {
+          "index": 0,
+          "native_joint_position_error": 63.12704810021972,
+          "native_angular_error": 2.685438424348831,
+          "physical_proxy": 183.36550656137018,
+          "any_step_native_hit": false
+        }
+      }
+    },
+    {
+      "pair": 2,
+      "physical_proxy_at_exact_goal": 124.02615024473658,
+      "selections": {
+        "ngc_predicted": {
+          "index": 0,
+          "native_joint_position_error": 139.33653162559608,
+          "native_angular_error": 1.7752479763653444,
+          "physical_proxy": 166.7080757563188,
+          "any_step_native_hit": false
+        },
+        "ngc_center": {
+          "index": 5,
+          "native_joint_position_error": 129.76386144240053,
+          "native_angular_error": 1.9787394858352547,
+          "physical_proxy": 190.29189231912923,
+          "any_step_native_hit": false
+        },
+        "ngc_response": {
+          "index": 3,
+          "native_joint_position_error": 136.88325660978873,
+          "native_angular_error": 2.0276238162544447,
+          "physical_proxy": 203.2249660820621,
+          "any_step_native_hit": false
+        },
+        "ngc_realized": {
+          "index": 8,
+          "native_joint_position_error": 142.42733618294903,
+          "native_angular_error": 1.8926514457194168,
+          "physical_proxy": 186.91784633873772,
+          "any_step_native_hit": false
+        },
+        "physical_proxy_oracle": {
+          "index": 0,
+          "native_joint_position_error": 139.33653162559608,
+          "native_angular_error": 1.7752479763653444,
+          "physical_proxy": 166.7080757563188,
+          "any_step_native_hit": false
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "physical_proxy_at_exact_goal": 124.38188152781574,
+      "selections": {
+        "ngc_predicted": {
+          "index": 0,
+          "native_joint_position_error": 176.2057293021528,
+          "native_angular_error": 1.0403920915984548,
+          "physical_proxy": 193.49072870652049,
+          "any_step_native_hit": false
+        },
+        "ngc_center": {
+          "index": 4,
+          "native_joint_position_error": 181.55337773367853,
+          "native_angular_error": 1.02819533646859,
+          "physical_proxy": 193.11986983225216,
+          "any_step_native_hit": false
+        },
+        "ngc_response": {
+          "index": 2,
+          "native_joint_position_error": 175.8726017661876,
+          "native_angular_error": 1.13103004350077,
+          "physical_proxy": 181.5876992157797,
+          "any_step_native_hit": false
+        },
+        "ngc_realized": {
+          "index": 13,
+          "native_joint_position_error": 180.39029705972172,
+          "native_angular_error": 0.7637242078781128,
+          "physical_proxy": 224.99294179824068,
+          "any_step_native_hit": false
+        },
+        "physical_proxy_oracle": {
+          "index": 7,
+          "native_joint_position_error": 164.94263894554098,
+          "native_angular_error": 1.1992485236540782,
+          "physical_proxy": 179.12823644405455,
+          "any_step_native_hit": false
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "physical_proxy_at_exact_goal": 124.51491599608583,
+      "selections": {
+        "ngc_predicted": {
+          "index": 0,
+          "native_joint_position_error": 232.39620532321737,
+          "native_angular_error": 2.817378605904958,
+          "physical_proxy": 227.98820405835372,
+          "any_step_native_hit": false
+        },
+        "ngc_center": {
+          "index": 6,
+          "native_joint_position_error": 229.04807689348945,
+          "native_angular_error": 2.820026189234582,
+          "physical_proxy": 222.9352823029741,
+          "any_step_native_hit": false
+        },
+        "ngc_response": {
+          "index": 4,
+          "native_joint_position_error": 228.36574005313372,
+          "native_angular_error": 2.787658017835051,
+          "physical_proxy": 222.5712853520716,
+          "any_step_native_hit": false
+        },
+        "ngc_realized": {
+          "index": 6,
+          "native_joint_position_error": 229.04807689348945,
+          "native_angular_error": 2.820026189234582,
+          "physical_proxy": 222.9352823029741,
+          "any_step_native_hit": false
+        },
+        "physical_proxy_oracle": {
+          "index": 4,
+          "native_joint_position_error": 228.36574005313372,
+          "native_angular_error": 2.787658017835051,
+          "physical_proxy": 222.5712853520716,
+          "any_step_native_hit": false
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "physical_proxy_at_exact_goal": 211.86868957465038,
+      "selections": {
+        "ngc_predicted": {
+          "index": 0,
+          "native_joint_position_error": 25.678136223338303,
+          "native_angular_error": 0.06041898249842337,
+          "physical_proxy": 208.78562137762043,
+          "any_step_native_hit": false
+        },
+        "ngc_center": {
+          "index": 3,
+          "native_joint_position_error": 23.7609917039086,
+          "native_angular_error": 0.06702910611160018,
+          "physical_proxy": 209.83426522454246,
+          "any_step_native_hit": false
+        },
+        "ngc_response": {
+          "index": 5,
+          "native_joint_position_error": 23.300067022578173,
+          "native_angular_error": 0.03159519188605575,
+          "physical_proxy": 207.10061592876764,
+          "any_step_native_hit": false
+        },
+        "ngc_realized": {
+          "index": 2,
+          "native_joint_position_error": 20.895498236532454,
+          "native_angular_error": 0.03433812854842078,
+          "physical_proxy": 209.81642603376653,
+          "any_step_native_hit": false
+        },
+        "physical_proxy_oracle": {
+          "index": 11,
+          "native_joint_position_error": 164.8493534859164,
+          "native_angular_error": 0.7015142503090281,
+          "physical_proxy": 75.90700421248616,
+          "any_step_native_hit": false
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "physical_proxy_at_exact_goal": 160.6724239994113,
+      "selections": {
+        "ngc_predicted": {
+          "index": 0,
+          "native_joint_position_error": 25.732770825351317,
+          "native_angular_error": 0.07969464001758375,
+          "physical_proxy": 164.11043388002352,
+          "any_step_native_hit": false
+        },
+        "ngc_center": {
+          "index": 3,
+          "native_joint_position_error": 25.021109073901822,
+          "native_angular_error": 0.15266284359032856,
+          "physical_proxy": 168.35875382507697,
+          "any_step_native_hit": false
+        },
+        "ngc_response": {
+          "index": 0,
+          "native_joint_position_error": 25.732770825351317,
+          "native_angular_error": 0.07969464001758375,
+          "physical_proxy": 164.11043388002352,
+          "any_step_native_hit": false
+        },
+        "ngc_realized": {
+          "index": 0,
+          "native_joint_position_error": 25.732770825351317,
+          "native_angular_error": 0.07969464001758375,
+          "physical_proxy": 164.11043388002352,
+          "any_step_native_hit": false
+        },
+        "physical_proxy_oracle": {
+          "index": 12,
+          "native_joint_position_error": 240.82944899372436,
+          "native_angular_error": 0.3963390735386021,
+          "physical_proxy": 149.74829878662015,
+          "any_step_native_hit": false
+        }
+      }
+    },
+    {
+      "pair": 7,
+      "physical_proxy_at_exact_goal": 94.21988134158612,
+      "selections": {
+        "ngc_predicted": {
+          "index": 8,
+          "native_joint_position_error": 149.8908377173826,
+          "native_angular_error": 0.47795707072391025,
+          "physical_proxy": 206.35392634557093,
+          "any_step_native_hit": false
+        },
+        "ngc_center": {
+          "index": 7,
+          "native_joint_position_error": 150.80254015100977,
+          "native_angular_error": 0.46113724159612923,
+          "physical_proxy": 207.01796954883127,
+          "any_step_native_hit": false
+        },
+        "ngc_response": {
+          "index": 0,
+          "native_joint_position_error": 154.4691938872475,
+          "native_angular_error": 0.46474345260369265,
+          "physical_proxy": 206.9128258830313,
+          "any_step_native_hit": false
+        },
+        "ngc_realized": {
+          "index": 4,
+          "native_joint_position_error": 150.8328292968883,
+          "native_angular_error": 0.4666606153462167,
+          "physical_proxy": 206.91506875376,
+          "any_step_native_hit": false
+        },
+        "physical_proxy_oracle": {
+          "index": 2,
+          "native_joint_position_error": 147.53295242397095,
+          "native_angular_error": 0.4831228303185151,
+          "physical_proxy": 205.97813759207736,
+          "any_step_native_hit": false
+        }
+      }
+    }
+  ],
+  "mean_metrics": {
+    "ngc_predicted": {
+      "native_joint_position_error": 117.05353060280652,
+      "native_angular_error": 1.3881488818473036,
+      "physical_proxy": 191.56810518968672
+    },
+    "ngc_center": {
+      "native_joint_position_error": 114.77503649455613,
+      "native_angular_error": 1.42023648631328,
+      "physical_proxy": 195.18756032446265
+    },
+    "ngc_response": {
+      "native_joint_position_error": 115.50752509662493,
+      "native_angular_error": 1.4220558562209191,
+      "physical_proxy": 193.9775227435224
+    },
+    "ngc_realized": {
+      "native_joint_position_error": 116.09542238795558,
+      "native_angular_error": 1.363899614301761,
+      "physical_proxy": 197.75004433924323
+    },
+    "physical_proxy_oracle": {
+      "native_joint_position_error": 159.13058741666202,
+      "native_angular_error": 1.5246540449612966,
+      "physical_proxy": 170.6436111920893
+    }
+  },
+  "metric_limitation": "Published workload proxy includes pusher-to-block distance, so it can be nonzero at the exact image goal. Lower proxy is not automatically closer to native joint position/angle success."
+}

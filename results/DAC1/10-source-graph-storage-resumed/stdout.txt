@@ -1,0 +1,483 @@
+SOURCE train (2102324, 224, 224, 3) (6, 224, 224, 3)
+SOURCE eval (234412, 224, 224, 3) (6, 224, 224, 3)
+GRAPH {"nodes": 32, "cpu_seconds": 2.5625469999999995, "encoding_cpu_seconds": 0, "wall_seconds": 8.210010332986712, "transferred": 1048576, "free_bytes": 5564497920}
+GRAPH {"nodes": 64, "cpu_seconds": 2.5730009999999996, "encoding_cpu_seconds": 0, "wall_seconds": 8.221089625003515, "transferred": 1048576, "free_bytes": 5564481536}
+GRAPH {"nodes": 96, "cpu_seconds": 2.5831469999999994, "encoding_cpu_seconds": 0, "wall_seconds": 8.231759166985285, "transferred": 1048576, "free_bytes": 5564473344}
+GRAPH {"nodes": 128, "cpu_seconds": 2.592751, "encoding_cpu_seconds": 0, "wall_seconds": 8.241978207981447, "transferred": 1048576, "free_bytes": 5564461056}
+GRAPH {"nodes": 160, "cpu_seconds": 2.603242, "encoding_cpu_seconds": 0, "wall_seconds": 8.253126708004856, "transferred": 1048576, "free_bytes": 5564452864}
+GRAPH {"nodes": 192, "cpu_seconds": 2.6132339999999994, "encoding_cpu_seconds": 0, "wall_seconds": 8.263740958005656, "transferred": 1048576, "free_bytes": 5564444672}
+GRAPH {"nodes": 224, "cpu_seconds": 2.6235029999999995, "encoding_cpu_seconds": 0, "wall_seconds": 8.274560124991694, "transferred": 1048576, "free_bytes": 5564436480}
+GRAPH {"nodes": 256, "cpu_seconds": 2.633146, "encoding_cpu_seconds": 0, "wall_seconds": 8.284814124985132, "transferred": 1048576, "free_bytes": 5564428288}
+GRAPH {"nodes": 288, "cpu_seconds": 2.6430999999999996, "encoding_cpu_seconds": 0, "wall_seconds": 8.296306917007314, "transferred": 1048576, "free_bytes": 5564416000}
+GRAPH {"nodes": 320, "cpu_seconds": 2.6527969999999996, "encoding_cpu_seconds": 0, "wall_seconds": 8.306616874993779, "transferred": 1048576, "free_bytes": 5564407808}
+GRAPH {"nodes": 352, "cpu_seconds": 2.6627849999999995, "encoding_cpu_seconds": 0, "wall_seconds": 8.317607042001327, "transferred": 1048576, "free_bytes": 5564399616}
+GRAPH {"nodes": 384, "cpu_seconds": 2.6727, "encoding_cpu_seconds": 0, "wall_seconds": 8.328125208005076, "transferred": 1048576, "free_bytes": 5564391424}
+GRAPH {"nodes": 416, "cpu_seconds": 2.6827509999999997, "encoding_cpu_seconds": 0, "wall_seconds": 8.33879216699279, "transferred": 1048576, "free_bytes": 5564383232}
+GRAPH {"nodes": 448, "cpu_seconds": 2.6923909999999998, "encoding_cpu_seconds": 0, "wall_seconds": 8.348944083001697, "transferred": 1048576, "free_bytes": 5564375040}
+GRAPH {"nodes": 480, "cpu_seconds": 2.702458, "encoding_cpu_seconds": 0, "wall_seconds": 8.359651082981145, "transferred": 1048576, "free_bytes": 5564362752}
+GRAPH {"nodes": 512, "cpu_seconds": 2.712371, "encoding_cpu_seconds": 0, "wall_seconds": 8.370179499994265, "transferred": 1048576, "free_bytes": 5564354560}
+GRAPH {"nodes": 544, "cpu_seconds": 2.722352, "encoding_cpu_seconds": 0, "wall_seconds": 8.38085633298033, "transferred": 1048576, "free_bytes": 5564346368}
+GRAPH {"nodes": 576, "cpu_seconds": 2.7322699999999998, "encoding_cpu_seconds": 0, "wall_seconds": 8.391986208007438, "transferred": 1048576, "free_bytes": 5564334080}
+GRAPH {"nodes": 608, "cpu_seconds": 2.7422619999999993, "encoding_cpu_seconds": 0, "wall_seconds": 8.402693874988472, "transferred": 1048576, "free_bytes": 5564325888}
+GRAPH {"nodes": 640, "cpu_seconds": 2.7525699999999995, "encoding_cpu_seconds": 0, "wall_seconds": 8.41362916698563, "transferred": 1048576, "free_bytes": 5564317696}
+GRAPH {"nodes": 672, "cpu_seconds": 2.762474, "encoding_cpu_seconds": 0, "wall_seconds": 8.42456637500436, "transferred": 1048576, "free_bytes": 5564309504}
+GRAPH {"nodes": 704, "cpu_seconds": 2.7720789999999997, "encoding_cpu_seconds": 0, "wall_seconds": 8.434782666998217, "transferred": 1048576, "free_bytes": 5564301312}
+GRAPH {"nodes": 736, "cpu_seconds": 2.78203, "encoding_cpu_seconds": 0, "wall_seconds": 8.445227124990197, "transferred": 1048576, "free_bytes": 5564293120}
+GRAPH {"nodes": 768, "cpu_seconds": 2.7925009999999997, "encoding_cpu_seconds": 0, "wall_seconds": 8.456327041989425, "transferred": 1048576, "free_bytes": 5564284928}
+GRAPH {"nodes": 800, "cpu_seconds": 2.80215, "encoding_cpu_seconds": 0, "wall_seconds": 8.466600707994075, "transferred": 1048576, "free_bytes": 5564272640}
+GRAPH {"nodes": 832, "cpu_seconds": 2.81184, "encoding_cpu_seconds": 0, "wall_seconds": 8.477184874995146, "transferred": 1048576, "free_bytes": 5564260352}
+GRAPH {"nodes": 864, "cpu_seconds": 2.8217279999999993, "encoding_cpu_seconds": 0, "wall_seconds": 8.487626541987993, "transferred": 1048576, "free_bytes": 5564252160}
+GRAPH {"nodes": 896, "cpu_seconds": 2.8316029999999994, "encoding_cpu_seconds": 0, "wall_seconds": 8.49823812500108, "transferred": 1048576, "free_bytes": 5564243968}
+GRAPH {"nodes": 928, "cpu_seconds": 2.8422009999999993, "encoding_cpu_seconds": 0, "wall_seconds": 8.509545666980557, "transferred": 1048576, "free_bytes": 5564235776}
+GRAPH {"nodes": 960, "cpu_seconds": 2.852601, "encoding_cpu_seconds": 0, "wall_seconds": 8.520555958006298, "transferred": 1048576, "free_bytes": 5564231680}
+GRAPH {"nodes": 992, "cpu_seconds": 2.8626119999999995, "encoding_cpu_seconds": 0, "wall_seconds": 8.531217707990436, "transferred": 1048576, "free_bytes": 5564219392}
+GRAPH {"nodes": 1024, "cpu_seconds": 2.87254, "encoding_cpu_seconds": 0, "wall_seconds": 8.541700166999362, "transferred": 1048576, "free_bytes": 5564211200}
+GRAPH {"nodes": 1056, "cpu_seconds": 2.882243, "encoding_cpu_seconds": 0, "wall_seconds": 8.551929249981185, "transferred": 1048576, "free_bytes": 5564211200}
+GRAPH {"nodes": 1088, "cpu_seconds": 2.892117, "encoding_cpu_seconds": 0, "wall_seconds": 8.562364874989726, "transferred": 1048576, "free_bytes": 5564203008}
+GRAPH {"nodes": 1120, "cpu_seconds": 2.9018229999999994, "encoding_cpu_seconds": 0, "wall_seconds": 8.572921957995277, "transferred": 1048576, "free_bytes": 5564190720}
+GRAPH {"nodes": 1152, "cpu_seconds": 2.911754, "encoding_cpu_seconds": 0, "wall_seconds": 8.583419957984006, "transferred": 1048576, "free_bytes": 5564182528}
+GRAPH {"nodes": 1184, "cpu_seconds": 2.9217699999999995, "encoding_cpu_seconds": 0, "wall_seconds": 8.594364249991486, "transferred": 1048576, "free_bytes": 5564174336}
+GRAPH {"nodes": 1216, "cpu_seconds": 2.931775, "encoding_cpu_seconds": 0, "wall_seconds": 8.605280166986631, "transferred": 1048576, "free_bytes": 5564166144}
+GRAPH {"nodes": 1248, "cpu_seconds": 2.9415629999999995, "encoding_cpu_seconds": 0, "wall_seconds": 8.615685917000519, "transferred": 1048576, "free_bytes": 5564157952}
+GRAPH {"nodes": 1280, "cpu_seconds": 2.951268, "encoding_cpu_seconds": 0, "wall_seconds": 8.626000166987069, "transferred": 1048576, "free_bytes": 5564149760}
+GRAPH {"nodes": 1312, "cpu_seconds": 2.9613819999999995, "encoding_cpu_seconds": 0, "wall_seconds": 8.636590332986088, "transferred": 1048576, "free_bytes": 5564137472}
+GRAPH {"nodes": 1344, "cpu_seconds": 2.9714609999999997, "encoding_cpu_seconds": 0, "wall_seconds": 8.647408082993934, "transferred": 1048576, "free_bytes": 5564133376}
+GRAPH {"nodes": 1376, "cpu_seconds": 2.9813859999999996, "encoding_cpu_seconds": 0, "wall_seconds": 8.657922749989666, "transferred": 1048576, "free_bytes": 5564121088}
+GRAPH {"nodes": 1408, "cpu_seconds": 2.991187, "encoding_cpu_seconds": 0, "wall_seconds": 8.66835304198321, "transferred": 1048576, "free_bytes": 5564112896}
+GRAPH {"nodes": 1440, "cpu_seconds": 3.0013199999999998, "encoding_cpu_seconds": 0, "wall_seconds": 8.679008374980185, "transferred": 1048576, "free_bytes": 5564104704}
+GRAPH {"nodes": 1472, "cpu_seconds": 3.0109629999999994, "encoding_cpu_seconds": 0, "wall_seconds": 8.689459291985258, "transferred": 1048576, "free_bytes": 5564096512}
+GRAPH {"nodes": 1504, "cpu_seconds": 3.020618, "encoding_cpu_seconds": 0, "wall_seconds": 8.699600457999622, "transferred": 1048576, "free_bytes": 5564088320}
+GRAPH {"nodes": 1536, "cpu_seconds": 3.0309599999999994, "encoding_cpu_seconds": 0, "wall_seconds": 8.710549582989188, "transferred": 1048576, "free_bytes": 5564076032}
+GRAPH {"nodes": 1568, "cpu_seconds": 3.0410509999999995, "encoding_cpu_seconds": 0, "wall_seconds": 8.721160582994344, "transferred": 1048576, "free_bytes": 5564067840}
+GRAPH {"nodes": 1600, "cpu_seconds": 3.0511479999999995, "encoding_cpu_seconds": 0, "wall_seconds": 8.731765417003771, "transferred": 1048576, "free_bytes": 5564055552}
+GRAPH {"nodes": 1632, "cpu_seconds": 3.0609349999999997, "encoding_cpu_seconds": 0, "wall_seconds": 8.742110833001789, "transferred": 1048576, "free_bytes": 5564043264}
+GRAPH {"nodes": 1664, "cpu_seconds": 3.0708079999999995, "encoding_cpu_seconds": 0, "wall_seconds": 8.75263033300871, "transferred": 1048576, "free_bytes": 5564030976}
+GRAPH {"nodes": 1696, "cpu_seconds": 3.080966, "encoding_cpu_seconds": 0, "wall_seconds": 8.763554375007516, "transferred": 1048576, "free_bytes": 5564022784}
+GRAPH {"nodes": 1728, "cpu_seconds": 3.0907479999999996, "encoding_cpu_seconds": 0, "wall_seconds": 8.773834041989176, "transferred": 1048576, "free_bytes": 5564010496}
+GRAPH {"nodes": 1760, "cpu_seconds": 3.1011749999999996, "encoding_cpu_seconds": 0, "wall_seconds": 8.784834541991586, "transferred": 1048576, "free_bytes": 5564002304}
+GRAPH {"nodes": 1792, "cpu_seconds": 3.111153, "encoding_cpu_seconds": 0, "wall_seconds": 8.79535100000794, "transferred": 1048576, "free_bytes": 5563994112}
+GRAPH {"nodes": 1824, "cpu_seconds": 3.120863, "encoding_cpu_seconds": 0, "wall_seconds": 8.805584749992704, "transferred": 1048576, "free_bytes": 5563985920}
+GRAPH {"nodes": 1856, "cpu_seconds": 3.1305879999999995, "encoding_cpu_seconds": 0, "wall_seconds": 8.815855583001394, "transferred": 1048576, "free_bytes": 5563973632}
+GRAPH {"nodes": 1888, "cpu_seconds": 3.140282, "encoding_cpu_seconds": 0, "wall_seconds": 8.826038708008127, "transferred": 1048576, "free_bytes": 5563965440}
+GRAPH {"nodes": 1920, "cpu_seconds": 3.149692, "encoding_cpu_seconds": 0, "wall_seconds": 8.836017666995758, "transferred": 1048576, "free_bytes": 5563957248}
+GRAPH {"nodes": 1952, "cpu_seconds": 3.1591109999999993, "encoding_cpu_seconds": 0, "wall_seconds": 8.84597137500532, "transferred": 1048576, "free_bytes": 5563949056}
+GRAPH {"nodes": 1984, "cpu_seconds": 3.1693409999999993, "encoding_cpu_seconds": 0, "wall_seconds": 8.856863124994561, "transferred": 1048576, "free_bytes": 5563940864}
+GRAPH {"nodes": 2016, "cpu_seconds": 3.1792419999999995, "encoding_cpu_seconds": 0, "wall_seconds": 8.867196374980267, "transferred": 1048576, "free_bytes": 5563928576}
+GRAPH {"nodes": 2048, "cpu_seconds": 3.188994, "encoding_cpu_seconds": 0, "wall_seconds": 8.877452874992741, "transferred": 1048576, "free_bytes": 5563920384}
+GRAPH {"nodes": 2080, "cpu_seconds": 3.19888, "encoding_cpu_seconds": 0, "wall_seconds": 8.88780929200584, "transferred": 1048576, "free_bytes": 5563912192}
+GRAPH {"nodes": 2112, "cpu_seconds": 3.208189, "encoding_cpu_seconds": 0, "wall_seconds": 8.897617707989411, "transferred": 1048576, "free_bytes": 5563899904}
+GRAPH {"nodes": 2144, "cpu_seconds": 3.217669, "encoding_cpu_seconds": 0, "wall_seconds": 8.908012542000506, "transferred": 1048576, "free_bytes": 5563891712}
+GRAPH {"nodes": 2176, "cpu_seconds": 3.2272349999999994, "encoding_cpu_seconds": 0, "wall_seconds": 8.918238791986369, "transferred": 1048576, "free_bytes": 5563879424}
+GRAPH {"nodes": 2208, "cpu_seconds": 3.236712, "encoding_cpu_seconds": 0, "wall_seconds": 8.9282920419937, "transferred": 1048576, "free_bytes": 5563871232}
+GRAPH {"nodes": 2240, "cpu_seconds": 3.246468, "encoding_cpu_seconds": 0, "wall_seconds": 8.93858933300362, "transferred": 1048576, "free_bytes": 5563858944}
+GRAPH {"nodes": 2272, "cpu_seconds": 3.256023, "encoding_cpu_seconds": 0, "wall_seconds": 8.948717499995837, "transferred": 1048576, "free_bytes": 5563850752}
+GRAPH {"nodes": 2304, "cpu_seconds": 3.2655379999999994, "encoding_cpu_seconds": 0, "wall_seconds": 8.958825124980649, "transferred": 1048576, "free_bytes": 5563842560}
+GRAPH {"nodes": 2336, "cpu_seconds": 3.2751409999999996, "encoding_cpu_seconds": 0, "wall_seconds": 8.969071375002386, "transferred": 1048576, "free_bytes": 5563830272}
+GRAPH {"nodes": 2368, "cpu_seconds": 3.284504, "encoding_cpu_seconds": 0, "wall_seconds": 8.979178791982122, "transferred": 1048576, "free_bytes": 5563822080}
+GRAPH {"nodes": 2400, "cpu_seconds": 3.294644, "encoding_cpu_seconds": 0, "wall_seconds": 8.989904999994906, "transferred": 1048576, "free_bytes": 5563813888}
+GRAPH {"nodes": 2432, "cpu_seconds": 3.304149, "encoding_cpu_seconds": 0, "wall_seconds": 8.999991457996657, "transferred": 1048576, "free_bytes": 5563801600}
+GRAPH {"nodes": 2464, "cpu_seconds": 3.3136839999999994, "encoding_cpu_seconds": 0, "wall_seconds": 9.010389832983492, "transferred": 1048576, "free_bytes": 5563797504}
+GRAPH {"nodes": 2496, "cpu_seconds": 3.323684, "encoding_cpu_seconds": 0, "wall_seconds": 9.020930792001309, "transferred": 1048576, "free_bytes": 5563797504}
+GRAPH {"nodes": 2528, "cpu_seconds": 3.3332429999999995, "encoding_cpu_seconds": 0, "wall_seconds": 9.030999749986222, "transferred": 1048576, "free_bytes": 5563772928}
+GRAPH {"nodes": 2560, "cpu_seconds": 3.3426539999999996, "encoding_cpu_seconds": 0, "wall_seconds": 9.040925207984401, "transferred": 1048576, "free_bytes": 5563772928}
+GRAPH {"nodes": 2592, "cpu_seconds": 4.874988999999999, "encoding_cpu_seconds": 0.5782950000000007, "wall_seconds": 29.329495249985484, "transferred": 17825792, "free_bytes": 5545467904}
+GRAPH {"nodes": 2624, "cpu_seconds": 6.403924999999999, "encoding_cpu_seconds": 1.1599830000000004, "wall_seconds": 43.95292529198923, "transferred": 35913728, "free_bytes": 5527150592}
+GRAPH {"nodes": 2656, "cpu_seconds": 7.748690999999999, "encoding_cpu_seconds": 1.7685830000000013, "wall_seconds": 56.47855545798666, "transferred": 52428800, "free_bytes": 5516251136}
+GRAPH {"nodes": 2688, "cpu_seconds": 9.153079, "encoding_cpu_seconds": 2.4159750000000013, "wall_seconds": 71.05058854198433, "transferred": 69468160, "free_bytes": 5547757568}
+GRAPH {"nodes": 2720, "cpu_seconds": 10.689843, "encoding_cpu_seconds": 3.0417580000000015, "wall_seconds": 87.00022162499954, "transferred": 87031808, "free_bytes": 5519695872}
+GRAPH {"nodes": 2752, "cpu_seconds": 12.09618, "encoding_cpu_seconds": 3.6225590000000008, "wall_seconds": 101.43278604198713, "transferred": 104333312, "free_bytes": 5508136960}
+GRAPH {"nodes": 2784, "cpu_seconds": 13.607229, "encoding_cpu_seconds": 4.201920000000001, "wall_seconds": 115.28490945798694, "transferred": 123207680, "free_bytes": 5506555904}
+GRAPH {"nodes": 2816, "cpu_seconds": 15.083997, "encoding_cpu_seconds": 4.773132, "wall_seconds": 130.95245208300184, "transferred": 140509184, "free_bytes": 5505855488}
+GRAPH {"nodes": 2848, "cpu_seconds": 16.360212, "encoding_cpu_seconds": 5.329886999999999, "wall_seconds": 141.67910766700516, "transferred": 155189248, "free_bytes": 5505122304}
+GRAPH {"nodes": 2880, "cpu_seconds": 17.752071, "encoding_cpu_seconds": 5.898948999999998, "wall_seconds": 156.37354662499274, "transferred": 173539328, "free_bytes": 5503115264}
+GRAPH {"nodes": 2912, "cpu_seconds": 19.149111, "encoding_cpu_seconds": 6.451147999999996, "wall_seconds": 170.8075832919858, "transferred": 191102976, "free_bytes": 5502492672}
+GRAPH {"nodes": 2944, "cpu_seconds": 20.580802, "encoding_cpu_seconds": 7.035923999999998, "wall_seconds": 186.41442954199738, "transferred": 209190912, "free_bytes": 5501644800}
+GRAPH {"nodes": 2976, "cpu_seconds": 21.996237999999998, "encoding_cpu_seconds": 7.606784999999999, "wall_seconds": 200.81650358298793, "transferred": 225443840, "free_bytes": 5500936192}
+GRAPH {"nodes": 3008, "cpu_seconds": 23.506809, "encoding_cpu_seconds": 8.17764, "wall_seconds": 216.87657804199262, "transferred": 243793920, "free_bytes": 5495320576}
+GRAPH {"nodes": 3040, "cpu_seconds": 25.005148, "encoding_cpu_seconds": 8.751693, "wall_seconds": 232.33077166698058, "transferred": 261095424, "free_bytes": 5494562816}
+GRAPH {"nodes": 3072, "cpu_seconds": 26.376819, "encoding_cpu_seconds": 9.309971999999998, "wall_seconds": 246.35341991699534, "transferred": 278396928, "free_bytes": 5493891072}
+GRAPH {"nodes": 3104, "cpu_seconds": 27.758924, "encoding_cpu_seconds": 9.891862999999997, "wall_seconds": 261.3839512919949, "transferred": 295436288, "free_bytes": 5493604352}
+GRAPH {"nodes": 3136, "cpu_seconds": 29.089965, "encoding_cpu_seconds": 10.467093999999996, "wall_seconds": 273.0203348750074, "transferred": 311164928, "free_bytes": 5493334016}
+GRAPH {"nodes": 3168, "cpu_seconds": 30.569914999999998, "encoding_cpu_seconds": 11.028007999999996, "wall_seconds": 286.9674624170002, "transferred": 328466432, "free_bytes": 5492932608}
+GRAPH {"nodes": 3200, "cpu_seconds": 31.914317999999998, "encoding_cpu_seconds": 11.606961999999992, "wall_seconds": 301.2227151670086, "transferred": 342622208, "free_bytes": 5505986560}
+GRAPH {"nodes": 3232, "cpu_seconds": 33.248616000000005, "encoding_cpu_seconds": 12.175343999999999, "wall_seconds": 312.94810587499524, "transferred": 359137280, "free_bytes": 5505323008}
+GRAPH {"nodes": 3264, "cpu_seconds": 34.668984, "encoding_cpu_seconds": 12.740233999999997, "wall_seconds": 329.1946029579849, "transferred": 377749504, "free_bytes": 5507039232}
+GRAPH {"nodes": 3296, "cpu_seconds": 36.206459, "encoding_cpu_seconds": 13.314898000000003, "wall_seconds": 345.540179625008, "transferred": 394788864, "free_bytes": 5506478080}
+GRAPH {"nodes": 3328, "cpu_seconds": 37.590987000000005, "encoding_cpu_seconds": 13.879190000000005, "wall_seconds": 358.14690041699214, "transferred": 410255360, "free_bytes": 5505765376}
+GRAPH {"nodes": 3360, "cpu_seconds": 39.089874, "encoding_cpu_seconds": 14.472628000000004, "wall_seconds": 372.26562170800753, "transferred": 426770432, "free_bytes": 5505097728}
+GRAPH {"nodes": 3392, "cpu_seconds": 40.287999000000006, "encoding_cpu_seconds": 15.015996000000005, "wall_seconds": 383.2487507920014, "transferred": 440401920, "free_bytes": 5504471040}
+GRAPH {"nodes": 3424, "cpu_seconds": 41.775459000000005, "encoding_cpu_seconds": 15.581872000000008, "wall_seconds": 397.6605597079906, "transferred": 458489856, "free_bytes": 5502033920}
+GRAPH {"nodes": 3456, "cpu_seconds": 43.112359000000005, "encoding_cpu_seconds": 16.137345000000007, "wall_seconds": 410.2573337079957, "transferred": 475004928, "free_bytes": 5500575744}
+GRAPH {"nodes": 3488, "cpu_seconds": 44.471226, "encoding_cpu_seconds": 16.689381000000008, "wall_seconds": 423.7171485419967, "transferred": 489947136, "free_bytes": 5499310080}
+GRAPH {"nodes": 3520, "cpu_seconds": 45.916962000000005, "encoding_cpu_seconds": 17.257527000000007, "wall_seconds": 437.5323680419824, "transferred": 507248640, "free_bytes": 5502730240}
+GRAPH {"nodes": 3552, "cpu_seconds": 47.373245000000004, "encoding_cpu_seconds": 17.85504900000001, "wall_seconds": 453.1873369170062, "transferred": 525074432, "free_bytes": 5499219968}
+GRAPH {"nodes": 3584, "cpu_seconds": 48.833019, "encoding_cpu_seconds": 18.44296900000001, "wall_seconds": 467.10164295800496, "transferred": 543424512, "free_bytes": 5497204736}
+GRAPH {"nodes": 3616, "cpu_seconds": 50.185359000000005, "encoding_cpu_seconds": 19.022790000000004, "wall_seconds": 480.26356058300007, "transferred": 560201728, "free_bytes": 5496512512}
+GRAPH {"nodes": 3648, "cpu_seconds": 51.774119000000006, "encoding_cpu_seconds": 19.635887999999998, "wall_seconds": 496.73118354199687, "transferred": 578289664, "free_bytes": 5495943168}
+GRAPH {"nodes": 3680, "cpu_seconds": 53.056936, "encoding_cpu_seconds": 20.195637, "wall_seconds": 507.9683072080079, "transferred": 593494016, "free_bytes": 5497147392}
+GRAPH {"nodes": 3712, "cpu_seconds": 54.360719, "encoding_cpu_seconds": 20.747417000000002, "wall_seconds": 522.1829859169957, "transferred": 610795520, "free_bytes": 5493809152}
+GRAPH {"nodes": 3744, "cpu_seconds": 55.873147, "encoding_cpu_seconds": 21.405407, "wall_seconds": 536.4038726250001, "transferred": 628359168, "free_bytes": 5499002880}
+GRAPH {"nodes": 3776, "cpu_seconds": 57.118698, "encoding_cpu_seconds": 21.984904000000004, "wall_seconds": 545.1548349169898, "transferred": 646184960, "free_bytes": 5497778176}
+GRAPH {"nodes": 3808, "cpu_seconds": 58.472037, "encoding_cpu_seconds": 22.542561000000003, "wall_seconds": 559.9451302920061, "transferred": 664010752, "free_bytes": 5496688640}
+GRAPH {"nodes": 3840, "cpu_seconds": 59.857246, "encoding_cpu_seconds": 23.170185, "wall_seconds": 573.6933107079822, "transferred": 680525824, "free_bytes": 5492342784}
+GRAPH {"nodes": 3872, "cpu_seconds": 61.247797000000006, "encoding_cpu_seconds": 23.759864000000004, "wall_seconds": 585.5663166249869, "transferred": 696778752, "free_bytes": 5491810304}
+GRAPH {"nodes": 3904, "cpu_seconds": 62.69495700000001, "encoding_cpu_seconds": 24.311379000000013, "wall_seconds": 600.1088296670059, "transferred": 715128832, "free_bytes": 5494640640}
+GRAPH {"nodes": 3936, "cpu_seconds": 64.034525, "encoding_cpu_seconds": 24.873158000000014, "wall_seconds": 614.3367297920049, "transferred": 732168192, "free_bytes": 5496819712}
+GRAPH {"nodes": 3968, "cpu_seconds": 65.52848, "encoding_cpu_seconds": 25.534945000000018, "wall_seconds": 627.0326394579897, "transferred": 748945408, "free_bytes": 5495967744}
+GRAPH {"nodes": 4000, "cpu_seconds": 66.788215, "encoding_cpu_seconds": 26.106002000000014, "wall_seconds": 638.0097612499958, "transferred": 763887616, "free_bytes": 5495443456}
+GRAPH {"nodes": 4032, "cpu_seconds": 68.08005299999999, "encoding_cpu_seconds": 26.657304000000007, "wall_seconds": 650.7561677079939, "transferred": 780140544, "free_bytes": 5494620160}
+GRAPH {"nodes": 4064, "cpu_seconds": 69.454321, "encoding_cpu_seconds": 27.21284600000001, "wall_seconds": 665.5240691670042, "transferred": 797704192, "free_bytes": 5493100544}
+GRAPH {"nodes": 4096, "cpu_seconds": 70.78199599999999, "encoding_cpu_seconds": 27.823907000000002, "wall_seconds": 675.5553646250046, "transferred": 815529984, "free_bytes": 5495689216}
+GRAPH {"nodes": 4128, "cpu_seconds": 72.223918, "encoding_cpu_seconds": 28.478082999999994, "wall_seconds": 690.0520465000009, "transferred": 831520768, "free_bytes": 5495398400}
+GRAPH {"nodes": 4160, "cpu_seconds": 73.57650699999999, "encoding_cpu_seconds": 29.126147, "wall_seconds": 707.7236143749906, "transferred": 847249408, "free_bytes": 5507313664}
+GRAPH {"nodes": 4192, "cpu_seconds": 74.870922, "encoding_cpu_seconds": 29.708083, "wall_seconds": 720.6650685000059, "transferred": 862453760, "free_bytes": 5755527168}
+GRAPH {"nodes": 4224, "cpu_seconds": 76.277656, "encoding_cpu_seconds": 30.318634999999997, "wall_seconds": 735.3694457919919, "transferred": 881328128, "free_bytes": 6758412288}
+GRAPH {"nodes": 4256, "cpu_seconds": 77.578581, "encoding_cpu_seconds": 30.897818999999995, "wall_seconds": 749.1897425419884, "transferred": 896794624, "free_bytes": 6767181824}
+GRAPH {"nodes": 4288, "cpu_seconds": 78.871302, "encoding_cpu_seconds": 31.518928999999982, "wall_seconds": 757.5523641250038, "transferred": 912261120, "free_bytes": 6765891584}
+GRAPH {"nodes": 4320, "cpu_seconds": 80.213203, "encoding_cpu_seconds": 32.09526299999999, "wall_seconds": 771.7092518749996, "transferred": 928514048, "free_bytes": 8557215744}
+GRAPH {"nodes": 4352, "cpu_seconds": 81.53611, "encoding_cpu_seconds": 32.65804899999999, "wall_seconds": 786.0100477079977, "transferred": 945553408, "free_bytes": 8965808128}
+GRAPH {"nodes": 4384, "cpu_seconds": 82.872722, "encoding_cpu_seconds": 33.23137899999999, "wall_seconds": 801.060704500007, "transferred": 962854912, "free_bytes": 8964218880}
+GRAPH {"nodes": 4416, "cpu_seconds": 84.174791, "encoding_cpu_seconds": 33.801925999999995, "wall_seconds": 821.2989718749886, "transferred": 980680704, "free_bytes": 10424909824}
+GRAPH {"nodes": 4448, "cpu_seconds": 85.404806, "encoding_cpu_seconds": 34.389416, "wall_seconds": 835.6250215419859, "transferred": 997982208, "free_bytes": 10838175744}
+GRAPH {"nodes": 4480, "cpu_seconds": 86.620601, "encoding_cpu_seconds": 34.979168, "wall_seconds": 849.0989147920045, "transferred": 1014497280, "free_bytes": 10818281472}
+GRAPH {"nodes": 4512, "cpu_seconds": 87.902823, "encoding_cpu_seconds": 35.57061900000001, "wall_seconds": 865.0413856249943, "transferred": 1031536640, "free_bytes": 10812002304}
+GRAPH {"nodes": 4544, "cpu_seconds": 89.0223, "encoding_cpu_seconds": 36.16152300000002, "wall_seconds": 876.6552647079807, "transferred": 1045168128, "free_bytes": 10815107072}
+GRAPH {"nodes": 4576, "cpu_seconds": 90.556938, "encoding_cpu_seconds": 36.97070200000002, "wall_seconds": 894.9135082499997, "transferred": 1061683200, "free_bytes": 10802860032}
+GRAPH {"nodes": 4608, "cpu_seconds": 92.129761, "encoding_cpu_seconds": 37.66910600000001, "wall_seconds": 913.8338010830048, "transferred": 1080033280, "free_bytes": 10793304064}
+GRAPH {"nodes": 4640, "cpu_seconds": 93.41156, "encoding_cpu_seconds": 38.288854000000015, "wall_seconds": 927.9127322919958, "transferred": 1097596928, "free_bytes": 10790264832}
+GRAPH {"nodes": 4672, "cpu_seconds": 94.802381, "encoding_cpu_seconds": 38.839027000000016, "wall_seconds": 942.4937959579984, "transferred": 1114636288, "free_bytes": 10790092800}
+GRAPH {"nodes": 4704, "cpu_seconds": 96.167118, "encoding_cpu_seconds": 39.39988300000002, "wall_seconds": 960.6386533330078, "transferred": 1130627072, "free_bytes": 10793713664}
+GRAPH {"nodes": 4736, "cpu_seconds": 97.428994, "encoding_cpu_seconds": 39.950584000000006, "wall_seconds": 974.330860291986, "transferred": 1148452864, "free_bytes": 10791837696}
+GRAPH {"nodes": 4768, "cpu_seconds": 98.656646, "encoding_cpu_seconds": 40.491929999999996, "wall_seconds": 989.8206870419963, "transferred": 1166540800, "free_bytes": 10771529728}
+GRAPH {"nodes": 4800, "cpu_seconds": 99.87461499999999, "encoding_cpu_seconds": 41.03957, "wall_seconds": 1005.3620752499846, "transferred": 1184104448, "free_bytes": 10775752704}
+GRAPH {"nodes": 4832, "cpu_seconds": 101.13478599999999, "encoding_cpu_seconds": 41.56211300000001, "wall_seconds": 1020.3564356669958, "transferred": 1200881664, "free_bytes": 10770993152}
+GRAPH {"nodes": 4864, "cpu_seconds": 102.44563199999999, "encoding_cpu_seconds": 42.11300600000001, "wall_seconds": 1032.4592188749812, "transferred": 1218183168, "free_bytes": 10773991424}
+GRAPH {"nodes": 4896, "cpu_seconds": 103.870171, "encoding_cpu_seconds": 42.71592500000001, "wall_seconds": 1047.1474603749812, "transferred": 1235222528, "free_bytes": 10773065728}
+GRAPH {"nodes": 4928, "cpu_seconds": 105.183443, "encoding_cpu_seconds": 43.273325000000014, "wall_seconds": 1060.0346943330078, "transferred": 1251213312, "free_bytes": 10770145280}
+GRAPH {"nodes": 4960, "cpu_seconds": 106.49971599999999, "encoding_cpu_seconds": 43.81016800000002, "wall_seconds": 1072.5184644580004, "transferred": 1267466240, "free_bytes": 10768392192}
+GRAPH {"nodes": 4992, "cpu_seconds": 107.791697, "encoding_cpu_seconds": 44.364998000000014, "wall_seconds": 1086.6899060419819, "transferred": 1282670592, "free_bytes": 10767024128}
+GRAPH {"nodes": 5000, "cpu_seconds": 108.247446, "encoding_cpu_seconds": 44.48498600000002, "wall_seconds": 1095.4961720829888, "transferred": 1287913472, "free_bytes": 10765692928}
+{
+  "status": "reconstructed source-recipe graph; not recovered author artifact",
+  "node_count": 5000,
+  "neighbors": 15,
+  "anchors": 4,
+  "rule": "mutual",
+  "bridges": [
+    [
+      1253,
+      4286
+    ]
+  ],
+  "excluded_source_episodes": [
+    37,
+    50,
+    73,
+    99,
+    114,
+    153,
+    154,
+    305,
+    307,
+    328,
+    409,
+    411,
+    506,
+    524,
+    527,
+    592,
+    621,
+    625,
+    664,
+    757,
+    761,
+    765,
+    873,
+    902,
+    906,
+    1310,
+    1337,
+    1353,
+    1361,
+    1391,
+    1398,
+    1410,
+    1489,
+    1497,
+    1561,
+    1566,
+    1569,
+    1633,
+    1653,
+    1662,
+    2302,
+    2315,
+    2506,
+    2519,
+    2520,
+    2874,
+    3241,
+    3252,
+    3258,
+    3270,
+    3419,
+    3428,
+    4220,
+    4243,
+    4454,
+    4727,
+    4752,
+    4768,
+    4794,
+    4902,
+    4929,
+    4932,
+    4961,
+    4987,
+    5015,
+    5064,
+    5121,
+    5132,
+    5160,
+    5229,
+    5551,
+    5581,
+    5691,
+    5722,
+    5744,
+    5756,
+    5788,
+    5846,
+    5900,
+    5976,
+    6008,
+    6064,
+    6095,
+    6128,
+    6154,
+    6275,
+    6309,
+    6489,
+    6642,
+    6678,
+    6862,
+    6965,
+    7003,
+    7008,
+    7036,
+    7046,
+    7075,
+    7102,
+    7111,
+    7137,
+    7150,
+    7154,
+    7209,
+    7213,
+    7252,
+    7273,
+    7286,
+    7295,
+    7313,
+    7333,
+    7335,
+    7343,
+    7469,
+    7474,
+    7510,
+    7742,
+    7760,
+    7829,
+    7848,
+    7872,
+    7891,
+    8376,
+    8544,
+    8590,
+    8647,
+    8830,
+    8910,
+    8959,
+    9016,
+    9065,
+    9146,
+    9195,
+    9245,
+    9315,
+    9366,
+    9367,
+    9418,
+    9449,
+    9501,
+    9669,
+    9677,
+    9740,
+    9747,
+    9765,
+    9793,
+    9800,
+    9863,
+    9881,
+    9901,
+    9916,
+    10027,
+    10058,
+    10082,
+    10113,
+    10154,
+    10227,
+    10260,
+    10316,
+    10360,
+    10416,
+    10422,
+    10611,
+    10617,
+    10668,
+    10739,
+    10797,
+    10942,
+    11036,
+    11068,
+    11096,
+    11211,
+    11221,
+    11282,
+    11347,
+    11405,
+    11423,
+    11467,
+    11478,
+    11578,
+    11641,
+    11697,
+    11749,
+    11756,
+    11761,
+    11774,
+    11802,
+    11839,
+    11993,
+    12010,
+    12059,
+    12062,
+    12076,
+    12127,
+    12160,
+    12172,
+    12224,
+    12386,
+    12415,
+    12426,
+    12483,
+    12489,
+    12494,
+    12529,
+    12557,
+    12711,
+    12767,
+    12780,
+    12837,
+    12846,
+    13009,
+    13057,
+    13059,
+    13076,
+    13091,
+    13128,
+    13163,
+    13176,
+    13268,
+    13340,
+    13360,
+    13385,
+    13413,
+    13433,
+    13457,
+    13495,
+    13508,
+    13569,
+    13582,
+    13647,
+    13660,
+    13665,
+    14127,
+    14160,
+    14161,
+    14204,
+    14237,
+    14238,
+    14536,
+    14614,
+    14659,
+    14923,
+    15004,
+    15040,
+    15098,
+    15122,
+    15180,
+    15473,
+    15557,
+    15561,
+    15583,
+    15634,
+    15668,
+    15674,
+    15686,
+    15695,
+    15712,
+    15723,
+    15725,
+    15759,
+    15771,
+    15809,
+    15870,
+    15941,
+    15957,
+    15984,
+    16027,
+    16071,
+    16219,
+    16233,
+    16321,
+    16427,
+    16452,
+    16508,
+    16537,
+    16598,
+    16627,
+    16892,
+    16974,
+    16983,
+    17307,
+    17347,
+    17397,
+    17403,
+    17432,
+    17438,
+    17551,
+    17713,
+    17718,
+    17793,
+    17972,
+    18055,
+    18058,
+    18283,
+    18285,
+    18586,
+    18587,
+    18600
+  ],
+  "source_node_file_sha256": "d1f16a07acbfdc579e6877e9e4c9d66f301cc67128439adcd323bc701b5c126b",
+  "graph_sha256": "0c5edbbe51e4e0a8c5eb502ae0d7d3f4160cd50bfa4a4366a3074518262c47b2",
+  "node_latents_sha256": "fb99e7df9a74a9fa9983bb4febfc3c0eb82b2cb22fbe03e1a41d13cc74a6c7c3",
+  "graph_cpu_seconds": 15.248102000000003,
+  "cpu_seconds": 123.625496,
+  "wall_seconds": 1111.1012499170029,
+  "transferred": 1287913472,
+  "free_bytes": 10713227264,
+  "distance_storage": "lossless lower triangle plus any asymmetric float32 entries",
+  "packed_roundtrip_bitwise_exact": true,
+  "asymmetric_entries": 0,
+  "full_distance_float32_sha256": "f9de5d3f9e62130704fadb12ca1774eb06f5ad9fb5fbc157bd705149f065af47"
+}

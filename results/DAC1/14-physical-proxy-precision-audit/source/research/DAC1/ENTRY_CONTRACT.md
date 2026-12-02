@@ -1,0 +1,11 @@
+# DAC1 entry and access gate
+
+This is a candidate-method investigation, not another unrestricted problem-discovery phase. The accepted AB4 snapshot is immutable. Scientific execution uses a separate serial1,800-CPU-s ledger. All failures and imports are charged; reserve at least100 s for final analysis. No full archive download may violate the5-GiB reserve; use legitimate source byte-range access and bounded transport caching.
+
+Initial read-only source/theorem verification exposes aggregate published results, not local calibration/evaluation outcomes. PushT offset100 is the initial target (native episode budget200; no altered success). Retain original CEM300×30/30 elites,5 model steps×5 primitive actions, native action transform, frozen original checkpoint and source graph5000/mutual15/four anchors. Graph feasibility is checked rather than reducing graph size. The full published history protocol must be represented explicitly; first solve has one frame, later solves use executed history where implemented.
+
+Prospective ordering: use published pair-seed0 offset100 pairs in source order, selecting distinct episodes. Freeze exact episode-separated development/calibration/evaluation assignments and candidate shortlist before accessing any local outcome. Sample sizes will be set from source-only access/CPU feasibility, preserving at least600 CPU seconds for fitting and actual matched evaluations. No episode is reassigned based on outcomes.
+
+Before fitting, require an explicit development-only headroom gate: realized-latent oracle or corrected-cost selection must show physical improvement on the common shortlist, and the effect must not be entirely explained by already adequate physical readout limitations. The gate is diagnostic, not a statistical novelty certificate. Use no evaluation outcome to tune the model, interval, shortlist or threshold. Pin all gates and model choices before fitting/outcomes.
+
+Budget planning: access, simulator/model conformance and graph up to350 CPU s; development/calibration queries provisionally500; matched controller evaluations600; prototype/verification/analysis and contingency350. Actual ledger governs. No full-model training, neural architecture, broader task search or implicit follow-on phase.

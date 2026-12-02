@@ -1,0 +1,75 @@
+{
+  "context_checks": [
+    {
+      "pair": 0,
+      "stage": "development",
+      "effective_actions_exact": true,
+      "retention_matches_full_search": true,
+      "native_success_exact": true,
+      "ngc_float64_reference_max_difference": 2.805315885723303e-05
+    },
+    {
+      "pair": 1,
+      "stage": "development",
+      "effective_actions_exact": true,
+      "retention_matches_full_search": true,
+      "native_success_exact": true,
+      "ngc_float64_reference_max_difference": 4.272684711281727e-05
+    },
+    {
+      "pair": 2,
+      "stage": "development",
+      "effective_actions_exact": true,
+      "retention_matches_full_search": true,
+      "native_success_exact": true,
+      "ngc_float64_reference_max_difference": 3.191649879852321e-05
+    },
+    {
+      "pair": 3,
+      "stage": "development",
+      "effective_actions_exact": true,
+      "retention_matches_full_search": true,
+      "native_success_exact": true,
+      "ngc_float64_reference_max_difference": 1.2942938127480375e-05
+    },
+    {
+      "pair": 4,
+      "stage": "development",
+      "effective_actions_exact": true,
+      "retention_matches_full_search": true,
+      "native_success_exact": true,
+      "ngc_float64_reference_max_difference": 4.084288821104565e-05
+    },
+    {
+      "pair": 5,
+      "stage": "development",
+      "effective_actions_exact": true,
+      "retention_matches_full_search": true,
+      "native_success_exact": true,
+      "ngc_float64_reference_max_difference": 2.1282454859772315e-05
+    },
+    {
+      "pair": 6,
+      "stage": "development",
+      "effective_actions_exact": true,
+      "retention_matches_full_search": true,
+      "native_success_exact": true,
+      "ngc_float64_reference_max_difference": 3.6366402170529e-05
+    },
+    {
+      "pair": 7,
+      "stage": "development",
+      "effective_actions_exact": true,
+      "retention_matches_full_search": true,
+      "native_success_exact": true,
+      "ngc_float64_reference_max_difference": 0.00011013683086957826
+    }
+  ],
+  "native_transition_checks": 3200,
+  "ngc_max_reference_difference": 0.00011013683086957826,
+  "graph_packed_roundtrip_exact": true,
+  "metric_band_fixtures": 100,
+  "metric_max_roundoff_violation": 0.0,
+  "all_checks_passed": true,
+  "claim": "Independent arithmetic/source checks, not independent population replication or originality certification."
+}

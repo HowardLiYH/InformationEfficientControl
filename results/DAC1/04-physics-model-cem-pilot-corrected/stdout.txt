@@ -1,0 +1,54 @@
+pygame 2.6.1 (SDL 2.28.4, Python 3.11.7)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+CEM solve time: 12.7695 seconds
+{
+  "pymunk": "7.3.0",
+  "pygame": "2.6.1",
+  "shapely": "2.1.2",
+  "numerical_threads": 1,
+  "interop_threads": 1,
+  "rest_start_state_difference": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "initial_source_render_pixel_max_difference": 80,
+  "initial_source_render_mean_abs_difference": 0.38081287202380953,
+  "complete_contact_replay_bitwise_exact": true,
+  "effective_action_and_native_threshold_checks": true,
+  "two_frame_encode_cpu_seconds": 0.05876600000000032,
+  "batch_single_max_difference": 5.9604644775390625e-06,
+  "full_l2_search": {
+    "cpu_seconds": 11.627137,
+    "model_scoring_sequences": 9001,
+    "ngc_or_l2_objective_scores": 9001,
+    "mean_score": 190.06356811523438,
+    "best_score": 188.57354736328125,
+    "best_index": 0,
+    "optimization_residual": 0.0,
+    "source_indices": [
+      8973,
+      8747,
+      8949,
+      8709,
+      8936,
+      8830,
+      8735,
+      8739,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "history_frames": 1
+  },
+  "history_three_frames_two_real_action_blocks": true
+}

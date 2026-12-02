@@ -1,0 +1,41 @@
+{
+  "all_checks_passed": true,
+  "absolute_tolerance_pixels": 0.001,
+  "tolerance_reason": "Author goal centroid uses float32 trigonometry/products; independent quadrature changes arithmetic order. Sub-millipixel tolerance is below physical proxy changes and native20px tolerance.",
+  "checked_candidate_endpoints": 128,
+  "reference": "Area-weighted2x2 Gauss quadrature on each native T rectangle; no reuse of author centroid/moment functions.",
+  "results": [
+    {
+      "pair": "pair-0",
+      "max_abs_difference": 1.153561470346176e-06
+    },
+    {
+      "pair": "pair-1",
+      "max_abs_difference": 9.396287055096764e-07
+    },
+    {
+      "pair": "pair-2",
+      "max_abs_difference": 4.113192545673883e-06
+    },
+    {
+      "pair": "pair-3",
+      "max_abs_difference": 7.499203036331892e-06
+    },
+    {
+      "pair": "pair-4",
+      "max_abs_difference": 5.2415935556382465e-06
+    },
+    {
+      "pair": "pair-5",
+      "max_abs_difference": 1.3782295184228133e-05
+    },
+    {
+      "pair": "pair-6",
+      "max_abs_difference": 8.117386897765755e-06
+    },
+    {
+      "pair": "pair-7",
+      "max_abs_difference": 1.7402131788912811e-06
+    }
+  ]
+}

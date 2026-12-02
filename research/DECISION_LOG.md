@@ -211,3 +211,13 @@ Seventeen successful scientific runs, 45 solves, 405,000 candidate action/cost r
 # DAC1 entry — 2026-12-02
 
 Accept AB4 at `47bbc9e25ba28aff628a8d771c65a9f86ecc14b9`; close TwoRoom. The user authorizes one frozen-world-model PushT calibration prototype conditional on physical decision headroom, under a fresh 1,800 scientific CPU-second ceiling. Preserve source history, native thresholds, complete contact replay, full NGC graph and 300×30 CEM budget. Source-order episode identities and the headroom contract were committed before local planner outcomes. The pre-outcome clarification corrects a cost-direction wording error and specifies uncertainty scales; no outcomes motivated it. No theorem or algorithm is claimed novel. Private main delivery is authorized.
+
+
+## DAC1 close — 2026-12-02
+
+1. Verify the official PushT model, source observations, action statistics, native simulator/history and full5,000-node NGC recipe; preserve source/pixel and checkpoint-training limitations.
+2. Execute the fixed8-context initial-query experiment:128 physical candidate replays,72,008 model-scored sequences including final means. The proxy gate fails (1/8 improvements, mean191.568→197.750px, no native hits).
+3. Independent arithmetic confirms actions, retention, NGC and native success. Preserve the first overly strict physical-proxy audit tolerance; corrected area integration agrees within1.38e-5px.
+4. Post-hoc visual/native-state review finds that the published workload proxy is nonzero at the exact goal. Realized-NGC selection slightly improves native error means. Preserve this mixed result and the original gate; do not manufacture a positive or a decisive negative conclusion.
+5. Do not execute the conditional fit/calibration/evaluation path. No contribution is validated. The specific remaining evidence requirement is native-goal-aligned prospective closed-loop headroom, subject to scientific review.
+6. Close19 retained runs at398.814955 CPU seconds. Preserve external storage-event evidence, all failed attempts and all historical results. Commit/push private main and stop; no implicit new phase.

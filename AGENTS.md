@@ -1,6 +1,6 @@
-# Current phase: DAC1 authorized
+# Current phase: DAC1 complete; scientific execution stopped
 
-Read governance/DAC1_AUTHORIZATION.md and research/DAC1/ENTRY_CONTRACT.md. New bounded PushT candidate-calibration investigation:1,800 scientific CPU seconds, one worker/thread,5-GiB reserve, frozen world model; lightweight calibration fitting only after a development headroom gate. Preserve all earlier science; private-main commits/pushes authorized. Complete evidence and return for review. No TwoRoom reopening.
+Read research/DAC1/SCIENTIFIC_REPORT.md. The frozen8-context proxy gate failed; native-error means improved slightly and the proxy is not a native goal distance.19 retained runs,398.814955/1,800 scientific CPU seconds. Conditional fitting and evaluation remain unexecuted. Only integrity/documentation/private-main commit/push and scientific review remain authorized. Do not launch a revised gate, more contexts, training, architecture changes or another application from unused budget. Preserve all prior evidence. User-authorized direct private-main delivery requires no pre-push inspection.
 
 ## Preserved AB4 stop
 

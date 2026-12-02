@@ -1,16 +1,16 @@
-# DAC1 active — decision-aware calibration on PushT
+# DAC1 complete for scientific review
 
-- [x] Accept AB4 and close TwoRoom; preserve all historical evidence.
-- [x] Freeze offset100 source-episode split and common-shortlist headroom/prototype contract before outcomes.
-- [x] Pin official checkpoint, source simulator, action statistics and legitimate selective source access.
-- [x] Verify native success, effective actions, exact contact replay and three-frame history; measure complete CEM CPU cost.
-- [ ] Finish all prospective source inputs and full source-defined 5,000-node NGC reconstruction.
-- [ ] Execute eight-context development headroom gate before deciding whether to fit.
-- [ ] Conditional: fit/calibrate the two matched regressions, freeze artifacts and evaluate independent source episodes.
-- [ ] Record actual results, uncertainty limitations, targeted prior-art assessment and contribution decision.
-- [ ] Verify historical preservation; commit/push private main; stop for scientific review.
+- [x] Accept AB4 and close TwoRoom; preserve historical evidence.
+- [x] Freeze source-episode split, shortlist, gate and prototype before local outcomes.
+- [x] Verify official checkpoint, selective source access, native physics/actions/contact replay/history and full5,000-node graph.
+- [x] Execute all8 development contexts and128 candidate replays under the unchanged search budget.
+- [x] Apply the frozen gate: failed; conditional fitting, calibration and evaluation remain unexecuted.
+- [x] Independently check actions, retention, NGC, native thresholds and physical proxy; preserve the failed precision-audit attempt.
+- [x] Document the post-hoc metric limitation and mixed native-error evidence without changing the gate.
+- [x] Complete results, provenance, resource reconciliation and contribution decision.
+- [x] Package authorized private-main delivery; stop for scientific review.
 
-The access timeout and initial package-bootstrap failure are retained and charged. They do not alter pair selection or scientific thresholds.
+19 retained runs;398.814955/1,800 scientific CPU seconds. No learner fit or full-episode prototype result. Calibration/evaluation episodes retain source inputs only. Unused CPU does not authorize a revised gate or further campaign.
 
 ## Preserved AB4 progress
 
