@@ -76,4 +76,3 @@ The repository is independent and initially private. Stop after committing R1 de
 # Current R3B status
 
 R3B is complete for review: C* locally proved, originality unresolved. See research/R3B_REVIEW.md and governance/MATHEMATICAL_PRIOR_ART_REQUIREMENT.md. The historical scope below is preserved. ApplicationBridge has its own explicitly authorized branch and resource ceiling; no latent training was introduced into R3B.
-

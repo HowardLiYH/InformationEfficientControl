@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-02",
+  "mutable_administrative_files": [
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    "decision.md",
+    "literature/MATHEMATICAL_PROVENANCE.md",
+    "literature/README.md",
+    "literature/REFERENCES.bib",
+    "research/DECISION_LOG.md",
+    "research/OBJECTIVES_SCOPE.md",
+    "research/PROGRESS.md"
+  ],
+  "snapshot_checks": {
+    "e158036fad35a61f6b5258cf4f8e2e041935075b": {
+      "unchanged_scientific_and_source_files": 642,
+      "mismatches": []
+    },
+    "34d35994b2848376ce42bd73f1f55e43db662bef": {
+      "unchanged_scientific_and_source_files": 226,
+      "mismatches": []
+    }
+  },
+  "branches": [
+    {
+      "ref": "refs/heads/codex/application-bridge",
+      "commit": "e158036fad35a61f6b5258cf4f8e2e041935075b",
+      "ancestor_of_main": true
+    },
+    {
+      "ref": "refs/heads/codex/r1-foundations",
+      "commit": "adccb3c8962847cced188996b493b25aa73e540b",
+      "ancestor_of_main": true
+    },
+    {
+      "ref": "refs/heads/codex/r2a-informativity",
+      "commit": "26ed94a42c3fb012acc00baefc7c62cac9055e92",
+      "ancestor_of_main": true
+    },
+    {
+      "ref": "refs/heads/codex/r2b-performance",
+      "commit": "ada7719325f573ee08e92eaab18d9aa08065e1dd",
+      "ancestor_of_main": true
+    },
+    {
+      "ref": "refs/heads/codex/r3a-near-optimal",
+      "commit": "9aee459ad54eeafb22d2b3be9719fa84fc1e3f86",
+      "ancestor_of_main": true
+    },
+    {
+      "ref": "refs/heads/codex/r3b-finite-radius",
+      "commit": "34d35994b2848376ce42bd73f1f55e43db662bef",
+      "ancestor_of_main": true
+    },
+    {
+      "ref": "refs/heads/main",
+      "commit": "12e8db2676a5e2de136a5d9733c4d4b41bf12b16",
+      "ancestor_of_main": true
+    },
+    {
+      "ref": "refs/remotes/origin/codex/application-bridge",
+      "commit": "e158036fad35a61f6b5258cf4f8e2e041935075b",
+      "ancestor_of_main": true
+    },
+    {
+      "ref": "refs/remotes/origin/codex/r1-foundations",
+      "commit": "f17a77525e29bbbedcf344148b7587d70af9b70b",
+      "ancestor_of_main": true
+    },
+    {
+      "ref": "refs/remotes/origin/codex/r2a-informativity",
+      "commit": "26ed94a42c3fb012acc00baefc7c62cac9055e92",
+      "ancestor_of_main": true
+    },
+    {
+      "ref": "refs/remotes/origin/codex/r2b-performance",
+      "commit": "ada7719325f573ee08e92eaab18d9aa08065e1dd",
+      "ancestor_of_main": true
+    },
+    {
+      "ref": "refs/remotes/origin/codex/r3a-near-optimal",
+      "commit": "9aee459ad54eeafb22d2b3be9719fa84fc1e3f86",
+      "ancestor_of_main": true
+    },
+    {
+      "ref": "refs/remotes/origin/codex/r3b-finite-radius",
+      "commit": "34d35994b2848376ce42bd73f1f55e43db662bef",
+      "ancestor_of_main": true
+    }
+  ],
+  "initial_check": "First audit flagged .gitignore because it adds the AB1 cache exclusion relative to R3B. Retained cache exclusion as administrative difference; no scientific artifact differed.",
+  "note": "Administrative merge integrity only; no scientific execution."
+}

@@ -52,4 +52,3 @@ Read `governance/R3B_AUTHORIZATION.md` and `governance/MATHEMATICAL_PRIOR_ART_RE
 All earlier scientific artifacts, including invalid attempts and the linear-representation appendix, are frozen. Update current indices/logs, and use an R3B conjecture register instead of rewriting R3A history. A failed conjecture or related literature is not an automatic stop condition for the program. Explicitly note that one nonzero-input exact transition identifies the entire single actuator in the known-drift model; this is post-data deployment regret, not a demonstrated acquisition bottleneck.
 
 ## Earlier instructions, preserved as phase history
-
