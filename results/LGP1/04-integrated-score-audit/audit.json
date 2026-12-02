@@ -1,0 +1,20 @@
+{
+  "all_checks_passed": true,
+  "old_context_only": true,
+  "score_bridge_checks": {
+    "SE": {
+      "max_reference_score_error": 1.7763568394002505e-15,
+      "max_batch_feature_difference": 9.546922450454076e-05,
+      "model_candidates": 16,
+      "finite": true
+    },
+    "SPO": {
+      "max_reference_score_error": 1.7763568394002505e-15,
+      "max_batch_feature_difference": 9.546922450454076e-05,
+      "model_candidates": 16,
+      "finite": true
+    }
+  },
+  "partition_invariant_scores": true,
+  "physical_outcomes_accessed": false
+}

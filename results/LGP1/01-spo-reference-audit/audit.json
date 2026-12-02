@@ -1,0 +1,11 @@
+{
+  "all_checks_passed": true,
+  "random_fixtures": 120,
+  "max_oracle_loss_difference": 0.0,
+  "max_subgradient_finite_difference_error": 6.086224857426714e-10,
+  "small_qp_primal_dual_gap": -6.5503158452884236e-15,
+  "reference": "Elmachtoub-Grigas v5 Def3/Prop3; author solver/sgd.jl at4002e9fe94a539c95d1e7520afd4f84d3063adf8, lines110\u2013140",
+  "original_julia_executed": false,
+  "reference_status": "Independently implemented finite-simplex oracle arithmetic matching inspected author gradient; not execution of the Julia package.",
+  "claim": "Established loss and standard convex duality, not new mathematics."
+}

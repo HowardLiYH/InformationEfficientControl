@@ -1,3 +1,9 @@
+# LGP1 established-method implementation verification
+
+[Source/proof register](LGP1_TARGETED_VERIFICATION.md) records the implemented SPO+ specialization and TRM-inspired integration boundary. No original method/theorem claim.
+
+## Preserved literature-review index
+
 # Post-DAC3 literature-guided improvement review
 
 [Reading register](DAC_LITERATURE_READING_REGISTER.md) · [synthesis and recommendations](../research/DAC_LITERATURE_FOLLOWUP.md). Seven primary papers address related loss, planning, distribution-shift and uncertainty limitations. Exact versions, source pins and proof-reading limits are recorded. No experiment or implementation change; no validated new method or theorem.

@@ -1,0 +1,212 @@
+VALIDATED SE 0.01 0
+VALIDATED SE 0.01 1
+VALIDATED SE 0.01 2
+VALIDATED SE 0.1 0
+VALIDATED SE 0.1 1
+VALIDATED SE 0.1 2
+VALIDATED SE 1.0 0
+VALIDATED SE 1.0 1
+VALIDATED SE 1.0 2
+VALIDATED SPO 0.01 0
+VALIDATED SPO 0.01 1
+VALIDATED SPO 0.01 2
+VALIDATED SPO 0.1 0
+VALIDATED SPO 0.1 1
+VALIDATED SPO 0.1 2
+VALIDATED SPO 1.0 0
+VALIDATED SPO 1.0 1
+VALIDATED SPO 1.0 2
+{
+  "groups": 21,
+  "pools": 143,
+  "labels": 2288,
+  "pools_per_group": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1,
+    "16": 1,
+    "17": 37,
+    "18": 34,
+    "19": 28,
+    "20": 27
+  },
+  "features": 28,
+  "fold_rule": "pair modulo3",
+  "lambda_grid": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "selected_lambdas": {
+    "SE": 1.0,
+    "SPO": 1.0
+  },
+  "validation_aggregates": [
+    {
+      "loss": "SE",
+      "lambda_": 0.01,
+      "regret": 1.3068021367862548,
+      "sign_accuracy": 0.6582164672619634,
+      "spearman": 0.42886762726751304,
+      "elite_top3_mean_regret": 1.0704112086441864,
+      "elite_top3_best_regret": 0.7966452439637147,
+      "rmse": 4.05255035147046,
+      "pair_rmse": 3.084070775466633
+    },
+    {
+      "loss": "SE",
+      "lambda_": 0.1,
+      "regret": 1.050882303603698,
+      "sign_accuracy": 0.6999476504178146,
+      "spearman": 0.5373865022905023,
+      "elite_top3_mean_regret": 0.7415327918667316,
+      "elite_top3_best_regret": 0.6609209158222926,
+      "rmse": 3.4341315671551964,
+      "pair_rmse": 2.7841890785374748
+    },
+    {
+      "loss": "SE",
+      "lambda_": 1.0,
+      "regret": 0.4920639274362452,
+      "sign_accuracy": 0.730623202538061,
+      "spearman": 0.5879293570375479,
+      "elite_top3_mean_regret": 0.35237271088945077,
+      "elite_top3_best_regret": 0.34115153696559936,
+      "rmse": 2.999043522571943,
+      "pair_rmse": 2.772562909999359
+    },
+    {
+      "loss": "SPO",
+      "lambda_": 0.01,
+      "regret": 1.2069204492997803,
+      "sign_accuracy": 0.6817009179044783,
+      "spearman": 0.4610616848912845,
+      "elite_top3_mean_regret": 0.9954439229309544,
+      "elite_top3_best_regret": 0.7805096513979195,
+      "rmse": 5.17100294741933,
+      "pair_rmse": 4.00911954508246
+    },
+    {
+      "loss": "SPO",
+      "lambda_": 0.1,
+      "regret": 1.1191921688755802,
+      "sign_accuracy": 0.6844192175045051,
+      "spearman": 0.464744274345249,
+      "elite_top3_mean_regret": 0.9724265257353212,
+      "elite_top3_best_regret": 0.7709986402479646,
+      "rmse": 3.9726331236110144,
+      "pair_rmse": 3.308750985845504
+    },
+    {
+      "loss": "SPO",
+      "lambda_": 1.0,
+      "regret": 0.7442224336354435,
+      "sign_accuracy": 0.7176315077679093,
+      "spearman": 0.5690824785063566,
+      "elite_top3_mean_regret": 0.4600316416356784,
+      "elite_top3_best_regret": 0.39895403510302263,
+      "rmse": 2.9386987234252486,
+      "pair_rmse": 2.696816185377862
+    }
+  ],
+  "ngc_development_group_regret": [
+    {
+      "pair": 0,
+      "regret": 0.0
+    },
+    {
+      "pair": 1,
+      "regret": 0.0
+    },
+    {
+      "pair": 2,
+      "regret": 0.47863350915977776
+    },
+    {
+      "pair": 3,
+      "regret": 0.5631545178305917
+    },
+    {
+      "pair": 4,
+      "regret": 0.33185664537207415
+    },
+    {
+      "pair": 5,
+      "regret": 0.23913189934029244
+    },
+    {
+      "pair": 6,
+      "regret": 0.03558308757247475
+    },
+    {
+      "pair": 7,
+      "regret": 0.15440120548145675
+    },
+    {
+      "pair": 8,
+      "regret": 0.7329514922188025
+    },
+    {
+      "pair": 9,
+      "regret": 0.0
+    },
+    {
+      "pair": 10,
+      "regret": 0.09971090932887083
+    },
+    {
+      "pair": 11,
+      "regret": 0.0
+    },
+    {
+      "pair": 12,
+      "regret": 0.2746429334098526
+    },
+    {
+      "pair": 13,
+      "regret": 1.028273261364867
+    },
+    {
+      "pair": 14,
+      "regret": 0.3252497412805533
+    },
+    {
+      "pair": 15,
+      "regret": 0.02125670188479223
+    },
+    {
+      "pair": 16,
+      "regret": 1.4379017722489262
+    },
+    {
+      "pair": 17,
+      "regret": 2.1382682405589652
+    },
+    {
+      "pair": 18,
+      "regret": 0.6059931199524402
+    },
+    {
+      "pair": 19,
+      "regret": 0.6226042111608951
+    },
+    {
+      "pair": 20,
+      "regret": 0.7976937037321709
+    }
+  ],
+  "evaluation_accessed": false
+}

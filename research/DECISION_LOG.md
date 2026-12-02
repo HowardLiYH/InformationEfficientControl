@@ -1,3 +1,12 @@
+# LGP1 continuous cycle — 2026-12-02
+
+- LGP1-01: freeze all five arms, two next source-order pairs and one cumulative resource contract at e58fd4f.
+- LGP1-02: preserve the six-stage roadmap amendment; complete stages2–4 without efficacy gates or intermediate review stops.
+- LGP1-03: fit both losses on143 historical pools/21 groups. Both select lambda1; SPO+ development regret is worse than SE. This does not cancel evaluation.
+- LGP1-04: formula/oracle, small dual, inherited-CEM and actual integrated-score bridge checks pass. Freeze coefficients and sources before new outcomes. Adaptation, not TRM reproduction.
+
+## Preserved earlier decisions
+
 # Literature-only follow-up decisions — 2026-12-02
 
 - LF-01: follow the user's explicit request to read comparable work before further algorithm development. Start no experiment, fit or new phase.

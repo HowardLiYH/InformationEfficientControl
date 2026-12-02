@@ -1,3 +1,9 @@
+# LGP1 implementation provenance
+
+LGP1-M1 reuses LF-M1 below exactly: finite-set SPO+ loss, max-affine convexity and selected-regret upper bound. **Standard consequence**; Elmachtoub–Grigas v5 Definition3/Proposition3/Appendix B.3 fully imply it. Assumptions: a fixed finite nonempty pool, finite real scores/costs, consistent argmin ties; no distributional premise is needed for the pointwise inequality. Independent oracle/subgradient and small primal–dual checks passed; no originality uncertainty warrants promotion. Epigraph formulation and regularization are established convex optimization. Exact statement, proof, source pins and empirical limitations: [method](../research/LGP1/METHOD_AND_VERIFICATION.md) and [targeted register](LGP1_TARGETED_VERIFICATION.md). Controller efficacy remains untested at this freeze; no new theorem or policy guarantee.
+
+## Preserved prior provenance
+
 # Post-DAC3 literature-only provenance
 
 ## LF-M1 — SPO loss properties

@@ -4,7 +4,40 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Current review — learn from established methods before further development
+## Current cycle — decision-focused fitting and search-integrated planning
+
+LGP1 executes stages2–4 continuously under one additional1,800-scientific-CPU-second budget. Five matched arms separate squared-error versus SPO+ fitting and final-shortlist versus CEM-integrated use, with full NGC-best as reference. Two new source episodes are prospectively fixed. Frozen world model, native PushT goal, action consistency, best retention and history remain unchanged. This is an attributed lightweight adaptation, not a TRM reproduction or novel loss.
+
+| Stage | Roadmap | Execution policy |
+|---|---|---|
+| 1 | Literature and implementation-contract verification | Substantially complete; targeted verification continues |
+| 2 | SPO+ decision-focused fitting | Authorized; grouped development fitting complete |
+| 3 | TRM-inspired search-integrated scoring | Authorized; implementation and correctness checks |
+| 4 | Actual matched closed-loop evaluation | Authorized; complete the frozen comparisons, then scientific review |
+| 5 | PRISM-inspired proposal guidance | Conditional assessment only; no automatic implementation |
+| 6 | Long-horizon value learning or hierarchical planning | Conditional assessment only; no automatic training |
+
+No review stop between stages2–4. Negative fitting results do not gate evaluation. Only correctness, execution blockers or resource exhaustion can stop the bounded cycle early. [Contract](research/LGP1/EXPERIMENTAL_CONTRACT.md) · [checklist](research/LGP1/PROGRESS.md) · [continuous-execution amendment](governance/LGP1_CONTINUOUS_EXECUTION_AMENDMENT.md).
+
+```mermaid
+flowchart LR
+  D[Historical episode-grouped replay labels] --> H[Matched SE and SPO+ linear heads]
+  O[Images and executed history] --> W[Frozen LeWM and full NGC]
+  W --> C[Action-consistent CEM]
+  H --> I[Fixed score throughout CEM]
+  I --> C
+  C --> B[Best retained and 16-plan shortlist]
+  H --> R[Same score for final reranking]
+  B --> R
+  B --> X[Execute selected plan and replan]
+  R --> X
+  B -. evaluator only .-> E[Physical replay and native metrics]
+  X --> O
+```
+
+The two head-use paths are separate experimental arms. Physical outcomes never choose deployed actions. The following sections preserve historical phase conclusions.
+
+## Accepted review — learn from established methods before further development
 
 The [post-DAC3 literature review](research/DAC_LITERATURE_FOLLOWUP.md) compares seven closely relevant primary papers and selected author code. Prioritize TRM as the closest planning/readout reference and SPO/SPO+ as an established training-objective reference. These are options for scientific discussion, not demonstrated improvements or a new combined method. [Versioned reading/source register](literature/DAC_LITERATURE_READING_REGISTER.md).
 

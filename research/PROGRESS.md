@@ -1,3 +1,9 @@
+# Current progress — LGP1 continuous stages2–4
+
+[Detailed checklist](LGP1/PROGRESS.md). Literature/contract verification is complete, matched grouped heads are fitted, and search integration is undergoing verification. Complete all prospectively specified controller comparisons regardless of unfavorable preliminary fit results, subject to correctness and the cumulative resource cap. Stages5–6 remain conditional assessments, not execution authority.
+
+## Preserved literature-review progress
+
 # Post-DAC3 literature-only review complete
 
 - [x] Read targeted primary methods and relevant positive/negative outcomes against DAC3's actual implementation.
