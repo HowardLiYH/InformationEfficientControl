@@ -1,0 +1,74 @@
+[
+  {
+    "label": "iteration0-candidate0",
+    "distance_px": 59.7716178894043,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 308.0596923828125,
+    "raw_score": 375.3347473144531,
+    "effective_score": 375.3347473144531,
+    "raw_latent_error": 3.9685325622558594,
+    "effective_latent_error": 3.9685332775115967,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "iteration0-candidate1",
+    "distance_px": 44.42112350463867,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 345.9289245605469,
+    "raw_score": 365.49774169921875,
+    "effective_score": 365.49774169921875,
+    "raw_latent_error": 3.9391374588012695,
+    "effective_latent_error": 3.9391379356384277,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "iteration0-candidate2",
+    "distance_px": 44.50110626220703,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 357.5050964355469,
+    "raw_score": 366.5965270996094,
+    "effective_score": 366.59661865234375,
+    "raw_latent_error": 4.14793586730957,
+    "effective_latent_error": 4.1479363441467285,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "returned-mean",
+    "distance_px": 0.09113926440477371,
+    "terminal_success": true,
+    "any_step_success": true,
+    "first_success_step": 17,
+    "actual_score": 0.14928334951400757,
+    "raw_score": 4.595037460327148,
+    "effective_score": 4.595037460327148,
+    "raw_latent_error": 2.1817779541015625,
+    "effective_latent_error": 2.1817786693573,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  }
+]

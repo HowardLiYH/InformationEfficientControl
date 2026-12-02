@@ -4,9 +4,24 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. The current question is whether learned representations retain information needed for downstream control, and whether the predictor and planner use that information reliably. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Current phase — AB2 authorized
+## Current result — AB2 complete; private main
 
-AB2 compares unchanged LeWM/CEM, effective-action scoring, and established bound-respecting CEM. See [authorization](governance/AB2_AUTHORIZATION.md). All research branches are consolidated into `main`; future authorized deliverables are committed and pushed there directly. Scientific phase boundaries and private visibility remain in force.
+All research branches are integrated into `main`, the default branch. Future authorized deliverables are committed and pushed there directly without a pre-push inspection request. Frozen snapshots and scientific phase limits remain preserved.
+
+The matched LeWM/TwoRoom study completed **five pairs × two planner seeds × three baselines**, with the original 300/30/30 search budget and full 50-step episode limit. On the four prospective pairs: original B0 succeeds 7/8, effective-action scoring B1 succeeds 8/8, and PETS bounded CEM B2 succeeds 6/8. On the development pair the counts are 1/2, 0/2, 0/2. These are small source-distribution diagnostics, not certified training holdouts or evidence of general superiority.
+
+A concrete residual survives bounded actions: the returned CEM mean can discard an already evaluated sequence that physically reaches the goal. Best-candidate retention is established prior art. Latent readout reversals also remain; representation information loss is unestablished. NGC was not executed without a verified graph/checkpoint artifact. No original method or theorem is claimed.
+
+| AB2 deliverable | Purpose |
+|---|---|
+| [Action-interface audit](research/AB2/ACTION_INTERFACE_AUDIT.md) | Source conventions, exact transformations, normalized bounds and history |
+| [Frozen matched contract](research/AB2/MATCHED_BASELINE_CONTRACT.md) | Prospective pairs, seeds, budget, candidate pools and calibration split |
+| [Baseline results](research/AB2/BASELINE_RESULTS.md) | Full episodes, rankings, saturation and calibrated finite-pool bounds |
+| [Residual failure analysis](research/AB2/RESIDUAL_FAILURE_ANALYSIS.md) | Saved-candidate witnesses and limits of component attribution |
+| [Scientific decision](research/AB2/SCIENTIFIC_DECISION.md) | One existing-method baseline gate before original development |
+| [Raw evidence and reproduction](results/AB2/README.md) | All 45 solves/405,000 action-cost records, 17 runs and CPU ledger |
+
+Scientific CPU: **557.160866 /1,800 seconds**, one worker and configured numerical thread. No training, GPU, paid compute, historical scientific edits or AB3 execution. Only 3/30 calibrated comparison envelopes improve on the trivial observed pool range, and all remain retrospective finite-set statements.
 
 ## Accepted AB1 result
 
@@ -16,7 +31,7 @@ Actual frozen-model planning and simulator replay completed on the **single LeWM
 
 This is a one-pair **CPU-port development diagnostic**, not a full benchmark reproduction. The original Reacher graph/cache path remains unresolved. Recorded physical states replay exactly; a one-level uint8 rendering discrepancy and CPU-library differences remain explicit limitations. Scientific CPU used: **31.347004 / 1,800 seconds**, including failures and audits. No training, new planner variant, encoder/readout modification or GPU execution occurred. R3B remains a candidate theoretical note pending independent correctness and originality review.
 
-## Agreed workflow and AB1 objectives
+## Agreed research workflow
 
 **Principal direction: control-relevant decision reliability in latent world models.** Keep LeWM/NGC as the initial framework. Performance certification supports this investigation; information acquisition becomes active only if limited observations are shown to be a bottleneck.
 
@@ -25,11 +40,14 @@ flowchart LR
   O[Observation history and image goal] --> E[Frozen encoder]
   E --> P[Existing CEM planner]
   P --> U[Candidate action sequences]
-  U --> W[Frozen latent predictor]
+  U -->|B0 proposed actions| W[Frozen latent predictor]
+  U --> A0[Effective-action transform for B1 and B2]
+  A0 --> W
   W --> Z[Predicted terminal latent]
   Z --> C[Existing latent cost]
   C --> P
-  U --> S[Independent physical simulator replay]
+  U --> X[Inverse normalization and physical saturation]
+  X --> S[Independent physical simulator replay]
   S --> I[Actual terminal image]
   I --> E2[Same frozen encoder]
   E2 --> A[Actual terminal latent cost]
@@ -39,14 +57,14 @@ flowchart LR
   J --> D
 ```
 
-Simulator state and physical costs are evaluator-only information. The planner uses its original observation and action interface. For the same action sequences, compare predicted and realized latents, both latent costs, and physical performance. Use candidate-level errors, local readout margins and finite-candidate performance comparisons to distinguish prediction mismatch, readout calibration, representation ambiguity and optimization limitations. A correlation or a failed sufficient condition is not causal attribution. No new encoder, decoder, readout or learner is introduced in AB1.
+Simulator state and physical costs are evaluator-only information. All baselines share the original observation interface; the AB2 contract isolates action-consistent scoring and established bounded sampling. For the same action sequences, compare predicted and realized latents, both latent costs, and physical performance. Use candidate-level errors, local readout margins and finite-candidate performance comparisons to distinguish prediction mismatch, readout calibration, representation ambiguity and optimization limitations. A correlation or a failed sufficient condition is not causal attribution. No new encoder, decoder, readout or learner is introduced in AB1.
 
 | Phase | Scientific purpose | Authorization/status |
 |---|---|---|
 | AB0 | Select the application; audit released outcomes and mathematical/source assumptions | Accepted at `b43b2fcf7c94aebd08633f50233798f5df908283` |
-| AB1 | Verify access and execute bounded frozen-model planning-query/simulator diagnostics | Completed for review; 31.347004 CPU seconds; one development pair |
-| AB2 | Action-interface audit and matched original/effective-action/bounded CEM diagnostics | Authorized; fixed five-pair/two-seed contract executing on main |
-| AB3 | Formulate and assess a focused contribution justified by AB1–AB2 evidence | Conditional; no predetermined architecture or algorithm |
+| AB1 | Verify access and execute bounded frozen-model planning-query/simulator diagnostics | Accepted at `e158036fad35a61f6b5258cf4f8e2e041935075b`; one development pair |
+| AB2 | Action-interface audit and matched original/effective-action/bounded CEM diagnostics | Complete; 557.160866 CPU seconds; all authorized results committed to main |
+| AB3 | Assess residual decision reliability after established best-retention/verified-readout baselines | Proposed only; original contribution not yet justified; no execution |
 | AB4 | Independently validate the resulting claim under a frozen evaluation contract | Conditional; not authorized |
 | AB5 | Correctness/originality audit, manuscript and author/public-release review | Conditional; not authorized |
 
@@ -72,9 +90,9 @@ Start with [baseline findings](BASELINE_FEASIBILITY.md), [next research decision
 
 [Mathematical provenance](literature/MATHEMATICAL_PROVENANCE.md) · [CPU ledger](results/ApplicationBridge/RESOURCE_LEDGER.md) · [progress](research/PROGRESS.md) · [decision log](research/DECISION_LOG.md).
 
-R3B is a separate preserved review snapshot at [`34d35994b2848376ce42bd73f1f55e43db662bef`](https://github.com/HowardLiYH/InformationEfficientControl/tree/34d35994b2848376ce42bd73f1f55e43db662bef); its finite-radius C* proof is not a prerequisite or nonlinear representation guarantee. ApplicationBridge starts from accepted R3A `9aee459ad54eeafb22d2b3be9719fa84fc1e3f86`. The historical sections below retain their phase-specific conclusions.
+R3B is preserved and integrated on main from the review snapshot at [`34d35994b2848376ce42bd73f1f55e43db662bef`](https://github.com/HowardLiYH/InformationEfficientControl/tree/34d35994b2848376ce42bd73f1f55e43db662bef); its finite-radius C* proof is not a prerequisite or nonlinear representation guarantee. ApplicationBridge starts from accepted R3A `9aee459ad54eeafb22d2b3be9719fa84fc1e3f86`. The historical sections below retain their phase-specific conclusions.
 
-# Preserved R3B research package
+## Preserved R3B research package
 
 Research on information-efficient system identification, task-optimal experiment design and control-oriented world models. **Private; R3B complete for scientific review. No verified originality or new algorithm is claimed.**
 
@@ -87,9 +105,9 @@ Start with the [R3B review](research/R3B_REVIEW.md), [complete proof](mathematic
 | [Finite-radius analysis](mathematics/R3B/FINITE_RADIUS_ANALYSIS.md) / [structural characterization](mathematics/R3B/STRUCTURAL_CHARACTERIZATION.md) | Exact cost, domain, bounds and limits |
 | [Counterexamples](mathematics/R3B/COUNTEREXAMPLES.md) / [current register](mathematics/R3B/CONJECTURE_REGISTER.md) | Failed convexity route and updated C* status |
 | [Novelty assessment](literature/R3B_NOVELTY_ASSESSMENT.md) / [permanent provenance](literature/MATHEMATICAL_PROVENANCE.md) | Exact prior-art comparisons and unresolved originality |
-| [Evidence](results/R3B/README.md) / [resource ledger](results/R3B/RESOURCE_LEDGER.md) | Six runs;12 final tests;16.623390 scientific CPU seconds |
+| [Evidence](results/R3B/README.md) / [resource ledger](results/R3B/RESOURCE_LEDGER.md) | Six runs; 12 final tests; 16.623390 scientific CPU seconds |
 
-The accepted R3A snapshot is `9aee459ad54eeafb22d2b3be9719fa84fc1e3f86`; its scientific files and representation appendix remain unchanged. This branch closes the [R3B authorization](governance/R3B_AUTHORIZATION.md). The separately authorized `codex/application-bridge` branch prioritizes control-relevant latent representations; it does not depend on C* and has its own resource ledger. No further R3B development starts automatically.
+The accepted R3A snapshot is `9aee459ad54eeafb22d2b3be9719fa84fc1e3f86`; its scientific files and representation appendix remain unchanged. The historical R3B branch closed its [authorization](governance/R3B_AUTHORIZATION.md). Its artifacts are now integrated on main with ApplicationBridge, which prioritizes control-relevant latent representations and retains its separate resource ledger; it does not depend on C*. No further R3B development starts automatically.
 
 
 ## Historical R3A scientific status
@@ -171,7 +189,7 @@ The completed [Joint Problem Discovery Report — PDF](reports/joint-review/Join
 
 ## Governance and claim discipline
 
-The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The [R3A authorization](governance/R3A_AUTHORIZATION.md), [sustained-research amendment](governance/R3A_AMENDMENT.md), [latent-connection amendment](governance/R3A_LATENT_CONNECTION_AMENDMENT.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern the current phase. The [R2B authorization](governance/R2B_AUTHORIZATION.md) remains preserved. The accepted [R2A authorization](governance/R2A_AUTHORIZATION.md) remains preserved. The accepted [R1 authorization](governance/R1_AUTHORIZATION.md) and [contemporary amendment](governance/R1_AMENDMENT.md) remain part of its history. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
+The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The completed [AB2 authorization](governance/AB2_AUTHORIZATION.md), [main workflow](governance/MAIN_WORKFLOW.md), [permanent provenance requirement](governance/MATHEMATICAL_PRIOR_ART_REQUIREMENT.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern the current status. The [R3A authorization](governance/R3A_AUTHORIZATION.md), [sustained-research amendment](governance/R3A_AMENDMENT.md) and [latent-connection amendment](governance/R3A_LATENT_CONNECTION_AMENDMENT.md) remain historical records. The [R2B authorization](governance/R2B_AUTHORIZATION.md) remains preserved. The accepted [R2A authorization](governance/R2A_AUTHORIZATION.md) remains preserved. The accepted [R1 authorization](governance/R1_AUTHORIZATION.md) and [contemporary amendment](governance/R1_AMENDMENT.md) remain part of its history. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
 
 Use separate labels for **established mathematics**, **educational derivations**, **verified arithmetic fixtures**, **reproduced published experiments**, **original hypotheses**, **unproved conjectures** and **verified new contributions**. Passing a fixture is not a new theorem or a full reproduction.
 

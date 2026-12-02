@@ -1,0 +1,57 @@
+{
+  "splits": [
+    {
+      "split": "train",
+      "raw_sha256": "8941ef9ff168e7c5a9c4bfc76445161923cfab31759f23387632dbe2bd0581f2",
+      "finite_rows": 819678,
+      "minimum": [
+        -1.0,
+        -1.0
+      ],
+      "maximum": [
+        1.0,
+        1.0
+      ],
+      "strictly_outside_physical_bounds": 0,
+      "above_1e_minus_6_tolerance": 0
+    },
+    {
+      "split": "eval",
+      "raw_sha256": "57b5a079acb227095f2f59e207323f7b816d184317573d74bfa45e3721289f9b",
+      "finite_rows": 91131,
+      "minimum": [
+        -1.0,
+        -1.0
+      ],
+      "maximum": [
+        1.0,
+        1.0
+      ],
+      "strictly_outside_physical_bounds": 0,
+      "above_1e_minus_6_tolerance": 0
+    }
+  ],
+  "finite_rows": 910809,
+  "original_lewm_training_mean": [
+    0.0030934158712625504,
+    -0.05298253521323204
+  ],
+  "original_lewm_training_unbiased_std": [
+    0.8675478100776672,
+    0.868638813495636
+  ],
+  "evaluation_mean": [
+    0.0030934159554243212,
+    -0.05298253984909538
+  ],
+  "evaluation_population_std": [
+    0.8675473574289371,
+    0.8686383074907038
+  ],
+  "maximum_normalized_difference_on_recorded_actions": 8.344650268554688e-07,
+  "training_std_source": "references/AB2/lewm/utils.py:get_column_normalizer (torch.std, default correction=1)",
+  "evaluation_source": "references/AB2/lewm/eval.py (sklearn StandardScaler population variance)",
+  "scope": "Source-convention reconstruction using the source-preserving mirror; exact checkpoint training run statistics/split are not bundled or independently certified.",
+  "changed_planner_scaler": false,
+  "all_checks_passed": true
+}

@@ -76,7 +76,7 @@ The known-delay final publisher PDF was inaccessible; inspect the preprint and j
 
 ## R2B-05 — Preservation and private delivery checks
 
-2026-12-01. Read-only historical verification confirms all seven pinned trees across five prior repositories,54 present source hashes and three expected absences are unchanged. Accepted R1/R2A branches remain at their exact hashes; GitHub visibility is PRIVATE. The new package is delivered on `codex/r2b-performance`, preserving the earlier default branch and accepted snapshots. The final source/test hashes match the final numerical run. Both pages of the supervisor PDF were rendered and visually checked. Commit and push the authorized R2B package, verify the resulting remote hash, and stop for scientific review.
+2026-12-01. Read-only historical verification confirms all seven pinned trees across five prior repositories, 54 present source hashes and three expected absences are unchanged. Accepted R1/R2A branches remain at their exact hashes; GitHub visibility is PRIVATE. The new package is delivered on `codex/r2b-performance`, preserving the earlier default branch and accepted snapshots. The final source/test hashes match the final numerical run. Both pages of the supervisor PDF were rendered and visually checked. Commit and push the authorized R2B package, verify the resulting remote hash, and stop for scientific review.
 
 ## R3A-01 — Focused mathematical investigation authorized
 
@@ -104,7 +104,7 @@ The known-delay final publisher PDF was inaccessible; inspect the preprint and j
 
 ## R3A-07 — Delivery integrity verified
 
-2026-12-01. All 105 protected R1/R2A/R2B artifacts retain their starting SHA-256 hashes; only eight permitted current governance/index files change. Seven historical snapshots,54 present source files and three expected absences pass preservation checks. All 14 scientific source/test hashes match the final run. The final administrative audit passes134 local-link checks; its initial filename/self-output link failures are retained and corrected. GitHub reports private visibility; the three accepted remote branches retain their exact hashes. Deliver only the R3A branch.
+2026-12-01. All 105 protected R1/R2A/R2B artifacts retain their starting SHA-256 hashes; only eight permitted current governance/index files change. Seven historical snapshots, 54 present source files and three expected absences pass preservation checks. All 14 scientific source/test hashes match the final run. The final administrative audit passes134 local-link checks; its initial filename/self-output link failures are retained and corrected. GitHub reports private visibility; the three accepted remote branches retain their exact hashes. Deliver only the R3A branch.
 
 ## AB-01 — independent application bridge, 2026-12-01
 
@@ -142,11 +142,11 @@ Source-preserving HDF5 byte ranges avoid full archives and lossy converted pixel
 
 ## AB1-03 — Concrete decision mismatch and targeted component diagnosis
 
-One original300/30/30 solve produces9,000 candidates. Replay the four predeclared first-iteration candidates and returned mean. Returned18.025 px misses 16 px threshold; candidate 2 reaches 10.133 px. The same-sequence effective-action query reduces returned latent error 21.424→2.673, but rescoring the fixed subset still favors a failing candidate. Existing action-bounded CEM is prior art; no remedy is executed. Representation loss and NGC instability remain untested.
+One original 300/30/30 solve produces9,000 candidates. Replay the four predeclared first-iteration candidates and returned mean. Returned18.025 px misses 16 px threshold; candidate 2 reaches 10.133 px. The same-sequence effective-action query reduces returned latent error 21.424→2.673, but rescoring the fixed subset still favors a failing candidate. Existing action-bounded CEM is prior art; no remedy is executed. Representation loss and NGC instability remain untested.
 
 ## AB1-04 — Close the bounded investigation
 
-All 9,000 scores reconstruct from saved latents. Source-scaler arithmetic leaves terminal outcomes unchanged. Preserve the misnamed raw clipping-count field with an explicit correction, not overwritten evidence. Standard finite-subset bound is vacuous. Total 31.347004 scientific CPU seconds,11 runs including failures/plotting, one planner solve, no training/GPU. Recommend scientific review of action-interface conformance and matched established baselines; no automatic AB2, architecture or further theorem work. Private commit/push only remains after integrity checks.
+All 9,000 scores reconstruct from saved latents. Source-scaler arithmetic leaves terminal outcomes unchanged. Preserve the misnamed raw clipping-count field with an explicit correction, not overwritten evidence. Standard finite-subset bound is vacuous. Total 31.347004 scientific CPU seconds, 11 runs including failures/plotting, one planner solve, no training/GPU. Recommend scientific review of action-interface conformance and matched established baselines; no automatic AB2, architecture or further theorem work. Private commit/push only remains after integrity checks.
 
 ## R3B-01 — Deeper finite-radius investigation authorized
 
@@ -158,8 +158,28 @@ All 9,000 scores reconstruct from saved latents. Source-scaler arithmetic leaves
 
 ## R3B-03 — exact sublevel proof and bounded close, 2026-12-01
 
-The failed convexity route led to an exact quadratic-over-linear sublevel representation. This proves C* and the compact symmetric extension under the stated two-state weights. No novelty is asserted; B2/B4 are independently derived specializations pending external review. Preserve all failed routes. Six runs use16.623390 CPU seconds and12 final tests pass. Close R3B; the user's later ApplicationBridge authorization creates a separate branch and ledger without making C* a prerequisite.
+The failed convexity route led to an exact quadratic-over-linear sublevel representation. This proves C* and the compact symmetric extension under the stated two-state weights. No novelty is asserted; B2/B4 are independently derived specializations pending external review. Preserve all failed routes. Six runs use16.623390 CPU seconds and 12 final tests pass. Close R3B; the user's later ApplicationBridge authorization creates a separate branch and ledger without making C* a prerequisite.
 
 ## WF-01 — consolidate all branches into main, 2026-12-02
 
 User explicitly requests merging all branches and pushing future work directly to main without pre-push inspection. Integrate R3B and ApplicationBridge scientific artifacts byte-for-byte, reconcile living indices, retain frozen commits and private visibility. Earlier branches already lie in their ancestry. AB2 remains the authorized scientific phase; no resource or development scope expansion follows.
+
+## AB2-01 — fixed comparison before execution, 2026-12-02
+
+Accept AB1 e158036fad35a61f6b5258cf4f8e2e041935075b. Freeze contract336c3076fb52428f968373844aa6d5de7d05c5fa: first five published pairs, two seeds, B0/B1/B2, original 300/30/30 and full 50-step budget. Use pair 0 development calibration and prospective pairs 1–4, without a checkpoint-training holdout claim. Additional1800 scientific CPU seconds, one worker/thread.
+
+## AB2-02 — verify source semantics and preserve conformance
+
+All five physical trajectories replay exactly; accepted one-uint8 image discrepancy remains. Scaler conversion and extracted PETS NumPy recurrence independently agree bitwise. B0 first solve reproduces all 9,000 AB1 actions/costs. Original training sample std differs from evaluation population std by a tiny measured coordinate effect; no baseline is retuned.
+
+## AB2-03 — freeze calibration; retain mixed results
+
+Development artifacts and evaluator calibration committed at ef65f2f5a8b068373836648fdeaead8aff454bf0 before prospective execution. Full-episode counts are 7/8, 8/8, 6/8 prospectively and 1/2, 0/2, 0/2 on development. B0's original seed 42 goal is reached at 31 steps. Initial-horizon and full-episode evidence remain separate. No outcome-driven pair/seed replacement or budget tuning.
+
+## AB2-04 — post-hoc mechanism check and prior-art challenge
+
+Document the residual-diagnostic amendment before replay: inspect every solve's saved predicted minimum and returned mean, no new planner. Successful unsaturated B2 samples are discarded in both pair 3 second replans; B1 has a similar development witness. Other best-scored samples are physically worse, preventing a universal optimization-remedy claim. iCEM already addresses best-candidate execution; NGC already addresses readout geometry but its required graph pairing is unverified here. Representation ambiguity remains untested.
+
+## AB2-05 — close the scientific phase and deliver to main
+
+Seventeen successful scientific runs, 45 solves, 405,000 candidate action/cost records, 557.160866/1800 CPU seconds. All numerical checks pass; 3/30 calibrated finite-pool envelopes improve on the trivial observed range, without population certification. Preserve historical science and failed historical checks; original projects remain read-only. Deliver five reports, all evidence and updated provenance to private main without a pre-push permission request. No AB3/original method or public release follows automatically.

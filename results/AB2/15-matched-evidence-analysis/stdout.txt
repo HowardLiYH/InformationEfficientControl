@@ -1,0 +1,103 @@
+{
+  "summary": {
+    "development": {
+      "B0": {
+        "successes": 1,
+        "episodes": 2,
+        "initial_horizon_successes": 0,
+        "mean_full_episode_terminal_error_px": 37.320735931396484,
+        "mean_initial_prediction_error": 16.608110904693604,
+        "sampled_saturation_rate": 0.21783611111111112,
+        "mean_initial_optimization_residual": 0.6199555397033691,
+        "solves": 4
+      },
+      "B1": {
+        "successes": 0,
+        "episodes": 2,
+        "initial_horizon_successes": 0,
+        "mean_full_episode_terminal_error_px": 43.680908203125,
+        "mean_initial_prediction_error": 4.909080266952515,
+        "sampled_saturation_rate": 0.23327277777777777,
+        "mean_initial_optimization_residual": 196.90171432495117,
+        "solves": 4
+      },
+      "B2": {
+        "successes": 0,
+        "episodes": 2,
+        "initial_horizon_successes": 0,
+        "mean_full_episode_terminal_error_px": 51.14349174499512,
+        "mean_initial_prediction_error": 6.291709661483765,
+        "sampled_saturation_rate": 0.0,
+        "mean_initial_optimization_residual": 1.029541015625,
+        "solves": 4
+      }
+    },
+    "prospective": {
+      "B0": {
+        "successes": 7,
+        "episodes": 8,
+        "initial_horizon_successes": 3,
+        "mean_full_episode_terminal_error_px": 18.12656271457672,
+        "mean_initial_prediction_error": 15.978762984275818,
+        "sampled_saturation_rate": 0.23582957264957266,
+        "mean_initial_optimization_residual": 31.634638965129852,
+        "solves": 13
+      },
+      "B1": {
+        "successes": 8,
+        "episodes": 8,
+        "initial_horizon_successes": 8,
+        "mean_full_episode_terminal_error_px": 13.582804679870605,
+        "mean_initial_prediction_error": 3.7723980844020844,
+        "sampled_saturation_rate": 0.25414,
+        "mean_initial_optimization_residual": 31.197513043880463,
+        "solves": 8
+      },
+      "B2": {
+        "successes": 6,
+        "episodes": 8,
+        "initial_horizon_successes": 4,
+        "mean_full_episode_terminal_error_px": 23.0976083278656,
+        "mean_initial_prediction_error": 5.454135328531265,
+        "sampled_saturation_rate": 0.0,
+        "mean_initial_optimization_residual": 58.64837467670441,
+        "solves": 12
+      }
+    },
+    "all": {
+      "B0": {
+        "successes": 8,
+        "episodes": 10,
+        "initial_horizon_successes": 3,
+        "mean_full_episode_terminal_error_px": 21.965397357940674,
+        "mean_initial_prediction_error": 16.104632568359374,
+        "sampled_saturation_rate": 0.23159581699346404,
+        "mean_initial_optimization_residual": 25.431702280044554,
+        "solves": 17
+      },
+      "B1": {
+        "successes": 8,
+        "episodes": 10,
+        "initial_horizon_successes": 8,
+        "mean_full_episode_terminal_error_px": 19.602425384521485,
+        "mean_initial_prediction_error": 3.9997345209121704,
+        "sampled_saturation_rate": 0.24718425925925927,
+        "mean_initial_optimization_residual": 64.33835330009461,
+        "solves": 12
+      },
+      "B2": {
+        "successes": 6,
+        "episodes": 10,
+        "initial_horizon_successes": 4,
+        "mean_full_episode_terminal_error_px": 28.706785011291505,
+        "mean_initial_prediction_error": 5.621650195121765,
+        "sampled_saturation_rate": 0.0,
+        "mean_initial_optimization_residual": 47.124607944488524,
+        "solves": 16
+      }
+    }
+  },
+  "total_solves": 45,
+  "nonvacuous_calibrated_bounds": 3,
+  "all_checks_passed": true
+}

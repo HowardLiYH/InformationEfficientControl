@@ -1,3 +1,9 @@
+# Current scope — AB2 complete
+
+Control-relevant decision reliability in latent world models remains principal. AB2 completed source-consistent action and matched CEM diagnostics, using a frozen model and original physical task. The measured returned-mean issue has established remedies; no unmet original contribution or representation insufficiency is established. See [decision](AB2/SCIENTIFIC_DECISION.md). One proposed baseline-consolidation question is recorded; AB3/training is not executed or automatically authorized. All branches are integrated into private main and permitted deliverables push directly there.
+
+## Preserved scope history
+
 # Current scope — AB1 complete for scientific review
 
 Principal direction: control-relevant decision reliability in latent world models. One actual frozen LeWM/TwoRoom development pilot is complete. Certification supports interpretation; acquisition is conditional. See [AB1 report](AB1/SCIENTIFIC_REPORT.md) and [decision](AB1/SCIENTIFIC_DECISION.md). No AB2–AB5 execution, learner, new readout or theory generalization follows automatically.

@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-02",
+  "all_requested_pinned_trees_and_files_preserved": true,
+  "legacy_verifier_errors": [
+    "P0-presentation:HEAD/status/tree",
+    "P0-evidence:HEAD/status/tree",
+    "P0-manuscript:HEAD/status/tree"
+  ],
+  "explanation": "Legacy verifier also compares mutable Learning Allocation HEAD against an older snapshot. AB1 already documented its later presentation commit. No AB2 action modifies any prior project.",
+  "current_heads": {
+    "A": {
+      "head": "53e488cfdececcd63d1f654b583be960df7d4681",
+      "status": "",
+      "pinned_tree": "2cec8e612a19a9d8e8fc23e59541d00d23390bbb"
+    },
+    "B": {
+      "head": "5f327fbf7ff6ce6af32b8ee3d103c51a68710077",
+      "status": "",
+      "pinned_tree": "460056707e59fc2e3968b942acc18ae1db8c1382"
+    },
+    "C": {
+      "head": "acd1b2e7aebb28251c5d3add3be04aea011bd52e",
+      "status": "",
+      "pinned_tree": "b36adca53be40ae0b85bf0218697548387dabb4e"
+    },
+    "D": {
+      "head": "c7ee5ce522b042b984f947137699b51e2fbddafe",
+      "status": "",
+      "pinned_tree": "d635d66afa8642270e1034968ca9b446d9cb4830"
+    },
+    "P0-presentation": {
+      "head": "715770a5028d3692b2598f9def7c4a1a89720c8b",
+      "status": "",
+      "pinned_tree": "d468b47cbff4ce428f5cec1f146fa3bd3f8e25ba"
+    },
+    "P0-evidence": {
+      "head": "715770a5028d3692b2598f9def7c4a1a89720c8b",
+      "status": "",
+      "pinned_tree": "b3a13e53b983a93e49149f4bce982e36e80b8cb7"
+    },
+    "P0-manuscript": {
+      "head": "715770a5028d3692b2598f9def7c4a1a89720c8b",
+      "status": "",
+      "pinned_tree": "68c5498399afa5461e786185bed2dfbc55cde0b1"
+    }
+  }
+}

@@ -3,9 +3,11 @@
 - [x] All research branches integrated into private main; direct pushes authorized.
 - [x] Fixed matched contract before outcomes; five source pairs and two seeds.
 - [x] Exact source-state replay and bounded-CEM/scaler checks passed.
-- [ ] Three matched baselines, full episodes and finite candidate diagnostics.
-- [ ] Separate development calibration and prospective evaluation.
-- [ ] Residual attribution, provenance, resource/preservation checks and final main push.
+- [x] Three matched baselines, 30 full episodes, 45 solves and fixed candidate diagnostics.
+- [x] Calibration frozen on pair 0 before prospective pairs 1–4.
+- [x] Post-hoc saved-candidate replay and final numerical verification; 557.160866 CPU seconds.
+- [x] Five reports, source/literature/provenance register and evidence packaged.
+- [x] Final administrative integrity checks passed; package prepared for direct private-main delivery.
 
 ## Preserved completed-phase progress
 

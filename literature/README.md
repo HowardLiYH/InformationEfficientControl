@@ -30,3 +30,7 @@ The living [mathematical provenance register](MATHEMATICAL_PROVENANCE.md) tracks
 ## R3B completed audit
 
 Use [R3B novelty assessment](R3B_NOVELTY_ASSESSMENT.md), [source fingerprints](R3B_SOURCE_MANIFEST.json) and [mathematical provenance](MATHEMATICAL_PROVENANCE.md). The latter is a permanent result-by-result requirement. C* is locally proved but no verified original theorem is claimed. Exact source versions and inaccessible final/classical proofs are distinguished.
+
+## AB2 — completed targeted action and planning audit
+
+[AB2 verification](AB2_TARGETED_VERIFICATION.md) covers source-coordinate conventions, PETS bounded sampling, iCEM best-candidate prior art, NGC comparison limits, and the existing finite-candidate bound. [AB2 results](../research/AB2/BASELINE_RESULTS.md) distinguish fixed prospective outcomes from post-hoc saved-candidate replay. No original method or theorem is claimed.

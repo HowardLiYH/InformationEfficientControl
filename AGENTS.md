@@ -1,3 +1,11 @@
+# AB2 complete; authorized work pushes directly to main
+
+All scientific AB2 execution is complete: 17 runs, 557.160866 scientific CPU seconds. Only delivery/integrity/commit/push maintenance remains. Do not launch further planner/model/simulator/learner execution, AB3 or an original-method branch without a subsequent scientific authorization. Keep private and preserve all historical scientific evidence. See research/AB2/SCIENTIFIC_DECISION.md.
+
+The user explicitly authorizes merging all branches and pushing future authorized work directly to main without pre-push inspection. Main is the default and active branch. Keep this workflow; do not request redundant approval to commit/push permitted deliverables. Scientific phase boundaries and public-release constraints are distinct from Git review preferences.
+
+## Earlier phase instructions (historical)
+
 # Current workflow — main; AB2 authorized
 
 The user authorizes merging all InformationEfficientControl branches into main and pushing future authorized work directly to main without a separate pre-push inspection. Keep the repository private. Read governance/AB2_AUTHORIZATION.md for the current scientific scope: matched action-interface/bounded-planning diagnostics only, additional 1,800 scientific CPU seconds, one worker and numerical thread, no training or AB3 execution. Historical stops below remain records of their completed phases; they do not override the new AB2 authorization.

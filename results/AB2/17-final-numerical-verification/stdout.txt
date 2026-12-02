@@ -1,0 +1,49 @@
+{
+  "all_checks_passed": true,
+  "unchanged_CEM_returned_means_checked": 29,
+  "mean_reconstruction_max_error": 0.0,
+  "witness_summary": {
+    "B0": {
+      "solves": 17,
+      "saved_best_has_smaller_terminal_distance": 11,
+      "saved_best_has_larger_terminal_distance": 6,
+      "saved_best_succeeds_returned_never_does": 3,
+      "saved_best_never_succeeds_returned_does": 2,
+      "note": "Per-solve diagnostic replays at different visited states; not independent replications or counterfactual closed-loop success rates.",
+      "initial_only": {
+        "cells": 10,
+        "best_any_success": 3,
+        "returned_any_success": 3
+      }
+    },
+    "B1": {
+      "solves": 12,
+      "saved_best_has_smaller_terminal_distance": 10,
+      "saved_best_has_larger_terminal_distance": 2,
+      "saved_best_succeeds_returned_never_does": 1,
+      "saved_best_never_succeeds_returned_does": 0,
+      "note": "Per-solve diagnostic replays at different visited states; not independent replications or counterfactual closed-loop success rates.",
+      "initial_only": {
+        "cells": 10,
+        "best_any_success": 9,
+        "returned_any_success": 8
+      }
+    },
+    "B2": {
+      "solves": 16,
+      "saved_best_has_smaller_terminal_distance": 11,
+      "saved_best_has_larger_terminal_distance": 5,
+      "saved_best_succeeds_returned_never_does": 4,
+      "saved_best_never_succeeds_returned_does": 0,
+      "note": "Per-solve diagnostic replays at different visited states; not independent replications or counterfactual closed-loop success rates.",
+      "initial_only": {
+        "cells": 10,
+        "best_any_success": 6,
+        "returned_any_success": 4
+      }
+    }
+  },
+  "mean_same_B0_plan_raw_error": 16.104632568359374,
+  "mean_same_B0_plan_effective_error": 4.001809573173523,
+  "all_candidate_actions_and_costs_preserved": 405000
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "label": "iteration0-candidate0",
+    "distance_px": 49.581817626953125,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 370.4545593261719,
+    "raw_score": 416.73321533203125,
+    "effective_score": 416.73321533203125,
+    "raw_latent_error": 4.413472652435303,
+    "effective_latent_error": 4.413472652435303,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "iteration0-candidate1",
+    "distance_px": 40.35527801513672,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 337.153076171875,
+    "raw_score": 302.89642333984375,
+    "effective_score": 347.2479248046875,
+    "raw_latent_error": 16.165374755859375,
+    "effective_latent_error": 3.7391488552093506,
+    "saturation": {
+      "count": 12.0,
+      "count_above_1e6_tolerance": 12.0,
+      "max_excess": 1.1740550994873047,
+      "mean_excess": 0.10151015967130661
+    }
+  },
+  {
+    "label": "iteration0-candidate2",
+    "distance_px": 72.08048248291016,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 411.9923400878906,
+    "raw_score": 426.72796630859375,
+    "effective_score": 425.1227722167969,
+    "raw_latent_error": 7.142101764678955,
+    "effective_latent_error": 3.13128924369812,
+    "saturation": {
+      "count": 9.0,
+      "count_above_1e6_tolerance": 9.0,
+      "max_excess": 0.6784665584564209,
+      "mean_excess": 0.056317172944545746
+    }
+  },
+  {
+    "label": "returned-mean",
+    "distance_px": 29.260656356811523,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 329.0830078125,
+    "raw_score": 13.149344444274902,
+    "effective_score": 321.28741455078125,
+    "raw_latent_error": 17.486377716064453,
+    "effective_latent_error": 6.7802228927612305,
+    "saturation": {
+      "count": 15.0,
+      "count_above_1e6_tolerance": 15.0,
+      "max_excess": 2.4257900714874268,
+      "mean_excess": 0.22391895949840546
+    }
+  }
+]

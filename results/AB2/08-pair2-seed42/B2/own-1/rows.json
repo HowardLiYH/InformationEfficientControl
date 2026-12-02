@@ -1,0 +1,74 @@
+[
+  {
+    "label": "iteration0-candidate0",
+    "distance_px": 48.00613021850586,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 359.79498291015625,
+    "raw_score": 388.90936279296875,
+    "effective_score": 388.9093322753906,
+    "raw_latent_error": 2.854706048965454,
+    "effective_latent_error": 2.854706048965454,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "iteration0-candidate1",
+    "distance_px": 23.247222900390625,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 295.1227722167969,
+    "raw_score": 305.5800476074219,
+    "effective_score": 305.5800476074219,
+    "raw_latent_error": 3.486027717590332,
+    "effective_latent_error": 3.486023426055908,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "iteration0-candidate2",
+    "distance_px": 41.20309066772461,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 356.68133544921875,
+    "raw_score": 367.26947021484375,
+    "effective_score": 367.26947021484375,
+    "raw_latent_error": 4.450338363647461,
+    "effective_latent_error": 4.4503397941589355,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "returned-mean",
+    "distance_px": 0.881370484828949,
+    "terminal_success": true,
+    "any_step_success": true,
+    "first_success_step": 16,
+    "actual_score": 9.169866561889648,
+    "raw_score": 8.234586715698242,
+    "effective_score": 8.23458480834961,
+    "raw_latent_error": 4.208621978759766,
+    "effective_latent_error": 4.208621501922607,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  }
+]

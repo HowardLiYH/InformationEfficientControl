@@ -1,0 +1,134 @@
+{
+  "pair": 2,
+  "planner_seed": 42,
+  "episodes": [
+    {
+      "mode": "B0",
+      "pair": 2,
+      "planner_seed": 42,
+      "success": false,
+      "steps": 50,
+      "physical_terminal_error_px": 50.34953689575195,
+      "solves": [
+        {
+          "mode": "B0",
+          "seed": 42,
+          "solve_cpu_seconds": 12.006728,
+          "solve_wall_seconds": 12.667140666992054,
+          "predicted_score": 13.149336814880371,
+          "sampled_minimum_score": 8.879241943359375,
+          "signed_return_minus_sample_min": 4.270094871520996,
+          "optimization_residual": 4.270094871520996,
+          "samples": 9000,
+          "saturation": {
+            "count": 15.0,
+            "count_above_1e6_tolerance": 15.0,
+            "max_excess": 2.4257900714874268,
+            "mean_excess": 0.22391895949840546
+          }
+        },
+        {
+          "mode": "B0",
+          "seed": 42,
+          "solve_cpu_seconds": 10.861863999999999,
+          "solve_wall_seconds": 11.69038066601206,
+          "predicted_score": 94.99755859375,
+          "sampled_minimum_score": 20.58380889892578,
+          "signed_return_minus_sample_min": 74.41374969482422,
+          "optimization_residual": 74.41374969482422,
+          "samples": 9000,
+          "saturation": {
+            "count": 20.0,
+            "count_above_1e6_tolerance": 20.0,
+            "max_excess": 3.7932682037353516,
+            "mean_excess": 0.4879305362701416
+          }
+        }
+      ],
+      "execution_and_diagnostic_cpu_seconds": 23.511471,
+      "execution_and_diagnostic_wall_seconds": 25.002126542007318
+    },
+    {
+      "mode": "B1",
+      "pair": 2,
+      "planner_seed": 42,
+      "success": true,
+      "steps": 21,
+      "physical_terminal_error_px": 12.512925148010254,
+      "solves": [
+        {
+          "mode": "B1",
+          "seed": 42,
+          "solve_cpu_seconds": 10.276598,
+          "solve_wall_seconds": 10.40066891600145,
+          "predicted_score": 42.42353439331055,
+          "sampled_minimum_score": 8.316366195678711,
+          "signed_return_minus_sample_min": 34.107168197631836,
+          "optimization_residual": 34.107168197631836,
+          "samples": 9000,
+          "saturation": {
+            "count": 10.0,
+            "count_above_1e6_tolerance": 10.0,
+            "max_excess": 0.8250577449798584,
+            "mean_excess": 0.08693988621234894
+          }
+        }
+      ],
+      "execution_and_diagnostic_cpu_seconds": 10.595209,
+      "execution_and_diagnostic_wall_seconds": 10.72509579200414
+    },
+    {
+      "mode": "B2",
+      "pair": 2,
+      "planner_seed": 42,
+      "success": true,
+      "steps": 41,
+      "physical_terminal_error_px": 15.597969055175781,
+      "solves": [
+        {
+          "mode": "B2",
+          "seed": 42,
+          "solve_cpu_seconds": 13.106124999999999,
+          "solve_wall_seconds": 15.241982458988787,
+          "predicted_score": 240.9164276123047,
+          "sampled_minimum_score": 22.26227569580078,
+          "signed_return_minus_sample_min": 218.6541519165039,
+          "optimization_residual": 218.6541519165039,
+          "samples": 9000,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "mode": "B2",
+          "seed": 42,
+          "solve_cpu_seconds": 11.385166000000005,
+          "solve_wall_seconds": 12.800860917006503,
+          "predicted_score": 8.234582901000977,
+          "sampled_minimum_score": 8.21290111541748,
+          "signed_return_minus_sample_min": 0.021681785583496094,
+          "optimization_residual": 0.021681785583496094,
+          "samples": 9000,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "execution_and_diagnostic_cpu_seconds": 25.111429,
+      "execution_and_diagnostic_wall_seconds": 28.675929249991896
+    }
+  ],
+  "first_sample_draws_B0_B1_identical": true,
+  "independent_physical_replays_identical": true,
+  "numerical_threads": 1,
+  "interop_threads": 1,
+  "worker_count": 1,
+  "input_sha256": "d62b268c1b628a218b3c7ee4654bae1f6f72d4f817ed0b8bc97cd83dc5436e28",
+  "frozen_calibration_sha256": "699207a04409cd494e0eca07946c6870a2fc77b232b79dbccae6d8e7bca3ccf1"
+}

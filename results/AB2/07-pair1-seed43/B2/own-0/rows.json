@@ -1,0 +1,74 @@
+[
+  {
+    "label": "iteration0-candidate0",
+    "distance_px": 44.19451904296875,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 306.8587646484375,
+    "raw_score": 347.62640380859375,
+    "effective_score": 347.6263732910156,
+    "raw_latent_error": 4.07111120223999,
+    "effective_latent_error": 4.071108818054199,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "iteration0-candidate1",
+    "distance_px": 33.444976806640625,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 289.6118469238281,
+    "raw_score": 304.22442626953125,
+    "effective_score": 304.2244873046875,
+    "raw_latent_error": 2.762312889099121,
+    "effective_latent_error": 2.762312173843384,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "iteration0-candidate2",
+    "distance_px": 48.82455062866211,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 348.0293273925781,
+    "raw_score": 364.91473388671875,
+    "effective_score": 364.9147033691406,
+    "raw_latent_error": 4.2570414543151855,
+    "effective_latent_error": 4.257040023803711,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "returned-mean",
+    "distance_px": 0.09931488335132599,
+    "terminal_success": true,
+    "any_step_success": true,
+    "first_success_step": 16,
+    "actual_score": 0.11645417660474777,
+    "raw_score": 4.585567474365234,
+    "effective_score": 4.585570335388184,
+    "raw_latent_error": 2.1884326934814453,
+    "effective_latent_error": 2.1884329319000244,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  }
+]

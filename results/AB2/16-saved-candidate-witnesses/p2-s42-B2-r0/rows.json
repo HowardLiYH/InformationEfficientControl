@@ -1,0 +1,38 @@
+[
+  {
+    "label": "saved-sampled-minimum",
+    "distance_px": 3.18929386138916,
+    "terminal_success": true,
+    "any_step_success": true,
+    "first_success_step": 17,
+    "actual_score": 58.98331069946289,
+    "raw_score": 22.26226043701172,
+    "effective_score": 22.262266159057617,
+    "raw_latent_error": 5.061051845550537,
+    "effective_latent_error": 5.061056613922119,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  },
+  {
+    "label": "original-returned-mean",
+    "distance_px": 30.99928855895996,
+    "terminal_success": false,
+    "any_step_success": false,
+    "first_success_step": null,
+    "actual_score": 266.1786193847656,
+    "raw_score": 240.9164276123047,
+    "effective_score": 240.91644287109375,
+    "raw_latent_error": 6.38855504989624,
+    "effective_latent_error": 6.38855504989624,
+    "saturation": {
+      "count": 0.0,
+      "count_above_1e6_tolerance": 0.0,
+      "max_excess": 0.0,
+      "mean_excess": 0.0
+    }
+  }
+]

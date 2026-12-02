@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-02",
+  "all_checks_passed": true,
+  "administrative_only": true,
+  "scientific_cpu_seconds": 557.1608659999999,
+  "scientific_runs": 17,
+  "preserved_snapshots": {
+    "e158036fad35a61f6b5258cf4f8e2e041935075b": {
+      "unchanged_files": 642,
+      "mismatches": []
+    },
+    "34d35994b2848376ce42bd73f1f55e43db662bef": {
+      "unchanged_files": 226,
+      "mismatches": []
+    }
+  },
+  "unique_protected_files": 699,
+  "per_run_source_hash_checks": 193,
+  "scientific_cell_code_identical": true,
+  "prospective_contract_unchanged": true,
+  "checkpoint_hash_matches_AB1": true,
+  "historical_repository_trees_and_files_match": true,
+  "source_copies": [
+    {
+      "path": "references/AB2/pairs/offset25-seed0.json",
+      "sha256": "cb7d10a1aea3487223e7305f95ae5ee3f5a34c2e7453404241850f83e1676716",
+      "exact_git_blob": false,
+      "one_added_final_newline": true
+    },
+    {
+      "path": "references/AB2/runtime/train_lewm.py",
+      "sha256": "6d7608097956c7c0d08cd175b57a8744a8f5ceda4688540e876781a4771be724",
+      "exact_git_blob": true,
+      "one_added_final_newline": false
+    },
+    {
+      "path": "references/AB2/runtime/hdf5.py",
+      "sha256": "afe836ec706acc6c55450f3c936a5898b57ed65a999695af25b4b59cd14d10f3",
+      "exact_git_blob": true,
+      "one_added_final_newline": false
+    },
+    {
+      "path": "references/AB2/runtime/dataset.py",
+      "sha256": "f0b0027cfc9c3341a93b15b957596c2c0bc62fc2b48a609a4814eeaf89a47982",
+      "exact_git_blob": true,
+      "one_added_final_newline": false
+    },
+    {
+      "path": "references/AB2/lewm/utils.py",
+      "sha256": "b3e5cfce6d0eecd9510f06a7adc178edde86074e1474b899ff739ed8a5355b08",
+      "exact_git_blob": true,
+      "one_added_final_newline": false
+    },
+    {
+      "path": "references/AB2/lewm/train.py",
+      "sha256": "5d5666a785148635f8bcb50b49f98dd4527c5aba8a02d90206eb5d46406079d2",
+      "exact_git_blob": true,
+      "one_added_final_newline": false
+    },
+    {
+      "path": "references/AB2/lewm/eval.py",
+      "sha256": "6584f009b40550fa0df2f8dee22b9329fbfacdfaf74464aa4fd105f464795245",
+      "exact_git_blob": true,
+      "one_added_final_newline": false
+    },
+    {
+      "path": "references/AB2/lewm/config/eval/tworoom.yaml",
+      "sha256": "26caaf95bd99b0caaca198dab19c910566f99b52516c12381fd8e78e0040d9ad",
+      "exact_git_blob": true,
+      "one_added_final_newline": false
+    },
+    {
+      "path": "references/AB2/lewm/config/train/lewm.yaml",
+      "sha256": "a90ec80bc30a6b33228047222d6b897d4df14b57b4879727b9d8284a00a9d7a3",
+      "exact_git_blob": true,
+      "one_added_final_newline": false
+    },
+    {
+      "path": "references/AB2/lewm/config/train/data/tworoom.yaml",
+      "sha256": "b5e4e7891196dcd3b497e4c64df2c824c6c97645e58a84aee1c662ac359ae5ff",
+      "exact_git_blob": true,
+      "one_added_final_newline": false
+    },
+    {
+      "path": "references/AB2/ngc/evaluation/history.py",
+      "sha256": "dd57cd5c3f4520a7895e7d367f5c6283d01c24d02d4090d3ac43c49abe2105ce",
+      "exact_git_blob": true,
+      "one_added_final_newline": false
+    },
+    {
+      "path": "references/AB2/ngc/scripts/evaluate.py",
+      "sha256": "10d0a4039706a36abcb1b642e1e286aed157f4789ee89bb6207dbdacb7aef373",
+      "exact_git_blob": true,
+      "one_added_final_newline": false
+    },
+    {
+      "path": "references/AB2/ngc/ngc/nodes.py",
+      "sha256": "d1f16a07acbfdc579e6877e9e4c9d66f301cc67128439adcd323bc701b5c126b",
+      "exact_git_blob": true,
+      "one_added_final_newline": false
+    }
+  ],
+  "relative_links_checked": 177,
+  "broken_links": [],
+  "free_bytes": 12308013056,
+  "branch": "main",
+  "known_legacy_verifier_flag": "Learning Allocation mutable HEAD predates AB1; pinned science preserved, unchanged from AB1 assessment."
+}

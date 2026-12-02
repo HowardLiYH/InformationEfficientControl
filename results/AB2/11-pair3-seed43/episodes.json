@@ -1,0 +1,106 @@
+[
+  {
+    "mode": "B0",
+    "pair": 3,
+    "planner_seed": 43,
+    "success": true,
+    "steps": 25,
+    "physical_terminal_error_px": 10.812532424926758,
+    "solves": [
+      {
+        "mode": "B0",
+        "seed": 43,
+        "solve_cpu_seconds": 10.160724,
+        "solve_wall_seconds": 10.40750545800256,
+        "predicted_score": 8.858170509338379,
+        "sampled_minimum_score": 8.821334838867188,
+        "signed_return_minus_sample_min": 0.036835670471191406,
+        "optimization_residual": 0.036835670471191406,
+        "samples": 9000,
+        "saturation": {
+          "count": 9.0,
+          "count_above_1e6_tolerance": 9.0,
+          "max_excess": 1.1197001934051514,
+          "mean_excess": 0.07084252685308456
+        }
+      }
+    ],
+    "execution_and_diagnostic_cpu_seconds": 10.504869,
+    "execution_and_diagnostic_wall_seconds": 10.771513125000638
+  },
+  {
+    "mode": "B1",
+    "pair": 3,
+    "planner_seed": 43,
+    "success": true,
+    "steps": 21,
+    "physical_terminal_error_px": 13.677936553955078,
+    "solves": [
+      {
+        "mode": "B1",
+        "seed": 43,
+        "solve_cpu_seconds": 10.986716999999999,
+        "solve_wall_seconds": 11.253346416997374,
+        "predicted_score": 102.10980987548828,
+        "sampled_minimum_score": 9.322244644165039,
+        "signed_return_minus_sample_min": 92.78756523132324,
+        "optimization_residual": 92.78756523132324,
+        "samples": 9000,
+        "saturation": {
+          "count": 9.0,
+          "count_above_1e6_tolerance": 9.0,
+          "max_excess": 0.9591866731643677,
+          "mean_excess": 0.06722218543291092
+        }
+      }
+    ],
+    "execution_and_diagnostic_cpu_seconds": 11.316432,
+    "execution_and_diagnostic_wall_seconds": 11.585660582990386
+  },
+  {
+    "mode": "B2",
+    "pair": 3,
+    "planner_seed": 43,
+    "success": false,
+    "steps": 50,
+    "physical_terminal_error_px": 52.1004638671875,
+    "solves": [
+      {
+        "mode": "B2",
+        "seed": 43,
+        "solve_cpu_seconds": 10.490400999999999,
+        "solve_wall_seconds": 10.577228499998455,
+        "predicted_score": 238.47216796875,
+        "sampled_minimum_score": 237.29408264160156,
+        "signed_return_minus_sample_min": 1.1780853271484375,
+        "optimization_residual": 1.1780853271484375,
+        "samples": 9000,
+        "saturation": {
+          "count": 0.0,
+          "count_above_1e6_tolerance": 0.0,
+          "max_excess": 0.0,
+          "mean_excess": 0.0
+        }
+      },
+      {
+        "mode": "B2",
+        "seed": 43,
+        "solve_cpu_seconds": 9.707085999999997,
+        "solve_wall_seconds": 9.764342999988003,
+        "predicted_score": 242.73834228515625,
+        "sampled_minimum_score": 95.44517517089844,
+        "signed_return_minus_sample_min": 147.2931671142578,
+        "optimization_residual": 147.2931671142578,
+        "samples": 9000,
+        "saturation": {
+          "count": 0.0,
+          "count_above_1e6_tolerance": 0.0,
+          "max_excess": 0.0,
+          "mean_excess": 0.0
+        }
+      }
+    ],
+    "execution_and_diagnostic_cpu_seconds": 20.760931999999997,
+    "execution_and_diagnostic_wall_seconds": 20.906624791998183
+  }
+]

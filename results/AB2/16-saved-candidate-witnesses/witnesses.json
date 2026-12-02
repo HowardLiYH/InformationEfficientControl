@@ -1,0 +1,2345 @@
+{
+  "records": [
+    {
+      "pair": 0,
+      "planner_seed": 42,
+      "mode": "B0",
+      "replan": 0,
+      "selected_iteration": 19,
+      "selected_candidate": 100,
+      "saved_score": 9.458271980285645,
+      "returned_saved_score": 10.376802444458008,
+      "predicted_residual": 0.9185304641723633,
+      "physical_error_reduction_px": -3.4488773345947266,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 21.474145889282227,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 476.50872802734375,
+          "raw_score": 9.458273887634277,
+          "effective_score": 468.52032470703125,
+          "raw_latent_error": 21.6542911529541,
+          "effective_latent_error": 2.5213980674743652,
+          "saturation": {
+            "count": 8.0,
+            "count_above_1e6_tolerance": 8.0,
+            "max_excess": 3.4617767333984375,
+            "mean_excess": 0.14704853296279907
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 18.0252685546875,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 476.1152648925781,
+          "raw_score": 10.376811027526855,
+          "effective_score": 467.1905517578125,
+          "raw_latent_error": 21.42378807067871,
+          "effective_latent_error": 2.6729676723480225,
+          "saturation": {
+            "count": 7.0,
+            "count_above_1e6_tolerance": 7.0,
+            "max_excess": 3.376577854156494,
+            "mean_excess": 0.12684659659862518
+          }
+        }
+      ],
+      "source_solve": "results/AB2/03-pair0-seed42/B0/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 0,
+      "planner_seed": 42,
+      "mode": "B0",
+      "replan": 1,
+      "selected_iteration": 21,
+      "selected_candidate": 64,
+      "saved_score": 11.337953567504883,
+      "returned_saved_score": 12.136580467224121,
+      "predicted_residual": 0.7986268997192383,
+      "physical_error_reduction_px": 0.3363680839538574,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 4.345907211303711,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 24,
+          "actual_score": 106.10222625732422,
+          "raw_score": 11.337952613830566,
+          "effective_score": 143.2199249267578,
+          "raw_latent_error": 10.884943962097168,
+          "effective_latent_error": 3.730027675628662,
+          "saturation": {
+            "count": 8.0,
+            "count_above_1e6_tolerance": 8.0,
+            "max_excess": 3.786508083343506,
+            "mean_excess": 0.15473279356956482
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 4.682275295257568,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 6,
+          "actual_score": 137.548583984375,
+          "raw_score": 12.13658332824707,
+          "effective_score": 168.751708984375,
+          "raw_latent_error": 12.24118423461914,
+          "effective_latent_error": 3.988528251647949,
+          "saturation": {
+            "count": 7.0,
+            "count_above_1e6_tolerance": 7.0,
+            "max_excess": 0.7745856046676636,
+            "mean_excess": 0.04446005821228027
+          }
+        }
+      ],
+      "source_solve": "results/AB2/03-pair0-seed42/B0/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 0,
+      "planner_seed": 42,
+      "mode": "B1",
+      "replan": 0,
+      "selected_iteration": 2,
+      "selected_candidate": 202,
+      "saved_score": 24.095558166503906,
+      "returned_saved_score": 334.3745422363281,
+      "predicted_residual": 310.2789840698242,
+      "physical_error_reduction_px": 55.22078585624695,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 1.9096271991729736,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 21,
+          "actual_score": 11.240447998046875,
+          "raw_score": 388.8525390625,
+          "effective_score": 24.095605850219727,
+          "raw_latent_error": 21.066123962402344,
+          "effective_latent_error": 4.574459075927734,
+          "saturation": {
+            "count": 18.0,
+            "count_above_1e6_tolerance": 18.0,
+            "max_excess": 1.1793348789215088,
+            "mean_excess": 0.13584646582603455
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 57.13041305541992,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 349.1954345703125,
+          "raw_score": 302.79833984375,
+          "effective_score": 334.37451171875,
+          "raw_latent_error": 14.797085762023926,
+          "effective_latent_error": 4.469395637512207,
+          "saturation": {
+            "count": 8.0,
+            "count_above_1e6_tolerance": 8.0,
+            "max_excess": 2.181570291519165,
+            "mean_excess": 0.14592747390270233
+          }
+        }
+      ],
+      "source_solve": "results/AB2/03-pair0-seed42/B1/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 0,
+      "planner_seed": 42,
+      "mode": "B1",
+      "replan": 1,
+      "selected_iteration": 29,
+      "selected_candidate": 295,
+      "saved_score": 282.1838684082031,
+      "returned_saved_score": 325.48651123046875,
+      "predicted_residual": 43.302642822265625,
+      "physical_error_reduction_px": 2.9225425720214844,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 40.86956787109375,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 322.0614013671875,
+          "raw_score": 419.23419189453125,
+          "effective_score": 282.183837890625,
+          "raw_latent_error": 17.429773330688477,
+          "effective_latent_error": 7.668915271759033,
+          "saturation": {
+            "count": 7.0,
+            "count_above_1e6_tolerance": 7.0,
+            "max_excess": 2.236643075942993,
+            "mean_excess": 0.1071850135922432
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 43.792110443115234,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 316.70416259765625,
+          "raw_score": 391.8413391113281,
+          "effective_score": 325.48651123046875,
+          "raw_latent_error": 16.23208999633789,
+          "effective_latent_error": 3.8732433319091797,
+          "saturation": {
+            "count": 7.0,
+            "count_above_1e6_tolerance": 7.0,
+            "max_excess": 2.4027748107910156,
+            "mean_excess": 0.09390579164028168
+          }
+        }
+      ],
+      "source_solve": "results/AB2/03-pair0-seed42/B1/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 0,
+      "planner_seed": 42,
+      "mode": "B2",
+      "replan": 0,
+      "selected_iteration": 9,
+      "selected_candidate": 158,
+      "saved_score": 275.22930908203125,
+      "returned_saved_score": 277.03387451171875,
+      "predicted_residual": 1.8045654296875,
+      "physical_error_reduction_px": -0.9468803405761719,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 43.53860092163086,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 315.07183837890625,
+          "raw_score": 275.2292785644531,
+          "effective_score": 275.2292785644531,
+          "raw_latent_error": 7.1321492195129395,
+          "effective_latent_error": 7.1321539878845215,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 42.59172058105469,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 315.25152587890625,
+          "raw_score": 277.0338439941406,
+          "effective_score": 277.03387451171875,
+          "raw_latent_error": 6.26587438583374,
+          "effective_latent_error": 6.265875816345215,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/03-pair0-seed42/B2/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 0,
+      "planner_seed": 42,
+      "mode": "B2",
+      "replan": 1,
+      "selected_iteration": 25,
+      "selected_candidate": 242,
+      "saved_score": 277.1504211425781,
+      "returned_saved_score": 277.45086669921875,
+      "predicted_residual": 0.300445556640625,
+      "physical_error_reduction_px": -0.011341094970703125,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 59.13494873046875,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 328.26434326171875,
+          "raw_score": 277.150390625,
+          "effective_score": 277.150390625,
+          "raw_latent_error": 7.572458267211914,
+          "effective_latent_error": 7.572471618652344,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 59.12360763549805,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 327.59869384765625,
+          "raw_score": 277.45086669921875,
+          "effective_score": 277.4508972167969,
+          "raw_latent_error": 7.477924346923828,
+          "effective_latent_error": 7.477919101715088,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/03-pair0-seed42/B2/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 0,
+      "planner_seed": 43,
+      "mode": "B0",
+      "replan": 0,
+      "selected_iteration": 29,
+      "selected_candidate": 180,
+      "saved_score": 196.15667724609375,
+      "returned_saved_score": 196.47805786132812,
+      "predicted_residual": 0.321380615234375,
+      "physical_error_reduction_px": 0.4498863220214844,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 62.401615142822266,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 360.62628173828125,
+          "raw_score": 196.1566162109375,
+          "effective_score": 372.32904052734375,
+          "raw_latent_error": 12.038877487182617,
+          "effective_latent_error": 3.743650197982788,
+          "saturation": {
+            "count": 6.0,
+            "count_above_1e6_tolerance": 6.0,
+            "max_excess": 4.3158769607543945,
+            "mean_excess": 0.19485992193222046
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 62.85150146484375,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 361.10968017578125,
+          "raw_score": 196.47805786132812,
+          "effective_score": 377.228759765625,
+          "raw_latent_error": 11.792433738708496,
+          "effective_latent_error": 3.7765884399414062,
+          "saturation": {
+            "count": 6.0,
+            "count_above_1e6_tolerance": 6.0,
+            "max_excess": 4.445148944854736,
+            "mean_excess": 0.1948879361152649
+          }
+        }
+      ],
+      "source_solve": "results/AB2/04-pair0-seed43/B0/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 0,
+      "planner_seed": 43,
+      "mode": "B0",
+      "replan": 1,
+      "selected_iteration": 29,
+      "selected_candidate": 203,
+      "saved_score": 171.9413604736328,
+      "returned_saved_score": 181.16580200195312,
+      "predicted_residual": 9.224441528320312,
+      "physical_error_reduction_px": -0.9821014404296875,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 60.720455169677734,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 323.0413513183594,
+          "raw_score": 171.94131469726562,
+          "effective_score": 320.84698486328125,
+          "raw_latent_error": 13.208351135253906,
+          "effective_latent_error": 3.3901848793029785,
+          "saturation": {
+            "count": 12.0,
+            "count_above_1e6_tolerance": 12.0,
+            "max_excess": 3.973545551300049,
+            "mean_excess": 0.29925331473350525
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 59.73835372924805,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 338.4447021484375,
+          "raw_score": 181.16578674316406,
+          "effective_score": 336.90460205078125,
+          "raw_latent_error": 12.982754707336426,
+          "effective_latent_error": 5.189023971557617,
+          "saturation": {
+            "count": 12.0,
+            "count_above_1e6_tolerance": 12.0,
+            "max_excess": 4.304845333099365,
+            "mean_excess": 0.27949851751327515
+          }
+        }
+      ],
+      "source_solve": "results/AB2/04-pair0-seed43/B0/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 0,
+      "planner_seed": 43,
+      "mode": "B1",
+      "replan": 0,
+      "selected_iteration": 21,
+      "selected_candidate": 201,
+      "saved_score": 241.94216918945312,
+      "returned_saved_score": 325.46661376953125,
+      "predicted_residual": 83.52444458007812,
+      "physical_error_reduction_px": 17.48696517944336,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 39.881996154785156,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 350.5831298828125,
+          "raw_score": 492.58465576171875,
+          "effective_score": 241.94236755371094,
+          "raw_latent_error": 20.310903549194336,
+          "effective_latent_error": 11.110806465148926,
+          "saturation": {
+            "count": 11.0,
+            "count_above_1e6_tolerance": 11.0,
+            "max_excess": 3.539548397064209,
+            "mean_excess": 0.16866767406463623
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 57.368961334228516,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 344.77117919921875,
+          "raw_score": 333.049072265625,
+          "effective_score": 325.4667663574219,
+          "raw_latent_error": 3.7564568519592285,
+          "effective_latent_error": 5.348764896392822,
+          "saturation": {
+            "count": 13.0,
+            "count_above_1e6_tolerance": 13.0,
+            "max_excess": 2.1013708114624023,
+            "mean_excess": 0.13907311856746674
+          }
+        }
+      ],
+      "source_solve": "results/AB2/04-pair0-seed43/B1/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 0,
+      "planner_seed": 43,
+      "mode": "B1",
+      "replan": 1,
+      "selected_iteration": 5,
+      "selected_candidate": 101,
+      "saved_score": 272.01788330078125,
+      "returned_saved_score": 322.7430419921875,
+      "predicted_residual": 50.72515869140625,
+      "physical_error_reduction_px": 3.2960853576660156,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 40.27362060546875,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 309.06591796875,
+          "raw_score": 505.052734375,
+          "effective_score": 272.01788330078125,
+          "raw_latent_error": 19.60991096496582,
+          "effective_latent_error": 8.604864120483398,
+          "saturation": {
+            "count": 15.0,
+            "count_above_1e6_tolerance": 15.0,
+            "max_excess": 0.8867659568786621,
+            "mean_excess": 0.10019689798355103
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 43.569705963134766,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 315.2153015136719,
+          "raw_score": 367.0303649902344,
+          "effective_score": 322.7430725097656,
+          "raw_latent_error": 14.896641731262207,
+          "effective_latent_error": 2.6538896560668945,
+          "saturation": {
+            "count": 14.0,
+            "count_above_1e6_tolerance": 14.0,
+            "max_excess": 1.0775253772735596,
+            "mean_excess": 0.11083431541919708
+          }
+        }
+      ],
+      "source_solve": "results/AB2/04-pair0-seed43/B1/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 0,
+      "planner_seed": 43,
+      "mode": "B2",
+      "replan": 0,
+      "selected_iteration": 23,
+      "selected_candidate": 87,
+      "saved_score": 275.79022216796875,
+      "returned_saved_score": 276.04473876953125,
+      "predicted_residual": 0.2545166015625,
+      "physical_error_reduction_px": 0.24544143676757812,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 42.452003479003906,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 315.38726806640625,
+          "raw_score": 275.79022216796875,
+          "effective_score": 275.79022216796875,
+          "raw_latent_error": 6.4078288078308105,
+          "effective_latent_error": 6.407829761505127,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 42.697444915771484,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 313.817626953125,
+          "raw_score": 276.0447082519531,
+          "effective_score": 276.04473876953125,
+          "raw_latent_error": 6.317538738250732,
+          "effective_latent_error": 6.3175435066223145,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/04-pair0-seed43/B2/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 0,
+      "planner_seed": 43,
+      "mode": "B2",
+      "replan": 1,
+      "selected_iteration": 29,
+      "selected_candidate": 53,
+      "saved_score": 276.2788391113281,
+      "returned_saved_score": 276.3964538574219,
+      "predicted_residual": 0.11761474609375,
+      "physical_error_reduction_px": -15.562957763671875,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 58.72633361816406,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 328.5282897949219,
+          "raw_score": 276.27880859375,
+          "effective_score": 276.27880859375,
+          "raw_latent_error": 8.102741241455078,
+          "effective_latent_error": 8.102736473083496,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 43.16337585449219,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 313.41650390625,
+          "raw_score": 276.3964538574219,
+          "effective_score": 276.3964538574219,
+          "raw_latent_error": 6.471076965332031,
+          "effective_latent_error": 6.471079349517822,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/04-pair0-seed43/B2/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 1,
+      "planner_seed": 42,
+      "mode": "B0",
+      "replan": 0,
+      "selected_iteration": 8,
+      "selected_candidate": 259,
+      "saved_score": 6.981342792510986,
+      "returned_saved_score": 18.454408645629883,
+      "predicted_residual": 11.473065853118896,
+      "physical_error_reduction_px": 11.318288803100586,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 6.883411407470703,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 23,
+          "actual_score": 137.5424041748047,
+          "raw_score": 6.981349945068359,
+          "effective_score": 160.7079315185547,
+          "raw_latent_error": 12.348478317260742,
+          "effective_latent_error": 2.883314847946167,
+          "saturation": {
+            "count": 13.0,
+            "count_above_1e6_tolerance": 13.0,
+            "max_excess": 2.654350996017456,
+            "mean_excess": 0.15544523298740387
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 18.20170021057129,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 268.32318115234375,
+          "raw_score": 18.45440673828125,
+          "effective_score": 272.5267333984375,
+          "raw_latent_error": 14.688698768615723,
+          "effective_latent_error": 2.4647581577301025,
+          "saturation": {
+            "count": 8.0,
+            "count_above_1e6_tolerance": 8.0,
+            "max_excess": 3.966341495513916,
+            "mean_excess": 0.14736543595790863
+          }
+        }
+      ],
+      "source_solve": "results/AB2/06-pair1-seed42/B0/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 1,
+      "planner_seed": 42,
+      "mode": "B0",
+      "replan": 1,
+      "selected_iteration": 18,
+      "selected_candidate": 97,
+      "saved_score": 4.758816719055176,
+      "returned_saved_score": 4.800174713134766,
+      "predicted_residual": 0.041357994079589844,
+      "physical_error_reduction_px": 0.5329000949859619,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 3.947669744491577,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 21,
+          "actual_score": 206.021728515625,
+          "raw_score": 4.758816719055176,
+          "effective_score": 167.97225952148438,
+          "raw_latent_error": 14.927530288696289,
+          "effective_latent_error": 4.937150955200195,
+          "saturation": {
+            "count": 4.0,
+            "count_above_1e6_tolerance": 4.0,
+            "max_excess": 0.8885836601257324,
+            "mean_excess": 0.03667223080992699
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 4.480569839477539,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 20,
+          "actual_score": 228.053955078125,
+          "raw_score": 4.8001708984375,
+          "effective_score": 162.43492126464844,
+          "raw_latent_error": 15.786931991577148,
+          "effective_latent_error": 6.065829753875732,
+          "saturation": {
+            "count": 4.0,
+            "count_above_1e6_tolerance": 4.0,
+            "max_excess": 0.9244058132171631,
+            "mean_excess": 0.037689171731472015
+          }
+        }
+      ],
+      "source_solve": "results/AB2/06-pair1-seed42/B0/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 1,
+      "planner_seed": 42,
+      "mode": "B1",
+      "replan": 0,
+      "selected_iteration": 19,
+      "selected_candidate": 40,
+      "saved_score": 5.131073951721191,
+      "returned_saved_score": 38.94953155517578,
+      "predicted_residual": 33.81845760345459,
+      "physical_error_reduction_px": 2.7722511291503906,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 0.6831555366516113,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 20,
+          "actual_score": 9.520421981811523,
+          "raw_score": 257.3452453613281,
+          "effective_score": 5.131076335906982,
+          "raw_latent_error": 16.159284591674805,
+          "effective_latent_error": 3.5936100482940674,
+          "saturation": {
+            "count": 15.0,
+            "count_above_1e6_tolerance": 15.0,
+            "max_excess": 2.1714699268341064,
+            "mean_excess": 0.11196301132440567
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 3.455406665802002,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 21,
+          "actual_score": 54.792022705078125,
+          "raw_score": 273.9700622558594,
+          "effective_score": 38.94954299926758,
+          "raw_latent_error": 16.60916519165039,
+          "effective_latent_error": 4.040163040161133,
+          "saturation": {
+            "count": 8.0,
+            "count_above_1e6_tolerance": 8.0,
+            "max_excess": 1.6338934898376465,
+            "mean_excess": 0.05891990661621094
+          }
+        }
+      ],
+      "source_solve": "results/AB2/06-pair1-seed42/B1/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 1,
+      "planner_seed": 42,
+      "mode": "B2",
+      "replan": 0,
+      "selected_iteration": 27,
+      "selected_candidate": 179,
+      "saved_score": 4.5937089920043945,
+      "returned_saved_score": 4.595036506652832,
+      "predicted_residual": 0.0013275146484375,
+      "physical_error_reduction_px": -0.01685883104801178,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 0.10799809545278549,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 16,
+          "actual_score": 0.1817515790462494,
+          "raw_score": 4.5937113761901855,
+          "effective_score": 4.593710422515869,
+          "raw_latent_error": 2.2103898525238037,
+          "effective_latent_error": 2.2103891372680664,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 0.09113926440477371,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 17,
+          "actual_score": 0.14928334951400757,
+          "raw_score": 4.595037460327148,
+          "effective_score": 4.595037460327148,
+          "raw_latent_error": 2.1817779541015625,
+          "effective_latent_error": 2.1817786693573,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/06-pair1-seed42/B2/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 1,
+      "planner_seed": 43,
+      "mode": "B0",
+      "replan": 0,
+      "selected_iteration": 29,
+      "selected_candidate": 94,
+      "saved_score": 6.831820487976074,
+      "returned_saved_score": 10.97288703918457,
+      "predicted_residual": 4.141066551208496,
+      "physical_error_reduction_px": -3.499553680419922,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 17.379451751708984,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 240.9905242919922,
+          "raw_score": 6.831812858581543,
+          "effective_score": 267.1903076171875,
+          "raw_latent_error": 14.496007919311523,
+          "effective_latent_error": 2.891165256500244,
+          "saturation": {
+            "count": 6.0,
+            "count_above_1e6_tolerance": 6.0,
+            "max_excess": 2.8535265922546387,
+            "mean_excess": 0.132415771484375
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 13.879898071289062,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 25,
+          "actual_score": 249.16061401367188,
+          "raw_score": 10.972890853881836,
+          "effective_score": 270.1280822753906,
+          "raw_latent_error": 13.871953010559082,
+          "effective_latent_error": 2.6359703540802,
+          "saturation": {
+            "count": 6.0,
+            "count_above_1e6_tolerance": 6.0,
+            "max_excess": 3.208444118499756,
+            "mean_excess": 0.13171488046646118
+          }
+        }
+      ],
+      "source_solve": "results/AB2/07-pair1-seed43/B0/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 1,
+      "planner_seed": 43,
+      "mode": "B1",
+      "replan": 0,
+      "selected_iteration": 15,
+      "selected_candidate": 215,
+      "saved_score": 4.7284159660339355,
+      "returned_saved_score": 77.98870086669922,
+      "predicted_residual": 73.26028490066528,
+      "physical_error_reduction_px": 1.0338450968265533,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 0.4001435935497284,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 21,
+          "actual_score": 0.5361623764038086,
+          "raw_score": 283.31182861328125,
+          "effective_score": 4.728412628173828,
+          "raw_latent_error": 16.819623947143555,
+          "effective_latent_error": 2.3533565998077393,
+          "saturation": {
+            "count": 18.0,
+            "count_above_1e6_tolerance": 18.0,
+            "max_excess": 1.2430741786956787,
+            "mean_excess": 0.16802528500556946
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 1.4339886903762817,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 21,
+          "actual_score": 40.579994201660156,
+          "raw_score": 226.3656005859375,
+          "effective_score": 77.98872375488281,
+          "raw_latent_error": 15.190811157226562,
+          "effective_latent_error": 3.374908208847046,
+          "saturation": {
+            "count": 16.0,
+            "count_above_1e6_tolerance": 16.0,
+            "max_excess": 2.2987589836120605,
+            "mean_excess": 0.15245094895362854
+          }
+        }
+      ],
+      "source_solve": "results/AB2/07-pair1-seed43/B1/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 1,
+      "planner_seed": 43,
+      "mode": "B2",
+      "replan": 0,
+      "selected_iteration": 28,
+      "selected_candidate": 70,
+      "saved_score": 4.574710845947266,
+      "returned_saved_score": 4.585566520690918,
+      "predicted_residual": 0.010855674743652344,
+      "physical_error_reduction_px": 0.08989955484867096,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 0.00941532850265503,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 17,
+          "actual_score": 0.005070555955171585,
+          "raw_score": 4.574706554412842,
+          "effective_score": 4.574707508087158,
+          "raw_latent_error": 2.1469154357910156,
+          "effective_latent_error": 2.1469156742095947,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 0.09931488335132599,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 16,
+          "actual_score": 0.11645417660474777,
+          "raw_score": 4.585567474365234,
+          "effective_score": 4.585570335388184,
+          "raw_latent_error": 2.1884326934814453,
+          "effective_latent_error": 2.1884329319000244,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/07-pair1-seed43/B2/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 2,
+      "planner_seed": 42,
+      "mode": "B0",
+      "replan": 0,
+      "selected_iteration": 9,
+      "selected_candidate": 275,
+      "saved_score": 8.879241943359375,
+      "returned_saved_score": 13.149336814880371,
+      "predicted_residual": 4.270094871520996,
+      "physical_error_reduction_px": 18.19981098175049,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 11.060845375061035,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 22,
+          "actual_score": 363.3321228027344,
+          "raw_score": 8.87924575805664,
+          "effective_score": 405.664306640625,
+          "raw_latent_error": 18.637205123901367,
+          "effective_latent_error": 6.459593772888184,
+          "saturation": {
+            "count": 14.0,
+            "count_above_1e6_tolerance": 14.0,
+            "max_excess": 1.2095699310302734,
+            "mean_excess": 0.11889331787824631
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 29.260656356811523,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 329.0830078125,
+          "raw_score": 13.149344444274902,
+          "effective_score": 321.28741455078125,
+          "raw_latent_error": 17.486377716064453,
+          "effective_latent_error": 6.7802228927612305,
+          "saturation": {
+            "count": 15.0,
+            "count_above_1e6_tolerance": 15.0,
+            "max_excess": 2.4257900714874268,
+            "mean_excess": 0.22391895949840546
+          }
+        }
+      ],
+      "source_solve": "results/AB2/08-pair2-seed42/B0/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 2,
+      "planner_seed": 42,
+      "mode": "B0",
+      "replan": 1,
+      "selected_iteration": 2,
+      "selected_candidate": 149,
+      "saved_score": 20.58380889892578,
+      "returned_saved_score": 94.99755859375,
+      "predicted_residual": 74.41374969482422,
+      "physical_error_reduction_px": 43.78068780899048,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 6.568849086761475,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 23,
+          "actual_score": 316.44580078125,
+          "raw_score": 20.58379364013672,
+          "effective_score": 236.37161254882812,
+          "raw_latent_error": 19.044490814208984,
+          "effective_latent_error": 5.899420261383057,
+          "saturation": {
+            "count": 17.0,
+            "count_above_1e6_tolerance": 17.0,
+            "max_excess": 0.8574094772338867,
+            "mean_excess": 0.1559431105852127
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 50.34953689575195,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 371.627685546875,
+          "raw_score": 94.99749755859375,
+          "effective_score": 410.83441162109375,
+          "raw_latent_error": 16.014673233032227,
+          "effective_latent_error": 6.346251487731934,
+          "saturation": {
+            "count": 20.0,
+            "count_above_1e6_tolerance": 20.0,
+            "max_excess": 3.7932682037353516,
+            "mean_excess": 0.4879305362701416
+          }
+        }
+      ],
+      "source_solve": "results/AB2/08-pair2-seed42/B0/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 2,
+      "planner_seed": 42,
+      "mode": "B1",
+      "replan": 0,
+      "selected_iteration": 23,
+      "selected_candidate": 218,
+      "saved_score": 8.316366195678711,
+      "returned_saved_score": 42.42353439331055,
+      "predicted_residual": 34.107168197631836,
+      "physical_error_reduction_px": -0.05433320999145508,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 1.3023990392684937,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 20,
+          "actual_score": 18.09442901611328,
+          "raw_score": 426.1314697265625,
+          "effective_score": 8.316366195678711,
+          "raw_latent_error": 20.777294158935547,
+          "effective_latent_error": 5.055107593536377,
+          "saturation": {
+            "count": 11.0,
+            "count_above_1e6_tolerance": 11.0,
+            "max_excess": 1.4879100322723389,
+            "mean_excess": 0.11488168686628342
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 1.2480658292770386,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 21,
+          "actual_score": 14.32377815246582,
+          "raw_score": 348.3129577636719,
+          "effective_score": 42.42356491088867,
+          "raw_latent_error": 18.738269805908203,
+          "effective_latent_error": 5.177850723266602,
+          "saturation": {
+            "count": 10.0,
+            "count_above_1e6_tolerance": 10.0,
+            "max_excess": 0.8250577449798584,
+            "mean_excess": 0.08693988621234894
+          }
+        }
+      ],
+      "source_solve": "results/AB2/08-pair2-seed42/B1/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 2,
+      "planner_seed": 42,
+      "mode": "B2",
+      "replan": 0,
+      "selected_iteration": 4,
+      "selected_candidate": 72,
+      "saved_score": 22.26227569580078,
+      "returned_saved_score": 240.9164276123047,
+      "predicted_residual": 218.6541519165039,
+      "physical_error_reduction_px": 27.8099946975708,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 3.18929386138916,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 17,
+          "actual_score": 58.98331069946289,
+          "raw_score": 22.26226043701172,
+          "effective_score": 22.262266159057617,
+          "raw_latent_error": 5.061051845550537,
+          "effective_latent_error": 5.061056613922119,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 30.99928855895996,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 266.1786193847656,
+          "raw_score": 240.9164276123047,
+          "effective_score": 240.91644287109375,
+          "raw_latent_error": 6.38855504989624,
+          "effective_latent_error": 6.38855504989624,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/08-pair2-seed42/B2/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 2,
+      "planner_seed": 42,
+      "mode": "B2",
+      "replan": 1,
+      "selected_iteration": 27,
+      "selected_candidate": 165,
+      "saved_score": 8.21290111541748,
+      "returned_saved_score": 8.234582901000977,
+      "predicted_residual": 0.021681785583496094,
+      "physical_error_reduction_px": 0.04782766103744507,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 0.8335428237915039,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 16,
+          "actual_score": 8.64423656463623,
+          "raw_score": 8.212898254394531,
+          "effective_score": 8.212896347045898,
+          "raw_latent_error": 4.112412452697754,
+          "effective_latent_error": 4.112411022186279,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 0.881370484828949,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 16,
+          "actual_score": 9.169866561889648,
+          "raw_score": 8.234586715698242,
+          "effective_score": 8.23458480834961,
+          "raw_latent_error": 4.208621978759766,
+          "effective_latent_error": 4.208621501922607,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/08-pair2-seed42/B2/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 2,
+      "planner_seed": 43,
+      "mode": "B0",
+      "replan": 0,
+      "selected_iteration": 4,
+      "selected_candidate": 152,
+      "saved_score": 8.440147399902344,
+      "returned_saved_score": 37.55373001098633,
+      "predicted_residual": 29.113582611083984,
+      "physical_error_reduction_px": 5.884401321411133,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 16.097976684570312,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 395.4241027832031,
+          "raw_score": 8.440152168273926,
+          "effective_score": 421.100830078125,
+          "raw_latent_error": 19.69632339477539,
+          "effective_latent_error": 5.137004852294922,
+          "saturation": {
+            "count": 14.0,
+            "count_above_1e6_tolerance": 14.0,
+            "max_excess": 0.8966912031173706,
+            "mean_excess": 0.09991675615310669
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 21.982378005981445,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 334.5396728515625,
+          "raw_score": 37.553749084472656,
+          "effective_score": 320.84808349609375,
+          "raw_latent_error": 15.71207046508789,
+          "effective_latent_error": 6.239209175109863,
+          "saturation": {
+            "count": 8.0,
+            "count_above_1e6_tolerance": 8.0,
+            "max_excess": 4.96995210647583,
+            "mean_excess": 0.18635520339012146
+          }
+        }
+      ],
+      "source_solve": "results/AB2/09-pair2-seed43/B0/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 2,
+      "planner_seed": 43,
+      "mode": "B0",
+      "replan": 1,
+      "selected_iteration": 15,
+      "selected_candidate": 11,
+      "saved_score": 8.604024887084961,
+      "returned_saved_score": 180.06277465820312,
+      "predicted_residual": 171.45874977111816,
+      "physical_error_reduction_px": 18.48531150817871,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 4.829856872558594,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 2,
+          "actual_score": 263.33343505859375,
+          "raw_score": 8.604011535644531,
+          "effective_score": 319.99169921875,
+          "raw_latent_error": 16.42436981201172,
+          "effective_latent_error": 4.0703043937683105,
+          "saturation": {
+            "count": 8.0,
+            "count_above_1e6_tolerance": 8.0,
+            "max_excess": 1.3478426933288574,
+            "mean_excess": 0.08691816031932831
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 23.315168380737305,
+          "terminal_success": false,
+          "any_step_success": true,
+          "first_success_step": 2,
+          "actual_score": 380.08404541015625,
+          "raw_score": 180.06277465820312,
+          "effective_score": 390.4898681640625,
+          "raw_latent_error": 13.550318717956543,
+          "effective_latent_error": 4.0481953620910645,
+          "saturation": {
+            "count": 13.0,
+            "count_above_1e6_tolerance": 13.0,
+            "max_excess": 11.757436752319336,
+            "mean_excess": 0.3367169201374054
+          }
+        }
+      ],
+      "source_solve": "results/AB2/09-pair2-seed43/B0/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 2,
+      "planner_seed": 43,
+      "mode": "B1",
+      "replan": 0,
+      "selected_iteration": 29,
+      "selected_candidate": 169,
+      "saved_score": 7.990357398986816,
+      "returned_saved_score": 18.651885986328125,
+      "predicted_residual": 10.661528587341309,
+      "physical_error_reduction_px": -2.6363038420677185,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 3.242644786834717,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 20,
+          "actual_score": 62.702392578125,
+          "raw_score": 409.640869140625,
+          "effective_score": 7.990352630615234,
+          "raw_latent_error": 20.469411849975586,
+          "effective_latent_error": 8.5382719039917,
+          "saturation": {
+            "count": 15.0,
+            "count_above_1e6_tolerance": 15.0,
+            "max_excess": 2.235459327697754,
+            "mean_excess": 0.19786076247692108
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 0.6063409447669983,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 20,
+          "actual_score": 5.058643817901611,
+          "raw_score": 310.8087158203125,
+          "effective_score": 18.651880264282227,
+          "raw_latent_error": 18.06130027770996,
+          "effective_latent_error": 4.310774326324463,
+          "saturation": {
+            "count": 15.0,
+            "count_above_1e6_tolerance": 15.0,
+            "max_excess": 1.228095531463623,
+            "mean_excess": 0.15110231935977936
+          }
+        }
+      ],
+      "source_solve": "results/AB2/09-pair2-seed43/B1/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 2,
+      "planner_seed": 43,
+      "mode": "B2",
+      "replan": 0,
+      "selected_iteration": 9,
+      "selected_candidate": 293,
+      "saved_score": 18.658016204833984,
+      "returned_saved_score": 228.65426635742188,
+      "predicted_residual": 209.9962501525879,
+      "physical_error_reduction_px": 13.18523907661438,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 2.0978171825408936,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 18,
+          "actual_score": 24.053007125854492,
+          "raw_score": 18.65801429748535,
+          "effective_score": 18.658056259155273,
+          "raw_latent_error": 5.144967555999756,
+          "effective_latent_error": 5.144970893859863,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 15.283056259155273,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 25,
+          "actual_score": 274.0830078125,
+          "raw_score": 228.65426635742188,
+          "effective_score": 228.654296875,
+          "raw_latent_error": 8.284457206726074,
+          "effective_latent_error": 8.28445816040039,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/09-pair2-seed43/B2/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 3,
+      "planner_seed": 42,
+      "mode": "B0",
+      "replan": 0,
+      "selected_iteration": 24,
+      "selected_candidate": 293,
+      "saved_score": 8.765483856201172,
+      "returned_saved_score": 12.542284965515137,
+      "predicted_residual": 3.776801109313965,
+      "physical_error_reduction_px": -2.909701347351074,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 18.770124435424805,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 391.86895751953125,
+          "raw_score": 8.765493392944336,
+          "effective_score": 367.0474853515625,
+          "raw_latent_error": 19.69755744934082,
+          "effective_latent_error": 3.1489369869232178,
+          "saturation": {
+            "count": 11.0,
+            "count_above_1e6_tolerance": 11.0,
+            "max_excess": 3.889822006225586,
+            "mean_excess": 0.13423152267932892
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 15.86042308807373,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 25,
+          "actual_score": 426.047119140625,
+          "raw_score": 12.542308807373047,
+          "effective_score": 323.231201171875,
+          "raw_latent_error": 20.745336532592773,
+          "effective_latent_error": 5.126811504364014,
+          "saturation": {
+            "count": 12.0,
+            "count_above_1e6_tolerance": 12.0,
+            "max_excess": 3.891481876373291,
+            "mean_excess": 0.12455454468727112
+          }
+        }
+      ],
+      "source_solve": "results/AB2/10-pair3-seed42/B0/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 3,
+      "planner_seed": 42,
+      "mode": "B1",
+      "replan": 0,
+      "selected_iteration": 29,
+      "selected_candidate": 40,
+      "saved_score": 9.839961051940918,
+      "returned_saved_score": 10.849194526672363,
+      "predicted_residual": 1.0092334747314453,
+      "physical_error_reduction_px": 0.627353310585022,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 1.1564768552780151,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 22,
+          "actual_score": 5.90126895904541,
+          "raw_score": 410.94085693359375,
+          "effective_score": 9.839960098266602,
+          "raw_latent_error": 21.02118682861328,
+          "effective_latent_error": 4.098527908325195,
+          "saturation": {
+            "count": 14.0,
+            "count_above_1e6_tolerance": 14.0,
+            "max_excess": 1.6868321895599365,
+            "mean_excess": 0.216828390955925
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 1.783830165863037,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 22,
+          "actual_score": 13.484373092651367,
+          "raw_score": 195.06240844726562,
+          "effective_score": 10.849191665649414,
+          "raw_latent_error": 16.134626388549805,
+          "effective_latent_error": 4.582735538482666,
+          "saturation": {
+            "count": 15.0,
+            "count_above_1e6_tolerance": 15.0,
+            "max_excess": 1.356473445892334,
+            "mean_excess": 0.1423727571964264
+          }
+        }
+      ],
+      "source_solve": "results/AB2/10-pair3-seed42/B1/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 3,
+      "planner_seed": 42,
+      "mode": "B2",
+      "replan": 0,
+      "selected_iteration": 16,
+      "selected_candidate": 4,
+      "saved_score": 240.40213012695312,
+      "returned_saved_score": 240.8922576904297,
+      "predicted_residual": 0.4901275634765625,
+      "physical_error_reduction_px": 0.029232025146484375,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 27.478015899658203,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 296.32958984375,
+          "raw_score": 240.40213012695312,
+          "effective_score": 240.40216064453125,
+          "raw_latent_error": 7.13939905166626,
+          "effective_latent_error": 7.139400482177734,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 27.507247924804688,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 299.81707763671875,
+          "raw_score": 240.89224243164062,
+          "effective_score": 240.89224243164062,
+          "raw_latent_error": 7.326562881469727,
+          "effective_latent_error": 7.326564311981201,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/10-pair3-seed42/B2/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 3,
+      "planner_seed": 42,
+      "mode": "B2",
+      "replan": 1,
+      "selected_iteration": 0,
+      "selected_candidate": 120,
+      "saved_score": 45.806861877441406,
+      "returned_saved_score": 242.85116577148438,
+      "predicted_residual": 197.04430389404297,
+      "physical_error_reduction_px": 48.56555962562561,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 3.7122762203216553,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 15,
+          "actual_score": 81.77412414550781,
+          "raw_score": 45.806846618652344,
+          "effective_score": 45.80677795410156,
+          "raw_latent_error": 4.3069748878479,
+          "effective_latent_error": 4.306979179382324,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 52.277835845947266,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 296.76104736328125,
+          "raw_score": 242.85116577148438,
+          "effective_score": 242.85116577148438,
+          "raw_latent_error": 7.230351448059082,
+          "effective_latent_error": 7.230358600616455,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/10-pair3-seed42/B2/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 3,
+      "planner_seed": 43,
+      "mode": "B0",
+      "replan": 0,
+      "selected_iteration": 27,
+      "selected_candidate": 0,
+      "saved_score": 8.821334838867188,
+      "returned_saved_score": 8.858170509338379,
+      "predicted_residual": 0.036835670471191406,
+      "physical_error_reduction_px": 0.01916217803955078,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 10.793370246887207,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 25,
+          "actual_score": 349.2022399902344,
+          "raw_score": 8.82133960723877,
+          "effective_score": 334.802734375,
+          "raw_latent_error": 18.968528747558594,
+          "effective_latent_error": 4.055603504180908,
+          "saturation": {
+            "count": 8.0,
+            "count_above_1e6_tolerance": 8.0,
+            "max_excess": 1.0061240196228027,
+            "mean_excess": 0.07290554791688919
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 10.812532424926758,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 25,
+          "actual_score": 345.3277893066406,
+          "raw_score": 8.85816764831543,
+          "effective_score": 339.859375,
+          "raw_latent_error": 18.892805099487305,
+          "effective_latent_error": 4.08831262588501,
+          "saturation": {
+            "count": 9.0,
+            "count_above_1e6_tolerance": 9.0,
+            "max_excess": 1.1197001934051514,
+            "mean_excess": 0.07084252685308456
+          }
+        }
+      ],
+      "source_solve": "results/AB2/11-pair3-seed43/B0/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 3,
+      "planner_seed": 43,
+      "mode": "B1",
+      "replan": 0,
+      "selected_iteration": 24,
+      "selected_candidate": 49,
+      "saved_score": 9.322244644165039,
+      "returned_saved_score": 102.10980987548828,
+      "predicted_residual": 92.78756523132324,
+      "physical_error_reduction_px": 0.45951175689697266,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 4.417139053344727,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 23,
+          "actual_score": 114.67652130126953,
+          "raw_score": 419.74169921875,
+          "effective_score": 9.322242736816406,
+          "raw_latent_error": 21.44468116760254,
+          "effective_latent_error": 10.936461448669434,
+          "saturation": {
+            "count": 10.0,
+            "count_above_1e6_tolerance": 10.0,
+            "max_excess": 1.2724158763885498,
+            "mean_excess": 0.11192955076694489
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 4.876650810241699,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 21,
+          "actual_score": 100.66258239746094,
+          "raw_score": 432.73333740234375,
+          "effective_score": 102.10986328125,
+          "raw_latent_error": 17.381258010864258,
+          "effective_latent_error": 3.802156686782837,
+          "saturation": {
+            "count": 9.0,
+            "count_above_1e6_tolerance": 9.0,
+            "max_excess": 0.9591866731643677,
+            "mean_excess": 0.06722218543291092
+          }
+        }
+      ],
+      "source_solve": "results/AB2/11-pair3-seed43/B1/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 3,
+      "planner_seed": 43,
+      "mode": "B2",
+      "replan": 0,
+      "selected_iteration": 15,
+      "selected_candidate": 257,
+      "saved_score": 237.29408264160156,
+      "returned_saved_score": 238.47216796875,
+      "predicted_residual": 1.1780853271484375,
+      "physical_error_reduction_px": 1.0278129577636719,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 33.01371383666992,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 320.7649841308594,
+          "raw_score": 237.2940673828125,
+          "effective_score": 237.29409790039062,
+          "raw_latent_error": 9.020431518554688,
+          "effective_latent_error": 9.020424842834473,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 34.041526794433594,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 318.6520080566406,
+          "raw_score": 238.47216796875,
+          "effective_score": 238.47216796875,
+          "raw_latent_error": 9.438935279846191,
+          "effective_latent_error": 9.43894100189209,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/11-pair3-seed43/B2/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 3,
+      "planner_seed": 43,
+      "mode": "B2",
+      "replan": 1,
+      "selected_iteration": 1,
+      "selected_candidate": 81,
+      "saved_score": 95.44517517089844,
+      "returned_saved_score": 242.73834228515625,
+      "predicted_residual": 147.2931671142578,
+      "physical_error_reduction_px": 49.44700241088867,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 2.653461456298828,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 12,
+          "actual_score": 34.53424835205078,
+          "raw_score": 95.44509887695312,
+          "effective_score": 95.44513702392578,
+          "raw_latent_error": 4.950162887573242,
+          "effective_latent_error": 4.950164318084717,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 52.1004638671875,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 296.71356201171875,
+          "raw_score": 242.7383270263672,
+          "effective_score": 242.73831176757812,
+          "raw_latent_error": 6.949032783508301,
+          "effective_latent_error": 6.949028968811035,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/11-pair3-seed43/B2/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 4,
+      "planner_seed": 42,
+      "mode": "B0",
+      "replan": 0,
+      "selected_iteration": 4,
+      "selected_candidate": 234,
+      "saved_score": 11.738019943237305,
+      "returned_saved_score": 136.75076293945312,
+      "predicted_residual": 125.01274299621582,
+      "physical_error_reduction_px": 11.634685516357422,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 34.66938781738281,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 285.78924560546875,
+          "raw_score": 11.738016128540039,
+          "effective_score": 293.66680908203125,
+          "raw_latent_error": 16.2691707611084,
+          "effective_latent_error": 3.2662949562072754,
+          "saturation": {
+            "count": 12.0,
+            "count_above_1e6_tolerance": 12.0,
+            "max_excess": 1.3959088325500488,
+            "mean_excess": 0.12015333026647568
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 46.304073333740234,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 299.92047119140625,
+          "raw_score": 136.75074768066406,
+          "effective_score": 300.1629333496094,
+          "raw_latent_error": 12.730217933654785,
+          "effective_latent_error": 2.995978832244873,
+          "saturation": {
+            "count": 13.0,
+            "count_above_1e6_tolerance": 13.0,
+            "max_excess": 11.71919059753418,
+            "mean_excess": 0.5748078227043152
+          }
+        }
+      ],
+      "source_solve": "results/AB2/12-pair4-seed42/B0/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 4,
+      "planner_seed": 42,
+      "mode": "B0",
+      "replan": 1,
+      "selected_iteration": 24,
+      "selected_candidate": 49,
+      "saved_score": 5.0220746994018555,
+      "returned_saved_score": 11.278297424316406,
+      "predicted_residual": 6.256222724914551,
+      "physical_error_reduction_px": -0.9289627075195312,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 11.570918083190918,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 24,
+          "actual_score": 269.40911865234375,
+          "raw_score": 5.022066593170166,
+          "effective_score": 266.4930725097656,
+          "raw_latent_error": 16.563007354736328,
+          "effective_latent_error": 3.2511627674102783,
+          "saturation": {
+            "count": 14.0,
+            "count_above_1e6_tolerance": 14.0,
+            "max_excess": 0.8148207664489746,
+            "mean_excess": 0.07684207707643509
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 10.641955375671387,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 24,
+          "actual_score": 273.4934997558594,
+          "raw_score": 11.278312683105469,
+          "effective_score": 283.6817626953125,
+          "raw_latent_error": 16.955039978027344,
+          "effective_latent_error": 5.175563812255859,
+          "saturation": {
+            "count": 16.0,
+            "count_above_1e6_tolerance": 16.0,
+            "max_excess": 1.723764419555664,
+            "mean_excess": 0.10439282655715942
+          }
+        }
+      ],
+      "source_solve": "results/AB2/12-pair4-seed42/B0/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 4,
+      "planner_seed": 42,
+      "mode": "B1",
+      "replan": 0,
+      "selected_iteration": 25,
+      "selected_candidate": 287,
+      "saved_score": 5.309999465942383,
+      "returned_saved_score": 6.6192755699157715,
+      "predicted_residual": 1.3092761039733887,
+      "physical_error_reduction_px": 0.32001543045043945,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 0.2475566267967224,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 22,
+          "actual_score": 1.0280184745788574,
+          "raw_score": 274.9475402832031,
+          "effective_score": 5.3100104331970215,
+          "raw_latent_error": 16.611597061157227,
+          "effective_latent_error": 2.5882718563079834,
+          "saturation": {
+            "count": 16.0,
+            "count_above_1e6_tolerance": 16.0,
+            "max_excess": 3.9933056831359863,
+            "mean_excess": 0.3431389331817627
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 0.5675720572471619,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 22,
+          "actual_score": 1.4651108980178833,
+          "raw_score": 381.99151611328125,
+          "effective_score": 6.619278907775879,
+          "raw_latent_error": 19.734973907470703,
+          "effective_latent_error": 2.3500516414642334,
+          "saturation": {
+            "count": 12.0,
+            "count_above_1e6_tolerance": 12.0,
+            "max_excess": 2.1148030757904053,
+            "mean_excess": 0.1923988312482834
+          }
+        }
+      ],
+      "source_solve": "results/AB2/12-pair4-seed42/B1/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 4,
+      "planner_seed": 42,
+      "mode": "B2",
+      "replan": 0,
+      "selected_iteration": 28,
+      "selected_candidate": 48,
+      "saved_score": 8.742868423461914,
+      "returned_saved_score": 9.950904846191406,
+      "predicted_residual": 1.2080364227294922,
+      "physical_error_reduction_px": 0.008666038513183594,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 1.66025710105896,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 22,
+          "actual_score": 13.488046646118164,
+          "raw_score": 8.7428617477417,
+          "effective_score": 8.742865562438965,
+          "raw_latent_error": 5.021024703979492,
+          "effective_latent_error": 5.021028995513916,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 1.6689231395721436,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 22,
+          "actual_score": 14.2139892578125,
+          "raw_score": 9.950899124145508,
+          "effective_score": 9.950897216796875,
+          "raw_latent_error": 5.123413562774658,
+          "effective_latent_error": 5.123412609100342,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/12-pair4-seed42/B2/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 4,
+      "planner_seed": 43,
+      "mode": "B0",
+      "replan": 0,
+      "selected_iteration": 6,
+      "selected_candidate": 119,
+      "saved_score": 19.57159423828125,
+      "returned_saved_score": 94.82451629638672,
+      "predicted_residual": 75.25292205810547,
+      "physical_error_reduction_px": -0.9784564971923828,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 31.562681198120117,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 321.59912109375,
+          "raw_score": 19.57164192199707,
+          "effective_score": 311.10736083984375,
+          "raw_latent_error": 17.813095092773438,
+          "effective_latent_error": 3.425126791000366,
+          "saturation": {
+            "count": 12.0,
+            "count_above_1e6_tolerance": 12.0,
+            "max_excess": 1.4731976985931396,
+            "mean_excess": 0.11238744854927063
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 30.584224700927734,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 305.2739562988281,
+          "raw_score": 94.82454681396484,
+          "effective_score": 289.42266845703125,
+          "raw_latent_error": 13.702644348144531,
+          "effective_latent_error": 3.237276077270508,
+          "saturation": {
+            "count": 10.0,
+            "count_above_1e6_tolerance": 10.0,
+            "max_excess": 5.4904022216796875,
+            "mean_excess": 0.20472270250320435
+          }
+        }
+      ],
+      "source_solve": "results/AB2/13-pair4-seed43/B0/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 4,
+      "planner_seed": 43,
+      "mode": "B0",
+      "replan": 1,
+      "selected_iteration": 28,
+      "selected_candidate": 229,
+      "saved_score": 4.86544132232666,
+      "returned_saved_score": 4.971525192260742,
+      "predicted_residual": 0.10608386993408203,
+      "physical_error_reduction_px": 0.018407821655273438,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 5.009514331817627,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 24,
+          "actual_score": 150.15469360351562,
+          "raw_score": 4.865437984466553,
+          "effective_score": 156.78465270996094,
+          "raw_latent_error": 12.356045722961426,
+          "effective_latent_error": 2.841423273086548,
+          "saturation": {
+            "count": 4.0,
+            "count_above_1e6_tolerance": 4.0,
+            "max_excess": 1.4075946807861328,
+            "mean_excess": 0.046315595507621765
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 5.0279221534729,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 24,
+          "actual_score": 153.7290496826172,
+          "raw_score": 4.971526145935059,
+          "effective_score": 160.19375610351562,
+          "raw_latent_error": 12.762507438659668,
+          "effective_latent_error": 2.784395217895508,
+          "saturation": {
+            "count": 4.0,
+            "count_above_1e6_tolerance": 4.0,
+            "max_excess": 0.9142829179763794,
+            "mean_excess": 0.04243236407637596
+          }
+        }
+      ],
+      "source_solve": "results/AB2/13-pair4-seed43/B0/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 4,
+      "planner_seed": 43,
+      "mode": "B1",
+      "replan": 0,
+      "selected_iteration": 29,
+      "selected_candidate": 26,
+      "saved_score": 4.958226680755615,
+      "returned_saved_score": 7.584816932678223,
+      "predicted_residual": 2.6265902519226074,
+      "physical_error_reduction_px": 0.2705535888671875,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 0.1788482666015625,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 21,
+          "actual_score": 0.6030696034431458,
+          "raw_score": 297.87933349609375,
+          "effective_score": 4.9582085609436035,
+          "raw_latent_error": 17.263090133666992,
+          "effective_latent_error": 2.509524345397949,
+          "saturation": {
+            "count": 15.0,
+            "count_above_1e6_tolerance": 15.0,
+            "max_excess": 2.2181589603424072,
+            "mean_excess": 0.17005574703216553
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 0.44940185546875,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 20,
+          "actual_score": 3.0533607006073,
+          "raw_score": 292.49285888671875,
+          "effective_score": 7.584826946258545,
+          "raw_latent_error": 17.05307388305664,
+          "effective_latent_error": 2.5405445098876953,
+          "saturation": {
+            "count": 14.0,
+            "count_above_1e6_tolerance": 14.0,
+            "max_excess": 2.002230167388916,
+            "mean_excess": 0.16488783061504364
+          }
+        }
+      ],
+      "source_solve": "results/AB2/13-pair4-seed43/B1/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 4,
+      "planner_seed": 43,
+      "mode": "B2",
+      "replan": 0,
+      "selected_iteration": 5,
+      "selected_candidate": 246,
+      "saved_score": 182.5179901123047,
+      "returned_saved_score": 220.16615295410156,
+      "predicted_residual": 37.648162841796875,
+      "physical_error_reduction_px": 26.77320694923401,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 3.2268807888031006,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 24,
+          "actual_score": 92.01373291015625,
+          "raw_score": 182.5179901123047,
+          "effective_score": 182.5178680419922,
+          "raw_latent_error": 10.315670013427734,
+          "effective_latent_error": 10.315661430358887,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 30.00008773803711,
+          "terminal_success": false,
+          "any_step_success": false,
+          "first_success_step": null,
+          "actual_score": 243.21170043945312,
+          "raw_score": 220.16616821289062,
+          "effective_score": 220.1661376953125,
+          "raw_latent_error": 2.7009389400482178,
+          "effective_latent_error": 2.700939893722534,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/13-pair4-seed43/B2/solve-0",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    },
+    {
+      "pair": 4,
+      "planner_seed": 43,
+      "mode": "B2",
+      "replan": 1,
+      "selected_iteration": 24,
+      "selected_candidate": 62,
+      "saved_score": 5.074678421020508,
+      "returned_saved_score": 5.0862135887146,
+      "predicted_residual": 0.011535167694091797,
+      "physical_error_reduction_px": -1.1242597103118896,
+      "rows": [
+        {
+          "label": "saved-sampled-minimum",
+          "distance_px": 2.063692569732666,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 17,
+          "actual_score": 22.605144500732422,
+          "raw_score": 5.074676513671875,
+          "effective_score": 5.074677467346191,
+          "raw_latent_error": 5.292962074279785,
+          "effective_latent_error": 5.292962074279785,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        },
+        {
+          "label": "original-returned-mean",
+          "distance_px": 0.9394328594207764,
+          "terminal_success": true,
+          "any_step_success": true,
+          "first_success_step": 19,
+          "actual_score": 5.099762439727783,
+          "raw_score": 5.086215019226074,
+          "effective_score": 5.086213111877441,
+          "raw_latent_error": 3.168567419052124,
+          "effective_latent_error": 3.168564558029175,
+          "saturation": {
+            "count": 0.0,
+            "count_above_1e6_tolerance": 0.0,
+            "max_excess": 0.0,
+            "mean_excess": 0.0
+          }
+        }
+      ],
+      "source_solve": "results/AB2/13-pair4-seed43/B2/solve-1",
+      "scope": "Post-hoc fixed-sequence replay; no new planner or counterfactual full episode."
+    }
+  ],
+  "all_checks_passed": true
+}
