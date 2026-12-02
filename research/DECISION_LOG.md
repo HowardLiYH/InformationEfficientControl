@@ -1,3 +1,7 @@
+# LGP3-03 — first fixed cell complete
+
+Pair93: all three native failures; fusion improves terminal/minimum margin, mean-only does not. Preserve mixed outcome without changing any settings; proceed continuously to pairs94/95. Cumulative CPU463.353258 /1800 seconds.
+
 # LGP3-02 — access and semantic regression passed
 
 Six bounded source observations retrieved; all three graph exclusions pass. Diagnostic ownership fix reproduces old P1 all9000 samples/scores, final mean, shortlist, retained action and RNG exactly, while original prior tensors remain unchanged. Pre-evaluation CPU19.469410 seconds. Freeze all scientific sources, inputs and contract before new local outcomes; proceed to the fixed nine-episode evaluation.

@@ -1,3 +1,9 @@
+# LGP3 verification provenance
+
+No new lemma, theorem or optimizer is proposed. Gaussian initialization remains the established LGP2-M1 specialization. LGP3 tests whether its observed controller benefits persist on source episodes outside the published prior-gradient-fitting range. The diagnostic tensor-copy change is an implementation ownership fix; equality of all initial distributions and all9000 old-case P1 samples/scores, final mean, shortlist/selection and RNG is independently verified in [run02](../results/LGP3/02-immutable-prior-regression/audit.json). No novel numerical technique or universal guarantee is inferred from that fixture. [Split and model-selection primary-source audit](LGP3_TARGETED_VERIFICATION.md).
+
+## Preserved earlier provenance
+
 # LGP2 final provenance assessment
 
 LGP2-M1 remains established Gaussian-product algebra, with source epsilon/floor conventions and no new guarantee. LGP2-H1 has mixed descriptive evidence:0/3 versus1/3 versus1/3 native successes, no consistent ranking of P1/P2 and no certified training holdout. Empirical prediction/readout reversals do not prove representation ambiguity or necessity of stage6. No result is promoted as an original theorem or algorithm. [Exact source/statement/assumption/proof-status register and final assessment](LGP2_TARGETED_VERIFICATION.md).

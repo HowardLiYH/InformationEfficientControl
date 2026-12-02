@@ -1,0 +1,90 @@
+{
+  "accepted_base": "381de8ba48ecc0dcbdc4605c5b9aae962523aff9",
+  "eligible_pair_records": [
+    {
+      "pair_id": 93,
+      "episode_id": 16892,
+      "start_step": 0
+    },
+    {
+      "pair_id": 94,
+      "episode_id": 17307,
+      "start_step": 94
+    },
+    {
+      "pair_id": 95,
+      "episode_id": 17347,
+      "start_step": 97
+    },
+    {
+      "pair_id": 96,
+      "episode_id": 17551,
+      "start_step": 0
+    },
+    {
+      "pair_id": 97,
+      "episode_id": 17793,
+      "start_step": 55
+    },
+    {
+      "pair_id": 98,
+      "episode_id": 17972,
+      "start_step": 29
+    },
+    {
+      "pair_id": 99,
+      "episode_id": 18600,
+      "start_step": 10
+    }
+  ],
+  "selected_pair_ids": [
+    93,
+    94,
+    95
+  ],
+  "source_refs": [
+    {
+      "path": "references/DAC1/offset100-seed0.json",
+      "repository": "youzunzhi/ngc-latent-manifold",
+      "commit": "1312d35b62d7f643af494ae3954c10725cfab1ca",
+      "source_path": "pairs/pusht/offset100-seed0.json",
+      "sha256": "f39e8394a3335f7debb343c330a1756f4450338643a98b785eda6d975394650d",
+      "exact": true
+    },
+    {
+      "path": "references/LGP2/prism/train_prior_head.py",
+      "upstream_path": "train_prior_head.py",
+      "upstream_git_blob": "90d0f4e58d95bd312b2d1526b32520414e333b66",
+      "repository": "YuhaiW/prism-jepa",
+      "commit": "f985e31b9b9c4f4f9c7e15fd4de9bc360b9fa316",
+      "url": "https://github.com/YuhaiW/prism-jepa/blob/f985e31b9b9c4f4f9c7e15fd4de9bc360b9fa316/train_prior_head.py",
+      "sha256": "fe4f7ebe6a25634fa617fd17587bae5f10444ee7509c331bcf1e9f41b94c80fb"
+    }
+  ],
+  "all_selected_graph_exclusions_verified": true,
+  "published_train_half_open": [
+    0,
+    16817
+  ],
+  "published_validation_half_open": [
+    16817,
+    18685
+  ],
+  "validation_NLL_selects_checkpoint": true,
+  "full_dataset_action_scaler": true,
+  "artifact_exact_membership_manifest_available": false,
+  "independently_certified_training_holdout": false,
+  "source_input_range_access": [
+    {
+      "partition": "eval-ranges",
+      "requests": 13,
+      "new_bytes": 3407872
+    },
+    {
+      "partition": "train-ranges",
+      "requests": 20,
+      "new_bytes": 5242880
+    }
+  ],
+  "new_local_future_outcomes_used_for_selection": false
+}
