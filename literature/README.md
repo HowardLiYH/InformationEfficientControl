@@ -1,3 +1,9 @@
+# Current targeted register — AB1
+
+[AB1 targeted verification](AB1_TARGETED_VERIFICATION.md) checks only source action handling, existing simulator-oracle evaluation, bounded CEM and the mathematical ingredients used on actual records. [Mathematical provenance](MATHEMATICAL_PROVENANCE.md#applicationbridge-ab1--applied-results) distinguishes standard consequences, descriptive execution evidence and unresolved follow-up. No original contribution is claimed.
+
+## Historical literature register
+
 # Literature and source audit
 
 The [contemporary register](CONTEMPORARY_REVIEW.md) records the accepted R1 audit of publication versions, reading depth, code availability and search coverage through 2026-12-01.

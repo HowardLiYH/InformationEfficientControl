@@ -130,3 +130,20 @@ The inferred global-Lipschitz conjecture for NGC is false; an exact synthetic wi
 ## AB-06 — Review stop
 
 Keep control-relevant representations principal, certification supporting and acquisition conditional. Deliver the seven reports, mathematical provenance and all audit records. Recommend scientific review of one unchanged-baseline query-instrumentation measurement before further execution. No new architecture, method, benchmark alteration, public release or automatic branch.
+
+
+## AB1-01 — Accepted continuation and prospective fallback
+
+2026-12-02. Accept AB0 b43b2fcf7c94aebd08633f50233798f5df908283 and preserve R3B34d35994b2848376ce42bd73f1f55e43db662bef. User authorizes actual frozen-model queries, one worker/thread and additional 1,800 CPU seconds. Keep the existing branch. Reacher original graph/input access remains unresolved; do not infer GPU necessity. Select only the published LeWM TwoRoom fallback, first published pair/file order, before outcomes.
+
+## AB1-02 — Establish exact state replay and record CPU image limitation
+
+Source-preserving HDF5 byte ranges avoid full archives and lossy converted pixels. All 26 source physical states match. Exact RGB equality fails by at most one quantization level; retain the failure and a pre-planning CPU-port amendment, measure frozen-encoder differences and prohibit bitwise reproduction claims. This is an explicit development fidelity limit, not a benchmark noise change.
+
+## AB1-03 — Concrete decision mismatch and targeted component diagnosis
+
+One original300/30/30 solve produces9,000 candidates. Replay the four predeclared first-iteration candidates and returned mean. Returned18.025 px misses 16 px threshold; candidate 2 reaches 10.133 px. The same-sequence effective-action query reduces returned latent error 21.424→2.673, but rescoring the fixed subset still favors a failing candidate. Existing action-bounded CEM is prior art; no remedy is executed. Representation loss and NGC instability remain untested.
+
+## AB1-04 — Close the bounded investigation
+
+All 9,000 scores reconstruct from saved latents. Source-scaler arithmetic leaves terminal outcomes unchanged. Preserve the misnamed raw clipping-count field with an explicit correction, not overwritten evidence. Standard finite-subset bound is vacuous. Total 31.347004 scientific CPU seconds,11 runs including failures/plotting, one planner solve, no training/GPU. Recommend scientific review of action-interface conformance and matched established baselines; no automatic AB2, architecture or further theorem work. Private commit/push only remains after integrity checks.

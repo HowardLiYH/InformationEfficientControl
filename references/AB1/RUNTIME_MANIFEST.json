@@ -1,0 +1,388 @@
+[
+  {
+    "path": "references/AB1/runtime/pyproject.toml",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/pyproject.toml",
+    "sha256": "c22cb965315986e089ff0487300db43a29366ac06c4b3d45442aeb928bfd05d7",
+    "upstream_git_blob": "4eb9a47e37e59eecd3e0962fde3babcaba76b88e",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/protocols.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/protocols.py",
+    "sha256": "17dd34aa1d4d891e0e41559f7942bc885d3d5fb19415b5d39c77ebe163c49d99",
+    "upstream_git_blob": "67a195c936695885f56c35bce9813533311dc0a4",
+    "exact_bytes": false,
+    "trailing_newline_only": true
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/policy.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/policy.py",
+    "sha256": "5c4d3276c0f1c4812225d3d0b9fea8f5565f73d84675d927771bfce70743b598",
+    "upstream_git_blob": "d7d38f74488f8c136003288ccd56ea446ca266cf",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/spaces.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/spaces.py",
+    "sha256": "73006c881159dedb334a95b285429addfab2c8c82d6a1b1a323c2bbb5801e69d",
+    "upstream_git_blob": "7dd1e95623c0530b1a62165b21ff609f8d2781e2",
+    "exact_bytes": false,
+    "trailing_newline_only": true
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/utils.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/utils.py",
+    "sha256": "9979483129df100cf4728dd45d1b6d0bb02d1fadec637d7f7065fe7894a3c276",
+    "upstream_git_blob": "34051119e874194c3d94654a1aca8f419410a260",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/__init__.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/__init__.py",
+    "sha256": "84cd992dc27ead462e6c94f95168a038692c884ac5a49762678049f85be8b04a",
+    "upstream_git_blob": "947fb38c6f16f373efe9909c8b8cf0c93e465a4e",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/loss.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/loss.py",
+    "sha256": "55b8e65b6c1231f232e40f46891aa5e37f851ea5f49f8e33826639fd3686b510",
+    "upstream_git_blob": "21363a514dbbbea5448dad239cdbc45988fbe44f",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/utils.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/utils.py",
+    "sha256": "e2356d1d523076a73209b5546c7b279dbf85c58b49acbb894c17539b117688b7",
+    "upstream_git_blob": "ea8af9f331d471df4cdda1b0e9bc9d048ae179af",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/probes.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/probes.py",
+    "sha256": "7234ffaac539a4c1f857a8e620f21d29ed23183d48ba36982e629d81d0b94c25",
+    "upstream_git_blob": "c0bed153ca2d0017df231a1d1d965bf644ab9cc1",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/pldm/__init__.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/pldm/__init__.py",
+    "sha256": "5741a80e350cbc56c595c78021f3bcf7719884a2ae4444fb2a6307db10caff8a",
+    "upstream_git_blob": "3e6b2c035e33c48065196a8143ac44c192bbf041",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/pldm/pldm.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/pldm/pldm.py",
+    "sha256": "947c3c8efb475deb92fb917aa36a5ef5dd216e4b84cea7becaef15f283aaedc6",
+    "upstream_git_blob": "81e4253423bca9b21c999ed2dd7049c47aca7927",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/pldm/module.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/pldm/module.py",
+    "sha256": "3a6209baf30c11f77a5f6637282a1821fc62cea827438a97b23933caab51d8c7",
+    "upstream_git_blob": "85f9451048295aedbec6be5635f683fbb23cedfd",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/tdmpc2/tdmpc2.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/tdmpc2/tdmpc2.py",
+    "sha256": "31229660ff57bda7d55069d7e879ea0a0571f7755ad80736d466f106bfe8ba25",
+    "upstream_git_blob": "f280a1a057666b7c34336e07e341682fba39b745",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/tdmpc2/__init__.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/tdmpc2/__init__.py",
+    "sha256": "3db111628d662482460f4db767297994c4fc0db8621d73e1d8d8822dbce4f29a",
+    "upstream_git_blob": "232c11aa5ec9e5bb4de4f3c93ac4f26acee8204a",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/tdmpc2/module.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/tdmpc2/module.py",
+    "sha256": "97230be39aab92f08bb117710f1fa53807173cc682f4e6aaf99296f8c915130e",
+    "upstream_git_blob": "8e405a4224bc05349a5a951784ab44bb49f8f674",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/prejepa/prejepa.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/prejepa/prejepa.py",
+    "sha256": "b022c734c41c47c788f96ac7374c2289b833fe0bdca146d70836e38bcc0b2a72",
+    "upstream_git_blob": "7aea4642453008eddd65d5682d08c8fdcbe91b0b",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/prejepa/__init__.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/prejepa/__init__.py",
+    "sha256": "79889484a3f514964fb2e247c0c63b7ba327a2c5a43d3f61c88497d5d56512cd",
+    "upstream_git_blob": "424b80ff1d6fd541c250a97961302229e2327b0a",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/prejepa/module.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/prejepa/module.py",
+    "sha256": "b541791ce0b4ef974d79da4ddfc06b09d94f3184be7973345afb79066c4d0098",
+    "upstream_git_blob": "e1f260ce3b11c47e45fb95bbe8e67da3364bfa9e",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/gcrl/__init__.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/gcrl/__init__.py",
+    "sha256": "56309971b949157473156446b3946f2af933537558d557d57f0ec3b1726c03b4",
+    "upstream_git_blob": "312599604bc6e7177fcbb1e4054fa2ca67e2acc1",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/gcrl/module.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/gcrl/module.py",
+    "sha256": "3cab908a9a1d089c2f82572b4bbf565bdcfe30435260ac2c0ba57d16eadbabb4",
+    "upstream_git_blob": "b6b81f27100baf96030e7ed48844540af0062afa",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/gcrl/gcrl.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/gcrl/gcrl.py",
+    "sha256": "db3936de12cbea497a4435f473478bfb6663e33c56a8ef123cee8221f19c9f6d",
+    "upstream_git_blob": "66e09824b43e7f2877df2c40b7c553a9b515bfb7",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/lewm/lewm.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/lewm/lewm.py",
+    "sha256": "aa2affc483472aa041e55dd24ea0944db3efa7e7ff719f0156da2e0bbb7f7ee8",
+    "upstream_git_blob": "1e60239e244f85267e2ff2fd4d3f595748d06f46",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/lewm/__init__.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/lewm/__init__.py",
+    "sha256": "b7cb06042d883448c8967ab8e951c6f3c9a1e97867c3a7ce8f8dd713d4f8a798",
+    "upstream_git_blob": "4e1c5174859c760f2553635e1d631a9cc7ae5591",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/wm/lewm/module.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/wm/lewm/module.py",
+    "sha256": "3a6209baf30c11f77a5f6637282a1821fc62cea827438a97b23933caab51d8c7",
+    "upstream_git_blob": "85f9451048295aedbec6be5635f683fbb23cedfd",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/objective.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/objective.py",
+    "sha256": "4b0efb853eeca7bc596e3a7f65c07de5880620eb90344b141411e9692f8e421f",
+    "upstream_git_blob": "df852cc607fbc786559f2e0c1680100b35ab94d7",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/__init__.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/__init__.py",
+    "sha256": "d3634a13a3e3052559617842a665c3a93b7f4e2a2c214cfb4912ab50414f3a5b",
+    "upstream_git_blob": "47183617dc7fe71f4dc2d588c8d232ed8b2a1088",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/evaluator.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/evaluator.py",
+    "sha256": "ca627c5c66e4b061d36ff3c3e29a41008974ff9be2f46a4bbefeec5d35cf40fd",
+    "upstream_git_blob": "9765fcfa6507428120f9ba9cc0a9d5ac96e08e54",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/predictive_sampling.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/predictive_sampling.py",
+    "sha256": "7bc0787dde1cc17253096d35b1c582c0b116fc0ebf21c9b5632ca049399125e6",
+    "upstream_git_blob": "fce2e55ac442ee1ddafad31c7eb1734e7540508b",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/solver.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/solver.py",
+    "sha256": "1ce07636fb6ceb5eea40f9ecc333f9ed6d11c100b2ee7a7e5d1a138128531056",
+    "upstream_git_blob": "ed7c8f775635991ad9780d4b45517408b3afbbeb",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/icem.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/icem.py",
+    "sha256": "1710f27d2ebf7fe02dcb67afee7867292c26beb8f1e6e681c1fccd36af4c00a6",
+    "upstream_git_blob": "8cfa08ecefd845e48d466c332766bdcf6d190dce",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/cem.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/cem.py",
+    "sha256": "5cf8881243d9f530f17cefb61605fca49769c71fa99c8f735e91eaa79ce39d77",
+    "upstream_git_blob": "31b40bca342bb1a1fd319adaa12423bf461bd265",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/mppi.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/mppi.py",
+    "sha256": "5bff344337d074ebae52c4aa0a4265ee3fcc9e0efbdd0ad024557c277faa2d7f",
+    "upstream_git_blob": "8107f802edd7a2488ccf196691efa40c61141084",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/__init__.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/__init__.py",
+    "sha256": "0d0b18cd5de509202210620bb7e3b063adab5f6ab1352c4c3fb7c8568abef4b1",
+    "upstream_git_blob": "8fa7a589767980622fed6b603422eed310cd929a",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/lagrangian.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/lagrangian.py",
+    "sha256": "c3d352fcff2783b256bbc26dac4dd4707f948e6ed44693a40e48e96f1fa9dafd",
+    "upstream_git_blob": "79f31531c21f3a742ae5a596f03fe35d87c782b1",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/utils.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/utils.py",
+    "sha256": "d30c6225a9c4c83782132180a94c94188b07e0381d2c938c658fe5a49aed48e1",
+    "upstream_git_blob": "3270e9e63c941edec80ddde0e19df5f4be1a56e9",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/pgd.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/pgd.py",
+    "sha256": "3c0220c7c5dc0431754b04ff4fb9403322ed01f1fe92c545b3588ec6e6e59155",
+    "upstream_git_blob": "f1c6b4ece6c6df122098d2fda8ddc56396e263f1",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/gd.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/gd.py",
+    "sha256": "308d24bdec02745b1f2b6efc866fa9091eedc3949ac221cdb66293e5cc6e4a31",
+    "upstream_git_blob": "2b999277a8b1fdf633f7580d6d002bfe7a08c264",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/categorical_cem.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/categorical_cem.py",
+    "sha256": "9505742057b322687ab139251a3e342cc1c8091b781c473e17b8250ff252e989",
+    "upstream_git_blob": "33f4675e5d04e938ef2962638d4f93bfccde7ba4",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/callbacks/cem.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/callbacks/cem.py",
+    "sha256": "9631f12f5cc42b7722bd1dab88e5433ae2f13098b63e2a62a17be2d8cbd79c75",
+    "upstream_git_blob": "d6d098a79fb5a790b8294ae1f4209a78ba233dfd",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/callbacks/__init__.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/callbacks/__init__.py",
+    "sha256": "bfbeaab14335013057ce236d359ddb3a1eeb342d25cd3c270365fb241481503b",
+    "upstream_git_blob": "d93af93cc9d842a453c8dc3109a167a6eaec6bf0",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/callbacks/common.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/callbacks/common.py",
+    "sha256": "00f498dbd347ef4233893ee0accdf87e1201f93ccaa2662abe402e66967fa3d1",
+    "upstream_git_blob": "867509948f1be18e2881a4006a2b232052428682",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/planning/solver/callbacks/gd.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/planning/solver/callbacks/gd.py",
+    "sha256": "c614a261164edf027719209cbcd6648efe8930b7760e3f57a0fc525eb1813454",
+    "upstream_git_blob": "19d2454cbfebac63668793cfc5fc9512d5ef543b",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/envs/__init__.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/envs/__init__.py",
+    "sha256": "1219a387285671c992af9e05ce427d48fd96753a80e170c90b572ddb03c20050",
+    "upstream_git_blob": "dc161704241fb927e03e9cf70b1a18eb5edfe386",
+    "exact_bytes": false,
+    "trailing_newline_only": true
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/envs/two_room/env.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/envs/two_room/env.py",
+    "sha256": "5e1d392de5b02472062dbe872aded67fd465fcc8f7eaa1c02a753b2fc31c61f0",
+    "upstream_git_blob": "c314a1f57db90b49bafdaf35484df91958ad7f17",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/envs/two_room/expert_policy.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/envs/two_room/expert_policy.py",
+    "sha256": "5939318d2a671ce00abf46be74ae22cf2452ea48426eb9dc651d04514849e4f4",
+    "upstream_git_blob": "d35f61114fce518bfd047c8ba1d6fab2a1b43327",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/envs/two_room/__init__.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/envs/two_room/__init__.py",
+    "sha256": "a2ee00ccaf03e7bd7d10c980b7d9fef55cf7edb43fd9f80b503d3d187d8f0801",
+    "upstream_git_blob": "134b9fe46b6143949b3eb0e37169dfcf8fe216e6",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_worldmodel/envs/two_room/legacy_env.py",
+    "source": "https://github.com/galilai-group/stable-worldmodel/blob/4506b1a40c4e9feacdac4150903480afe101639f/stable_worldmodel/envs/two_room/legacy_env.py",
+    "sha256": "10bfb438a4304308318ad0deb000c1bba12a5b60cf40f78045fbaa712d818ee7",
+    "upstream_git_blob": "6109a2c312b86555da569fb6310766160d287a6d",
+    "exact_bytes": true,
+    "trailing_newline_only": false
+  },
+  {
+    "path": "references/AB1/runtime/stable_pretraining/backbone/utils.py",
+    "source": "PyPI stable-pretraining==0.1.8",
+    "sha256": "4254967db78d759b6238c6b9a5ef8219e643b1a5d165d63d5da69d740c4ec6de"
+  },
+  {
+    "path": "references/AB1/runtime/stable_pretraining/data/dataset_stats.py",
+    "source": "PyPI stable-pretraining==0.1.8",
+    "sha256": "b5063768d173792bbb38a25acf9ea2a599e3adcbea077cf9507ee0c5ca258302"
+  }
+]

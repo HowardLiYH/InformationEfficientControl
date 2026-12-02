@@ -1,3 +1,19 @@
+# Current progress — AB1
+
+- [x] Accepted AB0/R3B preserved; separate AB1 authorization and CPU ledger.
+- [x] Reacher source/cache access reviewed; one TwoRoom fallback selected prospectively.
+- [x] Exact source slice, frozen checkpoint hash, action scaler and simulator replay checked.
+- [x] Original300/30/30 planner executed once; all 9,000 candidates retained.
+- [x] Five fixed candidate sequences replayed; prediction/readout/physical scores recorded.
+- [x] Source arithmetic, finite-candidate math and targeted prior art checked.
+- [x] README workflow/diagram and conditional AB0–AB5 roadmap updated.
+- [x] Reports, failures, raw evidence and source provenance packaged for review.
+- [ ] AB2 or algorithm development — not authorized.
+
+[Scientific report](AB1/SCIENTIFIC_REPORT.md) · [decision](AB1/SCIENTIFIC_DECISION.md).
+
+## Historical progress records
+
 # Progress checklist
 
 Updated: 2026-12-01. Status: R1, R2A and R2B accepted; R3A complete for scientific review. Repository private.

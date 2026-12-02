@@ -1,3 +1,15 @@
+# AB1 execution closed for scientific review
+
+AB1 actual planning-query diagnostic is complete. Only documentation/integrity/private commit and push remain. Do not run another model, simulator, planner, learner or theory generalization. User review is required before AB2; unused CPU is not additional scope. Preserve all raw evidence, failed checks and the accepted AB0/R3B snapshots. See research/AB1/SCIENTIFIC_DECISION.md.
+
+## AB1 and historical instructions
+
+# Current phase: AB1 actual planning-query diagnostics
+
+Read governance/AB1_AUTHORIZATION.md and governance/AB1_CONTINUITY.md. These user instructions supersede earlier phase stops for this bounded investigation. Preserve accepted AB0 and R3B evidence. Same ApplicationBridge branch; no algorithm-development branch. Frozen LeWM/NGC, original settings, evaluator-only simulator state, prospective development pairs and diagnostic subset. Additional 1800 scientific CPU seconds, one worker and one numerical thread; no training/GPU/paid service. Account all scientific imports, failures and evaluations in a separate AB1 ledger. Preserve storage reserve; do not download full Reacher archive. At most one justified published fallback if original execution/cache infeasible. Update current indices, commit private results, stop for review. No AB2–AB5 execution.
+
+## Previous phase instructions (historical)
+
 # Current phase: ApplicationBridge
 
 Read governance/APPLICATION_BRIDGE_AUTHORIZATION.md, governance/APPLICATION_BRIDGE_PORTFOLIO_AMENDMENT.md and governance/MATHEMATICAL_PRIOR_ART_REQUIREMENT.md. Direction 1 (control-relevant latent representations) is principal; certification supports it and acquisition remains conditional. This branch is independent of R3B; C* resolution is not an application-selection gate. Authorize targeted capability mapping, primary-source review, and at most one baseline-only feasibility investigation after a defensible contract. Separate 1800 scientific CPU-second ledger; one worker and numerical thread; no new architecture or broad training. Preserve historical science. Keep private and return for scientific review.

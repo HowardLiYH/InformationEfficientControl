@@ -1,0 +1,307 @@
+---
+pretty_name: NFWM World-Model Datasets
+viewer: false
+tags:
+  - world-model
+  - robotics
+  - reinforcement-learning
+  - atari
+  - hdf5
+  - planning
+---
+
+<p align="center">
+  <img src="assets/readme/nfwm-mark.svg" width="72" height="72" alt="NFWM logo">
+</p>
+
+<h1 align="center">NFWM</h1>
+<h3 align="center">Normalizing Flows are Capable World Models</h3>
+
+<p align="center"><strong>Datasets and pretrained checkpoints for visual world modeling.</strong></p>
+
+<p align="center">
+  <strong>Zijia Li</strong><sup>1,*</sup> ·
+  <strong>Yong-Hyun Park</strong><sup>1,*</sup> ·
+  <strong>Shusheng Yang</strong><sup>2</sup> ·
+  <strong>Jiatao Gu</strong><sup>1,&dagger;</sup><br>
+  <sup>1</sup>University of Pennsylvania &nbsp; <sup>2</sup>New York University<br>
+  <sup>*</sup>Equal contribution. &nbsp; <sup>&dagger;</sup>Corresponding author.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/arXiv-coming_soon-6B7280?style=flat-square" alt="arXiv link coming soon">
+  <a href="https://github.com/peter-lizijia/NFWM-Project-Page"><img src="https://img.shields.io/badge/Project_Page-Website-2563EB?style=flat-square" alt="Project Page: Website"></a>
+  <a href="https://github.com/peter-lizijia/nfwm"><img src="https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github" alt="GitHub code"></a>
+  <a href="https://huggingface.co/datasets/PeterLiZijia/nfwm/tree/main/datasets"><img src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-Datasets-F5C542?style=flat-square" alt="Browse datasets"></a>
+  <a href="https://huggingface.co/datasets/PeterLiZijia/nfwm/blob/main/checkpoints/README.md"><img src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-Checkpoints-0F766E?style=flat-square" alt="Pretrained checkpoints"></a>
+</p>
+
+<!-- Add the paper URL when available. Project Page currently links to its source repository. -->
+
+<p align="center">
+  <a href="#dataset-index">Dataset index</a> ·
+  <a href="#pretrained-models">Checkpoints</a> ·
+  <a href="#download-and-read">Download</a> ·
+  <a href="#integrity-and-versions">Integrity</a>
+</p>
+
+---
+
+NFWM jointly learns an invertible observation representation and stochastic
+dynamics through exact conditional maximum likelihood. The encoder's inverse
+provides observation generation without a separately trained decoder, connecting
+prediction and planning in latent space with visualizing possible futures.
+
+This repository contains datasets and pretrained checkpoints for NFWM, LeWM,
+and SMWM on PushT, Cube, Reacher, TwoRoom, Teleport TwoRoom, LIBERO, and
+Stochastic Boxing. See the dataset index for each task's training and evaluation
+protocol.
+
+<p align="center">
+  <img src="assets/readme/pusht-planning.gif" width="800" alt="Recorded PushT CEM candidates, expert reference, goal, and subsequent simulator execution">
+</p>
+
+<p align="center"><strong>Plan in latent space, execute in the environment.</strong> A qualitative PushT example from the project demonstrations.</p>
+
+> 📦 **Download only what you need.** Data are stored as HDF5, not tabular
+> Hugging Face datasets. Use the repository CLI or `huggingface_hub`, then read
+> with `h5py`. See [Download and Read](#download-and-read).
+
+<details>
+<summary><strong>🎲 See two possible Teleport futures</strong></summary>
+
+<p align="center">
+  <img src="assets/readme/teleport-futures.gif" width="720" alt="Decoded upper and lower Teleport futures from the same context and action sequence">
+</p>
+
+Selected model samples under the same context and actions, with display-only
+score denoising. These illustrate stochastic prediction, not branch frequencies
+or aggregate success. [Media provenance](assets/readme/README.md).
+
+</details>
+
+<a id="pretrained-models"></a>
+## 🧠 Pretrained Models
+
+The [checkpoint index](checkpoints/README.md) provides **21 pretrained world models**: NFWM, LeWM, and SMWM for six robotics environments and Stochastic Boxing. Use the [reproduction commands](https://github.com/peter-lizijia/nfwm) to download a task and evaluate it without local cluster paths. Epochs are 10 for the four standard tasks, 150 for Teleport, and 30 for LIBERO. Boxing also includes predictor reward/termination heads, calibration, and final 20K imagination-RL policies (no BC initialization weights). See [the Boxing recipe](https://github.com/peter-lizijia/nfwm/blob/main/docs/boxing.md).
+
+<a id="dataset-index"></a>
+## 🗂️ Dataset Index
+
+| Environment | Training | Held-out evaluation | Protocol |
+|---|---|---|---|
+| [PushT](datasets/pusht) | 16,816 episodes | 1,869 episodes; 50 fixed planning slices | 90/10 episode split, seed 3072 |
+| [Cube](datasets/cube) | 9,000 episodes | 1,000 episodes; 50 fixed planning slices | Same split rule |
+| [Reacher](datasets/reacher) | 9,000 episodes | 1,000 episodes; 50 fixed planning slices | Same split rule |
+| [TwoRooms](datasets/tworooms) | 9,000 episodes | 1,000 episodes; 50 fixed planning slices | Same split rule |
+| [Teleport](datasets/teleport) | 20,000 episodes | 25 upper/lower pairs, 50 episodes | Paired branches, 25-step open-loop plans |
+| [LIBERO white mug](datasets/libero) | 18,685 regenerated episodes | 50 successful scenes, 50 candidates per scene | Fixed pi0.5+noise action selection |
+| [Stochastic Boxing](datasets/boxing/stochastic_rom_cpu_noise050_tempered_multickpt30) | 660 episodes | 70 episodes | See the original Boxing card |
+
+<a id="standard-environments"></a>
+## 🧩 Standard Environments
+
+The four standard tasks use **episode-disjoint 90/10 SMWM-style splits**.
+Each directory contains `train.h5`, `eval.h5`, `split_manifest.json`, and
+`eval_manifest.json`, with 50 fixed planning slices shared across models.
+
+<details>
+<summary><strong>Split construction, stored data, and planning settings</strong></summary>
+
+Source episodes come from the original LeWM datasets;
+the split reproduces the default episode splitter in
+[sensorimotor-world-model](https://github.com/petr-ivashkov/sensorimotor-world-model/blob/main/planning/scripts/make_episode_splits.py):
+
+```python
+permutation = np.random.default_rng(3072).permutation(num_episodes)
+cut = int(round(0.9 * num_episodes))
+train_episodes = np.sort(permutation[:cut])
+eval_episodes = np.sort(permutation[cut:])
+```
+
+Split manifests retain the original episode IDs. Within each physical HDF5,
+episode indices and offsets refer to the local split. The evaluation manifest
+pins the exact 50 rows, episode IDs, start steps, and original source episode IDs
+used across models and checkpoints. Selection seed is 42. This is not the early
+21-episode PushT validation file, nor evaluation on the complete training file.
+
+The stored RGB images are 224x224. Model-specific resizing, normalization,
+augmentation, input noise, and rollout randomness are applied by the model code,
+not baked into this release. Action alignment and all state columns are preserved.
+The standard planning manifests specify CEM 300/30/30, goal offset 25 raw steps,
+action blocks of five raw steps, planning horizon five blocks, and a 50-raw-step
+execution budget. An identical manifest does not by itself fix planner seeds or
+model-side noise settings; record those separately when reproducing results.
+
+</details>
+
+These held-out episodes are also used for checkpoint screening in the current
+experiments. They should not be represented as a second untouched test set after
+model selection. They reproduce the splitter, not necessarily every upstream
+paper's full training/evaluation recipe or any newly downloaded upstream revision.
+
+<a id="teleport-v5"></a>
+<a id="teleport"></a>
+## 🎲 Teleport
+
+- [Training HDF5](datasets/teleport/v5_exact_train.h5): 9,000 exact-goal expert
+  episodes, 9,000 opposite-branch action replays, and 2,000 collision episodes.
+- [Evaluation HDF5](datasets/teleport/fixed_y/eval.h5): 25 paired initial
+  scenes, evaluated under both upper and lower teleport branches.
+- [Evaluation manifest](datasets/teleport/fixed_y/eval_manifest.json): all 50 final
+  windows, each spanning 25 raw transitions and containing teleportation.
+- Evaluation uses an exactly rendered canonical position-target goal and a
+  one-shot open-loop 25-step plan, not replanning. The standard environment speed
+  is 5 and frame skip is 5. The generation record retains reset seeds and pairing.
+
+<details>
+<summary><strong>Counterfactual replay and historical validation data</strong></summary>
+
+Counterfactual replay uses the other branch's action suffix under the actual
+branch dynamics. Such trajectories are not necessarily all failures. The exact-goal
+training generation record includes a historical evaluation source for provenance.
+**Use the evaluation HDF5 and manifest linked above for the current planning
+benchmark.**
+
+The supplementary `datasets/teleport/training_validation.h5` restores the historical 50-episode validation view for SMWM training compatibility. It is separate from the planning test set.
+
+</details>
+
+<a id="libero-white-mug"></a>
+## 🤖 LIBERO White Mug
+
+Task: **put the white mug on the plate**, using the custom two-object scene.
+This release replaces the former LIBERO-90 mixed-task training artifact.
+
+### Training
+
+[training/train.h5](datasets/libero/training/train.h5) contains 18,685 pi0.5
+episodes: 13,080 successes and 5,605 failures. Single-camera world models use
+`pixels` and `action` from this regenerated white-mug collection.
+
+<details>
+<summary><strong>Observation fields, action alignment, and checkpoint provenance</strong></summary>
+
+The dataset stores 128x128 RGB `pixels`
+(agentview) and `pixels_wrist` (robot0_eye_in_hand), seven-dimensional actions,
+proprioception, end-effector pose, gripper state, joint positions/velocities,
+scene perturbations, episode seeds, and initialization records. `proprio` has
+eight dimensions; the additional named robot-state columns are retained too.
+
+Actions are `(dx, dy, dz, daxis_angle_x, daxis_angle_y, daxis_angle_z, gripper)`.
+Observations are pre-action: row t stores observation o_t and action a_t.
+No language input is required by the world models. Single-camera comparisons
+read only `pixels` and `action`; optional wrist/proprio fields do not silently
+change the model's input. This is the later regenerated dataset, not a claim
+that every historical checkpoint used these exact regenerated episodes.
+
+</details>
+
+### Fixed Action-Selection Test Pool
+
+The [complete pool card and files](datasets/libero/evaluation/pi05_noisy_candidates_success30_20260914)
+are retained byte-for-byte:
+
+- 50 successful reference episodes; 50 fixed pi0.5-generated noisy candidates
+  per scene, totaling 2,500 candidates.
+- Mean native candidate success is **26.04%**. Every scene has at least one
+  successful candidate, giving a 100% oracle ceiling.
+- No ground-truth action sequence is inserted. All candidates have nonzero
+  action noise. This is not the earlier GT-action-plus-noise benchmark.
+- Success uses the native LIBERO task predicate during full-task execution,
+  not a custom pixel-distance or intermediate-position threshold.
+- Cached outcomes correspond to the tail-padded-to-five action protocol.
+- The candidate pool remains fixed across models. NFWM input/rollout seeds
+  may change without regenerating the action pool.
+
+Training and test episode seeds are disjoint. They share the task, scene
+perturbation family, and expert family, but **training is quota-selected 70/30
+success/failure while test references are success-conditioned**. The candidate
+pool is also difficulty-calibrated. This is a conditional ranking benchmark,
+not an unbiased estimate of pi0.5's overall policy success. The fixed test
+reference file is single-camera; wrist/proprio training fields do not imply
+that extra observations are present in the test candidate pool.
+
+<a id="stochastic-boxing"></a>
+## 🥊 Stochastic Boxing
+
+The [Boxing dataset card](datasets/boxing/stochastic_rom_cpu_noise050_tempered_multickpt30/README.md),
+train/test HDF5s, manifest, and checksums are unchanged by this refresh. Please
+refer to that card for ROM/environment requirements and collection. The
+[Boxing checkpoint release](checkpoints/README.md#stochastic-boxing-policies)
+adds final world models, predictor reward/termination heads and imagination-RL
+policies. No Atari ROM, PPO collector policy or BC initialization is shipped.
+
+<a id="download-and-read"></a>
+## 🚀 Download and Read
+
+These are physical HDF5 datasets, not Parquet tables; use `h5py`, not the generic
+Hugging Face tabular Dataset Viewer. Install the download and HDF5 dependencies:
+
+```bash
+python -m pip install huggingface_hub h5py hdf5plugin
+```
+
+Download only the environment you need. This example pins the data revision
+recorded in the code repository's `configs/artifacts.json` and the
+[checkpoint manifest](checkpoints/manifest.json):
+
+```python
+from huggingface_hub import snapshot_download
+import h5py
+import hdf5plugin  # Required for original Teleport compression filters.
+
+root = snapshot_download(
+    repo_id="PeterLiZijia/nfwm", repo_type="dataset",
+    revision="8ad3c38c6a9c4a50a8ac83627f71b7d6105fc8e5",
+    allow_patterns=["datasets/pusht/*", "SHA256SUMS"],
+    local_dir="nfwm-data",
+)
+with h5py.File(f"{root}/datasets/pusht/train.h5", "r") as data:
+    print(data["pixels"].shape, data["action"].shape)
+```
+
+Data and checkpoints have separate revision pins. For model evaluation, use the
+[code repository's download CLI](https://github.com/peter-lizijia/nfwm#quick-start).
+It selects the task's data and checkpoint revisions from the release
+configuration and verifies downloaded files against SHA-256 hashes.
+
+Simulator-based replay also requires the corresponding environment and reset
+adapters. See the [environment setup guide](https://github.com/peter-lizijia/nfwm/blob/main/docs/reproduction.md).
+
+<details>
+<summary><strong>Historical paths in dataset metadata</strong></summary>
+
+Metadata preserves historical absolute cluster paths for provenance. Resolve
+the corresponding files using the paths in this card after downloading; those
+old absolute paths are not external HDF5 data dependencies.
+
+</details>
+
+<a id="integrity-and-versions"></a>
+## 🔎 Integrity and Versions
+
+[SHA256SUMS](SHA256SUMS) records uploaded-file hashes.
+[Current audit](datasets/_manifests/current_dataset_audit.json) records split,
+pairing, and candidate-pool checks.
+[Logical integrity](datasets/_manifests/logical_integrity.json) records per-column
+hashes for losslessly repacked files.
+
+<details>
+<summary><strong>Lossless repacking and archived release versions</strong></summary>
+
+Standard train/eval files and regenerated
+LIBERO training use gzip compression for transfer; **every data value, dtype,
+shape, ordering, and attribute is preserved and verified**. HDF5 container bytes
+therefore differ from the original uncompressed/local containers. There is no
+resizing, re-splitting, augmentation, or action modification during repacking.
+
+Obsolete unsplit files, LIBERO-90 training, and historical Teleport tests are no
+longer the main-branch defaults. The tag `before-current-datasets-20260919`
+preserves the previous repository revision. Existing Boxing and checkpoint
+artifacts are not replaced; the Boxing model/policy bundle is an addition.
+
+</details>
+
+Upstream datasets and simulators retain their
+original licenses and attribution; this collection does not relicense them.

@@ -1,0 +1,50 @@
+{
+  "root_keys": [
+    "action",
+    "distance_to_target",
+    "ep_idx",
+    "ep_len",
+    "ep_offset",
+    "id",
+    "observation",
+    "pixels",
+    "pos_agent",
+    "pos_target",
+    "proprio",
+    "render_time",
+    "reward",
+    "step_idx",
+    "terminated",
+    "truncated"
+  ],
+  "attrs": {},
+  "action": {
+    "shape": [
+      828678,
+      2
+    ],
+    "dtype": "float32",
+    "chunks": [
+      4096,
+      2
+    ]
+  },
+  "distance_to_target": {
+    "shape": [
+      828678
+    ],
+    "dtype": "float64",
+    "chunks": [
+      4096
+    ]
+  },
+  "ep_idx": {
+    "shape": [
+      828678
+    ],
+    "dtype": "int32",
+    "chunks": [
+      4096
+    ]
+  }
+}

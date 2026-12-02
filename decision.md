@@ -1,3 +1,9 @@
+# Current decision — AB1
+
+Retain the latent decision-reliability program. The one-pair frozen LeWM/TwoRoom diagnostic identifies a consequential decision mismatch and a strong action-interface lead. Existing bounded planners and matched NGC must be accounted for before proposing a representation change. No practical NGC discontinuity, general representation insufficiency or new contribution is established. See [AB1 scientific decision](research/AB1/SCIENTIFIC_DECISION.md). Stop for scientific review; no AB2 execution.
+
+## Preserved previous decisions
+
 # ApplicationBridge scientific decision
 
 **Complete the bounded latent-representation investigation and stop for scientific review.** Keep one coherent program: representations principal, certification supporting, acquisition conditional.

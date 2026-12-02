@@ -1,3 +1,9 @@
+# Current scope — AB1 complete for scientific review
+
+Principal direction: control-relevant decision reliability in latent world models. One actual frozen LeWM/TwoRoom development pilot is complete. Certification supports interpretation; acquisition is conditional. See [AB1 report](AB1/SCIENTIFIC_REPORT.md) and [decision](AB1/SCIENTIFIC_DECISION.md). No AB2–AB5 execution, learner, new readout or theory generalization follows automatically.
+
+## Historical scope records
+
 # Research objectives and scope
 
 Status: ApplicationBridge complete for scientific review. Date: 2026-12-01.

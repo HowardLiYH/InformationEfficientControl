@@ -86,3 +86,31 @@ Historical R1/R2A/R2B/R3A claims retain their existing [theorem comparison](THEO
 | AB-H1 | Untested on real planning queries | Prior frameworks relevant; application answer not established | No contribution established |
 
 Adjacent-field checks included metric geometry/Lipschitz extensions, nearest-neighbor/Voronoi stability, optimization sensitivity, statistical decision comparison, information-state abstraction, system identification, robust control and modern latent-planning calibration. No mathematical result is currently classified as a **verified new contribution** or advertised as a novel algorithm/theorem. Further literature checking must be driven by the exact remaining claim, not another unrestricted survey.
+
+
+## ApplicationBridge AB1 — applied results
+
+### AB1-M1 — squared-distance perturbation, standard consequence
+
+**Statement/assumptions.** Fixed $g,z,\widehat z\in\mathbb R^d$, Euclidean norm and $C(z)=\|z-g\|^2$; $h=\widehat z-z$. Then
+
+$$
+C(\widehat z)-C(z)=2(z-g)^Th+h^Th,
+\qquad |C(\widehat z)-C(z)|\le2\|z-g\|\|h\|+\|h\|^2.
+$$
+
+**Ingredients/closest reference.** Inner-product expansion and Cauchy–Schwarz, Boyd and Vandenberghe, *Convex Optimization* (2004), AppendixA.1.1 Eq. (A.1) and immediately following inequality, printed p. 633/PDF page 647. The definitions/inequality were read directly. These established facts fully imply the conclusion; a general smoothness theorem is unnecessary. Independent algebra and the five saved finite inputs were checked. **Classification: standard consequence; no novelty uncertainty or claim.** Significance: a valid L2 baseline sensitivity check, without transferring the NGC local 1-Lipschitz bound to a squared cost.
+
+### AB1-M2 — finite-candidate comparison, established AB-M2 applied
+
+**Statement/assumptions.** On the finite five-sequence set, fixed physical $J_i=\mathrm{distance}_i/224$, actual score $C_i$, predicted score $\widehat C_i$, $|J_i-C_i|\le\alpha$, $|C_i-\widehat C_i|\le e$, and returned-score suboptimality at most $\delta$ within that same set. Existing AB-M2 implies $J_{\rm ret}-\min_iJ_i\le2(\alpha+e)+\delta$. The earlier AB-M2 textbook/research comparisons and proof already imply this specialization; no additional theorem is proposed. Numerical substitution gives 0.0352321≤1883.5443. **Classification: standard consequence; independent substitution verified, novelty none.** Significance: exposes vacuity of the measured raw-unit envelope. It does not establish generalization, uncertainty coverage or policy optimality.
+
+### AB1-E1 — action-interface and decision observations, finite empirical finding
+
+**Exact scope.** Official LeWM TwoRoom checkpoint; pair 0/source 26/start 50; CPU port, seed 42; original CEM 300/30/30; fixed five-sequence evaluator subset. The returned plan has predicted/actual latent scores 10.3768/476.1147 and physical terminal error 18.0253 px; candidate 2 has10.1333 px. Replacing only the frozen predictor's input with the effective applied actions reduces the returned prediction norm error 21.4238→2.6730. Sources, assumptions and rounding limitations are in the readiness report.
+
+**Provenance/classification.** Established source behaviors plus descriptive finite empirical evidence, not a new theorem. NGC § 5.4/AppendixA.5 already uses simulator-oracle terminal encodings; PETS CEM already treats action bounds. Independent saved-score reconstruction and source-scaler replay passed. These results do not imply a general failure rate, representation insufficiency or success of a proposed fix. Novelty is unestablished and not claimed. Significance: prioritizes interface conformance before representation modification.
+
+### AB1-H1 — residual failure after matched established action handling
+
+**Conjectural question.** Under the same frozen model/observations and matched planning budget, do physically consequential decision errors remain after source-consistent bound-respecting planning and the strongest applicable existing readout are accounted for? **Classification: unresolved.** PETS/NGC provide close existing solutions, not a theorem that answers the particular finite experiment. No intervention was executed in AB1 and no new method is justified. Future authorization and fresh prospective validation are required.

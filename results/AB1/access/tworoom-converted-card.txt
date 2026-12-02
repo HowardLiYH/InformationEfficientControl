@@ -1,0 +1,140 @@
+---
+license: mit
+task_categories:
+- reinforcement-learning
+tags:
+- world-modeling
+- robotics
+- trajectories
+- lance
+- lancedb
+- stable-worldmodel
+pretty_name: LeWM TwoRooms
+size_categories:
+- 100K<n<1M
+arxiv:
+- 2603.19312
+- 2605.21800
+configs:
+- config_name: default
+  data_files:
+  - split: train
+    path: viewer/*.parquet
+---
+
+# LeWM TwoRooms
+
+An archive-free Lance conversion of the official [`quentinll/lewm-tworooms`](https://huggingface.co/datasets/quentinll/lewm-tworooms) dataset released with [LeWorldModel](https://arxiv.org/abs/2603.19312).
+
+The original release stores one 11.90 GiB HDF5 file inside a 3.19 GiB `.tar.zst` archive. This repository exposes the trajectories directly as a native `train.lance` table: no archive extraction is required and Lance can scan selected rows and columns directly from the Hub. A viewer-only Parquet mirror of the same 920,809 rows lets the standard Hugging Face dataset viewer display every frame and column while its backend has native Lance processing disabled.
+
+Open this dataset in the reusable [LeWM Dataset Visualizer](https://huggingface.co/spaces/fracapuano/lewm-dataset-visualizer?dataset=fracapuano%2Flewm-tworooms&config=default&split=train) to select episodes, scrub through frames, plot actions and states, and inspect episode-level statistics.
+
+## Dataset summary
+
+| Property | Value |
+|---|---:|
+| Episodes | 10,000 |
+| Timesteps | 920,809 |
+| Episode length | 31–101 steps (mean 92.0809) |
+| Observation frames | 224 × 224 RGB |
+| Source task | TwoRoom navigation |
+| Source license | MIT |
+
+Rows remain episode-contiguous. `episode_idx` and `step_idx` provide stable trajectory coordinates, `pixels` contains one JPEG-encoded RGB frame per row, and non-image values use fixed-size numeric vectors compatible with the `stable-worldmodel` training loader.
+
+The complete, indexed training artifact is `train.lance`. Files under `viewer/` are a row-for-row compatibility mirror for the Hub viewer and are not required for Lance training.
+
+## Schema
+
+| Column | Lance type | Description |
+|---|---|---|
+| `episode_idx` | `int32` | Contiguous episode index, 0–9,999 |
+| `step_idx` | `int32` | Contiguous within-episode step index |
+| `pixels` | `binary` | JPEG-encoded 224 × 224 RGB observation; recognized as `Image` by Hugging Face |
+| `action` | `fixed_size_list<float32, 2>` | Two-dimensional action |
+| `observation` | `fixed_size_list<float32, 10>` | Low-dimensional environment observation |
+| `pos_agent` | `fixed_size_list<float32, 2>` | Agent position |
+| `pos_target` | `fixed_size_list<float32, 2>` | Target position |
+| `proprio` | `fixed_size_list<float32, 2>` | Proprioceptive state |
+| `distance_to_target` | `fixed_size_list<float32, 1>` | Agent-to-target distance |
+| `reward` | `fixed_size_list<float32, 1>` | Reward; terminal sentinel values remain `NaN` |
+| `terminated` | `fixed_size_list<float32, 1>` | Termination flag represented as 0/1 |
+| `truncated` | `fixed_size_list<float32, 1>` | Truncation flag represented as 0/1 |
+| `render_time` | `fixed_size_list<float32, 1>` | Source rendering time |
+| `ep_idx` | `fixed_size_list<float32, 1>` | Episode index retained from the source payload |
+| `id` | `fixed_size_list<float32, 1>` | Source row identifier in the canonical SWM numeric representation |
+
+## Stream from the Hub
+
+With Hugging Face `datasets` (streams the viewer-compatible mirror):
+
+```python
+from datasets import load_dataset
+
+dataset = load_dataset(
+    "fracapuano/lewm-tworooms",
+    split="train",
+    streaming=True,
+)
+for row in dataset.take(3):
+    print(row["episode_idx"], row["step_idx"], row["action"])
+```
+
+With Lance, selecting only the columns and episode you need:
+
+```python
+import lance
+
+dataset = lance.dataset(
+    "hf://datasets/fracapuano/lewm-tworooms/train.lance"
+)
+episode = dataset.scanner(
+    columns=["step_idx", "pixels", "action", "pos_agent", "pos_target"],
+    filter="episode_idx = 42",
+).to_table()
+```
+
+For training with `stable-worldmodel`:
+
+```python
+import stable_worldmodel as swm
+
+dataset = swm.data.load_dataset(
+    "hf://datasets/fracapuano/lewm-tworooms/train.lance",
+    num_steps=16,
+    keys_to_load=["pixels", "action", "proprio"],
+)
+```
+
+## Conversion and fidelity
+
+The conversion was performed with the canonical `stable-worldmodel` HDF5-to-Lance converter using its default JPEG quality of 95. It preserves all 10,000 episode boundaries, all 920,809 timesteps, column order, numeric `NaN` sentinels, and the training-facing schema. As expected for that canonical format, RGB frames are independently JPEG-encoded and numeric payload columns are normalized to `float32`; this is not a byte-for-byte re-encoding of the source HDF5 file.
+
+Provenance:
+
+- Source repository revision: `6903a2de048b13819d812da0b4dd661290bc01e4`
+- Source archive SHA-256: `494b1a02f0765cd9a0d9daf1786c419ced1009977fc45d01e3158932f8d080ca`
+- Converter: `stable-worldmodel` Lance writer, JPEG quality 95
+
+The [stable-worldmodel paper](https://arxiv.org/abs/2605.21800) reports 4,815 samples/s for local Lance and 3,184 samples/s for S3-streamed Lance on its Push-T benchmark, compared with 1,416 and 9 samples/s for HDF5. It identifies Lance as the primary storage format for efficient, temporally contiguous multimodal trajectory reads.
+
+## Citation
+
+```bibtex
+@article{maes2026leworldmodel,
+  title={LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels},
+  author={Maes, Lucas and Le Lidec, Quentin and Scieur, Damien and LeCun, Yann and Balestriero, Randall},
+  journal={arXiv preprint arXiv:2603.19312},
+  year={2026}
+}
+```
+
+```bibtex
+@article{maes2026stableworldmodel,
+  title={stable-worldmodel: A Platform for Reproducible World Modeling Research and Evaluation},
+  author={Maes, Lucas and Le Lidec, Quentin and Facury, Luiz and Massaudi, Nassim and Chaurasia, Ayush and Capuano, Francesco and Gao, Richard and Gillin, Taj and Haramati, Dan and Scieur, Damien and LeCun, Yann and Balestriero, Randall},
+  journal={arXiv preprint arXiv:2605.21800},
+  year={2026}
+}
+```

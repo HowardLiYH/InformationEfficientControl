@@ -1,0 +1,34 @@
+{
+  "all_9000_scores_recomputed_from_saved_terminal_latents": true,
+  "physical_terminal_errors_recomputed": true,
+  "manual_inverse_vs_source_sklearn_max_difference": 4.038720655685779e-07,
+  "source_scaler_replay_vs_pilot_max_state_difference": 7.62939453125e-06,
+  "source_scaler_terminal_errors_px": [
+    65.22521209716797,
+    60.11993408203125,
+    10.133284568786621,
+    77.97344207763672,
+    18.0252685546875
+  ],
+  "source_scaler_terminal_success": [
+    false,
+    false,
+    true,
+    false,
+    false
+  ],
+  "strict_saturation_counts": [
+    0,
+    12,
+    9,
+    16,
+    7
+  ],
+  "misnamed_raw_field": "pilot clipped_action_entries includes float32 conversion differences; use strictly_outside_action_bounds / strict_saturation_counts for clipping",
+  "returned_sampled_pool_gap": 0.9185304641723633,
+  "original_score_minimizer_in_evaluated_subset": 4,
+  "actual_score_minimizer_in_evaluated_subset": 2,
+  "physical_error_minimizer_in_evaluated_subset": 2,
+  "effective_action_score_minimizer_in_evaluated_subset": 0,
+  "returned_latent_error_reduction_fraction": 0.8752336468359355
+}

@@ -4,7 +4,51 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. The current question is whether learned representations retain information needed for downstream control, and whether the predictor and planner use that information reliably. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Current scientific status — ApplicationBridge
+## Current result — AB1 complete for review
+
+Actual frozen-model planning and simulator replay completed on the **single LeWM/TwoRoom fallback**. One unchanged CEM 300/30/30 solve retained 9,000 candidate predictions; five prospectively fixed sequences were physically replayed. The returned mean missed the 16-px goal threshold (18.03 px), while a fixed comparison candidate succeeded (10.13 px). Source action saturation is a strong diagnostic lead: feeding the predictor the actual effective actions reduces the returned latent error 21.42→2.67. No representation-information-loss or practical NGC-discontinuity claim follows.
+
+[AB1 scientific report](research/AB1/SCIENTIFIC_REPORT.md) · [execution readiness](research/AB1/EXECUTION_READINESS.md) · [frozen protocol](research/AB1/DIAGNOSTIC_CONTRACT.md) · [decision for review](research/AB1/SCIENTIFIC_DECISION.md) · [raw evidence and ledger](results/AB1/README.md).
+
+This is a one-pair **CPU-port development diagnostic**, not a full benchmark reproduction. The original Reacher graph/cache path remains unresolved. Recorded physical states replay exactly; a one-level uint8 rendering discrepancy and CPU-library differences remain explicit limitations. Scientific CPU used: **31.347004 / 1,800 seconds**, including failures and audits. No training, new planner variant, encoder/readout modification or GPU execution occurred. R3B remains a candidate theoretical note pending independent correctness and originality review.
+
+## Agreed workflow and AB1 objectives
+
+**Principal direction: control-relevant decision reliability in latent world models.** Keep LeWM/NGC as the initial framework. Performance certification supports this investigation; information acquisition becomes active only if limited observations are shown to be a bottleneck.
+
+```mermaid
+flowchart LR
+  O[Observation history and image goal] --> E[Frozen encoder]
+  E --> P[Existing CEM planner]
+  P --> U[Candidate action sequences]
+  U --> W[Frozen latent predictor]
+  W --> Z[Predicted terminal latent]
+  Z --> C[Existing latent cost]
+  C --> P
+  U --> S[Independent physical simulator replay]
+  S --> I[Actual terminal image]
+  I --> E2[Same frozen encoder]
+  E2 --> A[Actual terminal latent cost]
+  S --> J[Physical goal error and success]
+  C --> D[Decision diagnostics]
+  A --> D
+  J --> D
+```
+
+Simulator state and physical costs are evaluator-only information. The planner uses its original observation and action interface. For the same action sequences, compare predicted and realized latents, both latent costs, and physical performance. Use candidate-level errors, local readout margins and finite-candidate performance comparisons to distinguish prediction mismatch, readout calibration, representation ambiguity and optimization limitations. A correlation or a failed sufficient condition is not causal attribution. No new encoder, decoder, readout or learner is introduced in AB1.
+
+| Phase | Scientific purpose | Authorization/status |
+|---|---|---|
+| AB0 | Select the application; audit released outcomes and mathematical/source assumptions | Accepted at `b43b2fcf7c94aebd08633f50233798f5df908283` |
+| AB1 | Verify access and execute bounded frozen-model planning-query/simulator diagnostics | Completed for review; 31.347004 CPU seconds; one development pair |
+| AB2 | Validate and attribute a residual failure with matched established baselines | Conditional roadmap only; not authorized |
+| AB3 | Formulate and assess a focused contribution justified by AB1–AB2 evidence | Conditional; no predetermined architecture or algorithm |
+| AB4 | Independently validate the resulting claim under a frozen evaluation contract | Conditional; not authorized |
+| AB5 | Correctness/originality audit, manuscript and author/public-release review | Conditional; not authorized |
+
+AB1 tests whether an actual decision error remains after accounting for the existing model, cost and optimizer. It must preserve the published configuration or explicitly identify the one justified fallback. Small prospective pair/candidate subsets are development diagnostics, not full published-evaluation reproductions. The [AB1 authorization](governance/AB1_AUTHORIZATION.md) and [continuity instruction](governance/AB1_CONTINUITY.md) govern this phase; the accepted AB0 findings below remain historical evidence.
+
+## Accepted AB0 scientific status — ApplicationBridge
 
 **Bounded application/source/mathematical investigation complete for review · private repository.**
 
