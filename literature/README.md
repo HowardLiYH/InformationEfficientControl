@@ -34,3 +34,6 @@ Use [R3B novelty assessment](R3B_NOVELTY_ASSESSMENT.md), [source fingerprints](R
 ## AB2 — completed targeted action and planning audit
 
 [AB2 verification](AB2_TARGETED_VERIFICATION.md) covers source-coordinate conventions, PETS bounded sampling, iCEM best-candidate prior art, NGC comparison limits, and the existing finite-candidate bound. [AB2 results](../research/AB2/BASELINE_RESULTS.md) distinguish fixed prospective outcomes from post-hoc saved-candidate replay. No original method or theorem is claimed.
+
+
+AB3 entry gate: [targeted best-retention, NGC source and attribution verification](AB3_TARGETED_VERIFICATION.md). No new theorem or algorithm is promoted.

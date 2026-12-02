@@ -41,24 +41,27 @@ This is a one-pair **CPU-port development diagnostic**, not a full benchmark rep
 
 ```mermaid
 flowchart LR
-  O[Observation history and image goal] --> E[Frozen encoder]
-  E --> P[Existing CEM planner]
-  P --> U[Candidate action sequences]
-  U -->|B0 proposed actions| W[Frozen latent predictor]
-  U --> A0[Effective-action transform for B1 and B2]
-  A0 --> W
-  W --> Z[Predicted terminal latent]
-  Z --> C[Existing latent cost]
+  O[Current image and source image goal] --> E[Frozen encoder]
+  E --> P[Unchanged B1 or B2 CEM search]
+  P --> U[9000 candidate action sequences]
+  U --> A[Exact effective-action transform]
+  A --> W[Frozen latent predictor]
+  W --> C[Predicted terminal latent cost]
   C --> P
-  U --> X[Inverse normalization and physical saturation]
-  X --> S[Independent physical simulator replay]
-  S --> I[Actual terminal image]
-  I --> E2[Same frozen encoder]
-  E2 --> A[Actual terminal latent cost]
-  S --> J[Physical goal error and success]
-  C --> D[Decision diagnostics]
-  A --> D
+  C --> R[Retain all scored candidates]
+  P --> M[Score final fitted mean]
+  M --> R
+  R --> B[Select minimum predicted cost]
+  B --> X[Execute up to 25 physical steps]
+  X --> O
+  U -. evaluator only .-> S[Independent simulator replay]
+  B -. evaluator only .-> S
+  S --> Z[Encode actual terminal images]
+  S --> J[Physical distance and success]
+  C --> D[Prediction and readout diagnostics]
+  Z --> D
   J --> D
+  G[Published NGC source and observations] -. feasibility gate .-> C
 ```
 
 Simulator state and physical costs are evaluator-only information. All baselines share the original observation interface; the AB2 contract isolates action-consistent scoring and established bounded sampling. For the same action sequences, compare predicted and realized latents, both latent costs, and physical performance. Use candidate-level errors, local readout margins and finite-candidate performance comparisons to distinguish prediction mismatch, readout calibration, representation ambiguity and optimization limitations. A correlation or a failed sufficient condition is not causal attribution. No new encoder, decoder, readout or learner is introduced in AB1.
@@ -68,7 +71,7 @@ Simulator state and physical costs are evaluator-only information. All baselines
 | AB0 | Select the application; audit released outcomes and mathematical/source assumptions | Accepted at `b43b2fcf7c94aebd08633f50233798f5df908283` |
 | AB1 | Verify access and execute bounded frozen-model planning-query/simulator diagnostics | Accepted at `e158036fad35a61f6b5258cf4f8e2e041935075b`; one development pair |
 | AB2 | Action-interface audit and matched original/effective-action/bounded CEM diagnostics | Complete; 557.160866 CPU seconds; all authorized results committed to main |
-| AB3 | Assess residual decision reliability after established best-retention/verified-readout baselines | Proposed only; original contribution not yet justified; no execution |
+| AB3 entry gate | Consolidate best-retention baselines, audit NGC, select a contribution | Authorized and in progress; no original method implementation |
 | AB4 | Independently validate the resulting claim under a frozen evaluation contract | Conditional; not authorized |
 | AB5 | Correctness/originality audit, manuscript and author/public-release review | Conditional; not authorized |
 
