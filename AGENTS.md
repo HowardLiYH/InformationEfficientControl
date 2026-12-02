@@ -1,3 +1,9 @@
+# Current phase: DAC3 authorized
+
+Read governance/DAC3_AUTHORIZATION.md and research/DAC3/EXPERIMENTAL_CONTRACT.md. DAC3 authorizes one native-goal-target revision, grouped development validation, calibration and a complete bounded actual comparison. Preserve all older evidence and negative results. Previously inspected episodes are development-only, never fresh tests. One new1,800-CPU-second ledger, one worker/thread,5-GiB reserve. Frozen world model and physical benchmark; no GPU or paid service. Freeze method and new source episodes before evaluation. Commit/push private main directly and stop for scientific review.
+
+## Preserved DAC2 and earlier instructions
+
 # DAC2 scientific execution complete — stop for review
 
 Read research/DAC2/SCIENTIFIC_REPORT.md. Actual fitting and all ten complete episodes are finished. Every controller achieved0/2 native successes; mixed margin/ranking evidence does not validate the method. Ten runs used1,423.558320/1,800 scientific CPU seconds. Only administrative integrity, documentation, authorized private-main commit/push and scientific review remain. No more learner fit, simulator/model run, target change, case expansion, architecture or next phase follows from unused CPU. Preserve all earlier evidence and the frozen fitted artifact. Direct private-main delivery is authorized without pre-push inspection.

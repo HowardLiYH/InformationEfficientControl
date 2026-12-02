@@ -1,3 +1,9 @@
+# DAC3 active
+
+See [the DAC3 checklist](DAC3/PROGRESS.md). One separately authorized native-goal target revision; old evaluation becomes development evidence.
+
+## Preserved DAC2 progress
+
 # DAC2 complete for scientific review
 
 - [x] Freeze native endpoints, unchanged method and two reserved evaluation episodes before outcomes.

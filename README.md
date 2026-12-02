@@ -4,6 +4,10 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
+## Active investigation — DAC3 native-goal decision calibration
+
+DAC2 is accepted. The new authorized revision predicts terminal native goal margin and within-context margin differences, with physical outcomes used only as offline labels. The world model, NGC proposer, action/history interface and28 deployable features remain fixed. Old episodes are development-only; grouped validation/calibration precede two prospectively selected new episodes. No new oracle gate or broad search. [Contract](research/DAC3/EXPERIMENTAL_CONTRACT.md) · [authorization](governance/DAC3_AUTHORIZATION.md) · [progress](research/DAC3/PROGRESS.md).
+
 ## Current result — DAC2 fitted prototype evaluated
 
 **The current calibration prototype has not demonstrated a native-success benefit.** Both ridge models were fitted on eight development contexts, calibrated on nine separate contexts, and committed before evaluation. All four principal controllers and the separate L2 reference then ran both reserved PushT offset-100 episodes, with the original 200-action budget and their own closed-loop replanning. Every controller achieved **0/2 native successes**.

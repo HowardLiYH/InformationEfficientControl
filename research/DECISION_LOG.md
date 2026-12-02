@@ -1,3 +1,9 @@
+# DAC3 entry — 2026-12-02
+
+Accept DAC2 at a1746cbb6b91c6e025e66dcd39b0924433edb925. Freeze direct native-M and centered-difference ridge on the existing28 features, episode-balanced weighting,10-group leave-one-episode-out validation,9 whole calibration groups, and new source pairs19/20. No tuning sweep or success gate. Preserve all earlier evidence and budgets.
+
+## Preserved DAC2 and earlier decisions
+
 # DAC2 completion decisions — 2026-12-02
 
 - DAC2-02: freeze the new native-goal contract at `aba25e40150e7ff9fdb7ee7c4c4e4f68ca853f8a`; preserve the historical failed gate and fit without another gate.
