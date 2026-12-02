@@ -24,3 +24,9 @@ The [R3A novelty audit](R3A_NOVELTY_AUDIT.md) and [source fingerprints](R3A_SOUR
 The [current targeted review](../TARGETED_LITERATURE_REVIEW.md), [source pins](APPLICATION_BRIDGE_SOURCE_MANIFEST.json) and [per-result mathematical provenance](MATHEMATICAL_PROVENANCE.md) support the selected LeWM/NGC Reacher investigation. Source/outcome arithmetic and readout proofs were completed; no live closed-loop reproduction or new learner was run. The direct NGC comparator largely solves the tested main protocol. Contemporary AIS/LQG/calibration and classical metric-analysis results prevent novelty claims for the elementary bounds.
 
 The separate [R3B review](https://github.com/HowardLiYH/InformationEfficientControl/tree/34d35994b2848376ce42bd73f1f55e43db662bef) resolves the historical C* conjecture in its stated finite-radius contract; the R3A literature text above remains a phase-specific record.
+
+The living [mathematical provenance register](MATHEMATICAL_PROVENANCE.md) tracks exact statements, ingredients, theorem-level prior-art implications, internal proof status and remaining originality uncertainty under the permanent user requirement. R3B is currently updating it alongside the mathematical investigation.
+
+## R3B completed audit
+
+Use [R3B novelty assessment](R3B_NOVELTY_ASSESSMENT.md), [source fingerprints](R3B_SOURCE_MANIFEST.json) and [mathematical provenance](MATHEMATICAL_PROVENANCE.md). The latter is a permanent result-by-result requirement. C* is locally proved but no verified original theorem is claimed. Exact source versions and inaccessible final/classical proofs are distinguished.

@@ -147,3 +147,19 @@ One original300/30/30 solve produces9,000 candidates. Replay the four predeclare
 ## AB1-04 — Close the bounded investigation
 
 All 9,000 scores reconstruct from saved latents. Source-scaler arithmetic leaves terminal outcomes unchanged. Preserve the misnamed raw clipping-count field with an explicit correction, not overwritten evidence. Standard finite-subset bound is vacuous. Total 31.347004 scientific CPU seconds,11 runs including failures/plotting, one planner solve, no training/GPU. Recommend scientific review of action-interface conformance and matched established baselines; no automatic AB2, architecture or further theorem work. Private commit/push only remains after integrity checks.
+
+## R3B-01 — Deeper finite-radius investigation authorized
+
+2026-12-01. R3A accepted at 9aee459ad54eeafb22d2b3be9719fa84fc1e3f86. Preserve its complete evidence, including failed numerical work. Independent reconstruction will seek alternative proof mechanisms, not claim external peer verification. Retain the full two-state actuator ball and all common static gains. Separate 1,800-second scientific CPU allowance; one worker/configured numerical thread. No new project, latent architecture or automatic next stage.
+
+## R3B-02 — Permanent mathematical provenance requirement
+
+2026-12-01. User requires iterative prior-art checks for substantive mathematics, including textbooks and equivalent formulations, with a persistent provenance register. Add the three named econometrics/informativity/controller-identifiability sources and matrix geometric-mean/polar and Riccati-perturbation comparisons. Preserve the original R3B objective and 1,800-second boundary; neither literature overlap nor a failed conjecture ends the program. No result will be promoted as a paper contribution before explicit correctness/originality assessment.
+
+## R3B-03 — exact sublevel proof and bounded close, 2026-12-01
+
+The failed convexity route led to an exact quadratic-over-linear sublevel representation. This proves C* and the compact symmetric extension under the stated two-state weights. No novelty is asserted; B2/B4 are independently derived specializations pending external review. Preserve all failed routes. Six runs use16.623390 CPU seconds and12 final tests pass. Close R3B; the user's later ApplicationBridge authorization creates a separate branch and ledger without making C* a prerequisite.
+
+## WF-01 — consolidate all branches into main, 2026-12-02
+
+User explicitly requests merging all branches and pushing future work directly to main without pre-push inspection. Integrate R3B and ApplicationBridge scientific artifacts byte-for-byte, reconcile living indices, retain frozen commits and private visibility. Earlier branches already lie in their ancestry. AB2 remains the authorized scientific phase; no resource or development scope expansion follows.

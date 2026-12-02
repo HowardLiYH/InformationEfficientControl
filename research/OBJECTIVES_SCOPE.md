@@ -70,3 +70,10 @@ The reproduction plan is a proposal. No training, full TOPLE run, adaptive-MPC c
 `governance/R1_AUTHORIZATION.md` is the exact new user-supplied phase authorization. The lifecycle manual is retained byte-for-byte from the hash-verified copy archived during the joint review; the original Desktop path is no longer available. Its A–D stage examples, concurrency recommendations and 1,800-second budgets do not authorize work here.
 
 The repository is independent and initially private. Stop after committing R1 deliverables and request scientific review through the final delivery; public release and R2 require later authorization.
+
+## Preserved R3B branch scope
+
+# Current R3B status
+
+R3B is complete for review: C* locally proved, originality unresolved. See research/R3B_REVIEW.md and governance/MATHEMATICAL_PRIOR_ART_REQUIREMENT.md. The historical scope below is preserved. ApplicationBridge has its own explicitly authorized branch and resource ceiling; no latent training was introduced into R3B.
+

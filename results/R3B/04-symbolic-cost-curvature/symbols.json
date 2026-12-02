@@ -1,0 +1,6 @@
+{
+  "variables": "A=[[a,c],[(a*(tau-a)-delta)/c,tau-a]], c nonzero; Q=M=I",
+  "cost_numerator": "(a**4*delta + a**4 - 2*a**3*delta*tau - 2*a**3*tau + 2*a**2*c**2*delta + 2*a**2*c**2 + 2*a**2*delta**2 + a**2*delta*tau**2 + 2*a**2*delta + a**2*tau**2 - 2*a*c**2*delta*tau - 2*a*c**2*tau - 2*a*delta**2*tau - 2*a*delta*tau + c**4*delta + c**4 + c**2*delta*tau**2 + 2*c**2*delta - c**2*tau**2 + 2*c**2 + delta**3 + delta**2)/c**2",
+  "cost_denominator": "(1 - delta)*(-tau**2 + (delta + 1)**2)",
+  "interpretation": "Exact factorization only; sign and global quasiconvexity still require analysis."
+}

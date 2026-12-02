@@ -4,7 +4,11 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. The current question is whether learned representations retain information needed for downstream control, and whether the predictor and planner use that information reliably. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Current result — AB1 complete for review
+## Current phase — AB2 authorized
+
+AB2 compares unchanged LeWM/CEM, effective-action scoring, and established bound-respecting CEM. See [authorization](governance/AB2_AUTHORIZATION.md). All research branches are consolidated into `main`; future authorized deliverables are committed and pushed there directly. Scientific phase boundaries and private visibility remain in force.
+
+## Accepted AB1 result
 
 Actual frozen-model planning and simulator replay completed on the **single LeWM/TwoRoom fallback**. One unchanged CEM 300/30/30 solve retained 9,000 candidate predictions; five prospectively fixed sequences were physically replayed. The returned mean missed the 16-px goal threshold (18.03 px), while a fixed comparison candidate succeeded (10.13 px). Source action saturation is a strong diagnostic lead: feeding the predictor the actual effective actions reduces the returned latent error 21.42→2.67. No representation-information-loss or practical NGC-discontinuity claim follows.
 
@@ -69,6 +73,24 @@ Start with [baseline findings](BASELINE_FEASIBILITY.md), [next research decision
 [Mathematical provenance](literature/MATHEMATICAL_PROVENANCE.md) · [CPU ledger](results/ApplicationBridge/RESOURCE_LEDGER.md) · [progress](research/PROGRESS.md) · [decision log](research/DECISION_LOG.md).
 
 R3B is a separate preserved review snapshot at [`34d35994b2848376ce42bd73f1f55e43db662bef`](https://github.com/HowardLiYH/InformationEfficientControl/tree/34d35994b2848376ce42bd73f1f55e43db662bef); its finite-radius C* proof is not a prerequisite or nonlinear representation guarantee. ApplicationBridge starts from accepted R3A `9aee459ad54eeafb22d2b3be9719fa84fc1e3f86`. The historical sections below retain their phase-specific conclusions.
+
+# Preserved R3B research package
+
+Research on information-efficient system identification, task-optimal experiment design and control-oriented world models. **Private; R3B complete for scientific review. No verified originality or new algorithm is claimed.**
+
+R3B locally proves C*: for any Schur two-state drift and a compact centrally symmetric set of single actuators, with Q=M0=I and R=1, zero feedback uniquely minimizes plant-wise additive LQR regret. Every common stabilizing gain k has regret at least Phi(0)+||k||². The proof uses state-cost quasiconvexity; cost convexity is false. The exact-data model identifies the actuator from one nonzero-input transition, so this is a deployment-regret result, not an established acquisition bottleneck.
+
+Start with the [R3B review](research/R3B_REVIEW.md), [complete proof](mathematics/R3B/CONJECTURE_PROOFS.md), [alternative proof audit](mathematics/R3B/INDEPENDENT_PROOF_AUDIT.md), [researcher guide](research/R3B_RESEARCHER_GUIDE.md) and [decision](decision.md).
+
+| R3B material | Purpose |
+|---|---|
+| [Finite-radius analysis](mathematics/R3B/FINITE_RADIUS_ANALYSIS.md) / [structural characterization](mathematics/R3B/STRUCTURAL_CHARACTERIZATION.md) | Exact cost, domain, bounds and limits |
+| [Counterexamples](mathematics/R3B/COUNTEREXAMPLES.md) / [current register](mathematics/R3B/CONJECTURE_REGISTER.md) | Failed convexity route and updated C* status |
+| [Novelty assessment](literature/R3B_NOVELTY_ASSESSMENT.md) / [permanent provenance](literature/MATHEMATICAL_PROVENANCE.md) | Exact prior-art comparisons and unresolved originality |
+| [Evidence](results/R3B/README.md) / [resource ledger](results/R3B/RESOURCE_LEDGER.md) | Six runs;12 final tests;16.623390 scientific CPU seconds |
+
+The accepted R3A snapshot is `9aee459ad54eeafb22d2b3be9719fa84fc1e3f86`; its scientific files and representation appendix remain unchanged. This branch closes the [R3B authorization](governance/R3B_AUTHORIZATION.md). The separately authorized `codex/application-bridge` branch prioritizes control-relevant latent representations; it does not depend on C* and has its own resource ledger. No further R3B development starts automatically.
+
 
 ## Historical R3A scientific status
 

@@ -102,3 +102,15 @@ R3A: 13 final mathematical checks passed; seven retained runs, 16.648416 scienti
 - [x] Verify 169 protected artifacts, all seven historical snapshots and private visibility; package the authorized review commit.
 
 ApplicationBridge: three retained audit runs, 5.727948 scientific CPU seconds, final contract checks passed. Source records cover 5,400 planner outcomes; 300 pairs/297 episodes per offset, no pooling. Synthetic readout counterexample and twelve local checks are separate from physical evidence. No new training, checkpoint inference or physical-control rollout. New contribution remains unestablished.
+
+## R3B — authorized 2026-12-01, complete for scientific review
+
+- [x] Preserve authorization and fingerprint accepted R3A evidence.
+- [x] Independently audit D9–D11/D13–D14 using alternative arguments where possible.
+- [x] Derive exact finite-radius cost and structural conditions; challenge C*.
+- [x] Execute bounded audited counterexample search; distinguish rigorous certificates from grids.
+- [x] Assess strongest results against targeted primary literature.
+- [x] Complete all mathematical reports, conjecture register and researcher guide.
+- [x] Verify preservation/resources/private delivery; commit and stop for review.
+
+R3B: C* locally proved through rank-one state-cost quasiconvexity; originality unresolved. Six runs,16.623390 scientific CPU seconds,12 final tests. The numerical search alone is inconclusive. Permanent provenance register maintained. ApplicationBridge is a separately authorized branch and ledger.
