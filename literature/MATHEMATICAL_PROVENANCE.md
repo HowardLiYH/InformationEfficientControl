@@ -1,3 +1,9 @@
+# DAC2 provenance addition
+
+DAC2 reuses unchanged DAC-M1–M6 below. DAC2-M1 defines M=max(p/20,a/(π/9)); M<1 iff native PushT success. Assumptions: native T shape, joint position norm, positive thresholds, wrapped angle and strict inequalities. Primary source: pinned PushT.eval_state; standard maximum/order algebra proves the equivalence. Classification: **established definition / standard consequence**; no novelty uncertainty or promotion. See [native-goal/coverage note](../mathematics/DAC2_NATIVE_GOAL_AND_COVERAGE.md) and [targeted register](DAC2_TARGETED_VERIFICATION.md). The new empirical claim concerns actual fitted controller outcomes, still untested at the pre-evaluation freeze.
+
+## Preserved DAC1 and earlier provenance
+
 # Mathematical provenance — ApplicationBridge
 
 ## DAC1 — frozen-model cost calibration

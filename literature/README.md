@@ -1,3 +1,9 @@
+# DAC2 targeted verification
+
+[DAC2 register](DAC2_TARGETED_VERIFICATION.md) revisits the actual conformal-regret assumptions and existing planning diagnostics while the unchanged prototype is fitted and evaluated. No new algorithm/theorem claim.
+
+## Preserved DAC1 register
+
 # Current targeted register — DAC1
 
 [DAC1 targeted verification](DAC1_TARGETED_VERIFICATION.md) compares the requested latent-world-model papers, NGC/directed reachability, paired estimation, conformal MPC and recent conformal regret refinement at statement/method level. The candidate remains an unresolved physical-control hypothesis: the frozen proxy gate failed, native-error means improved slightly, and no fitting/evaluation followed. Its mathematical ingredients are established. The [mathematical note](../mathematics/DAC1_CALIBRATION.md) states the exact conditional coverage and regret premises. No algorithmic or theorem novelty is asserted.

@@ -1,0 +1,169 @@
+{
+  "fitted_development_source_episodes": 8,
+  "calibration_source_episodes": 9,
+  "features": 28,
+  "pointwise_coefficients": 29,
+  "relative_coefficients": 28,
+  "ridge_penalty": 1,
+  "nominal_context_coverage": 0.9,
+  "calibration_order": 9,
+  "point_q": 45.75533750279202,
+  "relative_q": 43.93857409983023,
+  "calibration_scores": [
+    {
+      "pair": 8,
+      "point_score": 25.473853417945744,
+      "pair_score": 11.487012363716019
+    },
+    {
+      "pair": 9,
+      "point_score": 21.59784930548899,
+      "pair_score": 21.946977398835813
+    },
+    {
+      "pair": 10,
+      "point_score": 45.75533750279202,
+      "pair_score": 43.93857409983023
+    },
+    {
+      "pair": 11,
+      "point_score": 21.9598344471144,
+      "pair_score": 28.651325734633563
+    },
+    {
+      "pair": 12,
+      "point_score": 18.56011191571092,
+      "pair_score": 8.720637920764055
+    },
+    {
+      "pair": 13,
+      "point_score": 26.5656563789454,
+      "pair_score": 12.753708535901534
+    },
+    {
+      "pair": 14,
+      "point_score": 22.89511484313567,
+      "pair_score": 12.332956672652829
+    },
+    {
+      "pair": 15,
+      "point_score": 35.63774603546642,
+      "pair_score": 17.747279877193833
+    },
+    {
+      "pair": 16,
+      "point_score": 9.305661853211701,
+      "pair_score": 9.88875351291403
+    }
+  ],
+  "fit_and_calibration_cpu_seconds": 0.006823999999999997,
+  "independent_fixed_effects_max_difference": 2.753353101070388e-13,
+  "explicit_all_pair_fit_agrees": true,
+  "world_model_frozen": true,
+  "physical_labels_used_for_fitting": false,
+  "certified_empirical_coverage": false,
+  "sources": [
+    {
+      "stage": "development",
+      "pair": 0,
+      "path": "results/DAC1/11-development-headroom/pair-0",
+      "labels_sha256": "33f1412def19a12935b44bf98be307660d63e2c65dd4adb858b08b37649bf7a1"
+    },
+    {
+      "stage": "development",
+      "pair": 1,
+      "path": "results/DAC1/11-development-headroom/pair-1",
+      "labels_sha256": "f50a7af08ce6b4b08d59ffd05cd7292a1cbf22f48aaa3a94217c6225add72bb1"
+    },
+    {
+      "stage": "development",
+      "pair": 2,
+      "path": "results/DAC1/11-development-headroom/pair-2",
+      "labels_sha256": "f5419a6a4b077db55e9079288a5b0a9338ec976beaad1624eef6a4550f93458d"
+    },
+    {
+      "stage": "development",
+      "pair": 3,
+      "path": "results/DAC1/11-development-headroom/pair-3",
+      "labels_sha256": "fec22740f850d3b5e7260159a58e5b2bd470406fe694b951db1cf879970c5ee9"
+    },
+    {
+      "stage": "development",
+      "pair": 4,
+      "path": "results/DAC1/11-development-headroom/pair-4",
+      "labels_sha256": "c1f90fdd88922bfe807a1b312a16bc02c2301cc3eba4dfbd463685076703f6ca"
+    },
+    {
+      "stage": "development",
+      "pair": 5,
+      "path": "results/DAC1/11-development-headroom/pair-5",
+      "labels_sha256": "2527a961eac249ad28b493f0c367f132fcedc279bb40787d7524820e4b695cb6"
+    },
+    {
+      "stage": "development",
+      "pair": 6,
+      "path": "results/DAC1/11-development-headroom/pair-6",
+      "labels_sha256": "4189b658841027bf37d8aa6ca85574608decf29f0d7b1f922e3c8d2de9c3601c"
+    },
+    {
+      "stage": "development",
+      "pair": 7,
+      "path": "results/DAC1/11-development-headroom/pair-7",
+      "labels_sha256": "86d6bfbf853ddbd9ecaba1435de258c8e9ed6ba5bd8dc49e1f6600aa33e648f4"
+    },
+    {
+      "stage": "calibration",
+      "pair": 8,
+      "path": "results/DAC2/01-reserved-calibration-contexts/pair-8",
+      "labels_sha256": "7485b29e3b8b022ceeaaefb99e4ce6e343be70b4ea4ef036dd3415da5087e1b7"
+    },
+    {
+      "stage": "calibration",
+      "pair": 9,
+      "path": "results/DAC2/01-reserved-calibration-contexts/pair-9",
+      "labels_sha256": "ffb45e091890be51b88bff1424a83cde680e80547af7e1f186ea622975a9deed"
+    },
+    {
+      "stage": "calibration",
+      "pair": 10,
+      "path": "results/DAC2/01-reserved-calibration-contexts/pair-10",
+      "labels_sha256": "d0e7be67c0284b830e3c6d82f1c34b5bd279b7bb093ce41d48a75df2b62efa5c"
+    },
+    {
+      "stage": "calibration",
+      "pair": 11,
+      "path": "results/DAC2/01-reserved-calibration-contexts/pair-11",
+      "labels_sha256": "13b1dd33df775fc79955ccf79e4e7ac130d37ec53f050eb793c3ee80bace549e"
+    },
+    {
+      "stage": "calibration",
+      "pair": 12,
+      "path": "results/DAC2/01-reserved-calibration-contexts/pair-12",
+      "labels_sha256": "1a1c8aa89d6edd02ba7bf86dfa0da3bf6c747e61befbcc259f43bb82bbd41e4e"
+    },
+    {
+      "stage": "calibration",
+      "pair": 13,
+      "path": "results/DAC2/01-reserved-calibration-contexts/pair-13",
+      "labels_sha256": "675efdad6f5ecf60dd46c255b6ca34b621272b4e9c291cd2fc3b75aeb861f9f6"
+    },
+    {
+      "stage": "calibration",
+      "pair": 14,
+      "path": "results/DAC2/01-reserved-calibration-contexts/pair-14",
+      "labels_sha256": "eafa52fed72c57c6cccf8bca5025369c8760012bed2c11cee73f9935c0accab0"
+    },
+    {
+      "stage": "calibration",
+      "pair": 15,
+      "path": "results/DAC2/01-reserved-calibration-contexts/pair-15",
+      "labels_sha256": "27796502cd4b81ff6e5fb1d528eaca89ba267c58dcd973c341f4e2e482740cc6"
+    },
+    {
+      "stage": "calibration",
+      "pair": 16,
+      "path": "results/DAC2/01-reserved-calibration-contexts/pair-16",
+      "labels_sha256": "1684d17cf662580641fa51eb1ba05af33b6865336cb76d27182d66eedcecc840"
+    }
+  ]
+}

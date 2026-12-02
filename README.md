@@ -8,7 +8,7 @@ Principal research workspace for Yuhao Li's doctoral research on control-oriente
 
 DAC1 is accepted at `a82e981159e5e5e94bcf3ed236f8b135b30b32b0`. The user now authorizes fitting the unchanged inexpensive calibration prototype without another oracle gate. Use the eight existing development contexts, nine reserved calibration contexts and two reserved evaluation episodes. Native full-episode success is primary; normalized goal margin, position and angle supplement it. The workload proxy remains secondary.
 
-[DAC2 authorization](governance/DAC2_AUTHORIZATION.md) · [prospective contract](research/DAC2/EXPERIMENTAL_CONTRACT.md) · [progress](research/DAC2/PROGRESS.md). The additional1,800-CPU-second allowance prioritizes complete four-method closed-loop comparisons. No world-model retraining or novelty claim.
+[DAC2 authorization](governance/DAC2_AUTHORIZATION.md) · [prospective contract](research/DAC2/EXPERIMENTAL_CONTRACT.md) · [progress](research/DAC2/PROGRESS.md). The additional1,800-CPU-second allowance prioritizes complete four-method closed-loop comparisons. No world-model retraining or novelty claim. Both ridge models are now fitted; the nine-context uncertainty radii are frozen in the [artifact manifest](research/DAC2/FITTED_ARTIFACT_FREEZE.json) before evaluation.
 
 ## Accepted result — DAC1 PushT calibration gate complete
 
