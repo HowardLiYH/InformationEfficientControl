@@ -1,0 +1,120 @@
+{
+  "method": "B1-best",
+  "offset": 75,
+  "episode_budget": 150,
+  "pair": 0,
+  "planner_seed": 42,
+  "success": true,
+  "steps": 74,
+  "physical_terminal_error_px": 13.756821632385254,
+  "solves": [
+    {
+      "mode": "B1-best",
+      "seed": 42,
+      "solve_cpu_seconds": 9.642082,
+      "solve_wall_seconds": 9.689270332979504,
+      "predicted_score": 295.5475769042969,
+      "sampled_minimum_score": 283.5232238769531,
+      "signed_return_minus_sample_min": 12.02435302734375,
+      "optimization_residual": 12.02435302734375,
+      "samples": 9000,
+      "saturation": {
+        "count": 11.0,
+        "count_above_1e6_tolerance": 11.0,
+        "max_excess": 1.4339280128479004,
+        "mean_excess": 0.0715850219130516
+      },
+      "selection": {
+        "kind": "sample",
+        "iteration": 28,
+        "candidate": 131
+      },
+      "selected_recorded_score": 283.5232238769531,
+      "selected_audit_score": 283.5232238769531,
+      "audit_difference": 0.0,
+      "audit_within_AB2_tolerance": true,
+      "selected_optimization_residual": 0.0,
+      "planning_and_return_cpu_seconds": 9.761296999999999,
+      "planning_and_return_wall_seconds": 9.810094249987742,
+      "selection_scoring_sequences": 9001,
+      "extra_audit_sequences": 1
+    },
+    {
+      "mode": "B1-best",
+      "seed": 42,
+      "solve_cpu_seconds": 9.853370000000002,
+      "solve_wall_seconds": 9.99243816701346,
+      "predicted_score": 378.4075927734375,
+      "sampled_minimum_score": 293.257568359375,
+      "signed_return_minus_sample_min": 85.1500244140625,
+      "optimization_residual": 85.1500244140625,
+      "samples": 9000,
+      "saturation": {
+        "count": 15.0,
+        "count_above_1e6_tolerance": 15.0,
+        "max_excess": 1.1857991218566895,
+        "mean_excess": 0.14293774962425232
+      },
+      "selection": {
+        "kind": "sample",
+        "iteration": 26,
+        "candidate": 150
+      },
+      "selected_recorded_score": 293.257568359375,
+      "selected_audit_score": 293.2576599121094,
+      "audit_difference": 9.1552734375e-05,
+      "audit_within_AB2_tolerance": true,
+      "selected_optimization_residual": 0.0,
+      "planning_and_return_cpu_seconds": 9.980036,
+      "planning_and_return_wall_seconds": 10.121695708978223,
+      "selection_scoring_sequences": 9001,
+      "extra_audit_sequences": 1
+    },
+    {
+      "mode": "B1-best",
+      "seed": 42,
+      "solve_cpu_seconds": 10.406842000000001,
+      "solve_wall_seconds": 10.915512667008443,
+      "predicted_score": 320.5806579589844,
+      "sampled_minimum_score": 286.5306396484375,
+      "signed_return_minus_sample_min": 34.050018310546875,
+      "optimization_residual": 34.050018310546875,
+      "samples": 9000,
+      "saturation": {
+        "count": 18.0,
+        "count_above_1e6_tolerance": 18.0,
+        "max_excess": 1.8796205520629883,
+        "mean_excess": 0.2102784961462021
+      },
+      "selection": {
+        "kind": "sample",
+        "iteration": 8,
+        "candidate": 150
+      },
+      "selected_recorded_score": 286.5306396484375,
+      "selected_audit_score": 286.5302734375,
+      "audit_difference": 0.0003662109375,
+      "audit_within_AB2_tolerance": true,
+      "selected_optimization_residual": 0.0,
+      "planning_and_return_cpu_seconds": 10.540339999999997,
+      "planning_and_return_wall_seconds": 11.051854290999472,
+      "selection_scoring_sequences": 9001,
+      "extra_audit_sequences": 1
+    }
+  ],
+  "execution_and_diagnostic_cpu_seconds": 31.0188,
+  "execution_and_diagnostic_wall_seconds": 31.729470291000325,
+  "history_len": 1,
+  "effective_candidate_actions": true,
+  "selection_uses_simulator": false,
+  "all_executed_prefix_replays_exact": true,
+  "same_initial_draws_as_L2": true,
+  "graph_record": "results/AB3/16-ngc-source-graph-prefetch/graph.json",
+  "source_cost_sha256": "1ed49bb4dc2e2b22c86fb4b25f415c319062246c5ee1525b503c13e63b184f5a",
+  "input_sha256": "b20ab105713efc100eed43e012e8cbc2bfbbd075489ad194d5bdb9d7f2a9ae9b",
+  "diagnostic_forward_sequences_per_solve": 10,
+  "additional_objective_only_scores_per_solve": 10,
+  "numerical_threads": 1,
+  "interop_threads": 1,
+  "workers": 1
+}

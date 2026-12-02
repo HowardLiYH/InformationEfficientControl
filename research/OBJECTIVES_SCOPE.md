@@ -1,3 +1,9 @@
+# AB4 scope conclusion
+
+The principal program remains control-relevant decision reliability in latent world models. AB4 closes the bounded TwoRoom empirical attribution study: established NGC resolves the selected offset 75 failures after baseline consolidation. Preserve the validated pipeline and the unsolved published cases without manufacturing a new method. No new application, original method, more episodes or AB5 is authorized automatically. See [the final decision](AB4/SCIENTIFIC_DECISION.md).
+
+## Preserved earlier scope
+
 # Current scope — AB3 scientific execution closed
 
 Maintain control-relevant decision reliability in latent world models as the principal direction. AB3 completed established baseline consolidation, faithful source-graph reconstruction, matched actual NGC episodes and two prospectively selected additional pairs. No original method or representation-learning necessity is established. The next concrete proposal is a conditional independent attribution/validation study, not a new architecture or foundational branch.

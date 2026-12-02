@@ -1,3 +1,20 @@
+# AB4 complete for scientific review
+
+- [x] Freeze source-order selection and independent-audit rules.
+- [x] Independently verify fixed AB3 actions, selection, physical traces and graph/readout calculations.
+- [x] Audit released offsets50/75; skip saturated offset 50.
+- [x] Commit four-pair offset 75 contract before local outcomes; preserve exclusion and training-holdout caveats.
+- [x] Complete eight strongest matched episodes and 23 solves: B1-best 2/4, NGC-B1-best 4/4.
+- [x] Apply conditional history gate (not triggered); separately verify author history mechanics with recording stubs.
+- [x] Finish physical/ranking/prediction/geometry/cost analysis and final contribution decision.
+- [x] Close 16 scientific runs at 298.994461 CPU seconds; preserve import failure and all earlier results.
+- [x] Package reports, source/provenance records and authorized private-main delivery.
+- [ ] New application, original method, more TwoRoom episodes or AB5 — requires scientific review and subsequent authorization.
+
+[Final decision](AB4/SCIENTIFIC_DECISION.md) · [results](AB4/MATCHED_RESULTS.md) · [ledger](../results/AB4/runs.jsonl).
+
+## Preserved AB3 progress
+
 # Current progress — AB3 complete for scientific review
 
 - [x] Accept AB2 and freeze the matched consolidation contract before outcomes.

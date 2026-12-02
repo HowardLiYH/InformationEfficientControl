@@ -1,0 +1,86 @@
+{
+  "pairs": [
+    {
+      "pair_id": 0,
+      "episode_id": 27,
+      "start_step": 21,
+      "goal_step": 96,
+      "local_episode": 24,
+      "mirror_split": "train",
+      "offset": 2121,
+      "length": 101,
+      "input_sha256": "b20ab105713efc100eed43e012e8cbc2bfbbd075489ad194d5bdb9d7f2a9ae9b",
+      "physical_start": [
+        88.36116790771484,
+        54.094295501708984
+      ],
+      "physical_goal": [
+        168.39956665039062,
+        105.70899963378906
+      ],
+      "checkpoint_training_holdout_verified": false
+    },
+    {
+      "pair_id": 2,
+      "episode_id": 82,
+      "start_step": 12,
+      "goal_step": 87,
+      "local_episode": 70,
+      "mirror_split": "train",
+      "offset": 6381,
+      "length": 101,
+      "input_sha256": "479f9e562a8aec9da319c3389d8c7a5fec51d17ac030c6e418b2ecfbd26a11d9",
+      "physical_start": [
+        124.5,
+        21.0
+      ],
+      "physical_goal": [
+        66.92227172851562,
+        69.78636932373047
+      ],
+      "checkpoint_training_holdout_verified": false
+    },
+    {
+      "pair_id": 3,
+      "episode_id": 170,
+      "start_step": 6,
+      "goal_step": 81,
+      "local_episode": 149,
+      "mirror_split": "train",
+      "offset": 13458,
+      "length": 95,
+      "input_sha256": "f80ee24e7ec3d5b8421b798523e956388ba557a9bf06cb499854c7fa4046634b",
+      "physical_start": [
+        69.8379135131836,
+        84.90641784667969
+      ],
+      "physical_goal": [
+        159.31918334960938,
+        146.3019256591797
+      ],
+      "checkpoint_training_holdout_verified": false
+    },
+    {
+      "pair_id": 4,
+      "episode_id": 218,
+      "start_step": 2,
+      "goal_step": 77,
+      "local_episode": 191,
+      "mirror_split": "train",
+      "offset": 17429,
+      "length": 87,
+      "input_sha256": "00af2adb98d579fd24ecced83779eee9f8577e3aac32870c413b807d03462f36",
+      "physical_start": [
+        194.1453857421875,
+        138.67152404785156
+      ],
+      "physical_goal": [
+        74.47309112548828,
+        113.16150665283203
+      ],
+      "checkpoint_training_holdout_verified": false
+    }
+  ],
+  "pair_source_sha256": "0416314792fc512a30ed7d0c9b70340c2ad3a3d737755c5368841e528dfddfea",
+  "model_training_overlap": "Not certified held out. Mirror splits are not original checkpoint training membership."
+}

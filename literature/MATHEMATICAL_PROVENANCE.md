@@ -234,3 +234,37 @@ The exact statements, assumptions and references for R1/R2A/R2B remain in their 
 **Exact statement/scope.** On 70 saved NGC predicted/actual query pairs, the AB-M4 sufficient-radius condition passes 0 times; 4 pairs change branch, 50 change anchor set, and 2 have float64 exact-geometry cost change exceeding latent error. Both excess-change pairs are unselected fitted means. All fourteen actual NGC episodes succeed. Maximum source-float32 versus float64 score differences are 3.0917e-5 predicted and 1.0922e-4 realized.
 
 **Established ingredients/closest references.** AB-M4/M5 and AB3-M2 already supply the sufficient implication and its lack of a converse. NGC's source documents matrix-product distance cancellation. No stronger theorem is claimed from the numbers. **Classification:** descriptive application of established mathematics; not a new theorem or rigorous universal counterexample. **Independent proof status:** earlier proof rechecked; saved-query arithmetic executed with separate float64 geometry. **Remaining uncertainty:** online coverage, causal physical relevance, unobserved candidates and other tasks. **Significance:** a failed conservative certificate and a synthetic discontinuity do not justify a new readout when the strongest tested controllers succeed.
+# ApplicationBridge AB4 — reused mathematics and independent references
+
+2026-12-02. No new substantive theorem, lemma, conjecture or counterexample is introduced in AB4. These entries identify the exact reused claims behind the diagnostic interpretation. No result is promoted as a potential paper contribution, so no originality certification is asserted. The [targeted source register](AB4_TARGETED_VERIFICATION.md) supplements the earlier theorem-level readings below.
+
+## AB4-M1 — Exact finite-pool selection
+
+- **Statement:** for a finite nonempty ordered pool of fixed finite recorded scores, choosing the first minimizer gives score-minus-pool-minimum equal to zero. Ordering the mean first implements the prescribed mean tie preference; subsequent ordering implements earliest-sample ties.
+- **Assumptions:** all scores refer to their stored actions and the same model/objective/context. Downstream numerical re-queries do not revise the recorded choice. No simulator-informed selection.
+- **Classification:** **standard consequence**, not an original optimizer.
+- **Established ingredients / closest references:** definition of finite argmin; Pinneri et al., CoRL 2020/PMLR 155, §3.3, Algorithm 1 and AppendixE.3 best/mean deployment mechanisms (AB3 proof/source reading). AB3's retention implementation preserves its exact fixed pool rather than reproducing every iCEM refinement.
+- **Existing implication:** direct definition implies the entire statement. Independent flattened references check four AB3 and all 23 AB4 solves plus three tie fixtures.
+- **Remaining uncertainty / significance:** no novelty uncertainty worth promoting. Does not certify continuous-action/global search quality or physical optimality; separates loss of a sampled plan from prediction/readout error.
+
+## AB4-M2 — Local NGC error bound reused under explicit premises
+
+- **Statement:** for fixed graph/goal, set \(f(q)=\|q-g\|-\min\{d_{(15)}(q),d_{(15)}(g)\}\) and \(r(q)=\tfrac12\min\{|f(q)|,d_{(5)}(q)-d_{(4)}(q)\}\). If \(\|z-q\|<r(q)\), then \(|C(z,g)-C(q,g)|\le\|z-q\|\).
+- **Assumptions:** Euclidean node distances; same goal and graph; positive margins; fixed local branch and query-anchor set; exact arithmetic. Our frozen latents have dimension 192. Float32 online scoring is separately audited.
+- **Classification:** **independently derived specialization of standard consequences**, already recorded/proved as AB-M4; not an AB4 result.
+- **Established ingredients / references:** reverse triangle inequality; order-statistic nonexpansiveness; nearest-neighbor gap preservation; minimum of a fixed family of 1-Lipschitz terms. Heinonen–Koskela–Shanmugalingam–Tyson §4.1 p.104, Eq.(4.1.2)/McShane–Whitney argument, previously read; NGC v1 Eq.(2)/Algorithm 1 and pinned cost source inspected again. Existing ingredients imply the statement with no new technique.
+- **Independent proof / application:** earlier independent derivation retained unchanged. AB4 evaluates the same sufficient condition on retained queries; 0/35 NGC-controller queries pass. This is inconclusiveness of that sufficient condition, not a necessity statement or controller-failure proof.
+- **Novelty uncertainty / significance:** no new extension promoted. Generic switching irregularity was already established; practical usefulness of a prospective certificate remains unvalidated. Anchor/branch changes and observed error norms are not calibrated predictive uncertainty.
+
+## AB4-M3 — Prediction/readout attribution and physical regret premises
+
+- **Statement:** on one finite candidate set, if \(|J_i-c_i|\le\alpha\), \(|c_i-\widehat c_i|\le e\) for every candidate and the selected predicted score is within \(\delta\) of the pool minimum, then \(J_{\widehat i}-\min_iJ_i\le2(\alpha+e)+\delta\).
+- **Assumptions:** common physical objective and valid numerical calibration scale; uniform bounds on the same finite pool, not average errors or an adaptively inspected five-query subset. Terminal scores and native any-step success are distinct objectives.
+- **Classification:** **standard consequence**, identical to AB-M2/AB1 applied comparisons below.
+- **Established sources / implication:** previously read finite-comparator arguments, including You et al.2607.10362v1 AppendixF.6.2 TheoremD4(i)–(ii), Eqs.(57)–(58), and stronger approximate-information-state results cited in AB-M2. Existing triangle-inequality/comparator proofs imply the claim. No new proof is needed or claimed in AB4.
+- **Independent proof / uncertainty:** prior proof preserved. AB4 verifies only recorded-pool \(\delta=0\); prospective uniform \(\alpha,e\) remain unestablished. Prediction/physical ranking reversals are descriptive applications, not new theorems or sufficient causal failure explanations.
+- **Scientific significance:** prevents conflating a correct optimizer return, a faithful latent predictor, a calibrated physical readout and a sufficient representation. No originality claim; no application guarantee promoted.
+
+## AB4 empirical and implementation provenance
+
+The independent-reference simulator/graph calculations and eight physical episodes are **verified numerical implementation checks and descriptive empirical evidence**, not mathematical novelty categories. Source-order pair selection, exposed published-record caveat, source-reconstruction status, checkpoint-training overlap uncertainty, history gate and resource records are explicit in the AB4 reports. All published NGC mechanisms and author implementations remain attributed. A new method/theorem would require a separate correctness and theorem-level originality assessment before promotion.

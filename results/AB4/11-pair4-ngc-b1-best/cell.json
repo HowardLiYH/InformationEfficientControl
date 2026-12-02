@@ -1,0 +1,89 @@
+{
+  "method": "NGC-B1-best",
+  "offset": 75,
+  "episode_budget": 150,
+  "pair": 4,
+  "planner_seed": 42,
+  "success": true,
+  "steps": 48,
+  "physical_terminal_error_px": 13.078278541564941,
+  "solves": [
+    {
+      "mode": "NGC-B1-best",
+      "seed": 42,
+      "solve_cpu_seconds": 12.313307,
+      "solve_wall_seconds": 12.354246584000066,
+      "predicted_score": 28.410198211669922,
+      "sampled_minimum_score": 25.938501358032227,
+      "signed_return_minus_sample_min": 2.4716968536376953,
+      "optimization_residual": 2.4716968536376953,
+      "samples": 9000,
+      "saturation": {
+        "count": 38.0,
+        "count_above_1e6_tolerance": 38.0,
+        "max_excess": 2.5241100788116455,
+        "mean_excess": 0.48513829708099365
+      },
+      "selection": {
+        "kind": "sample",
+        "iteration": 29,
+        "candidate": 88
+      },
+      "selected_recorded_score": 25.938501358032227,
+      "selected_audit_score": 25.938495635986328,
+      "audit_difference": 5.7220458984375e-06,
+      "audit_within_AB2_tolerance": true,
+      "selected_optimization_residual": 0.0,
+      "planning_and_return_cpu_seconds": 12.432825000000001,
+      "planning_and_return_wall_seconds": 12.475685374985915,
+      "selection_scoring_sequences": 9001,
+      "extra_audit_sequences": 1
+    },
+    {
+      "mode": "NGC-B1-best",
+      "seed": 42,
+      "solve_cpu_seconds": 12.534108,
+      "solve_wall_seconds": 12.623496040992904,
+      "predicted_score": 3.8001179695129395,
+      "sampled_minimum_score": 3.691852331161499,
+      "signed_return_minus_sample_min": 0.10826563835144043,
+      "optimization_residual": 0.10826563835144043,
+      "samples": 9000,
+      "saturation": {
+        "count": 26.0,
+        "count_above_1e6_tolerance": 26.0,
+        "max_excess": 1.41745924949646,
+        "mean_excess": 0.22078010439872742
+      },
+      "selection": {
+        "kind": "sample",
+        "iteration": 25,
+        "candidate": 43
+      },
+      "selected_recorded_score": 3.691852331161499,
+      "selected_audit_score": 3.6918528079986572,
+      "audit_difference": 4.76837158203125e-07,
+      "audit_within_AB2_tolerance": true,
+      "selected_optimization_residual": 0.0,
+      "planning_and_return_cpu_seconds": 12.655208,
+      "planning_and_return_wall_seconds": 12.752504540985683,
+      "selection_scoring_sequences": 9001,
+      "extra_audit_sequences": 1
+    }
+  ],
+  "execution_and_diagnostic_cpu_seconds": 25.567268000000002,
+  "execution_and_diagnostic_wall_seconds": 25.716207041987218,
+  "history_len": 1,
+  "effective_candidate_actions": true,
+  "selection_uses_simulator": false,
+  "all_executed_prefix_replays_exact": true,
+  "same_initial_draws_as_L2": true,
+  "graph_record": "results/AB3/16-ngc-source-graph-prefetch/graph.json",
+  "source_cost_sha256": "1ed49bb4dc2e2b22c86fb4b25f415c319062246c5ee1525b503c13e63b184f5a",
+  "input_sha256": "00af2adb98d579fd24ecced83779eee9f8577e3aac32870c413b807d03462f36",
+  "diagnostic_forward_sequences_per_solve": 10,
+  "additional_objective_only_scores_per_solve": 10,
+  "numerical_threads": 1,
+  "interop_threads": 1,
+  "workers": 1
+}

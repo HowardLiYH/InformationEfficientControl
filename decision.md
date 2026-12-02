@@ -1,3 +1,9 @@
+# AB4 final decision — bounded TwoRoom attribution complete
+
+Existing NGC-B1-best resolves all four selected offset 75 cases, including both B1-best failures. Limited independent validation and source-history mechanics checks passed. No original method is justified; no full published-protocol performance reproduction is claimed. Stop after authorized private-main delivery for scientific review. No next application is selected and no additional campaign follows from unused CPU. [Decision](research/AB4/SCIENTIFIC_DECISION.md) · [evidence](research/AB4/MATCHED_RESULTS.md).
+
+## Preserved earlier decisions
+
 # Current decision — AB3 complete
 
 B1-best and NGC-B1-best solve all ten old and all four prospective new cells. B2-best retains failures with evidence of inferior finite-search minima. Prediction errors and ranking reversals do not establish a necessary new representation contribution. No original method is selected or implemented.

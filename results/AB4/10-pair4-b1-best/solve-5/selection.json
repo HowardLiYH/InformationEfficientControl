@@ -1,0 +1,31 @@
+{
+  "mode": "B1-best",
+  "seed": 42,
+  "solve_cpu_seconds": 9.805751,
+  "solve_wall_seconds": 9.924654583010124,
+  "predicted_score": 187.92440795898438,
+  "sampled_minimum_score": 172.4642791748047,
+  "signed_return_minus_sample_min": 15.460128784179688,
+  "optimization_residual": 15.460128784179688,
+  "samples": 9000,
+  "saturation": {
+    "count": 26.0,
+    "count_above_1e6_tolerance": 26.0,
+    "max_excess": 1.116004467010498,
+    "mean_excess": 0.24086245894432068
+  },
+  "selection": {
+    "kind": "sample",
+    "iteration": 28,
+    "candidate": 85
+  },
+  "selected_recorded_score": 172.4642791748047,
+  "selected_audit_score": 172.46424865722656,
+  "audit_difference": 3.0517578125e-05,
+  "audit_within_AB2_tolerance": true,
+  "selected_optimization_residual": 0.0,
+  "planning_and_return_cpu_seconds": 9.923493999999998,
+  "planning_and_return_wall_seconds": 10.047588249988621,
+  "selection_scoring_sequences": 9001,
+  "extra_audit_sequences": 1
+}

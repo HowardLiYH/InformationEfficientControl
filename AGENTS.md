@@ -1,3 +1,9 @@
+# AB4 scientific execution closed — stop for review
+
+16 retained runs, 298.994461 / 1,800 scientific CPU seconds. B1-best succeeds 2/4 and controlled one-frame NGC-B1-best 4/4 on the fixed new offset 75 cases. Independent AB3/source-history mechanics audits passed. No original contribution or next application is selected. Read research/AB4/SCIENTIFIC_DECISION.md. Only integrity/documentation/private-main commit and push remain authorized; no new scientific worker, controller episode, training, method, arbitrary TwoRoom extension or AB5 follows from unused CPU. Preserve all prior snapshots and repositories. Direct private-main push remains authorized without pre-push inspection.
+
+## Preserved AB4 entry instructions
+
 # Current phase: AB4 authorized
 
 Read governance/AB4_AUTHORIZATION.md and research/AB4/AUDIT_AND_SELECTION_RULE.md. Preserve all earlier science. Execute only bounded independent validation and justified prospective published long-offset comparisons, 1,800 new scientific CPU seconds, one worker/thread, 5 GiB free reserve. No training or original method. Commit/push directly to private main and stop for scientific review.

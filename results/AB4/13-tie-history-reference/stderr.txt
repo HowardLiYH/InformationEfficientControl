@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/ab4/tie_and_history_audit.py", line 25, in <module>
+    path=ROOT/'references/AB4/ngc/history.py';spec=importlib.util.spec_from_file_location('author_history',path);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+                                                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/references/AB4/ngc/history.py", line 22, in <module>
+    from stable_worldmodel.policy import WorldModelPolicy
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/cache/AB1/swm/stable_worldmodel/policy.py", line 10, in <module>
+    from stable_worldmodel.planning.solver import Solver
+ImportError: cannot import name 'Solver' from 'stable_worldmodel.planning.solver' (unknown location)

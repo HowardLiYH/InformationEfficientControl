@@ -1,0 +1,60 @@
+{
+  "all_checks_passed": true,
+  "all_23_flat_argmins_exact": true,
+  "four_initial_population_matches": [
+    0,
+    2,
+    3,
+    4
+  ],
+  "native_first_hit_and_deployed_prefix_checks": "8 episodes /23 solves verified in analysis",
+  "source_fidelity": {
+    "checks_passed": true,
+    "pairs": [
+      {
+        "pair": 0,
+        "state_max_error": 0.0,
+        "pixel_max_error": 1
+      },
+      {
+        "pair": 2,
+        "state_max_error": 0.0,
+        "pixel_max_error": 1
+      },
+      {
+        "pair": 3,
+        "state_max_error": 0.0,
+        "pixel_max_error": 1
+      },
+      {
+        "pair": 4,
+        "state_max_error": 0.0,
+        "pixel_max_error": 1
+      }
+    ]
+  },
+  "maximum_selected_requery_score_difference": 0.0003662109375,
+  "all_selected_requeries_within_existing_absolute_plus_relative_tolerance": true,
+  "unique_proposed_range": [
+    9001,
+    9001
+  ],
+  "unique_effective_range": [
+    9001,
+    9001
+  ],
+  "ab3_audited_primitive_steps": 79,
+  "ab3_audited_solves": 4,
+  "ab3_ngc_float64_max_difference": 0.00010922233087740096,
+  "counts": {
+    "episodes": 8,
+    "solves": 23,
+    "sampled_prediction_sequences": 207000,
+    "mean_prediction_sequences": 23,
+    "selected_audit_sequences": 23,
+    "diagnostic_prediction_sequences": 230,
+    "physical_replayed_sequences": 115,
+    "additional_ngc_objective_scores": 230
+  },
+  "history_gate_failed_ngc_pairs": []
+}

@@ -1,0 +1,13 @@
+CEM solve time: 10.1958 seconds
+NGC SOLVE 3 42 0 {'kind': 'sample', 'iteration': 27, 'candidate': 23} success False audit difference 6.103515625e-05
+CEM solve time: 10.0494 seconds
+NGC SOLVE 3 42 1 {'kind': 'sample', 'iteration': 12, 'candidate': 121} success False audit difference 1.52587890625e-05
+CEM solve time: 9.6895 seconds
+NGC SOLVE 3 42 2 {'kind': 'sample', 'iteration': 5, 'candidate': 237} success False audit difference 0.0
+CEM solve time: 11.2475 seconds
+NGC SOLVE 3 42 3 {'kind': 'sample', 'iteration': 11, 'candidate': 150} success False audit difference 3.0517578125e-05
+CEM solve time: 11.4647 seconds
+NGC SOLVE 3 42 4 {'kind': 'sample', 'iteration': 6, 'candidate': 173} success False audit difference 0.0
+CEM solve time: 10.6072 seconds
+NGC SOLVE 3 42 5 {'kind': 'sample', 'iteration': 21, 'candidate': 279} success False audit difference 3.0517578125e-05
+NGC EPISODE {"method": "B1-best", "offset": 75, "episode_budget": 150, "pair": 3, "planner_seed": 42, "success": false, "steps": 150, "physical_terminal_error_px": 89.85289001464844, "execution_and_diagnostic_cpu_seconds": 64.586427, "execution_and_diagnostic_wall_seconds": 65.65353150002193, "history_len": 1, "effective_candidate_actions": true, "selection_uses_simulator": false, "all_executed_prefix_replays_exact": true, "same_initial_draws_as_L2": true, "graph_record": "results/AB3/16-ngc-source-graph-prefetch/graph.json", "source_cost_sha256": "1ed49bb4dc2e2b22c86fb4b25f415c319062246c5ee1525b503c13e63b184f5a", "input_sha256": "f80ee24e7ec3d5b8421b798523e956388ba557a9bf06cb499854c7fa4046634b", "diagnostic_forward_sequences_per_solve": 10, "additional_objective_only_scores_per_solve": 10, "numerical_threads": 1, "interop_threads": 1, "workers": 1}

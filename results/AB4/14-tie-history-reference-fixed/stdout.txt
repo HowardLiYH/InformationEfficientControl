@@ -1,0 +1,44 @@
+{
+  "ties": [
+    {
+      "mean_score": 2.0,
+      "reference_flat_index": 0,
+      "source_origin": {
+        "kind": "mean"
+      },
+      "passed": true
+    },
+    {
+      "mean_score": 3.0,
+      "reference_flat_index": 0,
+      "source_origin": {
+        "kind": "mean"
+      },
+      "passed": true
+    },
+    {
+      "mean_score": 4.0,
+      "reference_flat_index": 8,
+      "source_origin": {
+        "kind": "sample",
+        "iteration": 2,
+        "candidate": 1
+      },
+      "passed": true
+    }
+  ],
+  "history_reference_indices": [
+    5,
+    10,
+    15
+  ],
+  "history_action_interval": [
+    5,
+    15
+  ],
+  "source_history_actions_exact": true,
+  "source_replan_frames_exact": true,
+  "source_cost_prepends_history_preserving_raw_candidates": true,
+  "returned_primitive_action_count": 25,
+  "scope": "source _history_action/_replan/_rollout mechanics with recording solver/model and identity preprocessing; not a frozen-model prediction or full published controller reproduction"
+}

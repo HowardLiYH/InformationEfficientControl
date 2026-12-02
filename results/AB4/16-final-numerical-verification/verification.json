@@ -1,0 +1,300 @@
+{
+  "all_checks_passed": true,
+  "all_23_flat_argmins_exact": true,
+  "four_initial_population_matches": [
+    0,
+    2,
+    3,
+    4
+  ],
+  "native_first_hit_and_deployed_prefix_checks": "8 episodes /23 solves verified in analysis",
+  "source_fidelity": {
+    "checks_passed": true,
+    "pairs": [
+      {
+        "pair": 0,
+        "state_max_error": 0.0,
+        "pixel_max_error": 1
+      },
+      {
+        "pair": 2,
+        "state_max_error": 0.0,
+        "pixel_max_error": 1
+      },
+      {
+        "pair": 3,
+        "state_max_error": 0.0,
+        "pixel_max_error": 1
+      },
+      {
+        "pair": 4,
+        "state_max_error": 0.0,
+        "pixel_max_error": 1
+      }
+    ]
+  },
+  "maximum_selected_requery_score_difference": 0.0003662109375,
+  "all_selected_requeries_within_existing_absolute_plus_relative_tolerance": true,
+  "unique_proposed_range": [
+    9001,
+    9001
+  ],
+  "unique_effective_range": [
+    9001,
+    9001
+  ],
+  "ab3_audited_primitive_steps": 79,
+  "ab3_audited_solves": 4,
+  "ab3_ngc_float64_max_difference": 0.00010922233087740096,
+  "ngc_selected_geometry": [
+    {
+      "pair": 0,
+      "method": "NGC-B1-best",
+      "replan": 0,
+      "candidate": 4,
+      "predicted": {
+        "score": 3.3006256594119545,
+        "branch": "direct",
+        "anchors": [
+          2732,
+          2223,
+          883,
+          866
+        ],
+        "radius": 0.18227307891492295
+      },
+      "realized": {
+        "score": 1.474825155236131,
+        "branch": "direct",
+        "anchors": [
+          2732,
+          2223,
+          866,
+          3202
+        ],
+        "radius": 0.11687288794455997
+      },
+      "latent_error": 3.4893016815185547,
+      "branch_changed": false,
+      "anchor_set_changed": true,
+      "local_sufficient_condition": false,
+      "cost_change_exceeds_latent_error": false,
+      "delta_cost": 1.8258005041758236
+    },
+    {
+      "pair": 2,
+      "method": "NGC-B1-best",
+      "replan": 0,
+      "candidate": 4,
+      "predicted": {
+        "score": 3.1688350095077245,
+        "branch": "direct",
+        "anchors": [
+          446,
+          4539,
+          3783,
+          667
+        ],
+        "radius": 0.1544549828873234
+      },
+      "realized": {
+        "score": 1.2037493546353022,
+        "branch": "direct",
+        "anchors": [
+          4539,
+          446,
+          3783,
+          667
+        ],
+        "radius": 0.1500663050826776
+      },
+      "latent_error": 3.363647699356079,
+      "branch_changed": false,
+      "anchor_set_changed": false,
+      "local_sufficient_condition": false,
+      "cost_change_exceeds_latent_error": false,
+      "delta_cost": 1.9650856548724223
+    },
+    {
+      "pair": 3,
+      "method": "NGC-B1-best",
+      "replan": 0,
+      "candidate": 4,
+      "predicted": {
+        "score": 2.9239172586471347,
+        "branch": "direct",
+        "anchors": [
+          2334,
+          1208,
+          1473,
+          3756
+        ],
+        "radius": 0.036663321458613396
+      },
+      "realized": {
+        "score": 368.19010156423167,
+        "branch": "graph",
+        "anchors": [
+          4920,
+          2252,
+          4110,
+          996
+        ],
+        "radius": 0.24976778215456652
+      },
+      "latent_error": 22.69411849975586,
+      "branch_changed": true,
+      "anchor_set_changed": true,
+      "local_sufficient_condition": false,
+      "cost_change_exceeds_latent_error": true,
+      "delta_cost": 365.26618430558455
+    },
+    {
+      "pair": 3,
+      "method": "NGC-B1-best",
+      "replan": 1,
+      "candidate": 4,
+      "predicted": {
+        "score": 152.44809232006463,
+        "branch": "graph",
+        "anchors": [
+          2119,
+          2105,
+          1742,
+          4342
+        ],
+        "radius": 0.2506477351748573
+      },
+      "realized": {
+        "score": 155.5695604706666,
+        "branch": "graph",
+        "anchors": [
+          831,
+          4884,
+          4342,
+          2105
+        ],
+        "radius": 0.3050488224767358
+      },
+      "latent_error": 5.9980597496032715,
+      "branch_changed": false,
+      "anchor_set_changed": true,
+      "local_sufficient_condition": false,
+      "cost_change_exceeds_latent_error": false,
+      "delta_cost": 3.12146815060197
+    },
+    {
+      "pair": 3,
+      "method": "NGC-B1-best",
+      "replan": 2,
+      "candidate": 4,
+      "predicted": {
+        "score": 3.6648412871903355,
+        "branch": "direct",
+        "anchors": [
+          4068,
+          3756,
+          3131,
+          3100
+        ],
+        "radius": 0.07057066270196799
+      },
+      "realized": {
+        "score": 2.480245896044121,
+        "branch": "direct",
+        "anchors": [
+          1208,
+          2334,
+          590,
+          4223
+        ],
+        "radius": 0.00471375730480128
+      },
+      "latent_error": 4.664178371429443,
+      "branch_changed": false,
+      "anchor_set_changed": true,
+      "local_sufficient_condition": false,
+      "cost_change_exceeds_latent_error": false,
+      "delta_cost": 1.1845953911462144
+    },
+    {
+      "pair": 4,
+      "method": "NGC-B1-best",
+      "replan": 0,
+      "candidate": 4,
+      "predicted": {
+        "score": 25.938449921214882,
+        "branch": "graph",
+        "anchors": [
+          1163,
+          56,
+          4785,
+          470
+        ],
+        "radius": 0.4930638642383247
+      },
+      "realized": {
+        "score": 249.91090063323713,
+        "branch": "graph",
+        "anchors": [
+          1881,
+          2081,
+          2982,
+          3594
+        ],
+        "radius": 0.08094100356771139
+      },
+      "latent_error": 20.863475799560547,
+      "branch_changed": false,
+      "anchor_set_changed": true,
+      "local_sufficient_condition": false,
+      "cost_change_exceeds_latent_error": true,
+      "delta_cost": 223.97245071202224
+    },
+    {
+      "pair": 4,
+      "method": "NGC-B1-best",
+      "replan": 1,
+      "candidate": 4,
+      "predicted": {
+        "score": 3.691853444391369,
+        "branch": "direct",
+        "anchors": [
+          315,
+          830,
+          4115,
+          4030
+        ],
+        "radius": 0.13164166056811988
+      },
+      "realized": {
+        "score": 0.8466832511540119,
+        "branch": "direct",
+        "anchors": [
+          315,
+          586,
+          830,
+          4922
+        ],
+        "radius": 0.46172636515798215
+      },
+      "latent_error": 3.9746363162994385,
+      "branch_changed": false,
+      "anchor_set_changed": true,
+      "local_sufficient_condition": false,
+      "cost_change_exceeds_latent_error": false,
+      "delta_cost": 2.845170193237357
+    }
+  ],
+  "counts": {
+    "episodes": 8,
+    "solves": 23,
+    "sampled_prediction_sequences": 207000,
+    "mean_prediction_sequences": 23,
+    "selected_audit_sequences": 23,
+    "diagnostic_prediction_sequences": 230,
+    "physical_replayed_sequences": 115,
+    "additional_ngc_objective_scores": 230
+  },
+  "history_gate_failed_ngc_pairs": []
+}

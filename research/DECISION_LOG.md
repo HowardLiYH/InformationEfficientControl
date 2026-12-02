@@ -1,3 +1,15 @@
+# AB4 decisions
+
+- AB4-01 (2026-12-02): accept AB3. Audit fixed pairs0/5 seed42 independently; no offset 25 enlargement.
+- AB4-02: released project-checkpoint NGC achieves900/900 offset 50 and851/900 offset 75; official checkpoint table is separate. Select four new offset 75 pairs0/2/3/4 by the preceding source-order rule. Incidental exposure of one published outcome file is disclosed; rule unchanged.
+- AB4-03: freeze contract at ab523a9a3815697ffb17978b6223b2577556d2e3; reserve history checks, preserve native benchmark and graph. No new contribution presumed.
+
+- AB4-04: fixed independent audit reproduces 79 physical transitions, four pool argmins and two complete graph rows; exact affine/clamp calculations agree. NGC float64 differences retained.
+- AB4-05: all eight prospective episodes complete. B1-best 2/4; NGC-B1-best 4/4. No NGC failure survives, so the frozen conditional history-episode gate is not triggered. No cases added from unused resources.
+- AB4-06: source-history mechanics and tie references pass after a retained import-export correction; no full history-aware world-model episode is claimed. All23 AB4 pool argmins and native first-hit/prefix checks pass.
+- AB4-07: prediction reversals/anchor changes remain descriptive; the existing sufficient NGC condition passes 0/35 NGC-controller queries despite 4/4 success. No new algorithm/theorem or general reliability certificate is selected.
+- AB4-08: close the bounded attribution study after 16 runs/298.994461 CPU seconds. Preserve all science, package private-main commit/push and return for review. No arbitrary TwoRoom expansion, automatic AB5 or unsupported next-application recommendation.
+
 # AB3 entry decisions
 
 - AB3-01 (2026-12-02): accepted AB2; authorize established best retention and conditional NGC, with a separate 1,800 CPU-second ledger. Fixed ten old cells; optional next two pairs selected before outcomes. No original method execution.

@@ -1,3 +1,9 @@
+# Current targeted register — AB4
+
+[AB4 targeted verification](AB4_TARGETED_VERIFICATION.md) checks released long-offset outcomes, checkpoint distinctions, executed-history conventions and existing prediction/graph limitations. [Mathematical provenance](MATHEMATICAL_PROVENANCE.md#applicationbridge-ab4--reused-mathematics-and-independent-references) classifies every reused substantive statement; no theorem or method is promoted. Source manifests and frozen raw records support the bounded contribution decision.
+
+## Preserved AB3 register
+
 # Current targeted register — AB3
 
 [AB3 targeted verification](AB3_TARGETED_VERIFICATION.md) covers established best-candidate retention, source-defined NGC reconstruction, local readout conditions and closely related LeWM candidate-ranking work. It supports the current baseline-consolidation evidence and contribution-selection decision. No new theorem or method is promoted.

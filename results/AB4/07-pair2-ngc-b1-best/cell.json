@@ -1,0 +1,58 @@
+{
+  "method": "NGC-B1-best",
+  "offset": 75,
+  "episode_budget": 150,
+  "pair": 2,
+  "planner_seed": 42,
+  "success": true,
+  "steps": 21,
+  "physical_terminal_error_px": 15.977697372436523,
+  "solves": [
+    {
+      "mode": "NGC-B1-best",
+      "seed": 42,
+      "solve_cpu_seconds": 12.490701,
+      "solve_wall_seconds": 12.609196208999492,
+      "predicted_score": 7.44547700881958,
+      "sampled_minimum_score": 3.168835401535034,
+      "signed_return_minus_sample_min": 4.276641607284546,
+      "optimization_residual": 4.276641607284546,
+      "samples": 9000,
+      "saturation": {
+        "count": 17.0,
+        "count_above_1e6_tolerance": 17.0,
+        "max_excess": 2.9528768062591553,
+        "mean_excess": 0.18298599123954773
+      },
+      "selection": {
+        "kind": "sample",
+        "iteration": 26,
+        "candidate": 292
+      },
+      "selected_recorded_score": 3.168835401535034,
+      "selected_audit_score": 3.1688358783721924,
+      "audit_difference": 4.76837158203125e-07,
+      "audit_within_AB2_tolerance": true,
+      "selected_optimization_residual": 0.0,
+      "planning_and_return_cpu_seconds": 12.61144,
+      "planning_and_return_wall_seconds": 12.734125749993837,
+      "selection_scoring_sequences": 9001,
+      "extra_audit_sequences": 1
+    }
+  ],
+  "execution_and_diagnostic_cpu_seconds": 12.851659999999999,
+  "execution_and_diagnostic_wall_seconds": 12.976018832996488,
+  "history_len": 1,
+  "effective_candidate_actions": true,
+  "selection_uses_simulator": false,
+  "all_executed_prefix_replays_exact": true,
+  "same_initial_draws_as_L2": true,
+  "graph_record": "results/AB3/16-ngc-source-graph-prefetch/graph.json",
+  "source_cost_sha256": "1ed49bb4dc2e2b22c86fb4b25f415c319062246c5ee1525b503c13e63b184f5a",
+  "input_sha256": "479f9e562a8aec9da319c3389d8c7a5fec51d17ac030c6e418b2ecfbd26a11d9",
+  "diagnostic_forward_sequences_per_solve": 10,
+  "additional_objective_only_scores_per_solve": 10,
+  "numerical_threads": 1,
+  "interop_threads": 1,
+  "workers": 1
+}

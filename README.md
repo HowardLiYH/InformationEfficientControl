@@ -4,7 +4,22 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. The current question is whether learned representations retain information needed for downstream control, and whether the predictor and planner use that information reliably. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Current result — AB3 entry gate complete
+## Current result — AB4 complete for scientific review
+
+On four new offset-75 physical pairs, **B1-best succeeds on 2/4 and NGC-B1-best on 4/4**. Both B1 failures are resolved by the established NGC readout under the same one-frame action-consistent best-retention controller. NGC also uses fewer steps and shorter paths on each selected pair; four pairs and one seed do not establish a population-level advantage. No new method or theorem is selected.
+
+| Offset-75 controller | Success | Mean observed steps | Mean traveled path |
+|---|---:|---:|---:|
+| B1-best | 2/4 | 99.25 (failures capped at 150) | 412.22 px |
+| NGC-B1-best | 4/4 | 41.00 (all successful) | 232.05 px |
+
+The limited independent AB3 audit passed using separate reference arithmetic and graph traversal. Released project-checkpoint outcomes are saturated at offset 50 (900/900 NGC), so no local offset 50 campaign was run. The offset 75 contract was committed before local outcomes. Full published history-aware performance remains separate; its conditional local episode gate was not triggered. History mechanics were checked with recording stubs. Prediction/ranking discrepancies remain descriptive, not evidence that another learner or representation is necessary.
+
+**Close the bounded TwoRoom attribution study and preserve the pipeline.** No automatic 200-episode offset 25 extension, arbitrary TwoRoom enlargement, original method or AB5 execution. Scientific CPU: **298.994461/ 1,800 s**, 16 retained runs including one import failure. No training or GPU. All earlier evidence is unchanged; repository remains private.
+
+[Final decision](research/AB4/SCIENTIFIC_DECISION.md) · [matched results and trajectories](research/AB4/MATCHED_RESULTS.md) · [independent validation](research/AB4/INDEPENDENT_VALIDATION.md) · [published-source gate](research/AB4/PUBLISHED_LONG_OFFSETS.md) · [contract](research/AB4/EXPERIMENTAL_CONTRACT.md) · [residual attribution](research/AB4/RESIDUAL_FAILURE_ANALYSIS.md) · [raw evidence](results/AB4/README.md).
+
+## Accepted AB3 result
 
 Established best-candidate retention and the published NGC cost resolve binary success on every tested cell through B1-best and through NGC-B1-best. No original method is selected or implemented. The [contribution proposal](research/AB3/CONTRIBUTION_PROPOSAL.md) specifies one conditional independent attribution/validation study in this same framework; it is not an execution authorization or an originality-certified paper contribution.
 
@@ -62,7 +77,7 @@ This is a one-pair **CPU-port development diagnostic**, not a full benchmark rep
 ```mermaid
 flowchart LR
   O[Current image and source image goal] --> E[Frozen encoder]
-  E --> P[Unchanged B1 or B2 CEM search]
+  E --> P[Established B1 CEM search]
   P --> U[9000 candidate action sequences]
   U --> A[Exact effective-action transform]
   A --> W[Frozen latent predictor]
@@ -71,9 +86,11 @@ flowchart LR
   C --> R[Retain all scored candidates]
   P --> M[Score final fitted mean]
   M --> R
-  R --> B[Mean reference or recorded minimum]
+  R --> B[Recorded minimum including final mean]
   B --> X[Execute up to 25 physical steps]
   X --> O
+  H[Reviewed published executed-history protocol] -. distinct conditional comparison .-> E
+  X -. source history: stride 5 real frames and clipped actions .-> H
   U -. evaluator only .-> S[Independent simulator replay]
   B -. evaluator only .-> S
   S --> Z[Encode actual terminal images]
@@ -84,7 +101,7 @@ flowchart LR
   G[Reconstructed 5000-node source NGC graph] -. fixed readout option .-> C
 ```
 
-Simulator state and physical costs are evaluator-only information. All baselines share the original observation interface; the AB2 contract isolates action-consistent scoring and established bounded sampling. For the same action sequences, compare predicted and realized latents, both latent costs, and physical performance. Use candidate-level errors, local readout margins and finite-candidate performance comparisons to distinguish prediction mismatch, readout calibration, representation ambiguity and optimization limitations. A correlation or a failed sufficient condition is not causal attribution. No new encoder, decoder, readout or learner is introduced in AB1.
+The history branch above records a reviewed protocol distinction; it was not used in the AB4 controller episodes. Simulator state and physical costs are evaluator-only information. All baselines share the original observation interface; the AB2 contract isolates action-consistent scoring and established bounded sampling. For the same action sequences, compare predicted and realized latents, both latent costs, and physical performance. Use candidate-level errors, local readout margins and finite-candidate performance comparisons to distinguish prediction mismatch, readout calibration, representation ambiguity and optimization limitations. A correlation or a failed sufficient condition is not causal attribution. No new encoder, decoder, readout or learner is introduced in AB1.
 
 | Phase | Scientific purpose | Authorization/status |
 |---|---|---|
@@ -92,10 +109,10 @@ Simulator state and physical costs are evaluator-only information. All baselines
 | AB1 | Verify access and execute bounded frozen-model planning-query/simulator diagnostics | Accepted at `e158036fad35a61f6b5258cf4f8e2e041935075b`; one development pair |
 | AB2 | Action-interface audit and matched original/effective-action/bounded CEM diagnostics | Complete; 557.160866 CPU seconds; all authorized results committed to main |
 | AB3 entry gate | Consolidate best-retention baselines, reconstruct and compare NGC, select a contribution | Complete; 1,044.872257 CPU seconds; no original method justified by tested success failures |
-| AB4 | Independently validate the established-method attribution in the same framework | One conditional proposal; not authorized or launched |
+| AB4 | Independent audit and published offset 75 investigation | Complete: 298.994461 CPU s; NGC 4/4, B1-best 2/4; bounded attribution study closed |
 | AB5 | Correctness/originality audit, manuscript and author/public-release review | Conditional; not authorized |
 
-AB1 tests whether an actual decision error remains after accounting for the existing model, cost and optimizer. It must preserve the published configuration or explicitly identify the one justified fallback. Small prospective pair/candidate subsets are development diagnostics, not full published-evaluation reproductions. The [AB1 authorization](governance/AB1_AUTHORIZATION.md) and [continuity instruction](governance/AB1_CONTINUITY.md) govern this phase; the accepted AB0 findings below remain historical evidence.
+AB1 tests whether an actual decision error remains after accounting for the existing model, cost and optimizer. It must preserve the published configuration or explicitly identify the one justified fallback. Small prospective pair/candidate subsets are development diagnostics, not full published-evaluation reproductions. The [AB1 authorization](governance/AB1_AUTHORIZATION.md) and [continuity instruction](governance/AB1_CONTINUITY.md) governed AB1; the accepted AB0 findings below remain historical evidence. The completed AB4 authorization and current review stop are linked above.
 
 ## Accepted AB0 scientific status — ApplicationBridge
 
@@ -216,7 +233,7 @@ The completed [Joint Problem Discovery Report — PDF](reports/joint-review/Join
 
 ## Governance and claim discipline
 
-The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The completed [AB3 authorization](governance/AB3_ENTRY_AUTHORIZATION.md), preserved [AB2 authorization](governance/AB2_AUTHORIZATION.md), [main workflow](governance/MAIN_WORKFLOW.md), [permanent provenance requirement](governance/MATHEMATICAL_PRIOR_ART_REQUIREMENT.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern the current status. The [R3A authorization](governance/R3A_AUTHORIZATION.md), [sustained-research amendment](governance/R3A_AMENDMENT.md) and [latent-connection amendment](governance/R3A_LATENT_CONNECTION_AMENDMENT.md) remain historical records. The [R2B authorization](governance/R2B_AUTHORIZATION.md) remains preserved. The accepted [R2A authorization](governance/R2A_AUTHORIZATION.md) remains preserved. The accepted [R1 authorization](governance/R1_AUTHORIZATION.md) and [contemporary amendment](governance/R1_AMENDMENT.md) remain part of its history. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
+The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The completed [AB4 authorization](governance/AB4_AUTHORIZATION.md), [AB3 authorization](governance/AB3_ENTRY_AUTHORIZATION.md), preserved [AB2 authorization](governance/AB2_AUTHORIZATION.md), [main workflow](governance/MAIN_WORKFLOW.md), [permanent provenance requirement](governance/MATHEMATICAL_PRIOR_ART_REQUIREMENT.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern the current status. The [R3A authorization](governance/R3A_AUTHORIZATION.md), [sustained-research amendment](governance/R3A_AMENDMENT.md) and [latent-connection amendment](governance/R3A_LATENT_CONNECTION_AMENDMENT.md) remain historical records. The [R2B authorization](governance/R2B_AUTHORIZATION.md) remains preserved. The accepted [R2A authorization](governance/R2A_AUTHORIZATION.md) remains preserved. The accepted [R1 authorization](governance/R1_AUTHORIZATION.md) and [contemporary amendment](governance/R1_AMENDMENT.md) remain part of its history. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
 
 Use separate labels for **established mathematics**, **educational derivations**, **verified arithmetic fixtures**, **reproduced published experiments**, **original hypotheses**, **unproved conjectures** and **verified new contributions**. Passing a fixture is not a new theorem or a full reproduction.
 

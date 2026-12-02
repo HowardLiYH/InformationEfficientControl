@@ -1,0 +1,7 @@
+CEM solve time: 9.6893 seconds
+NGC SOLVE 0 42 0 {'kind': 'sample', 'iteration': 28, 'candidate': 131} success False audit difference 0.0
+CEM solve time: 9.9926 seconds
+NGC SOLVE 0 42 1 {'kind': 'sample', 'iteration': 26, 'candidate': 150} success False audit difference 9.1552734375e-05
+CEM solve time: 10.9151 seconds
+NGC SOLVE 0 42 2 {'kind': 'sample', 'iteration': 8, 'candidate': 150} success True audit difference 0.0003662109375
+NGC EPISODE {"method": "B1-best", "offset": 75, "episode_budget": 150, "pair": 0, "planner_seed": 42, "success": true, "steps": 74, "physical_terminal_error_px": 13.756821632385254, "execution_and_diagnostic_cpu_seconds": 31.0188, "execution_and_diagnostic_wall_seconds": 31.729470291000325, "history_len": 1, "effective_candidate_actions": true, "selection_uses_simulator": false, "all_executed_prefix_replays_exact": true, "same_initial_draws_as_L2": true, "graph_record": "results/AB3/16-ngc-source-graph-prefetch/graph.json", "source_cost_sha256": "1ed49bb4dc2e2b22c86fb4b25f415c319062246c5ee1525b503c13e63b184f5a", "input_sha256": "b20ab105713efc100eed43e012e8cbc2bfbbd075489ad194d5bdb9d7f2a9ae9b", "diagnostic_forward_sequences_per_solve": 10, "additional_objective_only_scores_per_solve": 10, "numerical_threads": 1, "interop_threads": 1, "workers": 1}
