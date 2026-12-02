@@ -1,0 +1,64 @@
+{
+  "accepted_DAC2": "a1746cbb6b91c6e025e66dcd39b0924433edb925",
+  "contract_commit": "4b4bb9e9baf2ab1badcb96eaf34c6c44461953fc",
+  "artifact": "results/DAC3/01-grouped-native-fit/calibrators.npz",
+  "sha256": "f847b86127d479e7d8da29f1e1ecd5a4a615dc75c1ecca079586e61679fcfc93",
+  "point_q": 11.14308378291619,
+  "relative_q": 4.844658514076911,
+  "features": 28,
+  "fit_groups": 10,
+  "calibration_groups": 9,
+  "fit_pools": 79,
+  "calibration_pools": 9,
+  "target": "terminal native goal margin, not a residual of NGC",
+  "evaluation_future_outcomes_accessed": false,
+  "frozen_sources": {
+    "scripts/dac3/native_calibration.py": "68b60d299af75d061271fcb32ce0ba87558df3c879d0599f636a9556f5319e8e",
+    "scripts/dac3/native_diagnostics.py": "bf46f435e8f06071ce55a21bcad079cbc829c877f0e92b2df8b47d6583d4d630",
+    "scripts/dac3/fit.py": "f9d697313e1e89717ee46226e168812d368aef38f936ff128b338dd8e97b0776",
+    "scripts/dac3/context.py": "56a6358820b15cb16f609f7e17adebc4ef3378eefe1b6d54dd0ed6610146816f",
+    "scripts/dac3/cell.py": "a70a4028dca925e194f3b69a4c1ba629c4e9a580ceafcccccc744f5df733d203",
+    "scripts/dac1/calibration.py": "461e77f0a93956fdeaedf0be55e1f521ff86e0bf9c3ee303249b8708464b9e2f",
+    "scripts/dac1/pusht_runtime.py": "9714ad784f13fe0878faa82801a5400ee13be23401a760fbcdd2f13cefb2f789",
+    "scripts/dac1/pusht_model.py": "706225950a7866e681dae634be19d535bb943457f30bab47762e17a251d1e7ea",
+    "scripts/dac2/diagnostics.py": "84d5ce26487aec76ef18242ab9af5cf53c030f4dc69a89bb1a4253e86ed6a6f4",
+    "research/DAC3/EXPERIMENTAL_CONTRACT.md": "8d1bfb7aa97cf91b385e6831b9eff7dce5028009a309828990d74023c3d88ff2",
+    "research/DAC3/SPLIT.json": "38f52ded42a324e7784dfa50f9f58f27005774f5fbdfef64a01caeaec4e7ed91"
+  },
+  "source_inputs": {
+    "pairs": [
+      {
+        "pair_id": 19,
+        "episode_id": 4932,
+        "start_step": 36,
+        "split": "evaluation",
+        "mirror_split": "eval",
+        "source_rows": [
+          60667,
+          60767
+        ],
+        "graph_excluded": true,
+        "sha256": "3536ed14dedb0205243457b13c3b3fa2655156c09e4f3687ba9f531324a5373b"
+      },
+      {
+        "pair_id": 20,
+        "episode_id": 4961,
+        "start_step": 48,
+        "split": "evaluation",
+        "mirror_split": "train",
+        "source_rows": [
+          555675,
+          555775
+        ],
+        "graph_excluded": true,
+        "sha256": "044fc3266785ec5e9bd81ec9b1445d8b1504fb12760f3012f71142bb9fef2d1a"
+      }
+    ],
+    "mirror_revision": "6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a",
+    "original_source_audit": "research/DAC1/SOURCE_AND_PROTOCOL_AUDIT.md",
+    "checkpoint_training_holdout": false,
+    "local_future_outcomes_accessed": false
+  },
+  "world_model_sha256": "48938400ae3464c9680731287f583a9cb516f55a8ec64ea13a91be47fb15b607",
+  "graph_sha256": "0c5edbbe51e4e0a8c5eb502ae0d7d3f4160cd50bfa4a4366a3074518262c47b2"
+}
