@@ -1,3 +1,13 @@
+# LGP2 decisions — 2026-12-02
+
+- LGP2-01: accept LGP1 at abee4e2d48832188d7cfcc7d414c94e0f1a53d31; authorize stage5 continuously, with no score-head tuning or automatic stage6.
+- LGP2-02: acquire only the official74.39-MB prior/world-object bundle and pin release4692768. No full-dataset download.
+- LGP2-03: preserve failed pixel-bit-equality and omitted-reference-eval checks; independent corrected checks show exact303-tensor identity and action scaler equality. Use the source prior pixel arithmetic separately; preserve existing world-model preprocessing.
+- LGP2-04: choose three complete cells, pairs23–25, before new outcomes from LGP1 measured runtime; no outcome-based replacements. Document stated training-range overlap and missing artifact membership/seed/goal fields.
+- LGP2-05: source and independent fusion checks pass; adapted P0/P1/P2 initialization matches official arithmetic, inherited CEM recurrence is unchanged and old-context P0 reproduces every sampled/mean score and action. Freeze before deployment.
+
+## Preserved LGP1 decisions
+
 # LGP1 continuous cycle — 2026-12-02
 
 - LGP1-01: freeze all five arms, two next source-order pairs and one cumulative resource contract at e58fd4f.

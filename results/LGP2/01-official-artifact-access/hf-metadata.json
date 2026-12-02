@@ -1,0 +1,95 @@
+{
+  "_id": "6a1cd73b621490134da9fdbb",
+  "id": "YuhaiW/prism-jepa-pusht",
+  "private": false,
+  "pipeline_tag": "robotics",
+  "library_name": "pytorch",
+  "tags": [
+    "pytorch",
+    "robotics",
+    "world-model",
+    "jepa",
+    "model-predictive-control",
+    "prism",
+    "arxiv:2606.07974",
+    "license:mit",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 0,
+  "modelId": "YuhaiW/prism-jepa-pusht",
+  "author": "YuhaiW",
+  "sha": "4692768da32e6d022d10bc00e5cbf79e9eaa06d4",
+  "lastModified": "2026-10-23T21:02:15.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "mit",
+    "tags": [
+      "robotics",
+      "world-model",
+      "jepa",
+      "model-predictive-control",
+      "prism"
+    ],
+    "library_name": "pytorch",
+    "pipeline_tag": "robotics"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "05bbd30abfd14ec0789ed6825c4cb80d56af48ff",
+      "size": 2585
+    },
+    {
+      "rfilename": "jepa.py",
+      "blobId": "486fe93a60f7e7af1fce34e80cc3abdf557559f6",
+      "size": 5398
+    },
+    {
+      "rfilename": "lewm_object.ckpt",
+      "blobId": "116d9472858b27c9671bd493a92f2f4976f01ac7",
+      "size": 72344373,
+      "lfs": {
+        "sha256": "4f4a3c9cd30c4bb265c991cb7a4607f90bebddcb47b59e8020cf4b9279a1f0b3",
+        "size": 72344373,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "module.py",
+      "blobId": "16c490797006c18f16d4f0c27528474694b7e669",
+      "size": 8433
+    },
+    {
+      "rfilename": "prior_head.py",
+      "blobId": "a09dfad5689603aad7980567ca1005ff7600010a",
+      "size": 2421
+    },
+    {
+      "rfilename": "prior_head_pusht.pt",
+      "blobId": "292787695a1e52b8b23f3dccb6e519fe0342ac91",
+      "size": 2048449,
+      "lfs": {
+        "sha256": "e4dae35d16ada9768e7371e368508c3927ba1487fe10bd5402ff7869f1972191",
+        "size": 2048449,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "requirements.txt",
+      "blobId": "bd7c01b4892126b9cb9212ebc711e874112b90c9",
+      "size": 1057
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-06-01T00:50:03.000Z",
+  "usedStorage": 74392822
+}

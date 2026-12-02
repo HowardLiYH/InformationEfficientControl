@@ -1,0 +1,9 @@
+# LGP2 — PRISM-guided candidate generation
+
+User authorization 2026-12-02. Accept LGP1 at abee4e2d48832188d7cfcc7d414c94e0f1a53d31; preserve all negative/mixed evidence. Do not tune SE/SPO+ heads. Stage 5 authorizes compatibility, implementation and matched evaluation continuously, without intermediate review stops except substantive correctness/access/resource blockers.
+
+Verify the official PRISM paper, code at f985e31b9b9c4f4f9c7e15fd4de9bc360b9fa316 and released YuhaiW/prism-jepa-pusht artifacts: encoder/projector, preprocessing, action scale, output dimensions, training goals and episode overlap; source Gaussian fusion, standard deviations/floors and initialization. Reuse the verified world model and history rather than swapping the upstream policy.
+
+Compare P0 NGC-best unguided, P1 prior mean initialization, P2 product-of-Gaussians initialization. Preserve source CEM recurrence after initialization, 9001 scored sequences, effective actions, retained best, executed history, native physics, offset100 and200-action episodes. Prospectively fix complete three-controller cells from measured runtime before outcomes. Prior mean can be an evaluator-only diagnostic, never privileged deployment guidance. Record native outcomes, errors, path length, candidate quality/availability/regret and computation; separate initial matched from later policy-dependent states. No presumption fusion is superior.
+
+Additional scientific CPU1800 seconds, one worker/thread,5-GiB reserve. No world-model retraining, GPU, paid resources or full-dataset download. No substitute prior if incompatible. Account prior supervision/overlap and inference. Stage6 assessment is conditional, not implementation authority. Preserve all historical science, update indices/roadmap, commit and push private main directly, then return actual findings for scientific review.

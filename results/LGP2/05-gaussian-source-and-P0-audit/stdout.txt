@@ -1,0 +1,36 @@
+CEM solve time: 13.7709 seconds
+{
+  "all_checks_passed": true,
+  "independent_fusion_max_error": 7.105427357601002e-15,
+  "source_initialization_modes": [
+    {
+      "mode": "P0",
+      "source_initialization_bitwise_equal": true,
+      "initial_mean_min": 0.0,
+      "initial_mean_max": 0.0,
+      "initial_std_min": 1.0,
+      "initial_std_max": 1.0
+    },
+    {
+      "mode": "P1",
+      "source_initialization_bitwise_equal": true,
+      "initial_mean_min": -1.0412511825561523,
+      "initial_mean_max": 1.4469510316848755,
+      "initial_std_min": 1.0,
+      "initial_std_max": 1.0
+    },
+    {
+      "mode": "P2",
+      "source_initialization_bitwise_equal": true,
+      "initial_mean_min": -0.575498640537262,
+      "initial_mean_max": 1.1457678079605103,
+      "initial_std_min": 0.2797273099422455,
+      "initial_std_max": 0.698218047618866
+    }
+  ],
+  "unchanged_cem_recurrence": true,
+  "P0_all9001_actions_scores_mean_rng_and_shortlist_identical": true,
+  "prior_inference_cpu": 0.03845199999999993,
+  "audit_context": "previously inspected pair21;no new local outcomes",
+  "model_scoring_sequences": 9001
+}

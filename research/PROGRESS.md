@@ -1,3 +1,9 @@
+# Active progress — LGP2 stage 5
+
+[Checklist](LGP2/PROGRESS.md): official prior compatibility, three matched proposal controllers and nine prospective actual episodes; continuous execution under a new1800-CPU-second cap. Preserve LGP1 and do not retune its heads. Stage6 remains conditional.
+
+## Preserved LGP1 progress
+
 # Current progress — LGP1 stages 2–4 complete
 
 All five controllers completed both prospective episodes, with every method achieving 0/2 native successes. SPO+ fitting and search integration are implemented and verified; negative and mixed outcomes are preserved. Ten successful scientific runs used 1,370.488316 CPU seconds. Independent checks and historical-preservation audit passed. PRISM proposal guidance is assessed as a conditional next option; stage 5 implementation and stage 6 training remain unexecuted. Return for scientific review after the complete continuous cycle.

@@ -1,3 +1,9 @@
+# LGP2 targeted verification
+
+[Primary-source and mathematical register](LGP2_TARGETED_VERIFICATION.md) · [artifact/interface verification](../research/LGP2/COMPATIBILITY_AND_METHOD.md). Existing PRISM guidance is adapted to the unchanged NGC objective; no new theorem or algorithm claim.
+
+## Preserved LGP1 register
+
 # LGP1 established-method implementation verification
 
 [Source/proof register](LGP1_TARGETED_VERIFICATION.md) records the implemented SPO+ specialization and TRM-inspired integration boundary. No original method/theorem claim.

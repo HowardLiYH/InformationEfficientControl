@@ -1,0 +1,5 @@
+2026-12-02 17:10:14.252 | INFO     | None:vit_hf:152 - Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+Traceback (most recent call last):
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/lgp2/compatibility.py", line 30, in <module>
+    assert torch.equal(normal,transform(images))
+AssertionError

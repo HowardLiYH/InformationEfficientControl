@@ -1,3 +1,9 @@
+# Current decision — complete authorized LGP2 stage5
+
+The official prior is compatible with our frozen encoder/projector and action normalization. Complete the fixed three-cell P0/P1/P2 comparison under the new1800-CPU-second contract, keeping NGC as objective. Retain audit failures and training-provenance limitations. No intermediate efficacy gate, SE/SPO+ tuning or automatic stage6. Return after actual comparative evaluation and final checks. [Contract](research/LGP2/EXPERIMENTAL_CONTRACT.md).
+
+## Preserved LGP1 decision
+
 # Current decision — LGP1 stages 2–4 complete; return for review
 
 The full prospective five-arm comparison is complete: every controller achieved 0/2 native successes. Neither head demonstrates a reliable improvement over NGC-best. Search integration exposes large score errors and excursions; limited replayed-candidate availability also remains. Retain NGC-best and the verified infrastructure, preserve all negative and mixed evidence, and do not promote this adaptation as a novel or effective method.

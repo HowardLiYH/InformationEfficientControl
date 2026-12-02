@@ -1,0 +1,50 @@
+{
+  "pairs": [
+    {
+      "pair_id": 23,
+      "episode_id": 5229,
+      "start_step": 26,
+      "mirror_split": "train",
+      "source_rows": [
+        597493,
+        597593
+      ],
+      "source_episode_length": 152,
+      "goal_is_episode_end": false,
+      "graph_excluded": true,
+      "sha256": "04c3bd7ee0193d4938d74c46722475d73f8bd8b1f348afe59bd10fea0b35c845"
+    },
+    {
+      "pair_id": 24,
+      "episode_id": 5744,
+      "start_step": 0,
+      "mirror_split": "eval",
+      "source_rows": [
+        70305,
+        70405
+      ],
+      "source_episode_length": 115,
+      "goal_is_episode_end": false,
+      "graph_excluded": true,
+      "sha256": "c1f5f4351d77e19bc3a0304613112a7c032ca27524950465d6523f4249b2000b"
+    },
+    {
+      "pair_id": 25,
+      "episode_id": 5846,
+      "start_step": 2,
+      "mirror_split": "train",
+      "source_rows": [
+        656942,
+        657042
+      ],
+      "source_episode_length": 103,
+      "goal_is_episode_end": true,
+      "graph_excluded": true,
+      "sha256": "36df162977f94dd7ef9f423962777824c01d0cfbd49b931ebca4efa4222d6243"
+    }
+  ],
+  "mirror_revision": "6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a",
+  "original_source_audit": "research/DAC1/SOURCE_AND_PROTOCOL_AUDIT.md",
+  "checkpoint_training_holdout": false,
+  "local_future_outcomes_accessed": false
+}

@@ -1,3 +1,9 @@
+# LGP2 authorized — continuous stage 5
+
+Read governance/LGP2_AUTHORIZATION.md. The user supersedes the stage-4 stop for official PRISM compatibility, P0/P1/P2 implementation and matched evaluation. One new1800-scientific-CPU-second ledger, one worker/thread,5-GiB reserve. No SE/SPO+ tuning, world-model retraining or automatic stage6. Freeze new cases and methods before outcomes; preserve all prior evidence. Direct private-main commit/push is authorized. Complete this phase continuously then return for review.
+
+## Preserved LGP1 completion
+
 # LGP1 stages 2–4 complete — scientific review boundary
 
 Read research/LGP1/SCIENTIFIC_REPORT.md and governance/LGP1_CONTINUOUS_EXECUTION_AMENDMENT.md. The complete five-arm, two-source-episode evaluation is finished; every controller has 0/2 native successes. Ten successful scientific runs used 1,370.488316 / 1,800 CPU seconds. All checks passed and old scientific evidence is unchanged. Only administrative integrity, documentation and user-authorized private-main commit/push remain for this delivery. Return for scientific review now. No extra fit, model/simulator/planner run, case expansion, retuning, prior loading, proposal implementation, value learning or hierarchy follows from unused resources. Stages 5–6 are conditional, not automatically authorized. Preserve the frozen code, fitted artifact, all results and historical repositories.

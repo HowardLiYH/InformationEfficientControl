@@ -1,3 +1,9 @@
+# LGP2 Gaussian-initialization provenance
+
+LGP2-M1 is established Gaussian product algebra: positive diagonal input variances give precision sum and precision-weighted mean; source epsilon inflation and post-fusion standard-deviation floor are explicit. [Exact statement, assumptions, source locations, independent proof/check status and significance](LGP2_TARGETED_VERIFICATION.md). PRISM Eqs4–5 already imply the unfloored conclusion; no novelty uncertainty warrants promotion and no uncertainty-coverage/control guarantee follows. LGP2-H1 is an unresolved empirical question at freeze.
+
+## Preserved LGP1 provenance
+
 # LGP1 implementation provenance
 
 LGP1-M1 reuses LF-M1 below exactly: finite-set SPO+ loss, max-affine convexity and selected-regret upper bound. **Standard consequence**; Elmachtoub–Grigas v5 Definition3/Proposition3/Appendix B.3 fully imply it. Assumptions: a fixed finite nonempty pool, finite real scores/costs, consistent argmin ties; no distributional premise is needed for the pointwise inequality. Independent oracle/subgradient and small primal–dual checks passed; no originality uncertainty warrants promotion. Epigraph formulation and regularization are established convex optimization. Exact statement, proof, source pins and empirical limitations: [method](../research/LGP1/METHOD_AND_VERIFICATION.md) and [targeted register](LGP1_TARGETED_VERIFICATION.md). Controller efficacy was untested at the fit freeze. The completed LGP1 comparison now supplies bounded negative/mixed evidence: all five controllers have 0/2 native successes, with no reliable improvement over NGC. No new theorem or policy guarantee follows.
