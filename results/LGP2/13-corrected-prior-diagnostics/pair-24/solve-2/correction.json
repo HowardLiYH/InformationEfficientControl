@@ -1,0 +1,24 @@
+{
+  "pair": 24,
+  "method": "P1",
+  "replan": 2,
+  "original_query": "results/LGP2/09-pair24-continuation/P1/solve-2",
+  "corrected_directory": "results/LGP2/13-corrected-prior-diagnostics/pair-24/solve-2",
+  "updates": {
+    "prior_mean_terminal_margin": 3.2246511786748164,
+    "prior_mean_minimum_margin": 3.2246511786748164,
+    "prior_mean_native_hit": false,
+    "prior_mean_predicted_ngc": 37.88595962524414,
+    "prior_mean_realized_ngc": 38.23982620239258,
+    "prior_mean_prediction_error": 1.7884211540222168,
+    "prior_mean_already_shortlisted": true
+  },
+  "all_reconstruction_checks_passed": true,
+  "original_initial_mean_and_first_sample_exact": true,
+  "old_diagnostic_equals_fitted_mean": true,
+  "single_vs_first_batch_score_difference": 0.0,
+  "new_evaluator_model_sequences": 1,
+  "new_evaluator_physical_replays": 1,
+  "new_evaluator_forward_actions": 25,
+  "cpu_seconds": 0.29715899999999973
+}

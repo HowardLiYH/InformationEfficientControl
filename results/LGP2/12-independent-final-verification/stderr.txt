@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/lgp2/verify.py", line 30, in <module>
+    err=max(float(abs(mu-torch.from_numpy(pr['mean'])).max()),float(abs(sg-torch.from_numpy(pr['sigma'])).max()));max_head_error=max(max_head_error,err);assert err<1e-6
+                                                                                                                                                                ^^^^^^^^
+AssertionError

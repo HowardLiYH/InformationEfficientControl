@@ -1,3 +1,9 @@
+# Completed progress — LGP2 stage5
+
+All nine controllers complete; P0/P1/P2 successes0/3,1/3,1/3. Independent audit and additive prior-diagnostic correction complete, old evidence preserved, scientific CPU1,218.429386 /1,800. [Checklist](LGP2/PROGRESS.md) · [report](LGP2/SCIENTIFIC_REPORT.md). Return for review; stage6 and extra validation are not automatically authorized.
+
+## Preserved LGP2 entry progress
+
 # Active progress — LGP2 stage 5
 
 [Checklist](LGP2/PROGRESS.md): official prior compatibility, three matched proposal controllers and nine prospective actual episodes; continuous execution under a new1800-CPU-second cap. Preserve LGP1 and do not retune its heads. Stage6 remains conditional.

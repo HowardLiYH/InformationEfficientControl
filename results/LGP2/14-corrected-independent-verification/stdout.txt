@@ -1,0 +1,63 @@
+{
+  "all_checks_passed": true,
+  "episodes": [
+    {
+      "pair": 23,
+      "method": "P0",
+      "success": false
+    },
+    {
+      "pair": 23,
+      "method": "P1",
+      "success": true
+    },
+    {
+      "pair": 23,
+      "method": "P2",
+      "success": false
+    },
+    {
+      "pair": 24,
+      "method": "P0",
+      "success": false
+    },
+    {
+      "pair": 24,
+      "method": "P1",
+      "success": false
+    },
+    {
+      "pair": 24,
+      "method": "P2",
+      "success": true
+    },
+    {
+      "pair": 25,
+      "method": "P0",
+      "success": false
+    },
+    {
+      "pair": 25,
+      "method": "P1",
+      "success": false
+    },
+    {
+      "pair": 25,
+      "method": "P2",
+      "success": false
+    }
+  ],
+  "solves": 64,
+  "source_native_state_checks": 30433,
+  "all_search_candidates_reconstructed_exactly": true,
+  "all_execution_prefixes_exact": true,
+  "matched_initial_states_images_goals_exact": true,
+  "resume_saved_query_files_exact": true,
+  "resumed_search_recurrence_verified_from_seed": true,
+  "max_independent_head_error": 0.0,
+  "max_independent_initialization_error": 1.5575843437254377e-07,
+  "all_frozen_files_unchanged": true,
+  "claim": "Independent arithmetic/source-conformance audit, not external replication;prior batch-size differences retained.",
+  "corrected_prior_diagnostics_checked": 22,
+  "original_P1_alias_defect_preserved_and_accounted": true
+}

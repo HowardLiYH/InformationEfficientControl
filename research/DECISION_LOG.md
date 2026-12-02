@@ -1,3 +1,17 @@
+# LGP2 final decision — 2026-12-02
+
+LGP2-07: Explicit resume verified pair24 P1 from its saved25-action prefix; completed P0 was not rerun. The remaining prospective comparisons completed within the same budget.
+
+LGP2-08: Independent audit exposed P1 post-search tensor aliasing in22 evaluator-only prior records. Preserve originals/run11 analysis/failed run12; apply additive run13 correction. Deployed initialization, all64 recorded CEM searches, actual actions and native outcomes pass run14 verification. No controller outcomes changed.
+
+LGP2-09: Complete nine-episode comparison gives0/3,1/3,1/3 successes for P0/P1/P2. Each guided method solves a different case; all fail pair25. Retain both attributed baselines, prioritize training-disjoint validation before choosing one, and defer stage6 implementation. Do not claim a novel algorithm or universal superiority. Total scientific CPU1,218.429386 /1,800; all historical evidence preserved. [Final report](LGP2/SCIENTIFIC_REPORT.md).
+
+## Preserved pause and continuation log
+
+# LGP2 continuation — user resumed, 2026-12-02
+
+The user resumed LGP2 within the unchanged cumulative CPU budget. Reconstructed pair24 P1 at25 actions: saved states, terminal pixels, initial/goal prior encodings, initial information hash and solver RNG pass exact checks. Completed P0 is preserved without reexecution. Original interrupted evidence remains unchanged. See [resume record](LGP2/RESUME.md).
+
 # LGP2 pause — user requested, 2026-12-02
 
 Scientific execution stopped by explicit user instruction before loss of internet. Run 08 was interrupted with SIGINT and fully charged in the CPU ledger. Completed and partial evidence is preserved; total scientific CPU 609.748274 / 1800 seconds. No conclusion is drawn from the unfinished episode. Resume only on user instruction; exact reconstruction must be verified. See [pause record](LGP2/PAUSE.md).

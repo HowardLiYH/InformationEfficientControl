@@ -1,0 +1,28 @@
+{
+  "all_checks_passed": true,
+  "pair": 24,
+  "method": "P1",
+  "restored_actions": 25,
+  "original_complete_query": "results/LGP2/08-pair24-three-controller-cell/P1/solve-0",
+  "inherited_query_cpu_seconds": 14.637181999999996,
+  "initial_information_hash_exact": true,
+  "all_saved_physical_states_exact": true,
+  "terminal_pixels_exact": true,
+  "initial_and_goal_prior_encodings_exact": true,
+  "solver_rng_restored_exactly": true,
+  "prior_goal_cache_restored": true,
+  "source_files_sha256": {
+    "deployed-index.json": "4dcaedc77d84b0fa43f64093761f77cd57fcca865c80d9b14e8b1d0be66417e7",
+    "diagnostics.json": "962b7043f0819c043401fea8a22042842d3e856bfec57062e4977283185430f8",
+    "diagnostics.npz": "64f6e43c7e057975c43930e07aa97c829ecb6086eb839ac6eb3f89c078f29d63",
+    "prior.npz": "ee6f9517d0b616fa6587feb9d4a07a00d3faae2900f77d50ee09ce8e22c97dc0",
+    "replays.npz": "781d71c3d974152e0c9fa4883ead839a5805f027b7d207b65291f7ee7faed9e7",
+    "search.json": "ef5a4561275c5a6005e50da208d1c79c697be7d0e781174766ef8b0d61c5fe77",
+    "search.npz": "f5232c2d43cd5bf3854116cb46828f979880e9cff3057e53a5e0db4f2a2cc8e3",
+    "shortlist.npz": "2b62b9a8ced441c48d3aadec50c00f6d3f587b3d819e3a187d72bfcfdd833309"
+  },
+  "history_frames": 3,
+  "next_replan": 1,
+  "completed_P0_not_reexecuted": true,
+  "claim": "Executed-action reconstruction from reset preserves contact history; frozen subsequent algorithm. Interrupted incomplete query CPU remains charged."
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "path": "scripts/lgp2/finalize_integrity.py",
+    "sha256": "b69e3cab95c570683c3a8bb0d215f735a9b4075d945e003c7b0529757accd296"
+  },
+  {
+    "path": "scripts/lgp2/run.py",
+    "sha256": "b4b1d9a77fcc56a73109b895409e243ac5756c77c5657f4e73b3af2751122a4a"
+  },
+  {
+    "path": "scripts/lgp2/compatibility.py",
+    "sha256": "06cc1ef2e182f2e63f09fe76c6d47196a0db92c8f729ba1a9453663ca265cbdb"
+  },
+  {
+    "path": "scripts/lgp2/audit.py",
+    "sha256": "9c66a69ffb434dce384d2c1d40e52e666c394894ed206d452db50f26b2db884b"
+  },
+  {
+    "path": "scripts/lgp2/cell.py",
+    "sha256": "55a82aa177c8719b7502d7aefbfc04149ce149cbd125d212493dc2bb76ba7612"
+  },
+  {
+    "path": "scripts/lgp2/access.py",
+    "sha256": "0eea89c23408199bedfc42eaee4a176eebd2e2c6175332fe9b9fe1a0b8df3507"
+  },
+  {
+    "path": "scripts/lgp2/figure.py",
+    "sha256": "0ff564ea0c1f06c0b01715c94b90278f553ca0211198161aed4ede5ce0fcf8c8"
+  },
+  {
+    "path": "scripts/lgp2/prior.py",
+    "sha256": "607facafbe1eed03be713d10c5c43da02a3d1c8cf64bdfe0da314c13170c87a6"
+  },
+  {
+    "path": "scripts/lgp2/resume_cell.py",
+    "sha256": "201c3745b69d40543ce205943e68775411db893e869a76a163c5e51a5cfd8f38"
+  },
+  {
+    "path": "scripts/lgp2/inputs.py",
+    "sha256": "ee7fc1e8784ae475d59bf4726f7cace56b33db142ada38406e1bcb13f2b8b1ec"
+  },
+  {
+    "path": "scripts/lgp2/correct_prior_diagnostics.py",
+    "sha256": "253d280bb5a0e7b3b8e3634d9ba8e951b5c0dad66af50355a76b68665dcfdf1c"
+  },
+  {
+    "path": "scripts/lgp2/verify.py",
+    "sha256": "344feded5085a50a08745999ecf481f38475f9df4aa2c95af184e757ba43515a"
+  },
+  {
+    "path": "scripts/lgp2/analyze.py",
+    "sha256": "92e924a7ed5084007e6437a4b662787fef75c37a60b7e2bb8d965eae70baffd2"
+  },
+  {
+    "path": "references/LGP2/prism/prism_head_policy.py",
+    "sha256": "8edfda6959752cb75c4baa36973b82c3720908ccac7ef97e4587238c237f8ec7"
+  },
+  {
+    "path": "references/LGP2/prism/eval_prism_head.py",
+    "sha256": "dfe01d85239527f860266a65d9fc9e5f91c0c631490670da47c739851d111166"
+  },
+  {
+    "path": "references/LGP2/prism/convert_hf_checkpoint.py",
+    "sha256": "41889846db77426b64f9afb176d9c51c5a172f2ffc056d12282566694eaea628"
+  },
+  {
+    "path": "references/LGP2/prism/train_prior_head.py",
+    "sha256": "fe4f7ebe6a25634fa617fd17587bae5f10444ee7509c331bcf1e9f41b94c80fb"
+  },
+  {
+    "path": "references/LGP2/prism/prior_head.py",
+    "sha256": "8ad9174eebc6156197dbcd3cddc04de8cd8aaf646623286c034f73a99bc7d396"
+  },
+  {
+    "path": "references/LGP2/prism/prism_mppi.py",
+    "sha256": "c50971017b8f6fff339e87335e929cedf714e7b78a5fdde55d3b541c6ae28a8f"
+  },
+  {
+    "path": "references/LGP2/prism/jepa.py",
+    "sha256": "41bad7fd21e0f14aea4c9c3d39a9c87037e787746d953ab62cdc0677e938ce96"
+  },
+  {
+    "path": "references/LGP2/prism/jepa_cache.py",
+    "sha256": "79110432da6b46a8e1a38679076549fbfa5e92cc4adb40885cb93382c87532fc"
+  },
+  {
+    "path": "references/LGP2/prism/module.py",
+    "sha256": "0b258a9e8dc24c29fcb1e8c50a09ec78b8ea85aeb79e21dd8adf712396646620"
+  },
+  {
+    "path": "references/LGP2/prism/prism_cem.py",
+    "sha256": "1c3d35dcb94e99ca634a9c7383a5d935cf75847fb6fddf150037bf77e4173552"
+  },
+  {
+    "path": "scripts/dac1/calibration.py",
+    "sha256": "461e77f0a93956fdeaedf0be55e1f521ff86e0bf9c3ee303249b8708464b9e2f"
+  },
+  {
+    "path": "scripts/dac1/pusht_runtime.py",
+    "sha256": "9714ad784f13fe0878faa82801a5400ee13be23401a760fbcdd2f13cefb2f789"
+  },
+  {
+    "path": "scripts/dac1/pusht_model.py",
+    "sha256": "706225950a7866e681dae634be19d535bb943457f30bab47762e17a251d1e7ea"
+  },
+  {
+    "path": "scripts/ab3/retention.py",
+    "sha256": "536a6b61044ff78fc62536a06141c6a2834b76df2ed284be5a2ee11d9c049a31"
+  },
+  {
+    "path": "scripts/ab3/fast_ranges.py",
+    "sha256": "36736edcbe97fd48783292b34e04f512ba1e3118e63ebbc11564faf0fb9bfe5b"
+  },
+  {
+    "path": "scripts/ab3/prefetch.py",
+    "sha256": "cbb933ba131cea191f1e114e5d78f1492df4e300e5cc8e18adf448d3e26441cc"
+  },
+  {
+    "path": "scripts/ab2/runtime.py",
+    "sha256": "caccbc4add7656a71a56ec43f493f1b922341516deac4c886ae128912d155224"
+  },
+  {
+    "path": "scripts/dac2/diagnostics.py",
+    "sha256": "84d5ce26487aec76ef18242ab9af5cf53c030f4dc69a89bb1a4253e86ed6a6f4"
+  },
+  {
+    "path": "research/LGP2/PAUSE.md",
+    "sha256": "ecdeeff57c85a2b6a2548235ea8b81b1c49c824b5a64f02007bafdf0098b8a79"
+  },
+  {
+    "path": "research/LGP2/COMPATIBILITY_AND_METHOD.md",
+    "sha256": "2e24f9a930bd62c6cb74d4571f0d7620bf6af46857cc021c0143ca86512e12be"
+  },
+  {
+    "path": "research/LGP2/PROGRESS.md",
+    "sha256": "fdff4817c289b4fe7625ddfa0b5471bede62051448339b40e516eb51df0782ed"
+  },
+  {
+    "path": "research/LGP2/RESUME.md",
+    "sha256": "c75f945d170dfd54422d5276ff1aa067e13924a8184956526804d453f002de24"
+  },
+  {
+    "path": "research/LGP2/EXPERIMENTAL_CONTRACT.md",
+    "sha256": "d590ce874908c7e1ca9f6eaf145157c3677711b24df8bee41e7204cc55521700"
+  },
+  {
+    "path": "research/LGP2/RESULTS.md",
+    "sha256": "b794da731a45770ca4bfec4aa8c03e759e5956d026bc6466f2d4a79df8244ac0"
+  },
+  {
+    "path": "research/LGP2/DIAGNOSTIC_CORRECTION.md",
+    "sha256": "7e0fa845a5bb586e5e1cdc8c67185699b7b67950635b369d34693b557b80fd24"
+  },
+  {
+    "path": "research/LGP2/DEPLOYMENT_FREEZE.json",
+    "sha256": "c6376a708751a5f41241d7ee93665b208d60f76237edbd8b68af8e564c5f8186"
+  },
+  {
+    "path": "research/LGP2/SPLIT.json",
+    "sha256": "559f5717bcfe514d2202838f74b7fca57042ddd6d2af27389e1fe5a9c9865c98"
+  },
+  {
+    "path": "scripts/ab1/model_runtime.py",
+    "sha256": "5955b323fd3c1b76069f5dea90ce889fb5d9d31cc407faeac21cc926ea644a1b"
+  },
+  {
+    "path": "scripts/ab1/remote_h5.py",
+    "sha256": "12f0c0cc64fccc99525555d235444b0a9691667f778ff56aeb91f77fd35479de"
+  }
+]

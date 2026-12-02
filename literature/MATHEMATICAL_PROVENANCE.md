@@ -1,3 +1,9 @@
+# LGP2 final provenance assessment
+
+LGP2-M1 remains established Gaussian-product algebra, with source epsilon/floor conventions and no new guarantee. LGP2-H1 has mixed descriptive evidence:0/3 versus1/3 versus1/3 native successes, no consistent ranking of P1/P2 and no certified training holdout. Empirical prediction/readout reversals do not prove representation ambiguity or necessity of stage6. No result is promoted as an original theorem or algorithm. [Exact source/statement/assumption/proof-status register and final assessment](LGP2_TARGETED_VERIFICATION.md).
+
+## Preserved freeze-time classification
+
 # LGP2 Gaussian-initialization provenance
 
 LGP2-M1 is established Gaussian product algebra: positive diagonal input variances give precision sum and precision-weighted mean; source epsilon inflation and post-fusion standard-deviation floor are explicit. [Exact statement, assumptions, source locations, independent proof/check status and significance](LGP2_TARGETED_VERIFICATION.md). PRISM Eqs4–5 already imply the unfloored conclusion; no novelty uncertainty warrants promotion and no uncertainty-coverage/control guarantee follows. LGP2-H1 is an unresolved empirical question at freeze.

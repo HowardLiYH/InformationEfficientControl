@@ -1,0 +1,9 @@
+# LGP2 resumed within the existing budget
+
+The user explicitly resumed the paused LGP2 phase on 2026-12-02. The pause remains a historical record. The cumulative scientific CPU allowance stays 1,800 seconds, with 609.748274 used before continuation. No new cases, algorithm changes or tuning are authorized or introduced.
+
+Resume pair24 P1 after its single complete query by recreating the original reset simulator, executing the 25 saved selected actions, and checking every saved physical state, terminal rendered image, initial information hash, initial/goal prior encoding and restored solver RNG. Restore the cached prior goal and retain the reconstructed executed observation/action history. Keep the original query files byte-for-byte. The incomplete second query is recomputed and its lost CPU remains charged. Do not rerun completed P0. Run the unchanged frozen controller body for the remaining P1 queries and P2. The continuation uses a new run directory containing P1/P2 only, so combined cell records contain nine distinct episodes when the final cell finishes.
+
+The continuation script validates the frozen cell hash and records its exact two orchestration substitutions and executed source. Restoration must pass before any new search. Reserve at most400 CPU seconds for pair24 continuation, then a separate reservation for the unchanged pair25 cell based on the remaining cumulative budget; retain budget for final independent verification and analysis. Reservation sizing is administrative and does not resize the fixed three-cell evaluation or its per-query CEM budget.
+
+For resumed P1, episode timing includes the inherited complete query and new continuation/reconstruction work; interruption/startup overhead is accounted at phase-ledger level. Per-query search/prior timing is retained unchanged. There is no claim that the operating-system process itself was checkpointed or that interrupted work was free.

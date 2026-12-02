@@ -1,0 +1,21 @@
+RESUME VERIFIED pair24 P1 at25 actions
+CEM solve time: 18.4815 seconds
+REPLAN 24 P1 1 success False steps 50 cpu 17.995
+CEM solve time: 18.0891 seconds
+REPLAN 24 P1 2 success False steps 75 cpu 17.719
+CEM solve time: 17.5692 seconds
+REPLAN 24 P1 3 success False steps 100 cpu 17.619
+CEM solve time: 16.8888 seconds
+REPLAN 24 P1 4 success False steps 125 cpu 17.231
+CEM solve time: 16.2703 seconds
+REPLAN 24 P1 5 success False steps 150 cpu 16.998
+CEM solve time: 16.2881 seconds
+REPLAN 24 P1 6 success False steps 175 cpu 16.957
+CEM solve time: 16.3437 seconds
+REPLAN 24 P1 7 success False steps 200 cpu 16.902
+EPISODE {"pair": 24, "method": "P1", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 12.868306970417482, "minimum_margin": 4.821737735556856, "position_error": 257.3661394083496, "angle_error": 0.2134635513193741, "pusher_path_length": 3694.6788296020086, "cpu_seconds": 136.168354, "deployed_model_scoring_sequences": 72008, "evaluator_extra_model_scoring_sequences": 8, "prior_head_inferences": 8, "deployed_prior_head_inferences": 8, "deployed_selection_uses_simulator": false}
+CEM solve time: 13.5883 seconds
+REPLAN 24 P2 0 success False steps 25 cpu 14.023
+CEM solve time: 16.9322 seconds
+REPLAN 24 P2 1 success True steps 36 cpu 17.239
+EPISODE {"pair": 24, "method": "P2", "success": true, "first_hit_time": 36, "steps": 36, "terminal_margin": 0.9182000886166561, "minimum_margin": 0.9182000886166561, "position_error": 11.487782808487896, "angle_error": 0.3205122947692871, "pusher_path_length": 723.5311589860037, "cpu_seconds": 31.272493999999995, "deployed_model_scoring_sequences": 18002, "evaluator_extra_model_scoring_sequences": 2, "prior_head_inferences": 2, "deployed_prior_head_inferences": 2, "deployed_selection_uses_simulator": false}

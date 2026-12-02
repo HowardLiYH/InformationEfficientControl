@@ -1,16 +1,16 @@
-# LGP2 progress
+# LGP2 progress — complete for scientific review
 
-**User-requested pause.** Four controller episodes complete; one partial. Scientific CPU used: 609.748274 / 1800 seconds. Resume only on the user’s instruction; see [pause record](PAUSE.md).
+- [x] Accept LGP1 and preserve its stopped score-head formulation.
+- [x] Inspect pinned source and original released artifacts; verify compatibility and training-overlap limits.
+- [x] Prospectively fix three complete P0/P1/P2 cells and freeze sources/input contract.
+- [x] Verify Gaussian arithmetic, inherited CEM, action/history conventions and old-context P0 regression.
+- [x] Preserve user-requested pause; reconstruct and verify continuation without rerunning completed P0.
+- [x] Complete all nine actual controller episodes: P0 0/3, P1 1/3, P2 1/3 successes.
+- [x] Preserve and correct the22-query evaluator-only prior aliasing defect; no controller outcome changed.
+- [x] Complete corrected candidate/physical/NGC analysis and trajectory figure.
+- [x] Independently verify64 CEM searches, native states, effective actions, retained best and executed prefixes.
+- [x] Preserve11,261 earlier scientific blobs and521 pause-evidence blobs; verify budget/source manifests.
+- [x] Prepare final private-main delivery, updated roadmap, provenance and one next decision.
+- [ ] Scientific review by the user.
 
-- [x] Accept LGP1 and preserve the stopped score-head formulation.
-- [x] Inspect pinned official source and acquire only two released artifacts.
-- [x] Prospectively select three complete P0/P1/P2 cells from measured runtime.
-- [x] Complete artifact/preprocessing/normalization/training-overlap verification.
-- [x] Verify initialization arithmetic, inherited CEM and prior interface.
-- [x] Freeze deployed sources/input contract before new outcomes.
-- [ ] Complete all nine actual controller episodes.
-- [ ] Analyze candidate availability, selection, closed-loop performance and cost.
-- [ ] Independent checks, preservation audit, stage6 assessment and scientific decision.
-- [ ] Final private-main commit/push and scientific review.
-
-Continue within one1800-CPU-second phase; no intermediate review gate. Stage6 is not executed.
+Total scientific CPU1,218.429386 /1,800 seconds,16 resolved run records, one worker/thread and5-GiB reserve maintained. No further scientific execution follows automatically. [Report](SCIENTIFIC_REPORT.md) · [results](RESULTS.md) · [diagnostic correction](DIAGNOSTIC_CORRECTION.md). Stage6 remains conditional.

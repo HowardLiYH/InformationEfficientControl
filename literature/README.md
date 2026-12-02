@@ -1,3 +1,9 @@
+# LGP2 final targeted verification
+
+[PRISM source and mathematical provenance](LGP2_TARGETED_VERIFICATION.md) · [completed empirical assessment](../research/LGP2/SCIENTIFIC_REPORT.md). Established proposal guidance shows mixed finite-sample improvement; no new theorem or algorithm is claimed. Source formula, mean-versus-fusion CEM evidence, released-artifact limitations and corrected diagnostics are distinguished.
+
+## Preserved entry register
+
 # LGP2 targeted verification
 
 [Primary-source and mathematical register](LGP2_TARGETED_VERIFICATION.md) · [artifact/interface verification](../research/LGP2/COMPATIBILITY_AND_METHOD.md). Existing PRISM guidance is adapted to the unchanged NGC objective; no new theorem or algorithm claim.

@@ -1,0 +1,33 @@
+{
+  "base_commit": "abee4e2d48832188d7cfcc7d414c94e0f1a53d31",
+  "new_evaluation": [
+    {
+      "pair_id": 23,
+      "episode_id": 5229,
+      "start_step": 26
+    },
+    {
+      "pair_id": 24,
+      "episode_id": 5744,
+      "start_step": 0
+    },
+    {
+      "pair_id": 25,
+      "episode_id": 5846,
+      "start_step": 2
+    }
+  ],
+  "methods": [
+    "P0",
+    "P1",
+    "P2"
+  ],
+  "planner_seed": 42,
+  "case_rule": "next three source-order pairs after previously inspected0\u201322; no outcomes inspected or replacement",
+  "prior_recipe_training_overlap": [
+    5229,
+    5744,
+    5846
+  ],
+  "independent_pretraining_holdout": false
+}

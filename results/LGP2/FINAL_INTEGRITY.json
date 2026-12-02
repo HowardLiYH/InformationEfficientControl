@@ -1,0 +1,64 @@
+{
+  "all_checks_passed": true,
+  "administrative_only": true,
+  "accepted_base": "abee4e2d48832188d7cfcc7d414c94e0f1a53d31",
+  "unchanged_prior_tracked_blobs": 11261,
+  "pause_commit": "4c57766e7a34a244ce072604f5f3684f23a4b2b9",
+  "unchanged_pause_evidence_blobs": 521,
+  "pause_ledger_append_only": true,
+  "mismatches": [],
+  "scientific_runs": 16,
+  "scientific_cpu_seconds": 1218.4293860000002,
+  "failed_scientific_runs": [
+    {
+      "cpu_seconds": 3.4028739999999997,
+      "cumulative_cpu_seconds": 4.033077,
+      "event": "finished",
+      "exit_code": 1,
+      "free_bytes": 13399703552,
+      "peak_rss_bytes_macos": 631685120,
+      "run": "02-artifact-interface-compatibility",
+      "wall_seconds": 6.388296207995154
+    },
+    {
+      "cpu_seconds": 3.1166029999999996,
+      "cumulative_cpu_seconds": 7.149679999999999,
+      "event": "finished",
+      "exit_code": 1,
+      "free_bytes": 13394214912,
+      "peak_rss_bytes_macos": 635027456,
+      "run": "03-preprocessing-resolved-compatibility",
+      "wall_seconds": 4.1683766250207555
+    },
+    {
+      "cpu_seconds": 186.888708,
+      "cumulative_cpu_seconds": 609.748274,
+      "event": "finished",
+      "exit_code": 1,
+      "free_bytes": 11264602112,
+      "peak_rss_bytes_macos": 651493376,
+      "run": "08-pair24-three-controller-cell",
+      "wall_seconds": 213.0382572080125
+    },
+    {
+      "cpu_seconds": 1.259698,
+      "cumulative_cpu_seconds": 1202.9629710000002,
+      "event": "finished",
+      "exit_code": 1,
+      "free_bytes": 12272402432,
+      "peak_rss_bytes_macos": 275349504,
+      "run": "12-independent-final-verification",
+      "wall_seconds": 1.8443973750108853
+    }
+  ],
+  "source_snapshot_hash_checks": 546,
+  "actual_episodes": 9,
+  "frozen_prior_sources_checkpoint_graph_unchanged": true,
+  "old_scientific_evidence_unchanged": true,
+  "new_world_model_training": false,
+  "new_prior_training": false,
+  "new_value_execution": false,
+  "original_released_prior_executed": true,
+  "minimum_recorded_free_bytes": 10283556864,
+  "current_free_bytes": 11245551616
+}

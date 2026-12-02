@@ -1,3 +1,9 @@
+# Current decision — retain PRISM-guided baselines; review before further work
+
+LGP2 is complete. P0 achieves0/3 native successes, P1 and P2 each1/3 on different cases; neither guidance rule dominates. Retain both attributed proposal baselines and prioritize training-disjoint independent validation before selecting one or advancing to stage6. Prediction and NGC readout mismatches remain, and the final failed case has no successful inspected25-action candidate; this does not prove horizon insufficiency or require a new representation. No new method/theorem or stage6 implementation is selected. [Scientific report](research/LGP2/SCIENTIFIC_REPORT.md) · [corrected results](research/LGP2/RESULTS.md).
+
+## Preserved LGP2 entry decision
+
 # Current decision — complete authorized LGP2 stage5
 
 The official prior is compatible with our frozen encoder/projector and action normalization. Complete the fixed three-cell P0/P1/P2 comparison under the new1800-CPU-second contract, keeping NGC as objective. Retain audit failures and training-provenance limitations. No intermediate efficacy gate, SE/SPO+ tuning or automatic stage6. Return after actual comparative evaluation and final checks. [Contract](research/LGP2/EXPERIMENTAL_CONTRACT.md).

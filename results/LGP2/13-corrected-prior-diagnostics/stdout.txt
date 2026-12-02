@@ -1,0 +1,10 @@
+{
+  "all_checks_passed": true,
+  "affected_queries": 22,
+  "new_evaluator_model_sequences": 22,
+  "new_evaluator_physical_replays": 22,
+  "new_evaluator_forward_actions": 550,
+  "original_evidence_unchanged": true,
+  "controller_episodes_reexecuted": 0,
+  "reason": "P1 init mean shared storage with prior mu; source CEM writes fitted mean into that storage after search. Initial samples and deployed decisions were correct; post-search prior-only diagnostic used fitted mean. This overlay corrects only evaluator fields."
+}

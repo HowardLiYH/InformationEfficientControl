@@ -1,3 +1,9 @@
+# LGP2 complete — scientific review boundary
+
+All nine fixed P0/P1/P2 episodes are complete:0/3,1/3,1/3 native successes. Scientific CPU1,218.429386 /1,800 seconds across16 resolved runs. The user-requested pause was explicitly resumed; its partial evidence remains preserved. Independent audit found and corrected22 P1 evaluator-only prior records affected by tensor aliasing; controller outcomes and frozen source are unchanged. Use corrected run15 analysis and read research/LGP2/DIAGNOSTIC_CORRECTION.md before reusing raw prior diagnostics. Final audit passes64 CEM recurrences and all executed prefixes. Read research/LGP2/SCIENTIFIC_REPORT.md. Only administrative integrity, documentation and authorized private-main delivery remain. Return for scientific review; no extra case, tuning, new prior, value learner, hierarchy, stage6 or scientific execution follows from remaining budget. Preserve all previous evidence.
+
+## Preserved LGP2 entry instructions
+
 # LGP2 authorized — continuous stage 5
 
 Read governance/LGP2_AUTHORIZATION.md. The user supersedes the stage-4 stop for official PRISM compatibility, P0/P1/P2 implementation and matched evaluation. One new1800-scientific-CPU-second ledger, one worker/thread,5-GiB reserve. No SE/SPO+ tuning, world-model retraining or automatic stage6. Freeze new cases and methods before outcomes; preserve all prior evidence. Direct private-main commit/push is authorized. Complete this phase continuously then return for review.

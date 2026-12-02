@@ -1,0 +1,24 @@
+{
+  "pair": 25,
+  "method": "P1",
+  "replan": 1,
+  "original_query": "results/LGP2/10-pair25-three-controller-cell/P1/solve-1",
+  "corrected_directory": "results/LGP2/13-corrected-prior-diagnostics/pair-25/solve-1",
+  "updates": {
+    "prior_mean_terminal_margin": 10.683364644574228,
+    "prior_mean_minimum_margin": 7.58837733729469,
+    "prior_mean_native_hit": false,
+    "prior_mean_predicted_ngc": 46.29512405395508,
+    "prior_mean_realized_ngc": 43.511627197265625,
+    "prior_mean_prediction_error": 3.786299467086792,
+    "prior_mean_already_shortlisted": true
+  },
+  "all_reconstruction_checks_passed": true,
+  "original_initial_mean_and_first_sample_exact": true,
+  "old_diagnostic_equals_fitted_mean": true,
+  "single_vs_first_batch_score_difference": -3.814697265625e-06,
+  "new_evaluator_model_sequences": 1,
+  "new_evaluator_physical_replays": 1,
+  "new_evaluator_forward_actions": 25,
+  "cpu_seconds": 0.30825300000000055
+}

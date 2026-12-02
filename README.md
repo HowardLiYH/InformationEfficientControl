@@ -4,13 +4,56 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Paused stage 5 — PRISM-guided candidate generation
+## Completed stage 5 — PRISM-guided candidate generation
 
-**Paused at the user’s request before going offline.** Completed and partial evidence is saved; no scientific worker remains active. [Pause and continuation record](research/LGP2/PAUSE.md).
+**All nine matched controller episodes are complete.** Full NGC-best succeeds0/3, PRISM mean initialization1/3 and PRISM Gaussian-product initialization1/3. The guided methods succeed on different cases; neither dominates, and all fail the third case. Preserve both as attributed baselines and prioritize training-disjoint validation before choosing one or advancing to stage6.
 
-LGP2 compares P0 unguided NGC-best, P1 prior-mean initialization and P2 product-of-Gaussians initialization. Preserve NGC scoring, CEM recurrence, effective actions, retained best and executed history. Three complete new source cells are fixed prospectively from measured runtime, under one new1800-CPU-second budget. Compatibility, implementation and evaluation proceed continuously. No SE/SPO+ tuning or automatic stage6. [Contract](research/LGP2/EXPERIMENTAL_CONTRACT.md) · [checklist](research/LGP2/PROGRESS.md).
+| Controller | Pair23 terminal M | Pair24 terminal M | Pair25 terminal M | Native success |
+|---|---:|---:|---:|---:|
+| P0: unguided NGC-best | 12.536 | 90.893 | 8.731 | 0/3 |
+| P1: PRISM mean initialization | 0.862 | 12.868 | 8.975 | 1/3 |
+| P2: PRISM Gaussian product | 9.103 | 0.918 | 9.029 | 1/3 |
 
-The six-stage roadmap now has stages1–4 complete, stage5 authorized and active, and stage6 conditional. LGP1's following results remain frozen historical evidence.
+M<1 is the original native success criterion. First hits are128 actions for P1/pair23 and36 for P2/pair24. These three cases overlap the published prior-training recipe; they are **not certified training holdouts**. This is an adaptation of established PRISM, with no new theorem, prior training or scoring head.
+
+Scientific CPU: **1,218.429386 /1,800 seconds**, including the pause, failed audits and corrections. All64 CEM recurrences and execution prefixes pass independent checks. The audit found and corrected22 evaluator-only prior-mean records affected by tensor aliasing; controller outcomes were unchanged and all original evidence remains preserved.
+
+[Scientific report and next decision](research/LGP2/SCIENTIFIC_REPORT.md) · [full results](research/LGP2/RESULTS.md) · [diagnostic correction](research/LGP2/DIAGNOSTIC_CORRECTION.md) · [checklist](research/LGP2/PROGRESS.md) · [integrity audit](results/LGP2/FINAL_INTEGRITY.json).
+
+### Current six-stage roadmap
+
+| Stage | Work | Status |
+|---|---|---|
+| 1 | Literature and implementation-contract verification | Complete; targeted verification continues |
+| 2 | SPO+ decision-focused fitting | Complete; negative/mixed LGP1 evidence preserved |
+| 3 | TRM-inspired search-integrated scoring | Complete; no further head tuning |
+| 4 | Matched closed-loop evaluation of score heads | Complete; no validated head improvement |
+| 5 | PRISM-guided proposal generation with unchanged NGC | Complete; mixed actual improvement, independent audit and correction |
+| 6 | Long-horizon value or hierarchical planning | Conditional; not implemented or trained |
+
+Return for scientific review. Unused CPU does not authorize extra cases, stage6 or new method development. Earlier phase sections below are historical records, including their earlier roadmap states.
+
+### Evaluated stage5 architecture
+
+```mermaid
+flowchart LR
+  O[Current and goal images] --> E[Frozen shared encoder and projector]
+  E --> P[Released PRISM prior: action mean and standard deviation]
+  P --> I[P1: mean only / P2: Gaussian product]
+  Z[P0: zero mean and unit standard deviation] --> C[Initialize CEM]
+  I --> C
+  H[Images and executed action history] --> W[Frozen LeWM prediction and full NGC scoring]
+  W --> C
+  C --> S[Unchanged CEM recurrence and retained best]
+  S --> A[Execute selected actions and replan]
+  A --> H
+  A --> O
+  S -. after selection .-> D[Evaluator-only physical candidate replays]
+  P -. mean sequence diagnostic .-> D
+```
+
+The prior changes proposals, while NGC chooses deployed plans. Simulator outcomes never select actions. This is an attributed PRISM adaptation; the prior is released and frozen, with no new training.
+
 
 ## Completed cycle — SPO+ fitting, search integration and matched evaluation
 
