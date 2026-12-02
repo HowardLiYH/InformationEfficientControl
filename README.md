@@ -4,7 +4,9 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Active stage 5 — PRISM-guided candidate generation
+## Paused stage 5 — PRISM-guided candidate generation
+
+**Paused at the user’s request before going offline.** Completed and partial evidence is saved; no scientific worker remains active. [Pause and continuation record](research/LGP2/PAUSE.md).
 
 LGP2 compares P0 unguided NGC-best, P1 prior-mean initialization and P2 product-of-Gaussians initialization. Preserve NGC scoring, CEM recurrence, effective actions, retained best and executed history. Three complete new source cells are fixed prospectively from measured runtime, under one new1800-CPU-second budget. Compatibility, implementation and evaluation proceed continuously. No SE/SPO+ tuning or automatic stage6. [Contract](research/LGP2/EXPERIMENTAL_CONTRACT.md) · [checklist](research/LGP2/PROGRESS.md).
 

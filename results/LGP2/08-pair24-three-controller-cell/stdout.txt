@@ -1,0 +1,19 @@
+CEM solve time: 31.7680 seconds
+REPLAN 24 P0 0 success False steps 25 cpu 22.215
+CEM solve time: 25.5808 seconds
+REPLAN 24 P0 1 success False steps 50 cpu 23.173
+CEM solve time: 19.7439 seconds
+REPLAN 24 P0 2 success False steps 75 cpu 19.065
+CEM solve time: 18.9077 seconds
+REPLAN 24 P0 3 success False steps 100 cpu 18.61
+CEM solve time: 18.2897 seconds
+REPLAN 24 P0 4 success False steps 125 cpu 18.55
+CEM solve time: 20.3163 seconds
+REPLAN 24 P0 5 success False steps 150 cpu 19.643
+CEM solve time: 18.2565 seconds
+REPLAN 24 P0 6 success False steps 175 cpu 18.627
+CEM solve time: 21.0895 seconds
+REPLAN 24 P0 7 success False steps 200 cpu 19.994
+EPISODE {"pair": 24, "method": "P0", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 90.8930287530026, "minimum_margin": 21.529824361203822, "position_error": 1817.8605750600518, "angle_error": 0.3205122947692871, "pusher_path_length": 3790.1349783835294, "cpu_seconds": 159.903301, "deployed_model_scoring_sequences": 72008, "evaluator_extra_model_scoring_sequences": 8, "prior_head_inferences": 8, "deployed_prior_head_inferences": 0, "deployed_selection_uses_simulator": false}
+CEM solve time: 14.3337 seconds
+REPLAN 24 P1 0 success False steps 25 cpu 14.637

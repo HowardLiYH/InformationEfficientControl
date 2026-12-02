@@ -1,5 +1,7 @@
 # LGP2 progress
 
+**User-requested pause.** Four controller episodes complete; one partial. Scientific CPU used: 609.748274 / 1800 seconds. Resume only on the user’s instruction; see [pause record](PAUSE.md).
+
 - [x] Accept LGP1 and preserve the stopped score-head formulation.
 - [x] Inspect pinned official source and acquire only two released artifacts.
 - [x] Prospectively select three complete P0/P1/P2 cells from measured runtime.

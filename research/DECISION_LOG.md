@@ -1,3 +1,7 @@
+# LGP2 pause — user requested, 2026-12-02
+
+Scientific execution stopped by explicit user instruction before loss of internet. Run 08 was interrupted with SIGINT and fully charged in the CPU ledger. Completed and partial evidence is preserved; total scientific CPU 609.748274 / 1800 seconds. No conclusion is drawn from the unfinished episode. Resume only on user instruction; exact reconstruction must be verified. See [pause record](LGP2/PAUSE.md).
+
 # LGP2 decisions — 2026-12-02
 
 - LGP2-01: accept LGP1 at abee4e2d48832188d7cfcc7d414c94e0f1a53d31; authorize stage5 continuously, with no score-head tuning or automatic stage6.
