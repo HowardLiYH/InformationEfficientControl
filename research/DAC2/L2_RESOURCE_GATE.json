@@ -1,0 +1,18 @@
+{
+  "rule": "After all eight principal episodes, reserve BOTH complete optional L2 reference episodes before accessing either outcome; same frozen pair identities and settings.",
+  "completed_scientific_cpu": 1190.093764,
+  "measured_max_ngc_search_cpu": 20.046423000000004,
+  "per_episode_cpu_ceiling": 220,
+  "per_episode_wrapper_reserve": 222,
+  "closing_reserve": 80,
+  "total_worst_case_reserved": 524,
+  "projected_total": 1714.093764,
+  "ceiling": 1800,
+  "pairs": [
+    17,
+    18
+  ],
+  "all_principal_episodes_complete": true,
+  "decision": "execute_both",
+  "assumption": "Eight solves at the conservative 22-s contract estimate plus replay/startup fit within220s; L2 avoids graph scoring but retains full diagnostic accounting. Hard caps preserve total CPU."
+}
