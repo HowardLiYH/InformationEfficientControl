@@ -1,0 +1,64 @@
+REPLAN 20 NGC-best 0 success False steps 25 cpu 0.46
+CEM solve time: 17.9455 seconds
+REPLAN 20 NGC-best 1 success False steps 50 cpu 18.392
+CEM solve time: 17.4877 seconds
+REPLAN 20 NGC-best 2 success False steps 75 cpu 18.053
+CEM solve time: 17.2672 seconds
+REPLAN 20 NGC-best 3 success False steps 100 cpu 17.877
+CEM solve time: 17.3904 seconds
+REPLAN 20 NGC-best 4 success False steps 125 cpu 18.058
+CEM solve time: 17.5458 seconds
+REPLAN 20 NGC-best 5 success False steps 150 cpu 17.992
+CEM solve time: 17.8714 seconds
+REPLAN 20 NGC-best 6 success False steps 175 cpu 18.523
+CEM solve time: 18.0021 seconds
+REPLAN 20 NGC-best 7 success False steps 200 cpu 18.771
+EPISODE {"pair": 20, "method": "NGC-best", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 12.077477819032486, "minimum_margin": 8.702544760326004, "native_joint_position_error": 241.54955638064973, "angular_error_rad": 1.6053682176737185, "physical_proxy": 253.74759065751888, "pusher_path_length": 1995.9299987896356, "cpu_seconds": 128.134784, "logical_model_scoring_sequences": 72008, "actual_new_model_scoring_sequences": 63007, "simulator_diagnostic_steps": 3200, "deployed_selection_uses_simulator": false}
+REPLAN 20 pointwise-native 0 success False steps 25 cpu 0.562
+CEM solve time: 18.4312 seconds
+REPLAN 20 pointwise-native 1 success False steps 50 cpu 18.419
+CEM solve time: 17.5312 seconds
+REPLAN 20 pointwise-native 2 success False steps 75 cpu 18.064
+CEM solve time: 18.8069 seconds
+REPLAN 20 pointwise-native 3 success False steps 100 cpu 18.907
+CEM solve time: 18.1926 seconds
+REPLAN 20 pointwise-native 4 success False steps 125 cpu 18.545
+CEM solve time: 18.1846 seconds
+REPLAN 20 pointwise-native 5 success False steps 150 cpu 18.407
+CEM solve time: 17.8437 seconds
+REPLAN 20 pointwise-native 6 success False steps 175 cpu 18.442
+CEM solve time: 19.9394 seconds
+REPLAN 20 pointwise-native 7 success False steps 200 cpu 19.527
+EPISODE {"pair": 20, "method": "pointwise-native", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 11.14407798374184, "minimum_margin": 8.77579859763203, "native_joint_position_error": 222.88155967483678, "angular_error_rad": 1.8222857163102306, "physical_proxy": 296.83853753614653, "pusher_path_length": 1441.9600725293847, "cpu_seconds": 130.882851, "logical_model_scoring_sequences": 72008, "actual_new_model_scoring_sequences": 63007, "simulator_diagnostic_steps": 3200, "deployed_selection_uses_simulator": false}
+REPLAN 20 relative-native 0 success False steps 25 cpu 0.482
+CEM solve time: 23.8719 seconds
+REPLAN 20 relative-native 1 success False steps 50 cpu 19.687
+CEM solve time: 23.6001 seconds
+REPLAN 20 relative-native 2 success False steps 75 cpu 20.204
+CEM solve time: 18.8861 seconds
+REPLAN 20 relative-native 3 success False steps 100 cpu 18.249
+CEM solve time: 16.0679 seconds
+REPLAN 20 relative-native 4 success False steps 125 cpu 16.529
+CEM solve time: 16.2988 seconds
+REPLAN 20 relative-native 5 success False steps 150 cpu 16.609
+CEM solve time: 20.7857 seconds
+REPLAN 20 relative-native 6 success False steps 175 cpu 19.292
+CEM solve time: 16.0194 seconds
+REPLAN 20 relative-native 7 success False steps 200 cpu 16.659
+EPISODE {"pair": 20, "method": "relative-native", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 27.093562787878152, "minimum_margin": 8.77579859763203, "native_joint_position_error": 541.8712557575631, "angular_error_rad": 1.8527972758515618, "physical_proxy": 687.0984744962981, "pusher_path_length": 1264.0687149682612, "cpu_seconds": 127.72017700000004, "logical_model_scoring_sequences": 72008, "actual_new_model_scoring_sequences": 63007, "simulator_diagnostic_steps": 3200, "deployed_selection_uses_simulator": false}
+REPLAN 20 relative-regret-native 0 success False steps 25 cpu 0.487
+CEM solve time: 18.5382 seconds
+REPLAN 20 relative-regret-native 1 success False steps 50 cpu 17.732
+CEM solve time: 18.4140 seconds
+REPLAN 20 relative-regret-native 2 success False steps 75 cpu 17.863
+CEM solve time: 18.2665 seconds
+REPLAN 20 relative-regret-native 3 success False steps 100 cpu 18.163
+CEM solve time: 19.6684 seconds
+REPLAN 20 relative-regret-native 4 success False steps 125 cpu 18.801
+CEM solve time: 20.3805 seconds
+REPLAN 20 relative-regret-native 5 success False steps 150 cpu 19.438
+CEM solve time: 21.0626 seconds
+REPLAN 20 relative-regret-native 6 success False steps 175 cpu 18.987
+CEM solve time: 17.7869 seconds
+REPLAN 20 relative-regret-native 7 success False steps 200 cpu 17.398
+EPISODE {"pair": 20, "method": "relative-regret-native", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 24.143280850015664, "minimum_margin": 8.77579859763203, "native_joint_position_error": 482.86561700031325, "angular_error_rad": 1.829752607747693, "physical_proxy": 634.6504893336773, "pusher_path_length": 1425.7873573826325, "cpu_seconds": 128.87853800000005, "logical_model_scoring_sequences": 72008, "actual_new_model_scoring_sequences": 63007, "simulator_diagnostic_steps": 3200, "deployed_selection_uses_simulator": false}

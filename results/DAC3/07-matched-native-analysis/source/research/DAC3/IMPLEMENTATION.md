@@ -1,0 +1,15 @@
+# DAC3 implementation and information boundary
+
+The platform imports the unchanged DAC1 world-model, history, graph, simulator replay, CEM, action transformation, shortlist and28-feature implementation. Source hashes are in [the fitted freeze](FITTED_ARTIFACT_FREEZE.json). DAC3 introduces a new supervised target and episode-balanced regressions; it does not retrain the world model or change the physical task.
+
+All previously inspected source episodes are development evidence. The collector uses original initial pools plus every available DAC2 NGC/L2-controller pool, deduplicated without outcome filtering. It stores only the feature/terminal-M arrays and references to original replay hashes rather than copying complete historical archives. Weights give equal total mass to each fit episode. Leave-one-episode-out validation recomputes both standardization and fitting. Calibration groups never enter the coefficient fits. No hyperparameter is selected from validation or new evaluation.
+
+`native_calibration.py` fits direct pointwise M and centered within-pool M differences. Both use the same features, fit groups, labels and penalty. Pointwise calibration is measured for all methods; the robust relative method uses the separately calibrated pair radius. Nominal relative and robust relative share exactly the same coefficient vector, isolating the effect of uncertainty-aware selection. Inverse-Gram matrices are feature-distance normalizers, not posterior covariance estimates.
+
+New source observations come only from the frozen pairs19/20. They inherit the original action normalizer and graph-exclusion contract. Selective byte-range access uses the previously verified mirror revision and source metadata; the earlier mirror-attestation and CPU-rendering limitations remain. No source goal or task state is altered to favor a method.
+
+At each planning query, all deployed choices are computed from images, executed actions, frozen model/graph outputs and the frozen calibration artifact. The selected index is written before any future simulator replay. Physical states and future images supply only evaluator outputs. A separate simulator restores complete executed contact history to replay all16 candidates; the actual selected prefix must agree bitwise.
+
+Identical initial NGC searches are shared only when all planner inputs have the same hash and the exact CEM RNG state is restored. The four actual controllers then replan independently at their own visited states. Every solve retains9,001 logical scoring sequences. Model/graph scoring, replay diagnostics and source imports are charged in the serial resource ledger. Oracle or counterfactual query outcomes never substitute for actual controller episodes.
+
+Every visited replan is diagnosed prospectively. The native terminal-M oracle, minimum-trajectory-M oracle and realized-NGC oracle remain separate. The physical-regret metric uses terminal M, whereas a candidate or actual episode can hit native success earlier. Means over saved common pools describe the controllers' visited contexts, not an independent test population.

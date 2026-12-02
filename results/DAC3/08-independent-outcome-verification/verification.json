@@ -1,0 +1,572 @@
+{
+  "all_checks_passed": true,
+  "episodes": [
+    {
+      "pair": 19,
+      "method": "NGC-best",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 19,
+      "method": "pointwise-native",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 19,
+      "method": "relative-native",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 19,
+      "method": "relative-regret-native",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 20,
+      "method": "NGC-best",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 20,
+      "method": "pointwise-native",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 20,
+      "method": "relative-native",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 20,
+      "method": "relative-regret-native",
+      "success": false,
+      "steps": 200
+    }
+  ],
+  "solves_checked": 64,
+  "native_state_checks": 28232,
+  "max_independent_selector_score_difference": 1.0658141036401503e-14,
+  "frozen_coefficients_and_sources_unchanged": true,
+  "checks": [
+    {
+      "pair": 19,
+      "method": "NGC-best",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "NGC-best",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "NGC-best",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "NGC-best",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "NGC-best",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "NGC-best",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "NGC-best",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "NGC-best",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "pointwise-native",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "pointwise-native",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "pointwise-native",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "pointwise-native",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "pointwise-native",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "pointwise-native",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "pointwise-native",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "pointwise-native",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-native",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-native",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-native",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-native",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-native",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-native",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-native",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-native",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-regret-native",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-regret-native",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-regret-native",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-regret-native",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-regret-native",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-regret-native",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-regret-native",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 19,
+      "method": "relative-regret-native",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "NGC-best",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "NGC-best",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "NGC-best",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "NGC-best",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "NGC-best",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "NGC-best",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "NGC-best",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "NGC-best",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "pointwise-native",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "pointwise-native",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "pointwise-native",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "pointwise-native",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "pointwise-native",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "pointwise-native",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "pointwise-native",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "pointwise-native",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-native",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-native",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-native",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-native",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-native",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-native",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-native",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-native",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-regret-native",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-regret-native",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-regret-native",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-regret-native",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-regret-native",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-regret-native",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-regret-native",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 20,
+      "method": "relative-regret-native",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    }
+  ],
+  "claim": "Independent arithmetic/source-conformance checks, not independent experimental replication or theorem-originality certification."
+}

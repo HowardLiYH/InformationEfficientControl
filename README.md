@@ -4,11 +4,48 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Active investigation — DAC3 native-goal decision calibration
+## Current result — DAC3 complete; current calibration formulation closed
 
-DAC2 is accepted. The new authorized revision predicts terminal native goal margin and within-context margin differences, with physical outcomes used only as offline labels. The world model, NGC proposer, action/history interface and28 deployable features remain fixed. Old episodes are development-only; grouped validation/calibration precede two prospectively selected new episodes. No new oracle gate or broad search. [Contract](research/DAC3/EXPERIMENTAL_CONTRACT.md) · [authorization](governance/DAC3_AUTHORIZATION.md) · [progress](research/DAC3/PROGRESS.md).
+**Native-goal supervision did not improve the completed matched control evaluation.** All four controllers ran both new PushT offset-100 episodes; every method achieved **0/2 native successes** within 200 actions. Relative-native and relative-regret-native finished farther from the goal than NGC-best on both cases. On common saved pools, every learned selector had higher average physical candidate regret than NGC-best on each source episode. Pointwise calibration had a small terminal-margin improvement on one case and a substantial deterioration on the other.
 
-## Current result — DAC2 fitted prototype evaluated
+| Controller | Pair 19 terminal M | Pair 20 terminal M | Native successes |
+|---|---:|---:|---:|
+| NGC-best | 6.697 | 12.077 | 0/2 |
+| Pointwise-native | 10.864 | 11.144 | 0/2 |
+| Relative-native | 8.403 | 27.094 | 0/2 |
+| Relative-regret-native | 8.773 | 24.143 | 0/2 |
+
+M=max(position error/20, angular error/(π/9)); lower is better and native success requires M<1. The uncertainty term modestly reduces mean candidate regret relative to the nominal relative predictor, but does not rescue the method. Pair bands cover 44/55 distinct visited pools, and the selected robust regret estimate fails on five pools. These dependent diagnostics are not independent replications or certified closed-loop coverage.
+
+**Conclude the current DAC formulation and stop for scientific review; no DAC4 is recommended on this evidence.** This does not reject the broader world-model program or establish representation insufficiency. Preserve the verified infrastructure, all historical evidence and negative findings. No new theorem or algorithm is claimed.
+
+Nine scientific runs used **1,069.360536 / 1,800 CPU seconds**, one worker/thread. Independent calculations passed all 64 executed-prefix checks and 28,232 native-state checks. The fitted artifact and source hashes are unchanged. No world-model retraining, GPU, paid service or benchmark change.
+
+[Scientific report and decision](research/DAC3/SCIENTIFIC_REPORT.md) · [all outcomes](research/DAC3/RESULTS.md) · [fitted coefficients](research/DAC3/FITTED_ALGORITHM.md) · [contract](research/DAC3/EXPERIMENTAL_CONTRACT.md) · [fitted freeze](research/DAC3/FITTED_ARTIFACT_FREEZE.json) · [evidence/resources](results/DAC3/README.md) · [progress](research/DAC3/PROGRESS.md).
+
+## DAC3 architecture and evaluation
+
+```mermaid
+flowchart LR
+  O[Current and goal images plus executed history] --> W[Frozen LeWM encoder and predictor]
+  W --> C[Action-consistent CEM with full NGC]
+  C --> S[Retain best and fixed 16-plan shortlist]
+  S --> F[Unchanged 28 deployable features]
+  D[10 historical fit episodes: offline native margin labels] --> R[Episode-weighted pointwise and relative ridge]
+  K[9 separate calibration episodes] --> Q[Frozen max-error radii]
+  R --> U[NGC, pointwise, relative, relative-regret selectors]
+  Q --> U
+  F --> U
+  U --> X[Actual execution and own-state replanning]
+  X --> O
+  S -. evaluator only .-> P[Complete-contact simulator replay]
+  P --> A[Native success, terminal margin, ranking and coverage]
+  X -. actual trajectory .-> A
+```
+
+Physical states label historical development data and evaluate outcomes; they never enter deployed selection. New evaluation uses two prospectively fixed source episodes. The target is terminal native goal margin, not an optimal long-horizon value function. [Method and validation boundaries](research/DAC3/METHOD_AND_VALIDATION.md).
+
+## Accepted result — DAC2 fitted prototype evaluated
 
 **The current calibration prototype has not demonstrated a native-success benefit.** Both ridge models were fitted on eight development contexts, calibrated on nine separate contexts, and committed before evaluation. All four principal controllers and the separate L2 reference then ran both reserved PushT offset-100 episodes, with the original 200-action budget and their own closed-loop replanning. Every controller achieved **0/2 native successes**.
 
@@ -176,6 +213,7 @@ The history branch above records a reviewed protocol distinction; it was not use
 | AB4 | Independent audit and published offset 75 investigation | Complete: 298.994461 CPU s; NGC 4/4, B1-best 2/4; bounded attribution study closed |
 | DAC1 | Frozen PushT cost calibration and physical headroom | Accepted at `a82e981159e5e5e94bcf3ed236f8b135b30b32b0`; proxy gate failed; prototype unfitted at that snapshot |
 | DAC2 | Fit the unchanged prototype; actual native-goal closed-loop comparison | Complete: five controllers × two episodes, all 0/2 successes; mixed margin/ranking evidence; scientific review |
+| DAC3 | One native-goal target revision with grouped historical development and new actual episodes | Complete: four controllers × two new episodes, all 0/2; current DAC formulation closed, no DAC4 recommended |
 | AB5 | Correctness/originality audit, manuscript and author/public-release review | Conditional; not authorized |
 
 AB1 tests whether an actual decision error remains after accounting for the existing model, cost and optimizer. It must preserve the published configuration or explicitly identify the one justified fallback. Small prospective pair/candidate subsets are development diagnostics, not full published-evaluation reproductions. The [AB1 authorization](governance/AB1_AUTHORIZATION.md) and [continuity instruction](governance/AB1_CONTINUITY.md) governed AB1; the accepted AB0 findings below remain historical evidence. The completed AB4 authorization and current review stop are linked above.

@@ -1,0 +1,9 @@
+# Historical grouped development
+
+All old episodes are development evidence. The fit uses10 complete episode groups,79 distinct pools and1,264 terminal-margin labels, with equal episode weight. The nine separate calibration groups each have one initial pool. No pair/replan split crosses the source-episode boundary. All old NGC and L2-controller replays enter equally when eligible; duplicates are removed by input/plan/feature hashes.
+
+Leave-one-episode-out validation recomputes the standardizer and fits without the held group. It is mixed and does not trigger tuning or a gate. The raw per-episode table is in results/DAC3/01-grouped-native-fit/fit.json. Its NGC `pair_rmse` field is an unscaled cross-unit diagnostic (NGC units versus native M), so it is **not a comparable native prediction-error metric** and must not support claims. NGC's selection regret and ranking are comparable. Constant-cost pools have undefined Spearman correlations; the raw SciPy warning/NaN is preserved and summary tables should show those entries as unavailable. Neither issue affects the fitted coefficients or radii.
+
+On old pair17, relative-regret selects early-CEM samples26/29 times, agrees with radius-only18/29, and with the fixed first early sample0/29. On pair18 the counts are10/26,5/26 and4/26. Its mean terminal margin versus radius-only is5.775 versus6.569 and5.821 versus5.957. These are counterfactual choices on historical pools, not new closed-loop outcomes or evidence that high coverage is useful. The saved attribution explicitly separates nominal-relative, radius-only and fixed-first choices.
+
+Independent augmented weighted least squares agrees with the point fit to1.26e-13; weighted fixed-effects and explicit all-pair fits agree with the relative coefficients. Independent loop-based selection agrees to1.07e-14. These are established algebra checks, not an original contribution. Artifact freezing precedes new future evaluation outcomes.

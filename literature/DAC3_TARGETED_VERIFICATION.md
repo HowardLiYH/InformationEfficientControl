@@ -1,0 +1,28 @@
+# DAC3 targeted prior-art verification — 2026-12-02
+
+Purpose: determine what changing supervision to native physical goal quality does and does not establish. No broad application search or novelty claim accompanies this bounded revision.
+
+| Primary source and inspected location | Relevance and limitation |
+|---|---|
+| [Farahmand, Barreto and Nikovski, VAML, AISTATS2017](https://proceedings.mlr.press/v54/farahmand17a/farahmand17a.pdf), §2 Eq.7; §3 AssumptionA1/Theorem2, PDF pp.4–6 | Task-aware error objectives are established. The bound concerns a fitted transition model under iid sampling, capacity and bounded-feature assumptions; it does not make terminal native M an optimal value function. Statement/assumptions inspected; supplementary proof not independently reconstructed in DAC3. |
+| [Tian et al., Cost-Driven Representation Learning for LQG, PartII, v1](https://arxiv.org/html/2603.07437v1), §2 Assumption1; §3 cost prediction; §4 Theorem1; §4.6 proof chain, cost-matrix identification | Cost-supervised latent learning already exists with end-to-end guarantees in its LQG setting. Stability, controllability/observability, Gaussian structure and excitation are substantive premises. Selected proof steps were inspected, not every lemma independently checked. This does not certify our frozen nonlinear representation or contact dynamics. |
+| [World Model Control by Trajectory Reachability Metrics, v2](https://arxiv.org/html/2605.22164v2), Method Eqs.3–4; AppendixC PushT Tables31–38 | Particularly close method-level art: fixed-world-model terminal scoring, including task-state-supervised PushT pair heads and hybrid costs. Its larger distance improvements than success improvements are a relevant boundary. DAC3 uses native-margin labels on actual candidate replays and a fixed linear shortlist selector. This distinction is not a novelty claim; checkpoint, horizon, cost and search protocols prevent pooling performance. |
+| [AD-WM, v2](https://arxiv.org/html/2609.30264v2), §III-B–E, Eqs.5–8 | Action-discriminative prediction and shared-bank elite diagnostics are established. We retain their diagnostic distinction, with native physical terminal costs, but perform no world-model/action-recovery training. Ranking is not a substitute for actual success. |
+| [Beyond Prediction Residuals: Conformal Regret Calibration, v1](https://arxiv.org/html/2611.11973v1), §3.2, Theorem1, Eq.13; AppendixA.1 proof | Close prior art for post-hoc calibrated regret refinement. The proof conditions on training independent of the joint calibration/test tuple; whole calibration/test objects must remain exchangeable. Grouping alone does not establish policy-shift or repeated-replanning coverage. Our bands are normalized pair-difference bands, not their SPO+ set. |
+| [NGC, v1](https://arxiv.org/html/2610.25013v1), source mechanics and protocol already pinned in DAC1 | Strong baseline keeps full graph, effective actions, retained best and executed history. DAC3 does not attribute all controller differences to representation learning. The graph is a source-recipe reconstruction, not the authors' exact artifact. |
+
+The original Embed to Control, Predictive Coding for Locally-Linear Control and cost-driven PartI references remain in the preserved R3A register. No new encoder or representation-sufficiency result is proposed, so their earlier reading is not expanded into a separate architecture investigation.
+
+## Mathematical classification
+
+DAC3-M1 (episode-weighted fixed-effects/pairwise equivalence) is a **standard consequence** of weighted projection and the inherited DAC-M1 identity. Exact loss, assumptions, proof and numerical references are in [the mathematics](../mathematics/DAC3_NATIVE_DECISIONS.md). Established results imply it completely; no originality uncertainty warrants promotion.
+
+DAC3-M2 (simultaneous native-M difference bounds imply finite-pool native-M regret≤U) is a **standard consequence**, obtained by substituting M into DAC-M2. The same exact metric-band characterization is inherited from DAC-M5. It is not a closed-loop or feasibility theorem.
+
+DAC3-M3 (nine exchangeable episode scores give nominal90% marginal inclusion) is an **established specialization** of the rank argument. Its assumptions are explicitly unverified for the present historical/feedback distribution. All reported coverage is empirical.
+
+DAC3-H1 (native relative supervision improves actual decisions versus pointwise prediction and NGC) is an **unresolved empirical hypothesis at the evaluation freeze**. No originality-certified contribution follows from an independently implemented ridge or regret selector. The final report must record the actual evidence, including failures, without rewriting this entry-stage status.
+
+## DAC3 completed empirical assessment
+
+The freeze-stage hypothesis above has now received its bounded test. All four methods achieved 0/2 native successes; both relative variants have worse terminal margins than NGC on both episodes, and every learned selector has higher common-pool mean physical regret on each source episode. **Classification: bounded descriptive negative evidence for this fitted configuration; no verified new contribution.** It does not disprove a universal learning hypothesis. The conditional mathematical inequalities remain standard and valid under their stated premises; the empirical calibration does not establish those premises. No theorem or method is promoted as a potential paper contribution. Conclude the current DAC formulation and preserve the full [scientific report](../research/DAC3/SCIENTIFIC_REPORT.md).

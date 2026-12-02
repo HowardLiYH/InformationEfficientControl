@@ -1,0 +1,58 @@
+{
+  "all_checks_passed": true,
+  "episodes": [
+    {
+      "pair": 19,
+      "method": "NGC-best",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 19,
+      "method": "pointwise-native",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 19,
+      "method": "relative-native",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 19,
+      "method": "relative-regret-native",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 20,
+      "method": "NGC-best",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 20,
+      "method": "pointwise-native",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 20,
+      "method": "relative-native",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 20,
+      "method": "relative-regret-native",
+      "success": false,
+      "steps": 200
+    }
+  ],
+  "solves_checked": 64,
+  "native_state_checks": 28232,
+  "max_independent_selector_score_difference": 1.0658141036401503e-14,
+  "frozen_coefficients_and_sources_unchanged": true,
+  "claim": "Independent arithmetic/source-conformance checks, not independent experimental replication or theorem-originality certification."
+}

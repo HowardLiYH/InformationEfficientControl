@@ -1,6 +1,6 @@
-# DAC3 active
+# DAC3 complete for scientific review
 
-See [the DAC3 checklist](DAC3/PROGRESS.md). One separately authorized native-goal target revision; old evaluation becomes development evidence.
+All fitting, grouped validation, calibration, eight actual episodes, candidate diagnostics and independent checks are complete. Nine runs used 1,069.360536 CPU seconds. Every method achieved 0/2 native successes; conclude the current DAC formulation. [Report](DAC3/SCIENTIFIC_REPORT.md) · [completed checklist](DAC3/PROGRESS.md). Private-main delivery is authorized; no DAC4 or further scientific execution.
 
 ## Preserved DAC2 progress
 

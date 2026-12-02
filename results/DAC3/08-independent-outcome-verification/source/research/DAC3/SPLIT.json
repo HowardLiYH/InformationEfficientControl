@@ -1,0 +1,40 @@
+{
+  "fit_pairs": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    17,
+    18
+  ],
+  "calibration_pairs": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "new_evaluation": [
+    {
+      "pair_id": 19,
+      "episode_id": 4932,
+      "start_step": 36,
+      "split": "evaluation"
+    },
+    {
+      "pair_id": 20,
+      "episode_id": 4961,
+      "start_step": 48,
+      "split": "evaluation"
+    }
+  ],
+  "selection": "First two unexecuted source-order offset100 seed0 pairs after all previously inspected source episodes; no local outcome or published per-pair success filter."
+}

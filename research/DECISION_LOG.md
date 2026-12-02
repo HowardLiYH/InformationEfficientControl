@@ -1,3 +1,15 @@
+# DAC3 completion decisions — 2026-12-02
+
+- DAC3-01: freeze the native-M target, episode-balanced regressions, nine-group calibration and source pairs 19/20 at `4b4bb9e9baf2ab1badcb96eaf34c6c44461953fc`.
+- DAC3-02: include all eligible historical initial/later pools, including L2-controller states; treat every old episode as development evidence. Complete grouped validation without outcome-driven tuning or a new gate.
+- DAC3-03: freeze the complete fitted artifact and source/input provenance at `9469a96a9fe4102a2c87acf01b2f23ec62a937e0` before new evaluation futures.
+- DAC3-04: complete every prespecified actual controller episode despite the first negative cell. Every arm achieves 0/2 native successes; both relative variants have worse terminal margins than NGC on both cases.
+- DAC3-05: common-pool native regret and ranking favor NGC over the learned heads. Robust selection modestly improves nominal-relative candidate regret but does not rescue native performance. Pair coverage is 44/55 distinct pools; selected robust bounds fail on five pair-20 pools. No closed-loop guarantee.
+- DAC3-06: independent source-native, arithmetic, frozen-hash and actual-prefix checks pass all 64 solves and 28,232 states. No external replication is claimed.
+- DAC3-07: close nine runs at 1,069.360536/1,800 CPU seconds. Conclude the current DAC formulation; no DAC4, retuning, new representation or automatic benchmark search. Preserve all historical evidence, commit/push private main and stop for scientific review.
+
+## Preserved DAC3 entry and earlier decisions
+
 # DAC3 entry — 2026-12-02
 
 Accept DAC2 at a1746cbb6b91c6e025e66dcd39b0924433edb925. Freeze direct native-M and centered-difference ridge on the existing28 features, episode-balanced weighting,10-group leave-one-episode-out validation,9 whole calibration groups, and new source pairs19/20. No tuning sweep or success gate. Preserve all earlier evidence and budgets.

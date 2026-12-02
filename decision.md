@@ -1,3 +1,11 @@
+# DAC3 final decision — conclude the current calibration formulation
+
+All four matched controllers completed both prospectively selected new PushT episodes; each achieved 0/2 native successes. Both relative variants have worse terminal goal margins than NGC-best on both cases. Every learned selector has worse mean physical candidate regret on each source episode's common pools. The modest uncertainty-versus-nominal improvement does not rescue efficacy, and uncertainty coverage is neither consistently valid nor a closed-loop certificate.
+
+Conclude the current DAC formulation and do not advance to DAC4 on this evidence. Preserve the broader program and reusable pipeline without inferring a necessary encoder change or inventing another automatic variant. Nine runs used 1,069.360536 CPU seconds. Complete private-main delivery and stop for scientific review. [Full report and evidence](research/DAC3/SCIENTIFIC_REPORT.md).
+
+## Preserved DAC2 and earlier decisions
+
 # DAC2 final decision — fitted method not validated
 
 All four principal controllers plus L2 completed both reserved PushT episodes. Every controller achieved0/2 native successes. Relative-regret improves terminal margin against NGC on both cases, but does not beat all established alternatives and has worse common-pool selected latent regret on both source episodes. Do not scale or promote the unchanged prototype as effective. Preserve the mixed result and verified pipeline; stop for scientific review before any revision. No novelty claim. [Full report and decision](research/DAC2/SCIENTIFIC_REPORT.md).

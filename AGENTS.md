@@ -1,3 +1,9 @@
+# DAC3 scientific execution complete — stop for review
+
+Read research/DAC3/SCIENTIFIC_REPORT.md. All eight actual episodes and independent checks are complete. Every method achieved 0/2 native successes; both relative variants have worse terminal margins than NGC on both cases and every learned selector has worse common-pool mean physical regret on both. Conclude the current DAC formulation; no DAC4, retuning, new target, architecture, learner, extra episode or benchmark campaign follows from unused resources. Nine runs used 1,069.360536/1,800 scientific CPU seconds. Only administrative preservation/documentation and user-authorized private-main commit/push remain. Preserve the frozen sources, fitted artifact and every older scientific result. Return for scientific review.
+
+## Preserved DAC3 entry instructions
+
 # Current phase: DAC3 authorized
 
 Read governance/DAC3_AUTHORIZATION.md and research/DAC3/EXPERIMENTAL_CONTRACT.md. DAC3 authorizes one native-goal-target revision, grouped development validation, calibration and a complete bounded actual comparison. Preserve all older evidence and negative results. Previously inspected episodes are development-only, never fresh tests. One new1,800-CPU-second ledger, one worker/thread,5-GiB reserve. Frozen world model and physical benchmark; no GPU or paid service. Freeze method and new source episodes before evaluation. Commit/push private main directly and stop for scientific review.

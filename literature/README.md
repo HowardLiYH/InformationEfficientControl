@@ -1,3 +1,9 @@
+# DAC3 targeted native-goal verification
+
+[DAC3 register](DAC3_TARGETED_VERIFICATION.md) compares direct task-cost supervision, value/cost-aware model learning, TRM, AD-WM and conformal regret. No originality claim; mathematical assumptions and empirical validation remain separate. The completed native-goal test is negative for the fitted formulation; [the report](../research/DAC3/SCIENTIFIC_REPORT.md) closes it without promoting a contribution.
+
+## Preserved earlier register
+
 # DAC2 targeted verification
 
 [DAC2 register](DAC2_TARGETED_VERIFICATION.md) revisits the actual conformal-regret assumptions and existing planning diagnostics while the unchanged prototype is fitted and evaluated. No new algorithm/theorem claim.

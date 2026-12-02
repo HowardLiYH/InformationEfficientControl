@@ -1,3 +1,11 @@
+# DAC3 completed scope
+
+One authorized native-goal target revision is complete: historical episode-grouped fitting/validation/calibration, four actual selectors on two new source episodes, candidate/trajectory diagnostics and independent checks. The frozen world model, full NGC, effective actions, history, search/shortlist and native benchmark are preserved. All methods achieved 0/2 native successes; the learned relative decisions do not improve the strong baseline. Conclude the current DAC formulation; no DAC4 or new architecture is recommended or automatically authorized.
+
+Nine scientific runs used 1,069.360536/1,800 CPU seconds, one worker/thread, with the 5 GiB reserve. Only administrative preservation, authorized private-main delivery and scientific review remain. [Report](DAC3/SCIENTIFIC_REPORT.md) · [authorization](../governance/DAC3_AUTHORIZATION.md).
+
+## Preserved DAC2 and earlier scope
+
 # DAC2 completed scope
 
 The separately authorized prototype study is complete: unchanged pointwise/relative fitting on eight development contexts, nine-context calibration, and four matched selectors plus L2 on both reserved evaluation episodes. Native full-episode success is primary. All five controllers achieved0/2 successes; physical-margin and latent-ranking evidence is mixed. The world model, target, task and planner settings remain unchanged. No new method or theorem is validated.
