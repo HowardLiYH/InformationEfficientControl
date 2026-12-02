@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-01",
+  "protected_artifacts_checked": 105,
+  "all_protected_unchanged": true,
+  "permitted_historical_updates": [
+    "AGENTS.md",
+    "README.md",
+    "decision.md",
+    "literature/README.md",
+    "literature/REFERENCES.bib",
+    "research/DECISION_LOG.md",
+    "research/OBJECTIVES_SCOPE.md",
+    "research/PROGRESS.md"
+  ],
+  "final_scientific_source_hashes_checked": 14,
+  "relative_markdown_links_checked": 134,
+  "completed_scientific_runs": 7,
+  "scientific_cpu_seconds": 16.648415999999997,
+  "final_tests": {
+    "tests_run": 13,
+    "failures": 0,
+    "errors": 0,
+    "success": true
+  },
+  "authorization_verbatim": true,
+  "private_repository_verified": "GitHub connector get_repo returned visibility=private; default branch codex/r1-foundations",
+  "errors": [
+    "Broken link: results/R3A/README.md -> 02-triangular-refinement/refine.json",
+    "Broken link: results/R3A/README.md -> delivery_audit.json"
+  ],
+  "passed": false
+}

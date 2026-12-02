@@ -1,6 +1,6 @@
 # Progress checklist
 
-Updated: 2026-12-01. Status: R1 and R2A accepted; R2B complete for scientific review. Repository private.
+Updated: 2026-12-01. Status: R1, R2A and R2B accepted; R3A complete for scientific review. Repository private.
 
 - [x] Read and preserve the explicit R1 authorization and contemporary amendment.
 - [x] Recover the governing lifecycle from its hash-verified historical copy.
@@ -32,7 +32,7 @@ Updated: 2026-12-01. Status: R1 and R2A accepted; R2B complete for scientific re
 
 - [ ] Full published-experiment reproduction — not authorized.
 - [ ] Candidate method development/training — not authorized.
-- [ ] R2C or any extension beyond the completed R2B scope — not authorized.
+- [ ] R2C or an algorithm-development stage — not authorized.
 - [ ] Public release — not authorized.
 
 ## R2A — authorized 2026-12-01, complete for review
@@ -61,3 +61,18 @@ R1 is accepted and frozen at `adccb3c8962847cced188996b493b25aa73e540b`. The new
 - [x] Close the research-boundary assessment and verify preservation/private visibility; package the authorized continuation commit for the review stop.
 
 R2B final verification: 19 tests/23 fixtures, two retained runs, 1.686574 scientific CPU seconds. Zero promoted original questions. Known-delay journal proof equivalence and selected imported dependencies remain explicit reading limits; these do not trigger an automatic next phase.
+
+## R3A — authorized 2026-12-01, complete for scientific review
+
+- [x] Preserve authorization, branch from accepted R2B and fingerprint historical artifacts.
+- [x] Specify one exact information/objective/controller/comparator contract.
+- [x] Attempt derivations, attainment arguments and counterexamples.
+- [x] Verify the closest primary theorems in a bounded novelty audit.
+- [x] Run only small accounted fixtures and retain all outcomes.
+- [x] Complete formulation, derivations, counterexamples, conjecture register and discussion guide.
+- [x] Establish a research decision, verify preservation/private visibility, commit and stop.
+
+- [x] Incorporate the sustained-research amendment through generalization, failed-proof preservation and conjecture refinement.
+- [x] Document the conditional linear-representation connection and the three named primary works; no latent training or second target.
+
+R3A: 13 final mathematical checks passed; seven retained runs, 16.648416 scientific CPU seconds. The first two searches are invalid for inference due to a diagnosed Riccati reference failure. One finite-radius underactuated conjecture is recommended for review, with full-actuation, small-radius and planar exact partial results. No verified novelty is asserted. Further execution stops at delivery; the broader program is not abandoned.

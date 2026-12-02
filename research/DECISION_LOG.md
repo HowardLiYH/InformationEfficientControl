@@ -77,3 +77,31 @@ The known-delay final publisher PDF was inaccessible; inspect the preprint and j
 ## R2B-05 — Preservation and private delivery checks
 
 2026-12-01. Read-only historical verification confirms all seven pinned trees across five prior repositories,54 present source hashes and three expected absences are unchanged. Accepted R1/R2A branches remain at their exact hashes; GitHub visibility is PRIVATE. The new package is delivered on `codex/r2b-performance`, preserving the earlier default branch and accepted snapshots. The final source/test hashes match the final numerical run. Both pages of the supervisor PDF were rendered and visually checked. Commit and push the authorized R2B package, verify the resulting remote hash, and stop for scientific review.
+
+## R3A-01 — Focused mathematical investigation authorized
+
+2026-12-01. User accepts R2B at ada7719325f573ee08e92eaab18d9aa08065e1dd and authorizes one bounded investigation of Data Informativity for Near-Optimal Control. Begin from exact full-state, deterministic infinite-horizon LQR to isolate non-identification from estimation, safety and acquisition. Do not silently transfer this idealized contract to the earlier S1 application formulation. Preserve accepted derivations, code, results and stopping decisions. Separate 600 CPU-second cap, one worker and one numerical thread; no R2C or automatic algorithm stage.
+
+## R3A-02 — Sustained-research amendment and generalization
+
+2026-12-01. User clarifies that absence of immediate novelty or failure of an initial conjecture must not terminate exploration. Preserve the solved isotropic actuator-ambiguity case and continue within the same regret-radius question: test general stable drift and underactuation, attempt a full-actuation proof, and actively search for counterexamples. Preserve failed steps and separate partial mathematical progress from novelty status. No broader research abandonment or new algorithm stage follows from this bounded phase.
+
+## R3A-03 — Preserve exact and local mathematical progress
+
+2026-12-01. The isotropic passive-data radius is solved analytically. Extend within the same question: arbitrary Schur drift with full actuation via Riccati ordering and a coisometry alignment lemma; any actuator dimension at sufficiently small radius via uniform local strong convexity and coercivity; a tight spectral leading coefficient; a planar underactuated exact case. Derive the exact two-state one-actuator robust domain using the Jury criterion. These are written local proof arguments/established consequences, not novelty-certified contributions.
+
+## R3A-04 — Invalidate numerical comparator artifacts without deleting evidence
+
+2026-12-01. The first search and refinement appeared to find a triangular counterexample. Independent residual, recovered-gain Lyapunov and Riccati-iteration checks exposed a balanced-DARE numerical reference failure near a zero actuator component. Retain both invalid runs and original scripts. Repeat the fixed search with an audited unbalanced reference; no improvement exceeds floating-point scale. Neither a successful exit nor a finite grid establishes C*. Preserve the exact sign-pair mathematical counterexample separately.
+
+## R3A-05 — Conditional state-representation connection authorized and bounded
+
+2026-12-01. User requests a future latent-world-model connection without architectures or training. Document linear gain factorization, invariant-kernel dynamics, uncertainty-image preservation, positive-definite cost obstruction, additive hidden-cost cancellation and constraints. Account for E2C, PCC and Tian et al. LQG, including history dependence and the 2023 short version's combined-policy qualification. Screen the 2026 follow-up without claiming its proof reproduced. No second conjecture or latent-model branch is created.
+
+## R3A-06 — Recommend one conjecture; stop the phase for review
+
+2026-12-01. Recommend the exact C* two-state/one-actuator finite-ball minimax statement for scientific review, with the proved special cases and explicit rank/alignment obstruction. Related literature and failed conjectures guide refinement rather than automatic termination. Final 13 tests pass; seven runs total 16.648416 scientific CPU seconds, including invalid work. Preserve all prior scientific artifacts; verify seven historical snapshots, private visibility and source hashes; commit and push the R3A branch. Further research execution requires subsequent authorization. The sustained broader direction is not abandoned.
+
+## R3A-07 — Delivery integrity verified
+
+2026-12-01. All 105 protected R1/R2A/R2B artifacts retain their starting SHA-256 hashes; only eight permitted current governance/index files change. Seven historical snapshots,54 present source files and three expected absences pass preservation checks. All 14 scientific source/test hashes match the final run. The final administrative audit passes134 local-link checks; its initial filename/self-output link failures are retained and corrected. GitHub reports private visibility; the three accepted remote branches retain their exact hashes. Deliver only the R3A branch.

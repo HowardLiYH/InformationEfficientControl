@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-01",
+  "protected_artifacts_checked": 105,
+  "all_protected_unchanged": true,
+  "permitted_historical_updates": [
+    "AGENTS.md",
+    "README.md",
+    "decision.md",
+    "literature/README.md",
+    "literature/REFERENCES.bib",
+    "research/DECISION_LOG.md",
+    "research/OBJECTIVES_SCOPE.md",
+    "research/PROGRESS.md"
+  ],
+  "final_scientific_source_hashes_checked": 14,
+  "relative_markdown_links_checked": 134,
+  "completed_scientific_runs": 7,
+  "scientific_cpu_seconds": 16.648415999999997,
+  "final_tests": {
+    "tests_run": 13,
+    "failures": 0,
+    "errors": 0,
+    "success": true
+  },
+  "authorization_verbatim": true,
+  "private_repository_verified": "GitHub connector get_repo returned visibility=private; default branch codex/r1-foundations",
+  "initial_administrative_attempt": "delivery_audit_attempt01.json retained; broken refinement filename corrected and audit output now exists",
+  "errors": [],
+  "passed": true,
+  "accepted_remote_branches_before_delivery": {
+    "codex/r1-foundations": "adccb3c8962847cced188996b493b25aa73e540b",
+    "codex/r2a-informativity": "26ed94a42c3fb012acc00baefc7c62cac9055e92",
+    "codex/r2b-performance": "ada7719325f573ee08e92eaab18d9aa08065e1dd"
+  },
+  "delivery_branch": "codex/r3a-near-optimal",
+  "repository_url": "https://github.com/HowardLiYH/InformationEfficientControl"
+}

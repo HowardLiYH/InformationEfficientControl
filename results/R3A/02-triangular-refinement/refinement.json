@@ -1,0 +1,350 @@
+[
+  {
+    "A": [
+      [
+        0.8,
+        2.0
+      ],
+      [
+        0.0,
+        -0.5
+      ]
+    ],
+    "beta": 0.2,
+    "K_rounded": [
+      [
+        0.035,
+        0.12
+      ]
+    ],
+    "zero_cost": 10.460317460317462,
+    "zero_regret_numerical": 1.8590831688378024,
+    "candidate_regret_numerical": 11.0829560397307,
+    "apparent_improvement": -9.223872870892897,
+    "candidate_worst_theta": 3.141592653589793,
+    "candidate_worst_radius_fraction": 0.2501960754394531,
+    "zero_worst_theta": 0.6545422020650582,
+    "rational_circle_parameter": 0.3395,
+    "comparison_B": [
+      [
+        0.1586606803210282
+      ],
+      [
+        0.1217653009689891
+      ]
+    ],
+    "comparison_K": [
+      [
+        -0.4078557976221309,
+        -0.557225163311585
+      ]
+    ],
+    "attempts": [
+      {
+        "theta": 3.141592653589793,
+        "radial_fraction": 0.2501960754394531,
+        "gap": 11.0829560397307,
+        "success": true
+      },
+      {
+        "theta": 0.6797074419602986,
+        "radial_fraction": 1.0,
+        "gap": 2.430523143162924,
+        "success": true
+      },
+      {
+        "theta": 0.6797074159278347,
+        "radial_fraction": 1.0,
+        "gap": 2.4305231431629295,
+        "success": true
+      },
+      {
+        "theta": 0.6797074658653779,
+        "radial_fraction": 1.0,
+        "gap": 2.4305231431629277,
+        "success": true
+      },
+      {
+        "theta": 0.6797074552945168,
+        "radial_fraction": 1.0,
+        "gap": 2.4305231431629384,
+        "success": true
+      },
+      {
+        "theta": 0.6797074104230681,
+        "radial_fraction": 1.0,
+        "gap": 2.4305231431629313,
+        "success": true
+      },
+      {
+        "theta": 3.141592653589793,
+        "radial_fraction": 0.5001464843750001,
+        "gap": 3.427155121128779,
+        "success": true
+      },
+      {
+        "theta": 0.6797073695254345,
+        "radial_fraction": 1.0,
+        "gap": 2.4305231431629206,
+        "success": true
+      },
+      {
+        "theta": 0.67970744887267,
+        "radial_fraction": 1.0,
+        "gap": 2.4305231431629224,
+        "success": true
+      },
+      {
+        "theta": 0.6797074881089353,
+        "radial_fraction": 1.0,
+        "gap": 2.4305231431629295,
+        "success": true
+      },
+      {
+        "theta": 0.6797074523288141,
+        "radial_fraction": 1.0,
+        "gap": 2.430523143162926,
+        "success": true
+      },
+      {
+        "theta": 0.6797074871224374,
+        "radial_fraction": 1.0,
+        "gap": 2.4305231431629313,
+        "success": true
+      }
+    ],
+    "status": "Exploratory continuous optimization plus grid, not a universal certificate."
+  },
+  {
+    "A": [
+      [
+        0.8,
+        2.0
+      ],
+      [
+        0.0,
+        -0.5
+      ]
+    ],
+    "beta": 1.0,
+    "K_rounded": [
+      [
+        0.008,
+        -0.011
+      ]
+    ],
+    "zero_cost": 10.460317460317462,
+    "zero_regret_numerical": 6.121645903165321,
+    "candidate_regret_numerical": 6.956209562932284,
+    "apparent_improvement": -0.834563659766963,
+    "candidate_worst_theta": 3.141592653589793,
+    "candidate_worst_radius_fraction": 0.975,
+    "zero_worst_theta": 3.141592653589793,
+    "rational_circle_parameter": 1.633123935319537e+16,
+    "comparison_B": [
+      [
+        -1.0
+      ],
+      [
+        1.2246467991473532e-16
+      ]
+    ],
+    "comparison_K": [
+      [
+        0.46244047484066875,
+        0.9891522957853981
+      ]
+    ],
+    "attempts": [
+      {
+        "theta": 3.141592653589793,
+        "radial_fraction": 0.975,
+        "gap": 6.956209562932284,
+        "success": true
+      },
+      {
+        "theta": 6.179021472438339,
+        "radial_fraction": 1.0,
+        "gap": 5.931839372118119,
+        "success": true
+      },
+      {
+        "theta": 6.179021487181744,
+        "radial_fraction": 1.0,
+        "gap": 5.931839372118122,
+        "success": true
+      },
+      {
+        "theta": 6.179021486132617,
+        "radial_fraction": 1.0,
+        "gap": 5.931839372118124,
+        "success": true
+      },
+      {
+        "theta": 6.179021498944298,
+        "radial_fraction": 1.0,
+        "gap": 5.931839372118123,
+        "success": true
+      },
+      {
+        "theta": 6.17902149694012,
+        "radial_fraction": 1.0,
+        "gap": 5.931839372118123,
+        "success": true
+      },
+      {
+        "theta": 6.179021507575803,
+        "radial_fraction": 1.0,
+        "gap": 5.931839372118123,
+        "success": true
+      },
+      {
+        "theta": 6.179021486993656,
+        "radial_fraction": 1.0,
+        "gap": 5.931839372118122,
+        "success": true
+      },
+      {
+        "theta": 6.179021492190013,
+        "radial_fraction": 1.0,
+        "gap": 5.931839372118124,
+        "success": true
+      },
+      {
+        "theta": 6.179021493104912,
+        "radial_fraction": 1.0,
+        "gap": 5.931839372118123,
+        "success": true
+      },
+      {
+        "theta": 6.1790214848251415,
+        "radial_fraction": 1.0,
+        "gap": 5.931839372118122,
+        "success": true
+      },
+      {
+        "theta": 6.179021489824649,
+        "radial_fraction": 1.0,
+        "gap": 5.931839372118123,
+        "success": true
+      }
+    ],
+    "status": "Exploratory continuous optimization plus grid, not a universal certificate."
+  },
+  {
+    "A": [
+      [
+        0.8,
+        2.0
+      ],
+      [
+        0.0,
+        -0.5
+      ]
+    ],
+    "beta": 3.0,
+    "K_rounded": [
+      [
+        0.0008,
+        -0.0033
+      ]
+    ],
+    "zero_cost": 10.460317460317462,
+    "zero_regret_numerical": 7.923473482539657,
+    "candidate_regret_numerical": 9.6180381379091,
+    "apparent_improvement": -1.694564655369443,
+    "candidate_worst_theta": 3.141592653589793,
+    "candidate_worst_radius_fraction": 0.5000488281279103,
+    "zero_worst_theta": 2.932405554182874,
+    "rational_circle_parameter": 9.5259,
+    "comparison_B": [
+      [
+        -2.934599751598673
+      ],
+      [
+        0.6229962262461997
+      ]
+    ],
+    "comparison_K": [
+      [
+        0.23922465279624958,
+        0.620127391292048
+      ]
+    ],
+    "attempts": [
+      {
+        "theta": 2.9264423431260562,
+        "radial_fraction": 1.0,
+        "gap": 7.925210767914096,
+        "success": true
+      },
+      {
+        "theta": 2.9264423426506045,
+        "radial_fraction": 1.0,
+        "gap": 7.925210767914097,
+        "success": true
+      },
+      {
+        "theta": 6.080006010392049,
+        "radial_fraction": 1.0,
+        "gap": 7.923377440439477,
+        "success": true
+      },
+      {
+        "theta": 6.080006014195632,
+        "radial_fraction": 1.0,
+        "gap": 7.923377440439478,
+        "success": true
+      },
+      {
+        "theta": 2.926442351201668,
+        "radial_fraction": 1.0,
+        "gap": 7.9252107679140975,
+        "success": true
+      },
+      {
+        "theta": 2.9264423525107963,
+        "radial_fraction": 1.0,
+        "gap": 7.925210767914096,
+        "success": true
+      },
+      {
+        "theta": 3.141592653589793,
+        "radial_fraction": 0.5000488281279103,
+        "gap": 9.6180381379091,
+        "success": true
+      },
+      {
+        "theta": 6.080006018840397,
+        "radial_fraction": 1.0,
+        "gap": 7.923377440439481,
+        "success": true
+      },
+      {
+        "theta": 6.080006010949294,
+        "radial_fraction": 1.0,
+        "gap": 7.923377440439477,
+        "success": true
+      },
+      {
+        "theta": 2.9264423431443403,
+        "radial_fraction": 1.0,
+        "gap": 7.925210767914098,
+        "success": true
+      },
+      {
+        "theta": 2.926442329630635,
+        "radial_fraction": 1.0,
+        "gap": 7.925210767914098,
+        "success": true
+      },
+      {
+        "theta": 6.080006009148564,
+        "radial_fraction": 1.0,
+        "gap": 7.923377440439477,
+        "success": true
+      }
+    ],
+    "status": "Exploratory continuous optimization plus grid, not a universal certificate."
+  }
+]

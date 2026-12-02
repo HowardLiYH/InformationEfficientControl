@@ -1,0 +1,1766 @@
+[
+  {
+    "name": "diagonal",
+    "A": [
+      [
+        0.9,
+        0.0
+      ],
+      [
+        0.0,
+        0.2
+      ]
+    ],
+    "beta": 0.2,
+    "grid_plants": 193,
+    "zero_cost": 6.30482456140351,
+    "zero_regret_grid_lower_bound": 1.7981555539133875,
+    "best_grid_value": 1.7981555539133875,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 812,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 1.7981555539133875,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 53
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          0.0
+        ],
+        "K": [
+          -4.137511337656939e-14,
+          -2.3379893217615335e-07
+        ],
+        "objective_grid": 1.798155553913876,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.0,
+          0.16666666666666669
+        ],
+        "K": [
+          1.827125799289985e-15,
+          -6.495122690414062e-08
+        ],
+        "objective_grid": 1.7981555539134089,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 80
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          0.16666666666666669
+        ],
+        "K": [
+          -1.8170492495940553e-15,
+          2.4748134144865534e-08
+        ],
+        "objective_grid": 1.7981555539134035,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          -0.16666666666666669
+        ],
+        "K": [
+          -1.8170492495940553e-15,
+          -2.4748134144865534e-08
+        ],
+        "objective_grid": 1.7981555539134035,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "diagonal",
+    "A": [
+      [
+        0.9,
+        0.0
+      ],
+      [
+        0.0,
+        0.2
+      ]
+    ],
+    "beta": 1.0,
+    "grid_plants": 193,
+    "zero_cost": 6.30482456140351,
+    "zero_regret_grid_lower_bound": 3.779257992058194,
+    "best_grid_value": 3.779257992058194,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 818,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 3.779257992058194,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 49
+      },
+      {
+        "start": [
+          0.1,
+          0.0
+        ],
+        "K": [
+          6.7980211116803745e-15,
+          7.990124062539944e-08
+        ],
+        "objective_grid": 3.7792579920585903,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.0,
+          0.1
+        ],
+        "K": [
+          -2.0113252163933157e-15,
+          -2.493148524529029e-08
+        ],
+        "objective_grid": 3.779257992058299,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 82
+      },
+      {
+        "start": [
+          0.1,
+          0.1
+        ],
+        "K": [
+          -8.170609540807732e-09,
+          1.0692942968201223e-05
+        ],
+        "objective_grid": 3.7792584004782093,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.1,
+          -0.1
+        ],
+        "K": [
+          -8.170609540807732e-09,
+          -1.0692942968201223e-05
+        ],
+        "objective_grid": 3.7792584004782093,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "diagonal",
+    "A": [
+      [
+        0.9,
+        0.0
+      ],
+      [
+        0.0,
+        0.2
+      ]
+    ],
+    "beta": 3.0,
+    "grid_plants": 193,
+    "zero_cost": 6.30482456140351,
+    "zero_regret_grid_lower_bound": 4.181542043258387,
+    "best_grid_value": 4.181542043258387,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 771,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 4.181542043258387,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 53
+      },
+      {
+        "start": [
+          0.05,
+          0.0
+        ],
+        "K": [
+          -8.410780880996938e-13,
+          -1.994703472362936e-07
+        ],
+        "objective_grid": 4.181542043387062,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.0,
+          0.05
+        ],
+        "K": [
+          7.111262309185475e-15,
+          4.358077193400948e-09
+        ],
+        "objective_grid": 4.18154204325945,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 73
+      },
+      {
+        "start": [
+          0.05,
+          0.05
+        ],
+        "K": [
+          6.026086169351514e-15,
+          4.501937208924121e-08
+        ],
+        "objective_grid": 4.1815420432594355,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 90
+      },
+      {
+        "start": [
+          0.05,
+          -0.05
+        ],
+        "K": [
+          6.026086169351514e-15,
+          -4.501937208924121e-08
+        ],
+        "objective_grid": 4.1815420432594355,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 90
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "triangular",
+    "A": [
+      [
+        0.8,
+        2.0
+      ],
+      [
+        0.0,
+        -0.5
+      ]
+    ],
+    "beta": 0.2,
+    "grid_plants": 193,
+    "zero_cost": 10.460317460317462,
+    "zero_regret_grid_lower_bound": 1.859083167060458,
+    "best_grid_value": 1.859083167060458,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 830,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 1.8590831670604597,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 49
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          0.0
+        ],
+        "K": [
+          1.9321125357623585e-08,
+          -1.614380575915175e-07
+        ],
+        "objective_grid": 1.8590831670643002,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.0,
+          0.16666666666666669
+        ],
+        "K": [
+          -1.011138492684147e-09,
+          8.44844382723181e-09
+        ],
+        "objective_grid": 1.8590831670604757,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 92
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          0.16666666666666669
+        ],
+        "K": [
+          1.0031399200948763e-09,
+          -8.381327424144663e-09
+        ],
+        "objective_grid": 1.8590831670607866,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          -0.16666666666666669
+        ],
+        "K": [
+          1.4213846077587276e-07,
+          -1.1876196620351398e-06
+        ],
+        "objective_grid": 1.8590831670650356,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "triangular",
+    "A": [
+      [
+        0.8,
+        2.0
+      ],
+      [
+        0.0,
+        -0.5
+      ]
+    ],
+    "beta": 1.0,
+    "grid_plants": 193,
+    "zero_cost": 10.460317460317462,
+    "zero_regret_grid_lower_bound": 5.7664662084510505,
+    "best_grid_value": 5.7664662084510505,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 831,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 5.766466208451052,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 52
+      },
+      {
+        "start": [
+          0.1,
+          0.0
+        ],
+        "K": [
+          3.010236414740554e-08,
+          -1.357376872644323e-07
+        ],
+        "objective_grid": 5.766466208451988,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.0,
+          0.1
+        ],
+        "K": [
+          -9.632000408086645e-10,
+          4.343268229470573e-09
+        ],
+        "objective_grid": 5.766466208451092,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 93
+      },
+      {
+        "start": [
+          0.1,
+          0.1
+        ],
+        "K": [
+          -5.332365796335722e-09,
+          2.4044717310766774e-08
+        ],
+        "objective_grid": 5.76646620845116,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 96
+      },
+      {
+        "start": [
+          0.1,
+          -0.1
+        ],
+        "K": [
+          -3.6547719010389773e-07,
+          1.6480953586628743e-06
+        ],
+        "objective_grid": 5.766466208990634,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "triangular",
+    "A": [
+      [
+        0.8,
+        2.0
+      ],
+      [
+        0.0,
+        -0.5
+      ]
+    ],
+    "beta": 3.0,
+    "grid_plants": 193,
+    "zero_cost": 10.460317460317462,
+    "zero_regret_grid_lower_bound": 7.9223297153855725,
+    "best_grid_value": 7.9223297153855725,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 788,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 7.922329715385574,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 50
+      },
+      {
+        "start": [
+          0.05,
+          0.0
+        ],
+        "K": [
+          9.088288217651e-09,
+          -3.758388066867125e-08
+        ],
+        "objective_grid": 7.922329715385734,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 93
+      },
+      {
+        "start": [
+          0.0,
+          0.05
+        ],
+        "K": [
+          -3.736680447968338e-08,
+          1.545273739973869e-07
+        ],
+        "objective_grid": 7.922329715387594,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 82
+      },
+      {
+        "start": [
+          0.05,
+          0.05
+        ],
+        "K": [
+          5.389518377458084e-09,
+          -2.2287846662662142e-08
+        ],
+        "objective_grid": 7.922329715386896,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.05,
+          -0.05
+        ],
+        "K": [
+          5.626055209417805e-07,
+          -2.326605272710263e-06
+        ],
+        "objective_grid": 7.922329715752152,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 92
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "rotation",
+    "A": [
+      [
+        0.0,
+        -0.9
+      ],
+      [
+        0.9,
+        0.0
+      ]
+    ],
+    "beta": 0.2,
+    "grid_plants": 193,
+    "zero_cost": 10.526315789473687,
+    "zero_regret_grid_lower_bound": 2.508267363053248,
+    "best_grid_value": 2.508267363053248,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 625,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 2.5082673630532497,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 38
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          0.0
+        ],
+        "K": [
+          2.912071662428601e-10,
+          8.78030879857631e-10
+        ],
+        "objective_grid": 2.5082673722779614,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 78
+      },
+      {
+        "start": [
+          0.0,
+          0.16666666666666669
+        ],
+        "K": [
+          8.78030879857631e-10,
+          2.912071662428601e-10
+        ],
+        "objective_grid": 2.5082673722779703,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 78
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          0.16666666666666669
+        ],
+        "K": [
+          -7.319261870368057e-10,
+          9.04587881370991e-10
+        ],
+        "objective_grid": 2.5082673746532365,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 66
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          -0.16666666666666669
+        ],
+        "K": [
+          -7.319261870368057e-10,
+          -9.04587881370991e-10
+        ],
+        "objective_grid": 2.508267374653233,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 66
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "rotation",
+    "A": [
+      [
+        0.0,
+        -0.9
+      ],
+      [
+        0.9,
+        0.0
+      ]
+    ],
+    "beta": 1.0,
+    "grid_plants": 193,
+    "zero_cost": 10.526315789473687,
+    "zero_regret_grid_lower_bound": 6.699228951699618,
+    "best_grid_value": 6.699228951699618,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 641,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 6.69922895169962,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 43
+      },
+      {
+        "start": [
+          0.1,
+          0.0
+        ],
+        "K": [
+          1.3519861460345677e-10,
+          -2.1220013574946124e-10
+        ],
+        "objective_grid": 6.699228964242291,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 76
+      },
+      {
+        "start": [
+          0.0,
+          0.1
+        ],
+        "K": [
+          -2.1220013574946124e-10,
+          1.3519861460345677e-10
+        ],
+        "objective_grid": 6.699228964242288,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 76
+      },
+      {
+        "start": [
+          0.1,
+          0.1
+        ],
+        "K": [
+          7.404356388732267e-11,
+          2.2817395163671567e-10
+        ],
+        "objective_grid": 6.6992289636596585,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 69
+      },
+      {
+        "start": [
+          0.1,
+          -0.1
+        ],
+        "K": [
+          7.404356388732267e-11,
+          -2.2817395163671567e-10
+        ],
+        "objective_grid": 6.699228963659657,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 69
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "rotation",
+    "A": [
+      [
+        0.0,
+        -0.9
+      ],
+      [
+        0.9,
+        0.0
+      ]
+    ],
+    "beta": 3.0,
+    "grid_plants": 193,
+    "zero_cost": 10.526315789473687,
+    "zero_regret_grid_lower_bound": 7.562511538188503,
+    "best_grid_value": 7.562511538188503,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 632,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 7.562511538188505,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 46
+      },
+      {
+        "start": [
+          0.05,
+          0.0
+        ],
+        "K": [
+          1.1296883378390709e-10,
+          2.0355136385868115e-11
+        ],
+        "objective_grid": 7.562511555356203,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 68
+      },
+      {
+        "start": [
+          0.0,
+          0.05
+        ],
+        "K": [
+          2.0355136385868115e-11,
+          1.1296883378390709e-10
+        ],
+        "objective_grid": 7.562511555356204,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 68
+      },
+      {
+        "start": [
+          0.05,
+          0.05
+        ],
+        "K": [
+          2.8465685071042604e-11,
+          3.5838969596903154e-11
+        ],
+        "objective_grid": 7.562511545033745,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 73
+      },
+      {
+        "start": [
+          0.05,
+          -0.05
+        ],
+        "K": [
+          -5.591077730871519e-11,
+          9.687504373052365e-11
+        ],
+        "objective_grid": 7.562511554919766,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 70
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "sheared_rotation",
+    "A": [
+      [
+        1.6,
+        -4.0
+      ],
+      [
+        0.8,
+        -1.6
+      ]
+    ],
+    "beta": 0.2,
+    "grid_plants": 193,
+    "zero_cost": 40.24390243902438,
+    "zero_regret_grid_lower_bound": 10.828322421203342,
+    "best_grid_value": 10.828322421203065,
+    "best_K": [
+      -4.4927201129220544e-08,
+      1.0846385666951503e-07
+    ],
+    "apparent_improvement": 2.7711166694643907e-13,
+    "evaluations": 847,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 10.828322421203378,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 49
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          0.0
+        ],
+        "K": [
+          -1.125717100366352e-07,
+          2.71759101908092e-07
+        ],
+        "objective_grid": 10.828322421610341,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.0,
+          0.16666666666666669
+        ],
+        "K": [
+          1.4335006715962527e-08,
+          -3.460775116378634e-08
+        ],
+        "objective_grid": 10.828322421204032,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          0.16666666666666669
+        ],
+        "K": [
+          -4.4927201129220544e-08,
+          1.0846385666951503e-07
+        ],
+        "objective_grid": 10.828322421203065,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 99
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          -0.16666666666666669
+        ],
+        "K": [
+          -1.2260821748658438e-07,
+          2.960018480361064e-07
+        ],
+        "objective_grid": 10.828322421221461,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "sheared_rotation",
+    "A": [
+      [
+        1.6,
+        -4.0
+      ],
+      [
+        0.8,
+        -1.6
+      ]
+    ],
+    "beta": 1.0,
+    "grid_plants": 193,
+    "zero_cost": 40.24390243902438,
+    "zero_regret_grid_lower_bound": 25.93627754612197,
+    "best_grid_value": 25.93627754612197,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 777,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 25.936277546122007,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 46
+      },
+      {
+        "start": [
+          0.1,
+          0.0
+        ],
+        "K": [
+          5.20338323624142e-09,
+          2.155328344744019e-09
+        ],
+        "objective_grid": 25.936277546122636,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 80
+      },
+      {
+        "start": [
+          0.0,
+          0.1
+        ],
+        "K": [
+          -4.860422661062018e-08,
+          -2.01325470150904e-08
+        ],
+        "objective_grid": 25.936277546122383,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 83
+      },
+      {
+        "start": [
+          0.1,
+          0.1
+        ],
+        "K": [
+          7.551933995782596e-08,
+          3.1281108822928847e-08
+        ],
+        "objective_grid": 25.936277546122582,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.1,
+          -0.1
+        ],
+        "K": [
+          5.112178101539312e-07,
+          2.1175346690935234e-07
+        ],
+        "objective_grid": 25.936277546141827,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "sheared_rotation",
+    "A": [
+      [
+        1.6,
+        -4.0
+      ],
+      [
+        0.8,
+        -1.6
+      ]
+    ],
+    "beta": 3.0,
+    "grid_plants": 193,
+    "zero_cost": 40.24390243902438,
+    "zero_regret_grid_lower_bound": 35.99737043519351,
+    "best_grid_value": 35.99737043519351,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 743,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 35.997370435193545,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 46
+      },
+      {
+        "start": [
+          0.05,
+          0.0
+        ],
+        "K": [
+          -5.443508117172159e-08,
+          -2.2548110427679687e-08
+        ],
+        "objective_grid": 35.99737043522197,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 77
+      },
+      {
+        "start": [
+          0.0,
+          0.05
+        ],
+        "K": [
+          -2.3175940939845003e-08,
+          -9.599728404277838e-09
+        ],
+        "objective_grid": 35.99737043519843,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 90
+      },
+      {
+        "start": [
+          0.05,
+          0.05
+        ],
+        "K": [
+          -1.4595080160855052e-08,
+          -6.045525421139554e-09
+        ],
+        "objective_grid": 35.997370435197396,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 94
+      },
+      {
+        "start": [
+          0.05,
+          -0.05
+        ],
+        "K": [
+          -2.568075213040536e-07,
+          -1.0637232236090757e-07
+        ],
+        "objective_grid": 35.99737043527073,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 83
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "coupled",
+    "A": [
+      [
+        0.8,
+        2.0
+      ],
+      [
+        -0.3,
+        0.2
+      ]
+    ],
+    "beta": 0.2,
+    "grid_plants": 193,
+    "zero_cost": 19.6955250444953,
+    "zero_regret_grid_lower_bound": 6.511864044815496,
+    "best_grid_value": 6.511864044815493,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 3.552713678800501e-15,
+    "evaluations": 805,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 6.511864044815493,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 46
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          0.0
+        ],
+        "K": [
+          -4.137688409841341e-08,
+          -5.629122997819054e-08
+        ],
+        "objective_grid": 6.511864044815582,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.0,
+          0.16666666666666669
+        ],
+        "K": [
+          2.752751630677554e-07,
+          3.7449987499016044e-07
+        ],
+        "objective_grid": 6.511864044837321,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          0.16666666666666669
+        ],
+        "K": [
+          1.7078669394092988e-08,
+          2.3234679518806955e-08
+        ],
+        "objective_grid": 6.5118640448157485,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 85
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          -0.16666666666666669
+        ],
+        "K": [
+          3.967901166791995e-08,
+          5.398134746978517e-08
+        ],
+        "objective_grid": 6.511864044815699,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "coupled",
+    "A": [
+      [
+        0.8,
+        2.0
+      ],
+      [
+        -0.3,
+        0.2
+      ]
+    ],
+    "beta": 1.0,
+    "grid_plants": 193,
+    "zero_cost": 19.6955250444953,
+    "zero_regret_grid_lower_bound": 14.524226461980845,
+    "best_grid_value": 14.524226461980842,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 3.552713678800501e-15,
+    "evaluations": 808,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 14.524226461980842,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 51
+      },
+      {
+        "start": [
+          0.1,
+          0.0
+        ],
+        "K": [
+          -8.556268866711394e-08,
+          6.932143260206716e-09
+        ],
+        "objective_grid": 14.5242264619832,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 92
+      },
+      {
+        "start": [
+          0.0,
+          0.1
+        ],
+        "K": [
+          -1.8929954075875838e-08,
+          1.534007417930645e-09
+        ],
+        "objective_grid": 14.52422646199523,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.1,
+          0.1
+        ],
+        "K": [
+          1.6940279912544644e-08,
+          -1.3724740346524417e-09
+        ],
+        "objective_grid": 14.524226461981193,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.1,
+          -0.1
+        ],
+        "K": [
+          1.2916626168093415e-07,
+          -1.0464965039574122e-08
+        ],
+        "objective_grid": 14.524226461984565,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 84
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "coupled",
+    "A": [
+      [
+        0.8,
+        2.0
+      ],
+      [
+        -0.3,
+        0.2
+      ]
+    ],
+    "beta": 3.0,
+    "grid_plants": 193,
+    "zero_cost": 19.6955250444953,
+    "zero_regret_grid_lower_bound": 17.046190233191112,
+    "best_grid_value": 17.04619023319111,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 3.552713678800501e-15,
+    "evaluations": 798,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 17.04619023319111,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 51
+      },
+      {
+        "start": [
+          0.05,
+          0.0
+        ],
+        "K": [
+          3.0347046782171275e-08,
+          -1.6983093128399693e-08
+        ],
+        "objective_grid": 17.046190233195347,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 90
+      },
+      {
+        "start": [
+          0.0,
+          0.05
+        ],
+        "K": [
+          2.8117963147978736e-08,
+          -1.5735695113754018e-08
+        ],
+        "objective_grid": 17.046190233194388,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 95
+      },
+      {
+        "start": [
+          0.05,
+          0.05
+        ],
+        "K": [
+          1.5647581288555334e-07,
+          -8.756865086669831e-08
+        ],
+        "objective_grid": 17.04619023319959,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.05,
+          -0.05
+        ],
+        "K": [
+          6.347536303242625e-08,
+          -3.5522721889537206e-08
+        ],
+        "objective_grid": 17.046190233194256,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 84
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "near_boundary",
+    "A": [
+      [
+        0.98,
+        1.0
+      ],
+      [
+        0.0,
+        0.4
+      ]
+    ],
+    "beta": 0.2,
+    "grid_plants": 193,
+    "zero_cost": 95.27037290195167,
+    "zero_regret_grid_lower_bound": 84.47601550177647,
+    "best_grid_value": 84.47601550177647,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 796,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 84.47601550177647,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 52
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          0.0
+        ],
+        "K": [
+          -2.6834234638759744e-05,
+          0.0009099844430930311
+        ],
+        "objective_grid": 84.47602466426561,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 66
+      },
+      {
+        "start": [
+          0.0,
+          0.16666666666666669
+        ],
+        "K": [
+          7.820714285084386e-10,
+          -2.652108926479148e-08
+        ],
+        "objective_grid": 84.47601550177707,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          0.16666666666666669
+        ],
+        "K": [
+          8.720798889195123e-09,
+          -2.957358419132749e-07
+        ],
+        "objective_grid": 84.47601550188112,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.16666666666666669,
+          -0.16666666666666669
+        ],
+        "K": [
+          3.5982653150781365e-09,
+          -1.220229677690579e-07
+        ],
+        "objective_grid": 84.47601550182966,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "near_boundary",
+    "A": [
+      [
+        0.98,
+        1.0
+      ],
+      [
+        0.0,
+        0.4
+      ]
+    ],
+    "beta": 1.0,
+    "grid_plants": 193,
+    "zero_cost": 95.27037290195167,
+    "zero_regret_grid_lower_bound": 91.87583424290446,
+    "best_grid_value": 91.87583424290446,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 831,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 91.87583424290446,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 51
+      },
+      {
+        "start": [
+          0.1,
+          0.0
+        ],
+        "K": [
+          1.2006274182024825e-06,
+          -4.090911572281647e-05
+        ],
+        "objective_grid": 91.87583522467399,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.0,
+          0.1
+        ],
+        "K": [
+          -1.4201569728616199e-09,
+          4.839363915215571e-08
+        ],
+        "objective_grid": 91.87583424295008,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 92
+      },
+      {
+        "start": [
+          0.1,
+          0.1
+        ],
+        "K": [
+          -5.326683383079907e-08,
+          1.8151276203426515e-06
+        ],
+        "objective_grid": 91.87583424369001,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.1,
+          -0.1
+        ],
+        "K": [
+          4.602623631466372e-10,
+          -1.5683920414790384e-08
+        ],
+        "objective_grid": 91.87583424291012,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  },
+  {
+    "name": "near_boundary",
+    "A": [
+      [
+        0.98,
+        1.0
+      ],
+      [
+        0.0,
+        0.4
+      ]
+    ],
+    "beta": 3.0,
+    "grid_plants": 193,
+    "zero_cost": 95.27037290195167,
+    "zero_regret_grid_lower_bound": 92.97731653477501,
+    "best_grid_value": 92.97731653477501,
+    "best_K": [
+      0.0,
+      0.0
+    ],
+    "apparent_improvement": 0.0,
+    "evaluations": 825,
+    "attempts": [
+      {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "K": [
+          0.0,
+          0.0
+        ],
+        "objective_grid": 92.97731653477501,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 52
+      },
+      {
+        "start": [
+          0.05,
+          0.0
+        ],
+        "K": [
+          1.5433361493186213e-08,
+          -5.275763538559032e-07
+        ],
+        "objective_grid": 92.97731685199935,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.0,
+          0.05
+        ],
+        "K": [
+          2.1302766490226815e-09,
+          -7.274031780173005e-08
+        ],
+        "objective_grid": 92.97731653479777,
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "iterations": 84
+      },
+      {
+        "start": [
+          0.05,
+          0.05
+        ],
+        "K": [
+          8.678099352449043e-08,
+          -2.963204904881296e-06
+        ],
+        "objective_grid": 92.97731655099362,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      },
+      {
+        "start": [
+          0.05,
+          -0.05
+        ],
+        "K": [
+          -3.3160444665886918e-09,
+          1.1322997736295641e-07
+        ],
+        "objective_grid": 92.97731653508022,
+        "success": false,
+        "message": "Maximum number of iterations has been exceeded.",
+        "iterations": 100
+      }
+    ],
+    "reference": "Unbalanced DARE with independent residual and Lyapunov cost checks for every plant.",
+    "interpretation": "Exploratory grid values only; absence of improvement is not proof, and improvement would require continuum validation."
+  }
+]

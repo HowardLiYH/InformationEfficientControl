@@ -6,15 +6,29 @@ Principal research workspace for Yuhao Li's study of how much information a phys
 
 ## Scientific status
 
-**R2B satisfactory-control reproduction complete for scientific review · 2026-12-01 · private repository.**
+**R3A mathematical investigation complete for scientific review · 2026-12-01 · private repository.**
 
-R1 is accepted at [`adccb3c8962847cced188996b493b25aa73e540b`](https://github.com/HowardLiYH/InformationEfficientControl/tree/adccb3c8962847cced188996b493b25aa73e540b), and R2A at [`26ed94a42c3fb012acc00baefc7c62cac9055e92`](https://github.com/HowardLiYH/InformationEfficientControl/tree/26ed94a42c3fb012acc00baefc7c62cac9055e92). Their evidence and all historical stopping decisions are preserved. **No novel algorithm, original theorem or verified new contribution is claimed.**
+R1 is accepted at [`adccb3c8962847cced188996b493b25aa73e540b`](https://github.com/HowardLiYH/InformationEfficientControl/tree/adccb3c8962847cced188996b493b25aa73e540b), R2A at [`26ed94a42c3fb012acc00baefc7c62cac9055e92`](https://github.com/HowardLiYH/InformationEfficientControl/tree/26ed94a42c3fb012acc00baefc7c62cac9055e92), and R2B at [`ada7719325f573ee08e92eaab18d9aa08065e1dd`](https://github.com/HowardLiYH/InformationEfficientControl/tree/ada7719325f573ee08e92eaab18d9aa08065e1dd). Their scientific artifacts and all historical stopping decisions are preserved.
 
-R2B reconstructs established satisfactory-LQR and noisy common-storage H2 certificates, separates absolute performance from plant-wise excess cost and safety, and compares the relevant relative-performance prior art. **Zero new research questions are promoted.** The recommendation is a focused supervisor discussion about one physical requirement and the adequacy of existing methods; no automatic R2C or further foundational expansion.
+R3A investigates **data informativity for near-optimal control**. It derives exact passive-data regret radii in several cases, develops a full-actuation proof and a tight small-uncertainty result, and characterizes the exact robust gain domain for two states and one actuator. One finite-radius underactuated conjecture remains unresolved. Failed proof attempts, an exact symmetry counterexample and a numerical-reference failure are preserved. **No novel algorithm or verified new contribution is claimed; locally developed proofs and originality are separate questions.**
 
-Start with the [R2B scientific review](research/R2B_REVIEW.md), the [two-page supervisor brief](research/SUPERVISOR_DISCUSSION_BRIEF.pdf) ([Markdown](research/SUPERVISOR_DISCUSSION_BRIEF.md)), [current decision](decision.md) and [progress checklist](research/PROGRESS.md).
+Start with the [R3A scientific review](research/R3A_REVIEW.md), [researcher discussion guide](research/R3A_DISCUSSION_GUIDE.md), [decision](decision.md) and [progress](research/PROGRESS.md). The sustained research program continues in intent; execution stops after this bounded package for scientific review.
 
-## R2B study package
+## R3A research package
+
+| Material | Purpose |
+|---|---|
+| [Problem formulation](research/R3A_PROBLEM_FORMULATION.md) | Exact information, uncertainty, controller, objective and comparator contract; one conjecture C* |
+| [Derivations](mathematics/R3A/DERIVATIONS.md) | Fifteen sections: exact cases, proofs, bounds, stationarity, robust domain and the unresolved target |
+| [Counterexamples and failed attempts](mathematics/R3A/COUNTEREXAMPLES.md) | Mathematical refutations distinguished from numerical artifacts |
+| [Claim and conjecture register](mathematics/R3A/CONJECTURE_REGISTER.md) | Established consequences, local proofs, false statements and unresolved conjecture |
+| [Targeted novelty audit](literature/R3A_NOVELTY_AUDIT.md) / [source pins](literature/R3A_SOURCE_MANIFEST.json) | Closest theorem assumptions, reading limits, nine new primary PDFs and 21 targeted searches |
+| [Linear representation connection](mathematics/R3A/LINEAR_REPRESENTATIONS.md) | Conditional state sufficiency, regret-preserving reduction, uncertainty and constraint conditions; named latent-control prior art |
+| [Evidence](results/R3A/README.md) / [resource ledger](results/R3A/RESOURCE_LEDGER.md) | 13 final tests passed; 16.648416 scientific CPU seconds; seven runs retained, first two invalid for inference |
+
+The representation appendix introduces no encoder, decoder, training or separate architecture branch. The selected mathematical problem need not produce a new algorithm to be worth understanding. A failed conjecture should be analyzed and refined within the same question, not treated as automatic abandonment of the research direction.
+
+## Accepted R2B study package
 
 | Material | Purpose |
 |---|---|
@@ -65,12 +79,12 @@ The [bibliography](literature/REFERENCES.bib) and [source fingerprints](literatu
 
 Learning Allocation and Options A–D remain concluded and unchanged. The [snapshot index](references/HISTORICAL_SNAPSHOTS.md) provides exact commits, comparative findings and links to reusable numerical infrastructure. Their complete experimental archives are not copied.
 
-The completed [Joint Problem Discovery Report — PDF](reports/joint-review/Joint_Problem_Discovery_Report.pdf) and [HTML](reports/joint-review/Joint_Problem_Discovery_Report.html) are preserved byte-for-byte. It includes the application and benchmark review, initially safe-control-gym and PDEControlGym. Later R1, R2A and R2B findings are recorded separately. [R2B preservation verification](results/R2B/historical_preservation.json) confirms seven pinned trees and the prior worktree states; the original R1 verification is retained.
+The completed [Joint Problem Discovery Report — PDF](reports/joint-review/Joint_Problem_Discovery_Report.pdf) and [HTML](reports/joint-review/Joint_Problem_Discovery_Report.html) are preserved byte-for-byte. It includes the application and benchmark review, initially safe-control-gym and PDEControlGym. Later phase findings are recorded separately. [R3A preservation verification](results/R3A/historical_preservation.json) confirms seven pinned trees and the prior worktree states; the original R1 verification is retained.
 
 ## Governance and claim discipline
 
-The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The [R2B authorization](governance/R2B_AUTHORIZATION.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern the current phase. The accepted [R2A authorization](governance/R2A_AUTHORIZATION.md) remains preserved. The accepted [R1 authorization](governance/R1_AUTHORIZATION.md) and [contemporary amendment](governance/R1_AMENDMENT.md) remain part of its history. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
+The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The [R3A authorization](governance/R3A_AUTHORIZATION.md), [sustained-research amendment](governance/R3A_AMENDMENT.md), [latent-connection amendment](governance/R3A_LATENT_CONNECTION_AMENDMENT.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern the current phase. The [R2B authorization](governance/R2B_AUTHORIZATION.md) remains preserved. The accepted [R2A authorization](governance/R2A_AUTHORIZATION.md) remains preserved. The accepted [R1 authorization](governance/R1_AUTHORIZATION.md) and [contemporary amendment](governance/R1_AMENDMENT.md) remain part of its history. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
 
 Use separate labels for **established mathematics**, **educational derivations**, **verified arithmetic fixtures**, **reproduced published experiments**, **original hypotheses**, **unproved conjectures** and **verified new contributions**. Passing a fixture is not a new theorem or a full reproduction.
 
-R1 permitted reading, derivation and small fixtures within 600 scientific CPU-seconds, one configured numerical thread and one worker. No training, candidate algorithms, broad benchmark campaign or historical continuation was performed. R2A separately authorized the bounded proof and certificate work documented above. R2B separately authorized the bounded performance-certificate work above under its own 600-second ceiling. Full published-experiment reproduction and any extension beyond R2B require separate authorization. Stop for scientific review. Public release remains subject to later scientific and author review.
+R1 permitted reading, derivation and small fixtures within 600 scientific CPU-seconds, one configured numerical thread and one worker. No training, candidate algorithms, broad benchmark campaign or historical continuation was performed. R2A separately authorized the bounded proof and certificate work documented above. R2B separately authorized the bounded performance-certificate work above under its own 600-second ceiling. R3A separately authorized this bounded exploratory mathematical phase under its own 600-second ceiling, one worker and configured numerical thread limits of one. Further execution, full published-experiment reproduction or algorithm development requires subsequent authorization. Stop for scientific review. Public release remains subject to later scientific and author review.
