@@ -6,6 +6,8 @@
 - LGP2-04: choose three complete cells, pairs23–25, before new outcomes from LGP1 measured runtime; no outcome-based replacements. Document stated training-range overlap and missing artifact membership/seed/goal fields.
 - LGP2-05: source and independent fusion checks pass; adapted P0/P1/P2 initialization matches official arithmetic, inherited CEM recurrence is unchanged and old-context P0 reproduces every sampled/mean score and action. Freeze before deployment.
 
+- LGP2-06: first complete prospective cell, pair23: P0 fails200 actions (terminal M12.536); P1 succeeds at128 (M0.862); P2 fails200 (M9.103). Preserve the cell and continue the two remaining fixed cells without tuning or an intermediate review gate. Cumulative science422.859566 CPU seconds.
+
 ## Preserved LGP1 decisions
 
 # LGP1 continuous cycle — 2026-12-02
