@@ -1,0 +1,156 @@
+{
+  "classification": "synthetic conformance fixture; no physical-control inference",
+  "nodes": [
+    [
+      0.8,
+      0.0
+    ],
+    [
+      0.82,
+      0.0
+    ],
+    [
+      0.84,
+      0.0
+    ],
+    [
+      0.86,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.8660254037844387,
+      0.49999999999999994
+    ],
+    [
+      0.5000000000000001,
+      0.8660254037844386
+    ],
+    [
+      6.123233995736766e-17,
+      1.0
+    ],
+    [
+      -0.49999999999999983,
+      0.8660254037844387
+    ],
+    [
+      -0.8660254037844387,
+      0.49999999999999994
+    ],
+    [
+      -1.0,
+      1.2246467991473532e-16
+    ],
+    [
+      -0.8660254037844388,
+      -0.4999999999999998
+    ],
+    [
+      -0.5000000000000004,
+      -0.8660254037844384
+    ],
+    [
+      -1.8369701987210297e-16,
+      -1.0
+    ],
+    [
+      0.5000000000000001,
+      -0.8660254037844386
+    ],
+    [
+      0.8660254037844384,
+      -0.5000000000000004
+    ]
+  ],
+  "neighbors": 15,
+  "anchors": 4,
+  "bridge_edges": [],
+  "global_1_lipschitz_conjecture": "disproved for this published readout",
+  "witness": [
+    {
+      "epsilon": 0.01,
+      "query_distance": 0.02,
+      "source_cost_left": 0.9900000095367432,
+      "source_cost_right": 2.6100008487701416,
+      "exact_cost_left": 0.99,
+      "exact_cost_right": 2.6100000000000003,
+      "amplification": 81.00004196166992,
+      "source_vs_exact_max_error": 8.487701412818183e-07
+    },
+    {
+      "epsilon": 0.001,
+      "query_distance": 0.002,
+      "source_cost_left": 0.9990000128746033,
+      "source_cost_right": 2.6009764671325684,
+      "exact_cost_left": 0.999,
+      "exact_cost_right": 2.601,
+      "amplification": 800.9882271289825,
+      "source_vs_exact_max_error": 2.353286743161931e-05
+    },
+    {
+      "epsilon": 0.0001,
+      "query_distance": 0.0002,
+      "source_cost_left": 0.9998999834060669,
+      "source_cost_right": 2.5999999046325684,
+      "exact_cost_left": 0.9999,
+      "exact_cost_right": 2.6001000000000003,
+      "amplification": 8000.499606132507,
+      "source_vs_exact_max_error": 0.00010009536743194047
+    }
+  ],
+  "local_margin_checks": [
+    {
+      "query": [
+        0.32,
+        0.21
+      ],
+      "certified_radius": 0.019431199500902663,
+      "tested_error": 0.001,
+      "ratios": [
+        0.8364402885573385,
+        0.5495682232783405,
+        0.9407042257560949,
+        0.9404028330037284
+      ]
+    },
+    {
+      "query": [
+        -1.21,
+        0.13
+      ],
+      "certified_radius": 0.1002594663433296,
+      "tested_error": 0.001,
+      "ratios": [
+        0.8497023401261572,
+        0.5278150690086747,
+        0.08706630184995845,
+        0.09108304214056062
+      ]
+    },
+    {
+      "query": [
+        0.51,
+        -0.29
+      ],
+      "certified_radius": 0.007607537182382301,
+      "tested_error": 0.001,
+      "ratios": [
+        0.8694980438790356,
+        0.493657669638492,
+        0.12697079743839712,
+        0.12529342547384914
+      ]
+    }
+  ],
+  "count": {
+    "paired_source_records": 5400,
+    "source_files": 54,
+    "pair_summary_rows": 900,
+    "jump_pairs": 3,
+    "local_perturbations": 12
+  }
+}

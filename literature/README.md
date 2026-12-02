@@ -12,3 +12,9 @@ The three original R1 papers receive additional explanation in [PAPER_STUDY](../
 The [R2B targeted register](R2B_TARGETED_REVIEW.md) and [R2B source fingerprints](R2B_SOURCE_MANIFEST.json) record the completed satisfactory-control and relative-performance review. It supplements the frozen earlier audits, records nine inspected primary texts and explicitly limits proof/access coverage. No broad audit was repeated and no novel question is promoted.
 
 The [R3A novelty audit](R3A_NOVELTY_AUDIT.md) and [source fingerprints](R3A_SOURCE_MANIFEST.json) cover the focused regret-radius investigation and the user-requested conditional representation connection. They record theorem-level overlap, selected proof reading, nine new PDF fingerprints and 21 targeted queries. One conjecture remains unresolved; no absence-of-prior-art or originality claim is made. The three named latent-control papers are discussed with their cost and observation contracts; no architecture is implemented.
+
+## ApplicationBridge — completed targeted audit
+
+The [current targeted review](../TARGETED_LITERATURE_REVIEW.md), [source pins](APPLICATION_BRIDGE_SOURCE_MANIFEST.json) and [per-result mathematical provenance](MATHEMATICAL_PROVENANCE.md) support the selected LeWM/NGC Reacher investigation. Source/outcome arithmetic and readout proofs were completed; no live closed-loop reproduction or new learner was run. The direct NGC comparator largely solves the tested main protocol. Contemporary AIS/LQG/calibration and classical metric-analysis results prevent novelty claims for the elementary bounds.
+
+The separate [R3B review](https://github.com/HowardLiYH/InformationEfficientControl/tree/34d35994b2848376ce42bd73f1f55e43db662bef) resolves the historical C* conjecture in its stated finite-radius contract; the R3A literature text above remains a phase-specific record.

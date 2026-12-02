@@ -1,6 +1,14 @@
 # Research objectives and scope
 
-Status: R3A complete for scientific review. Date: 2026-12-01.
+Status: ApplicationBridge complete for scientific review. Date: 2026-12-01.
+
+## Current priority and completed scope
+
+Control-relevant latent representations are principal; performance certification supports their evaluation, and information acquisition remains conditional. See the [portfolio amendment](../governance/APPLICATION_BRIDGE_PORTFOLIO_AMENDMENT.md). The bounded work selected LeWM/NGC Reacher, reanalyzed released outcomes and investigated the existing readout mathematically and numerically. It did not train a learner or rerun physical control. The synthetic readout sensitivity is proved, but a consequential practical bottleneck and original contribution remain unestablished.
+
+[Next decision](../NEXT_CONTRIBUTION_PROPOSAL.md): review one concrete candidate-level measurement contract before any new rollout or method work. Preserve all earlier stopping decisions; keep private. No automatic branch, architecture or study phase follows.
+
+## Historical phase-specific scope
 
 ## Current phase: R3A, completed bounded investigation
 

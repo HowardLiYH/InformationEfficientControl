@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-01",
+  "repositories": [
+    {
+      "name": "pc3",
+      "commit": "ec20761ebda3d1e6ed286150e462b0b4de47c81f",
+      "remote": "https://github.com/VinAIResearch/PC3-pytorch.git",
+      "scope": "read-only shallow source inspection; only selected NGC sources executed"
+    },
+    {
+      "name": "lewm",
+      "commit": "8edfeb336732b5f3ce7b8b210d0ba370a09e2cac",
+      "remote": "https://github.com/lucas-maes/le-wm.git",
+      "scope": "read-only shallow source inspection; only selected NGC sources executed"
+    },
+    {
+      "name": "controllable-koopman",
+      "commit": "ec131bb549c8f7b01519a99acca237b9fdc9c826",
+      "remote": "https://github.com/KYMiao/Controllable-Koopman.git",
+      "scope": "read-only shallow source inspection; only selected NGC sources executed"
+    },
+    {
+      "name": "stable-worldmodel",
+      "commit": "21446f1ede6d5284e981bd7b47f432b994e6d812",
+      "remote": "https://github.com/galilai-group/stable-worldmodel.git",
+      "scope": "read-only shallow source inspection; only selected NGC sources executed"
+    },
+    {
+      "name": "ngc",
+      "commit": "1312d35b62d7f643af494ae3954c10725cfab1ca",
+      "remote": "https://github.com/youzunzhi/ngc-latent-manifold.git",
+      "scope": "read-only shallow source inspection; only selected NGC sources executed"
+    }
+  ],
+  "primary_pdfs": [
+    {
+      "file": "ais.pdf",
+      "bytes": 3684989,
+      "sha256": "247d75b379d18f5355921a1ca2884551210927e7bfa6e9d6878e0ee24a8ec8f5",
+      "text_extracted": true,
+      "warning": null
+    },
+    {
+      "file": "pc3-supp.pdf",
+      "bytes": 368570,
+      "sha256": "e52202e7d767cc9080191ab1c385c670d960dddfcd8c53ac34eff781301b16e2",
+      "text_extracted": true,
+      "warning": null
+    },
+    {
+      "file": "ngc.pdf",
+      "bytes": 4177621,
+      "sha256": "3c78e2e69f38a65d75917326c240c52e09cadbdf18e6b65b10e948bf392cfc00",
+      "text_extracted": true,
+      "warning": null
+    },
+    {
+      "file": "predictability.pdf",
+      "bytes": 586545,
+      "sha256": "15249443892e39877932f5c267fbd938992ac081a8371ab1d797c67520d57bb6",
+      "text_extracted": true,
+      "warning": null
+    },
+    {
+      "file": "cost-driven-ii.pdf",
+      "bytes": 15633,
+      "sha256": "870d560ff1aa500b1d79b4ad03f1b437c0cfaeb21a45a60e2dff9aeb492935fa",
+      "text_extracted": false,
+      "warning": "download incomplete/failed; not used as verified PDF; primary HTML consulted separately"
+    },
+    {
+      "file": "lewm.pdf",
+      "bytes": 802798,
+      "sha256": "a8c94c30276d71839ba3aac7b420ff921277ee63f531d4b1aa4de58ae2a7239e",
+      "text_extracted": false,
+      "warning": "download incomplete/failed; not used as verified PDF; primary HTML consulted separately"
+    }
+  ],
+  "runtime_pin_for_ngc": "4506b1a40c4e9feacdac4150903480afe101639f",
+  "lewm_hf_pin": "62adae4b71dc474ddf8f794c476ebfe737a743ca",
+  "ngc_hf_pin": "c62f91b9d6012766191776ba589591b4cb357854",
+  "data_archive_bytes": 23750614946,
+  "selected_evidence_manifest": "../references/ApplicationBridge/ngc/SOURCE_MANIFEST.json",
+  "primary_html_readings": [
+    {
+      "url": "https://arxiv.org/html/2603.19312v1",
+      "scope": "method/application/appendices, PDF download failed"
+    },
+    {
+      "url": "https://arxiv.org/html/2603.07437v1",
+      "scope": "Assumption 1, Theorem 1, selected Section 4.6; PDF download failed"
+    },
+    {
+      "url": "https://www.preprints.org/manuscript/202610.1780",
+      "scope": "v1 Theorem 2/Remark 2/Appendix B A18; other results not fully audited"
+    },
+    {
+      "url": "https://arxiv.org/html/2611.19796v1",
+      "scope": "method, Proposition 1 statement, experimental context"
+    },
+    {
+      "url": "https://homepages.uc.edu/~shanmun/book.pdf",
+      "scope": "Section 4.1 p.104 McShane-Whitney proof via primary web text"
+    }
+  ]
+}

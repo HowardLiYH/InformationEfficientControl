@@ -1,0 +1,59 @@
+[
+  {
+    "pairs": 300,
+    "first": 99.55555555555554,
+    "second": 99.44444444444443,
+    "delta": -0.11111111111111113,
+    "ci95": [
+      -0.7777777777777778,
+      0.5555555555555556
+    ],
+    "pairs_gained": 4,
+    "pairs_lost": 5,
+    "goal_offset": 25,
+    "pairs_tied": 291,
+    "l2_failed_planner_outcomes": 4,
+    "ngc_failed_planner_outcomes": 5,
+    "l2_pairs_with_any_failure": 4,
+    "ngc_pairs_with_any_failure": 5,
+    "source_contract_checks": true
+  },
+  {
+    "pairs": 300,
+    "first": 95.55555555555554,
+    "second": 100.0,
+    "delta": 4.444444444444445,
+    "ci95": [
+      2.3333333333333335,
+      6.888888888888889
+    ],
+    "pairs_gained": 15,
+    "pairs_lost": 0,
+    "goal_offset": 50,
+    "pairs_tied": 285,
+    "l2_failed_planner_outcomes": 40,
+    "ngc_failed_planner_outcomes": 0,
+    "l2_pairs_with_any_failure": 15,
+    "ngc_pairs_with_any_failure": 0,
+    "source_contract_checks": true
+  },
+  {
+    "pairs": 300,
+    "first": 80.55555555555554,
+    "second": 100.0,
+    "delta": 19.444444444444446,
+    "ci95": [
+      15.222222222222223,
+      23.777777777777782
+    ],
+    "pairs_gained": 68,
+    "pairs_lost": 0,
+    "goal_offset": 100,
+    "pairs_tied": 232,
+    "l2_failed_planner_outcomes": 175,
+    "ngc_failed_planner_outcomes": 0,
+    "l2_pairs_with_any_failure": 68,
+    "ngc_pairs_with_any_failure": 0,
+    "source_contract_checks": true
+  }
+]

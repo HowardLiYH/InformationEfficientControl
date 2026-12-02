@@ -1,3 +1,11 @@
+# Current phase: ApplicationBridge
+
+Read governance/APPLICATION_BRIDGE_AUTHORIZATION.md, governance/APPLICATION_BRIDGE_PORTFOLIO_AMENDMENT.md and governance/MATHEMATICAL_PRIOR_ART_REQUIREMENT.md. Direction 1 (control-relevant latent representations) is principal; certification supports it and acquisition remains conditional. This branch is independent of R3B; C* resolution is not an application-selection gate. Authorize targeted capability mapping, primary-source review, and at most one baseline-only feasibility investigation after a defensible contract. Separate 1800 scientific CPU-second ledger; one worker and numerical thread; no new architecture or broad training. Preserve historical science. Keep private and return for scientific review.
+
+ApplicationBridge scientific execution is complete for review. Deliverable maintenance, integrity checks and private commit/push are within this closing task. No further scientific run, learner, new architecture, modified benchmark, new development branch or public release follows automatically. See NEXT_CONTRIBUTION_PROPOSAL.md for the conditional future measurement, not an execution authorization.
+
+## Historical instructions
+
 # Research instructions
 
 Read `governance/R3A_AUTHORIZATION.md`, `governance/R3A_AMENDMENT.md`, `governance/R3A_LATENT_CONNECTION_AMENDMENT.md`, `governance/R2B_AUTHORIZATION.md`, `governance/R2A_AUTHORIZATION.md`, `governance/R1_AUTHORIZATION.md`, `governance/R1_AMENDMENT.md`, `research/OBJECTIVES_SCOPE.md`, `research/PROGRESS.md` and `decision.md` before scientific work. The user's current authorization prevails over historical lifecycle examples.

@@ -1,10 +1,32 @@
 # InformationEfficientControl
 
-**Information-efficient system identification, task-optimal experiment design and constrained learning-based control.**
+**Control-relevant latent representations for reliable physical decisions, supported by performance certification and information-efficient control.**
 
-Principal research workspace for Yuhao Li's study of how much information a physical control task requires, how to acquire it within operational restrictions, and how estimation uncertainty affects controller performance. The broader doctoral direction is control-oriented world models for physical dynamical systems.
+Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. The current question is whether learned representations retain information needed for downstream control, and whether the predictor and planner use that information reliably. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Scientific status
+## Current scientific status — ApplicationBridge
+
+**Bounded application/source/mathematical investigation complete for review · private repository.**
+
+The selected case is LeWM/NGC Reacher. We reconstructed 5,400 author-released outcome records and executed the published NGC cost on analytical fixtures. NGC already nearly solves the studied main-protocol task; a new encoder is not justified. The readout audit proves a synthetic discontinuity and a conditional local bound, with classical provenance. Its importance on real planning queries remains untested. No new algorithm or originality-certified theorem is claimed.
+
+Start with [baseline findings](BASELINE_FEASIBILITY.md), [next research decision](NEXT_CONTRIBUTION_PROPOSAL.md) and the [mathematical audit](mathematics/ApplicationBridge/LATENT_READOUT_AUDIT.md). This is outcome reanalysis and source conformance, **not a fresh closed-loop reproduction**. No training, GPU run or benchmark alteration occurred.
+
+| Requested deliverable | Purpose |
+|---|---|
+| [Capability inventory](CAPABILITY_INVENTORY.md) | Source-pinned reusable mathematics and lessons |
+| [Application candidates](APPLICATION_CANDIDATES.md) | One program, ranked questions and falsifiers |
+| [Capability/application matrix](CAPABILITY_APPLICATION_MATRIX.md) | What applies and what does not |
+| [Targeted literature](TARGETED_LITERATURE_REVIEW.md) | Strong existing solutions and theorem assumptions |
+| [Selected application](SELECTED_APPLICATION.md) | Physical, information and reproducibility contract |
+| [Baseline feasibility](BASELINE_FEASIBILITY.md) | Raw evidence, results and limits |
+| [Next contribution proposal](NEXT_CONTRIBUTION_PROPOSAL.md) | Concrete review decision, no automatic development |
+
+[Mathematical provenance](literature/MATHEMATICAL_PROVENANCE.md) · [CPU ledger](results/ApplicationBridge/RESOURCE_LEDGER.md) · [progress](research/PROGRESS.md) · [decision log](research/DECISION_LOG.md).
+
+R3B is a separate preserved review snapshot at [`34d35994b2848376ce42bd73f1f55e43db662bef`](https://github.com/HowardLiYH/InformationEfficientControl/tree/34d35994b2848376ce42bd73f1f55e43db662bef); its finite-radius C* proof is not a prerequisite or nonlinear representation guarantee. ApplicationBridge starts from accepted R3A `9aee459ad54eeafb22d2b3be9719fa84fc1e3f86`. The historical sections below retain their phase-specific conclusions.
+
+## Historical R3A scientific status
 
 **R3A mathematical investigation complete for scientific review · 2026-12-01 · private repository.**
 

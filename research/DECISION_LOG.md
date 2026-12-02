@@ -105,3 +105,28 @@ The known-delay final publisher PDF was inaccessible; inspect the preprint and j
 ## R3A-07 — Delivery integrity verified
 
 2026-12-01. All 105 protected R1/R2A/R2B artifacts retain their starting SHA-256 hashes; only eight permitted current governance/index files change. Seven historical snapshots,54 present source files and three expected absences pass preservation checks. All 14 scientific source/test hashes match the final run. The final administrative audit passes134 local-link checks; its initial filename/self-output link failures are retained and corrected. GitHub reports private visibility; the three accepted remote branches retain their exact hashes. Deliver only the R3A branch.
+
+## AB-01 — independent application bridge, 2026-12-01
+
+The user authorizes the separate ApplicationBridge branch and conditional baseline-only investigation. R3B remains a separate bounded mathematical investigation. Its outcome is not required for this selection. No new learner or architecture is authorized.
+
+
+## AB-02 — Portfolio integration and direct prior-art challenge
+
+Direction 1 is principal. LeWM/Reacher is the leading source-inspection case; PC3 lacks an identified released checkpoint, and the controllable-Koopman release includes physical state explicitly (so compression loss is not its question). The October 2026 NGC paper directly studies latent-distance/planning mismatch and must be accounted for before proposing a contribution. Dataset/planner costs and a changed evaluation protocol prevent treating headline performance differences as matched evidence. No scientific run yet.
+
+## AB-03 — Execute the complete portable audit, preserve live-reproduction limits
+
+The pre-run contract selected all released Reacher outcomes and the existing NGC cost function. No model training/inference or physical rollout was launched. The full published control stack and 23.75 GB dataset were not assumed CPU-feasible or replaced by weaker settings.
+
+## AB-04 — Strong comparator and protocol-sensitive interpretation
+
+NGC main-protocol recorded success reaches 100% at offsets 50/100; offset 25 is tied within uncertainty. Do not infer a need for a new encoder. Main/rest/circular and original/recorded-velocity/raw-angle protocols remain separate. Source scrutiny found 297 episodes across 300 pairs per offset; retain the pair bootstrap and add an explicitly labeled episode-cluster sensitivity. No qualitative conclusion changes.
+
+## AB-05 — Mathematical progress without novelty inflation
+
+The inferred global-Lipschitz conjecture for NGC is false; an exact synthetic witness and published-code check show a discontinuity. A branch/anchor-margin local bound follows from standard metric analysis. The initial float32 agreement failure is retained and explained. Generic decision comparison is already supplied by AIS, Predictability D4 and contemporary calibration work. Real-query consequence is untested; no theorem/algorithm is promoted as original.
+
+## AB-06 — Review stop
+
+Keep control-relevant representations principal, certification supporting and acquisition conditional. Deliver the seven reports, mathematical provenance and all audit records. Recommend scientific review of one unchanged-baseline query-instrumentation measurement before further execution. No new architecture, method, benchmark alteration, public release or automatic branch.

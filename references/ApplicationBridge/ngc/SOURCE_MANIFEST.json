@@ -1,0 +1,595 @@
+{
+  "repository": "https://github.com/youzunzhi/ngc-latent-manifold",
+  "commit": "1312d35b62d7f643af494ae3954c10725cfab1ca",
+  "upstream_archive_sha256": "e3fe9c98353d064b56ee260620070c2719831227a5da5fa5806ce6d82f08ab4f",
+  "source_run": "20261008-rerun",
+  "upstream_transformations": [
+    "Remove per-pair executed_actions; retain successes and timing.",
+    "Replace absolute pair_set paths with repository-relative pairs/<task>/<file>."
+  ],
+  "records": [
+    {
+      "path": "LICENSE",
+      "sha256": "cfd09afa4b6c4fa26a982a8506aed298ba1fb5b74df5c6ac58ffa5236dcb2c61",
+      "kind": "verbatim_source"
+    },
+    {
+      "path": "README.md",
+      "sha256": "d8c0c073db2188ebf8b27149b42d3ed1f2ceeee1c52e5c224f875017fafe0505",
+      "kind": "verbatim_source"
+    },
+    {
+      "path": "REPRODUCING.md",
+      "sha256": "c70ddf9063b65a885c1dcbd303e70985926d845b4e198b8dcbffa22a541a91d9",
+      "kind": "verbatim_source"
+    },
+    {
+      "path": "ngc/graph.py",
+      "sha256": "52a5f660baaf7c428fd88d7a02cea7da6e7b74a2c4aa38414699fe9e308abd1d",
+      "kind": "verbatim_source"
+    },
+    {
+      "path": "ngc/cost.py",
+      "sha256": "1ed49bb4dc2e2b22c86fb4b25f415c319062246c5ee1525b503c13e63b184f5a",
+      "kind": "verbatim_source"
+    },
+    {
+      "path": "analysis/success.py",
+      "sha256": "e00452e95f0523fa7f45dff072f7066d51cab8777f2e8581aaa0b75675f09291",
+      "kind": "verbatim_source"
+    },
+    {
+      "path": "evaluation/reacher.py",
+      "sha256": "514340c0546b7734686a4cfe1425c1164baddf7774141e67e65082275e39c127",
+      "kind": "verbatim_source"
+    },
+    {
+      "path": "configs/reacher.yaml",
+      "sha256": "30b1124e971caec6d70ec19fe123b005e6d09037ba823eab3521668161f24718",
+      "kind": "verbatim_source"
+    },
+    {
+      "path": "configs/reacher-native.yaml",
+      "sha256": "7b79f2480b6cefd7d0b92930f108dff34a3a48d490cacac8caaed23ec33010b9",
+      "kind": "verbatim_source"
+    },
+    {
+      "path": "artifacts/checkpoint-inventory.json",
+      "sha256": "338fa2a73893d10c6df058ef4d669b5e9e14f5f425186a76e26a75f1b720c509",
+      "kind": "verbatim_source"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset100-seed0-planner42.json",
+      "sha256": "8a429a35049ab3c0fbc2426279fa2d199ee47df0f61f98f31223720e9e552274",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset100-seed0-planner43.json",
+      "sha256": "cef1cdb6033abae17d9ffa95fa8618f3c03b0657388ba24e822b3a2f9d379ebb",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset100-seed0-planner44.json",
+      "sha256": "a621cfc7707d3ce3e9b299389d2cf54b38b9a3f1bfaac9d1248d15059b206bfd",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset100-seed1-planner42.json",
+      "sha256": "4e272a825bc5c5da9a654f2d7e53f8f57890ebf8ab4c8ed1bef28624bef75891",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset100-seed1-planner43.json",
+      "sha256": "97b91ab12f640d80bb23ac2d22bf6b85478321d0d8de6038dfd229656c1002cd",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset100-seed1-planner44.json",
+      "sha256": "317731e7bf6d8c8107cbd53fffa1335768f748d70b2ecc7d7a4f7548a5b62321",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset100-seed2-planner42.json",
+      "sha256": "4ea74cbb6cef0d9092147494c40bee4ffc7b90d1e641968d3a689fdf4ffea9e6",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset100-seed2-planner43.json",
+      "sha256": "71fca2931765fe128ec96548144c4162ad73ca4f9ac06b818ab6400cd542f1a3",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset100-seed2-planner44.json",
+      "sha256": "97d1a6ecbf772881609326de273d2adb8ad3d2b7d0e43955c97475a600848266",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset25-seed0-planner42.json",
+      "sha256": "02f8ac0885bb3bc5f20d07d58f6a227e5274fd5cb80a434c4c2277ab057c4c4e",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset25-seed0-planner43.json",
+      "sha256": "7e34d833bef944e1de482ce4fced7152e5e8e90adc055bba8be9bb03794312ac",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset25-seed0-planner44.json",
+      "sha256": "bbea641650da7791f538348975f5d9da6e0963df0444e2f6ed01022e105e0a6d",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset25-seed1-planner42.json",
+      "sha256": "88fd5a2e46459bda5a70638d2918571fe6ad6b92537babe086dc4f8fd91052cf",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset25-seed1-planner43.json",
+      "sha256": "cef41ad3092ffe1f16377675c7380be6ab0a3b28d5fd3ea8ca90166661c85e1e",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset25-seed1-planner44.json",
+      "sha256": "26fd594a8d14b37076662c13e9b2f9115b1217c508e61160623b87d52fa5c083",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset25-seed2-planner42.json",
+      "sha256": "f8a94ffe328fcd0287aed89116c17fc7a3e9028921d971a5d1944b254c90d8db",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset25-seed2-planner43.json",
+      "sha256": "b9b867ea546405d94934ccade6cee776c43844872ff6de07c79683a061d4a9f3",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset25-seed2-planner44.json",
+      "sha256": "e3db72fc0a9509a32a6d1eb447b85d1952568158477e5071a7e87c02636d205a",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset50-seed0-planner42.json",
+      "sha256": "da3cd16af616547c268d33a365f0fc241f5ae065b7c14f1fa3162bd7582f56f0",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset50-seed0-planner43.json",
+      "sha256": "f971011554b518682a2408539bb81dad8aa81b614638b5c1b0c56c467267aea3",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset50-seed0-planner44.json",
+      "sha256": "1da0451d0c1efdea26a8ab868c3de18245c19b4065400e2441a2eea949127b72",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset50-seed1-planner42.json",
+      "sha256": "6f2b309cf69b46b192e6e3d672876cceea12f94ef14993d68fb8d010c172b880",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset50-seed1-planner43.json",
+      "sha256": "07dc6a6842df580eeef989a71a6496cec22fbfc296f745c2498bba07b2100f6e",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset50-seed1-planner44.json",
+      "sha256": "b9caacd4d0e9508668bb6b81be8d48854050908acb00f095abc6c05fae688840",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset50-seed2-planner42.json",
+      "sha256": "70474b80cffb3260706272a9b2c6a4b4a1ebcdcb7f401ad0916ca4980ec42b7b",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset50-seed2-planner43.json",
+      "sha256": "670505bb0784b443915ba5ceb7dc9cbda29402ef1e6589471544b8112e60afcb",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/l2-offset50-seed2-planner44.json",
+      "sha256": "4de8db26c99987d378862990dfcb6a59acfcffdaf3297f7649214146a2778270",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset100-seed0-planner42.json",
+      "sha256": "b62017d41239035e944430f4f4ac15deaa518c7f5fa9b322fce92ae9452ae72c",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset100-seed0-planner43.json",
+      "sha256": "084a97c852eec2a24051a3418aac6efb35b846e7034cd618372ae42c7df73bde",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset100-seed0-planner44.json",
+      "sha256": "5e4567b3e5d3da533c93c361d0a979a013e0ce87d8823bdfc4b48e6413b32d59",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset100-seed1-planner42.json",
+      "sha256": "7fe239578246fa8687fa5f48fe2d4b56800022cc3cefebdb79c2b9e3b2b65ac5",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset100-seed1-planner43.json",
+      "sha256": "e7cc0e9214e6965fa68240feb8592a5493de5104d7cdd02b9fedf5b328e597f7",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset100-seed1-planner44.json",
+      "sha256": "0e32e8d5d5d2ee824d3920025e26b51aaf7dae2e5bf0bfde5c06102f2c101041",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset100-seed2-planner42.json",
+      "sha256": "8c3066457b1268748591b1e4b09d17167525e1bc890a72b7ddb232e515f234e1",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset100-seed2-planner43.json",
+      "sha256": "1e26853b887b1f7af170383ad712075a894b2c3f50d676aacfdf1ba6964bb56e",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset100-seed2-planner44.json",
+      "sha256": "ff6960875bb08e9946653192b93dfb33ec0f84ac7a0dafaea3b6ae7c24e497c2",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset25-seed0-planner42.json",
+      "sha256": "8e5ce7855830e530f4bfdcf0fb46a78b0d5702e4fd06378715d6c71e3f8796e9",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset25-seed0-planner43.json",
+      "sha256": "130fead8086018b54949ef15fb75c131d8de690cb5d8f3dc7795756153b9ff20",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset25-seed0-planner44.json",
+      "sha256": "39a41d23d1b8e945c05f2f4aef075b2cb529e337a39586be173e96532efe0c99",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset25-seed1-planner42.json",
+      "sha256": "9be9aa6c5f24cc9d9f9299e3bb8393ddc4c5f5009ab82d1433cad7883716afc1",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset25-seed1-planner43.json",
+      "sha256": "93f0933dc55141b1fca8185728be8be003733daddb4d9118fdf52971f75ef753",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset25-seed1-planner44.json",
+      "sha256": "895e80c18cc4bb90168471be9cec9e1ea9ea56cf2034c771ec751ad1c5240e5a",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset25-seed2-planner42.json",
+      "sha256": "961e0bc7b520ebb4f4f404f20786604a5762582145d154cd141afcf7265df6f4",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset25-seed2-planner43.json",
+      "sha256": "fa5a6521ed5e7610d2fcc3e7d5cd01024250929fde13aa2c1c1391e666fa2bf0",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset25-seed2-planner44.json",
+      "sha256": "4a29f836cb7c4fee0e92e5c0fcd6e100c5aad76c60096e6f3ca2698da46357ce",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset50-seed0-planner42.json",
+      "sha256": "0afd45c47b64232867986a84bf102e9b16ba6cb35551963008f5c91a107b5074",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset50-seed0-planner43.json",
+      "sha256": "ed7caca52b5c6ddcb6eca0d60dd155581d9758fd75d5531f2a94fe7e1b5e94b9",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset50-seed0-planner44.json",
+      "sha256": "362a7aa7b37643add9377e0f744b799021106d043dec9aed571c08c4f46621ae",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset50-seed1-planner42.json",
+      "sha256": "187d49c5b1b3115566ba1102db2dbcc17194d733a53a54dada362551169e767d",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset50-seed1-planner43.json",
+      "sha256": "3543d47fe4fe40b99225482cb183e8e69c2600ddd288a9922396922a38150c01",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset50-seed1-planner44.json",
+      "sha256": "7ca155d48281b60ae7cf7220ad8d200841b6598ba08f61733dc13cb4d9a0368a",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset50-seed2-planner42.json",
+      "sha256": "3ffab1aa90c4e6c185c8c7ae54c7bd92062225fc5f934818528aea5076bd78ca",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset50-seed2-planner43.json",
+      "sha256": "04cb655d58c330725bb7685b2f5511a017894c6dc775aab97bcf16c182a606f4",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "results/ladder/reacher/ngc-offset50-seed2-planner44.json",
+      "sha256": "6c6cc58a1995e38eefd4f0e21e183c602b4768b171f97e0b85fa79327b749c29",
+      "kind": "released_author_outcome"
+    },
+    {
+      "path": "pairs/reacher/offset25-seed1.json",
+      "sha256": "ca87b6004653d6d26dddb9a6fcb36ad4461f15b1747382ea7bad9c3f52afe12a",
+      "kind": "published_pair_set"
+    },
+    {
+      "path": "pairs/reacher/offset50-seed2.json",
+      "sha256": "df73745b8965727a2b70082ea03701204c804bee7350f52f78c98e09ae78fb34",
+      "kind": "published_pair_set"
+    },
+    {
+      "path": "pairs/reacher/offset25-seed0.json",
+      "sha256": "52d97deb7728fa0ccfec1369fea6bbfca27e17f91ec4eb343448696c67474325",
+      "kind": "published_pair_set"
+    },
+    {
+      "path": "pairs/reacher/offset100-seed2.json",
+      "sha256": "adbdc610424fa239ded540521902e46484a019bd571bc15dcdc076745b207610",
+      "kind": "published_pair_set"
+    },
+    {
+      "path": "pairs/reacher/offset100-seed1.json",
+      "sha256": "a5d396ede45c9a641003117e5a25d991995a23307437905991726016797398ea",
+      "kind": "published_pair_set"
+    },
+    {
+      "path": "pairs/reacher/offset50-seed1.json",
+      "sha256": "5c6c0756e8daacc6e3c6ac877f127c35107ad21be298d6e94b3efd55516aaef5",
+      "kind": "published_pair_set"
+    },
+    {
+      "path": "pairs/reacher/offset25-seed2.json",
+      "sha256": "eca6e115289d7850088b332098593a06498d828e586614078906bb01d821dda8",
+      "kind": "published_pair_set"
+    },
+    {
+      "path": "pairs/reacher/offset50-seed0.json",
+      "sha256": "d0716488f91ed3d2816517173950b7bdf30d7877420afb4b982db4e3bca70941",
+      "kind": "published_pair_set"
+    },
+    {
+      "path": "pairs/reacher/offset100-seed0.json",
+      "sha256": "78f24917f822ba40228f1fc9a67088af9f61fc0e53b8c63b825e46573cf31763",
+      "kind": "published_pair_set"
+    }
+  ],
+  "upstream_provenance": {
+    "results/ladder/reacher/l2-offset100-seed0-planner42.json": {
+      "source_sha256": "b1713f9885bbd66cef9ea3e56f1283d3e058dd738f168e430edb22692e9aa41c",
+      "released_sha256": "8a429a35049ab3c0fbc2426279fa2d199ee47df0f61f98f31223720e9e552274"
+    },
+    "results/ladder/reacher/l2-offset100-seed0-planner43.json": {
+      "source_sha256": "b7438fe7ebd698924a02b4bae46905f5a7bd343d7455318198cee4a27cc06116",
+      "released_sha256": "cef1cdb6033abae17d9ffa95fa8618f3c03b0657388ba24e822b3a2f9d379ebb"
+    },
+    "results/ladder/reacher/l2-offset100-seed0-planner44.json": {
+      "source_sha256": "32b7d4de258378abea26bf95b861fd7dbef9877fd0d93455114732fbb0188821",
+      "released_sha256": "a621cfc7707d3ce3e9b299389d2cf54b38b9a3f1bfaac9d1248d15059b206bfd"
+    },
+    "results/ladder/reacher/l2-offset100-seed1-planner42.json": {
+      "source_sha256": "c6b766b86ff503b9bb1ee937038616f82f028448be6425e96f679595c1f96e87",
+      "released_sha256": "4e272a825bc5c5da9a654f2d7e53f8f57890ebf8ab4c8ed1bef28624bef75891"
+    },
+    "results/ladder/reacher/l2-offset100-seed1-planner43.json": {
+      "source_sha256": "4a01e8aa6e66972a5a79951b138b17889d7b9a927d7ec7c129a2959139213ac9",
+      "released_sha256": "97b91ab12f640d80bb23ac2d22bf6b85478321d0d8de6038dfd229656c1002cd"
+    },
+    "results/ladder/reacher/l2-offset100-seed1-planner44.json": {
+      "source_sha256": "9899f482e1654b2f8ddd547ba247647060a484ae614ab69b19d8b40c8ab3952c",
+      "released_sha256": "317731e7bf6d8c8107cbd53fffa1335768f748d70b2ecc7d7a4f7548a5b62321"
+    },
+    "results/ladder/reacher/l2-offset100-seed2-planner42.json": {
+      "source_sha256": "84df30a945c00ffcf2b11a9187c4fe8817e290176c4fe1254d5d4a20b1934bfd",
+      "released_sha256": "4ea74cbb6cef0d9092147494c40bee4ffc7b90d1e641968d3a689fdf4ffea9e6"
+    },
+    "results/ladder/reacher/l2-offset100-seed2-planner43.json": {
+      "source_sha256": "d8864431b5a8f3a7e8114927d5697699269052a2a755dcdf5d4f72d3c35a8e6d",
+      "released_sha256": "71fca2931765fe128ec96548144c4162ad73ca4f9ac06b818ab6400cd542f1a3"
+    },
+    "results/ladder/reacher/l2-offset100-seed2-planner44.json": {
+      "source_sha256": "f4bff1745aae83d8174ab2e813d24ecd5f3d3058a9b33d0771737a9aa5f3e32d",
+      "released_sha256": "97d1a6ecbf772881609326de273d2adb8ad3d2b7d0e43955c97475a600848266"
+    },
+    "results/ladder/reacher/l2-offset25-seed0-planner42.json": {
+      "source_sha256": "8d91e057ef4b45388bd8fa10a9cfedaf9e6b99dc46114735be37eb93d9f5ee68",
+      "released_sha256": "02f8ac0885bb3bc5f20d07d58f6a227e5274fd5cb80a434c4c2277ab057c4c4e"
+    },
+    "results/ladder/reacher/l2-offset25-seed0-planner43.json": {
+      "source_sha256": "5ff82cd61f50af6fba933ff119e423eeedc12b84cd48ac49cbe126c4b01cab0e",
+      "released_sha256": "7e34d833bef944e1de482ce4fced7152e5e8e90adc055bba8be9bb03794312ac"
+    },
+    "results/ladder/reacher/l2-offset25-seed0-planner44.json": {
+      "source_sha256": "01b3ee35f90fc79718e1a64c2bd47b9fd38165ebd7dc109b33e2f076e7f58310",
+      "released_sha256": "bbea641650da7791f538348975f5d9da6e0963df0444e2f6ed01022e105e0a6d"
+    },
+    "results/ladder/reacher/l2-offset25-seed1-planner42.json": {
+      "source_sha256": "74497c65a46c4311fcc8ec0acc46052a845ce894ebcb77d2074a580f5f17b05b",
+      "released_sha256": "88fd5a2e46459bda5a70638d2918571fe6ad6b92537babe086dc4f8fd91052cf"
+    },
+    "results/ladder/reacher/l2-offset25-seed1-planner43.json": {
+      "source_sha256": "eb5de4b940dc10171ac13ea26712ce14b91dcf73f466fa92f23f1fe27f0a93a8",
+      "released_sha256": "cef41ad3092ffe1f16377675c7380be6ab0a3b28d5fd3ea8ca90166661c85e1e"
+    },
+    "results/ladder/reacher/l2-offset25-seed1-planner44.json": {
+      "source_sha256": "b40e35f5f3f21c25825334cdec157adb498c6271c6231d5cd45b251cb497f116",
+      "released_sha256": "26fd594a8d14b37076662c13e9b2f9115b1217c508e61160623b87d52fa5c083"
+    },
+    "results/ladder/reacher/l2-offset25-seed2-planner42.json": {
+      "source_sha256": "5637c1ab52198297f37b9cf6d8bd5091a9ff5862fe35f805884a835edbd8263f",
+      "released_sha256": "f8a94ffe328fcd0287aed89116c17fc7a3e9028921d971a5d1944b254c90d8db"
+    },
+    "results/ladder/reacher/l2-offset25-seed2-planner43.json": {
+      "source_sha256": "60b71c8a91e82903a89fd5b35d840f800deefdb5cb691458c773c9cdc8f1fde8",
+      "released_sha256": "b9b867ea546405d94934ccade6cee776c43844872ff6de07c79683a061d4a9f3"
+    },
+    "results/ladder/reacher/l2-offset25-seed2-planner44.json": {
+      "source_sha256": "250c7e9ecfc7a3adda49b0d235472918cbe8dad714334bfadaa4119f52caa0e0",
+      "released_sha256": "e3db72fc0a9509a32a6d1eb447b85d1952568158477e5071a7e87c02636d205a"
+    },
+    "results/ladder/reacher/l2-offset50-seed0-planner42.json": {
+      "source_sha256": "515affb79298126eb54c426550c5ba430854e22364a4de33b43bfa892bd7c11d",
+      "released_sha256": "da3cd16af616547c268d33a365f0fc241f5ae065b7c14f1fa3162bd7582f56f0"
+    },
+    "results/ladder/reacher/l2-offset50-seed0-planner43.json": {
+      "source_sha256": "7621536493a7e33db1ec26ab7d9154f9907bf32efc680a917dcecec142afd4ff",
+      "released_sha256": "f971011554b518682a2408539bb81dad8aa81b614638b5c1b0c56c467267aea3"
+    },
+    "results/ladder/reacher/l2-offset50-seed0-planner44.json": {
+      "source_sha256": "9c6863c2aa62803cd872fcad9e98a88107fb98bef781e0f70ac193dc64dcb603",
+      "released_sha256": "1da0451d0c1efdea26a8ab868c3de18245c19b4065400e2441a2eea949127b72"
+    },
+    "results/ladder/reacher/l2-offset50-seed1-planner42.json": {
+      "source_sha256": "f0d8cd0c636b9d5ca3786a117bab098cbf5bdb8111021fa6e4569cb00a40b9ff",
+      "released_sha256": "6f2b309cf69b46b192e6e3d672876cceea12f94ef14993d68fb8d010c172b880"
+    },
+    "results/ladder/reacher/l2-offset50-seed1-planner43.json": {
+      "source_sha256": "55f8cc44f51c251992b399e4d9adb67b656fa756e0a786cbac38208cea3b36f9",
+      "released_sha256": "07dc6a6842df580eeef989a71a6496cec22fbfc296f745c2498bba07b2100f6e"
+    },
+    "results/ladder/reacher/l2-offset50-seed1-planner44.json": {
+      "source_sha256": "dc68c3d5b1c62d44d6f8d6954160f3954fa4f3f06f5b7433c9cf8237b254f391",
+      "released_sha256": "b9caacd4d0e9508668bb6b81be8d48854050908acb00f095abc6c05fae688840"
+    },
+    "results/ladder/reacher/l2-offset50-seed2-planner42.json": {
+      "source_sha256": "9e3faf655dc2ed01eb7de9bafda0425f1c866bfe07cabfaf6b4b9a82e12742cf",
+      "released_sha256": "70474b80cffb3260706272a9b2c6a4b4a1ebcdcb7f401ad0916ca4980ec42b7b"
+    },
+    "results/ladder/reacher/l2-offset50-seed2-planner43.json": {
+      "source_sha256": "41f65ad8e98fd29d08ddc40b0e24fc259eb2f66c52c7de19a1389d1d2bd0660c",
+      "released_sha256": "670505bb0784b443915ba5ceb7dc9cbda29402ef1e6589471544b8112e60afcb"
+    },
+    "results/ladder/reacher/l2-offset50-seed2-planner44.json": {
+      "source_sha256": "160f65d239b735b856a3b168b4a46bbb9d5bb81e98670583c46cc698617f5288",
+      "released_sha256": "4de8db26c99987d378862990dfcb6a59acfcffdaf3297f7649214146a2778270"
+    },
+    "results/ladder/reacher/ngc-offset100-seed0-planner42.json": {
+      "source_sha256": "78d96f756ce001df840960c5769ce69b593f2541dc9c7eac9c26efb60f90fddc",
+      "released_sha256": "b62017d41239035e944430f4f4ac15deaa518c7f5fa9b322fce92ae9452ae72c"
+    },
+    "results/ladder/reacher/ngc-offset100-seed0-planner43.json": {
+      "source_sha256": "8842f92fc1aef728774a1d77ccf6ff111c8717c772c6a5ac8108e3b95e40a5c7",
+      "released_sha256": "084a97c852eec2a24051a3418aac6efb35b846e7034cd618372ae42c7df73bde"
+    },
+    "results/ladder/reacher/ngc-offset100-seed0-planner44.json": {
+      "source_sha256": "da903f8c33121410896e1015039000aa63a9cd06d782ad75ca80f8dd4139a5a6",
+      "released_sha256": "5e4567b3e5d3da533c93c361d0a979a013e0ce87d8823bdfc4b48e6413b32d59"
+    },
+    "results/ladder/reacher/ngc-offset100-seed1-planner42.json": {
+      "source_sha256": "ab34a3b4d886980fb6302a53822afe38a776ed46d697a9c98131b1071e13d8a9",
+      "released_sha256": "7fe239578246fa8687fa5f48fe2d4b56800022cc3cefebdb79c2b9e3b2b65ac5"
+    },
+    "results/ladder/reacher/ngc-offset100-seed1-planner43.json": {
+      "source_sha256": "d19fdce5fd1c7f74b8fd6cdcf99bef2166502689ceafa2e9c78d824e4ce6619c",
+      "released_sha256": "e7cc0e9214e6965fa68240feb8592a5493de5104d7cdd02b9fedf5b328e597f7"
+    },
+    "results/ladder/reacher/ngc-offset100-seed1-planner44.json": {
+      "source_sha256": "c5c4b1993c23daab48b3da2539e1bb80e246360942b44e717aaecd243f415df1",
+      "released_sha256": "0e32e8d5d5d2ee824d3920025e26b51aaf7dae2e5bf0bfde5c06102f2c101041"
+    },
+    "results/ladder/reacher/ngc-offset100-seed2-planner42.json": {
+      "source_sha256": "fdd68a9c5894f0148bdd44812f4ed1c3c6a090d9d7b7c19fd253023724617367",
+      "released_sha256": "8c3066457b1268748591b1e4b09d17167525e1bc890a72b7ddb232e515f234e1"
+    },
+    "results/ladder/reacher/ngc-offset100-seed2-planner43.json": {
+      "source_sha256": "a362107894950abcd903a476b3e965ced59e2a903ac86b9375493259a42f29d9",
+      "released_sha256": "1e26853b887b1f7af170383ad712075a894b2c3f50d676aacfdf1ba6964bb56e"
+    },
+    "results/ladder/reacher/ngc-offset100-seed2-planner44.json": {
+      "source_sha256": "88a1e700dd27dc7e2d5039972ad62aca387ac1feadf69f7e2a4fa96bf3e76539",
+      "released_sha256": "ff6960875bb08e9946653192b93dfb33ec0f84ac7a0dafaea3b6ae7c24e497c2"
+    },
+    "results/ladder/reacher/ngc-offset25-seed0-planner42.json": {
+      "source_sha256": "3ce28765f7124cbdec1b6e0fbe5ed47a48ce31ef59f36f7f4c0b872f12f43daf",
+      "released_sha256": "8e5ce7855830e530f4bfdcf0fb46a78b0d5702e4fd06378715d6c71e3f8796e9"
+    },
+    "results/ladder/reacher/ngc-offset25-seed0-planner43.json": {
+      "source_sha256": "dad95aaf9482c6eba628949489cc2e6e6f6aac6a3d5242cba30220796d047fb8",
+      "released_sha256": "130fead8086018b54949ef15fb75c131d8de690cb5d8f3dc7795756153b9ff20"
+    },
+    "results/ladder/reacher/ngc-offset25-seed0-planner44.json": {
+      "source_sha256": "31fe4344acb582aabc278929693714dac377cbeb0cc7a9a249d51f2f88e26107",
+      "released_sha256": "39a41d23d1b8e945c05f2f4aef075b2cb529e337a39586be173e96532efe0c99"
+    },
+    "results/ladder/reacher/ngc-offset25-seed1-planner42.json": {
+      "source_sha256": "212d00e1b0d5d7fc56cf2b28a157dd01787a328811d7f2cdf55d2afb00cefcf0",
+      "released_sha256": "9be9aa6c5f24cc9d9f9299e3bb8393ddc4c5f5009ab82d1433cad7883716afc1"
+    },
+    "results/ladder/reacher/ngc-offset25-seed1-planner43.json": {
+      "source_sha256": "e22ea3934bef0dd50411e966a94d64667ef9cabf3426c53ad60da270e812cd5a",
+      "released_sha256": "93f0933dc55141b1fca8185728be8be003733daddb4d9118fdf52971f75ef753"
+    },
+    "results/ladder/reacher/ngc-offset25-seed1-planner44.json": {
+      "source_sha256": "1700effdac91318e720970b2762053985f957ba3a1276d3eb546ae619766168d",
+      "released_sha256": "895e80c18cc4bb90168471be9cec9e1ea9ea56cf2034c771ec751ad1c5240e5a"
+    },
+    "results/ladder/reacher/ngc-offset25-seed2-planner42.json": {
+      "source_sha256": "3a43c8b3512ac9f197abe853dae02a7d71d1825213396db5fcdf303d31bd4d77",
+      "released_sha256": "961e0bc7b520ebb4f4f404f20786604a5762582145d154cd141afcf7265df6f4"
+    },
+    "results/ladder/reacher/ngc-offset25-seed2-planner43.json": {
+      "source_sha256": "357e97294c5d72e15e2e4456a2a0d22b22f523aff5f29b961814b2a4b325c9a4",
+      "released_sha256": "fa5a6521ed5e7610d2fcc3e7d5cd01024250929fde13aa2c1c1391e666fa2bf0"
+    },
+    "results/ladder/reacher/ngc-offset25-seed2-planner44.json": {
+      "source_sha256": "8bcedb239a2e25bf9fc8327b7bdbc6c30e3c5aef19095f7a2b5b39fb37177088",
+      "released_sha256": "4a29f836cb7c4fee0e92e5c0fcd6e100c5aad76c60096e6f3ca2698da46357ce"
+    },
+    "results/ladder/reacher/ngc-offset50-seed0-planner42.json": {
+      "source_sha256": "ebb0912369ec175b2aa797ff9a6f33c173fef66fcccdd102629db90a93f3e213",
+      "released_sha256": "0afd45c47b64232867986a84bf102e9b16ba6cb35551963008f5c91a107b5074"
+    },
+    "results/ladder/reacher/ngc-offset50-seed0-planner43.json": {
+      "source_sha256": "4e02caa20fd80b796909473d65c7e114b0b5ee78d05e423c5b80dc0b629d5d97",
+      "released_sha256": "ed7caca52b5c6ddcb6eca0d60dd155581d9758fd75d5531f2a94fe7e1b5e94b9"
+    },
+    "results/ladder/reacher/ngc-offset50-seed0-planner44.json": {
+      "source_sha256": "ffafc3f2d91342066ff58133f119f3d65afcac7e3fe3df0eb3bcfb8af5ba6a92",
+      "released_sha256": "362a7aa7b37643add9377e0f744b799021106d043dec9aed571c08c4f46621ae"
+    },
+    "results/ladder/reacher/ngc-offset50-seed1-planner42.json": {
+      "source_sha256": "efd066615ac6f0feb5936c7af68da1764edd9a94e65d567fa131958b990f462a",
+      "released_sha256": "187d49c5b1b3115566ba1102db2dbcc17194d733a53a54dada362551169e767d"
+    },
+    "results/ladder/reacher/ngc-offset50-seed1-planner43.json": {
+      "source_sha256": "ebdb646754acbac068e887404bc4e0838339ba7f95e38dec322b882ba8f14db7",
+      "released_sha256": "3543d47fe4fe40b99225482cb183e8e69c2600ddd288a9922396922a38150c01"
+    },
+    "results/ladder/reacher/ngc-offset50-seed1-planner44.json": {
+      "source_sha256": "7253cc2caeed3726357824807a6bb99fe665ce9ce2f97525b1ec8c1286ed0b89",
+      "released_sha256": "7ca155d48281b60ae7cf7220ad8d200841b6598ba08f61733dc13cb4d9a0368a"
+    },
+    "results/ladder/reacher/ngc-offset50-seed2-planner42.json": {
+      "source_sha256": "460ff8f8310ec0215aaf1bdc5746463841337dfca36894f62496043124bcb426",
+      "released_sha256": "3ffab1aa90c4e6c185c8c7ae54c7bd92062225fc5f934818528aea5076bd78ca"
+    },
+    "results/ladder/reacher/ngc-offset50-seed2-planner43.json": {
+      "source_sha256": "cd617817d438bf4517a77353a3fb3126373375a84531fad27fd7611027054f41",
+      "released_sha256": "04cb655d58c330725bb7685b2f5511a017894c6dc775aab97bcf16c182a606f4"
+    },
+    "results/ladder/reacher/ngc-offset50-seed2-planner44.json": {
+      "source_sha256": "68663ed567484cd2c15dd161264fbdcdff4d1516df3f19156992793b2a9e1a69",
+      "released_sha256": "6c6cc58a1995e38eefd4f0e21e183c602b4768b171f97e0b85fa79327b749c29"
+    }
+  }
+}

@@ -76,3 +76,13 @@ R2B final verification: 19 tests/23 fixtures, two retained runs, 1.686574 scient
 - [x] Document the conditional linear-representation connection and the three named primary works; no latent training or second target.
 
 R3A: 13 final mathematical checks passed; seven retained runs, 16.648416 scientific CPU seconds. The first two searches are invalid for inference due to a diagnosed Riccati reference failure. One finite-radius underactuated conjecture is recommended for review, with full-actuation, small-radius and planar exact partial results. No verified novelty is asserted. Further execution stops at delivery; the broader program is not abandoned.
+
+## ApplicationBridge — complete for scientific review
+
+- [x] Create independent branch from accepted R3A; preserve authorization and historical evidence.
+- [x] Inventory capabilities; screen all three directions as one program and focus on latent representations.
+- [x] Select published LeWM/NGC Reacher; lock outcome/source diagnostic contract and live-reproduction limits.
+- [x] Complete released-outcome reanalysis, exact counterexample/local proof, provenance and concrete review decision.
+- [x] Verify 169 protected artifacts, all seven historical snapshots and private visibility; package the authorized review commit.
+
+ApplicationBridge: three retained audit runs, 5.727948 scientific CPU seconds, final contract checks passed. Source records cover 5,400 planner outcomes; 300 pairs/297 episodes per offset, no pooling. Synthetic readout counterexample and twelve local checks are separate from physical evidence. No new training, checkpoint inference or physical-control rollout. New contribution remains unestablished.

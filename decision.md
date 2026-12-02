@@ -1,3 +1,15 @@
+# ApplicationBridge scientific decision
+
+**Complete the bounded latent-representation investigation and stop for scientific review.** Keep one coherent program: representations principal, certification supporting, acquisition conditional.
+
+LeWM/NGC Reacher is the selected published case. A source-pinned audit reconstructs 5,400 released outcomes and checks the existing readout mathematically. Strong NGC performance leaves little basis for a new representation method on this case. A synthetic discontinuity and conditional local bound sharpen the remaining measurement question; real-query impact and originality remain unestablished.
+
+Recommend review of [one candidate-level instrumentation proposal](NEXT_CONTRIBUTION_PROPOSAL.md), not an automatic algorithm, architecture, benchmark modification or new branch. The live control stack is not demonstrated CPU-feasible within this phase; the portable evidence/cost audit is complete. No new training or physical-control run occurred. Total scientific CPU: 5.727948 seconds; all failures retained.
+
+The repository stays private. All historical scientific artifacts and the five previous repositories/stopping decisions remain unchanged. R3B is separately preserved at `34d35994b2848376ce42bd73f1f55e43db662bef`, where C* is proved under its exact assumptions without a verified novelty claim. It is not a latent-control guarantee.
+
+## Historical R3A decision (unchanged text)
+
 # R3A scientific decision
 
 **Complete the bounded R3A investigation and return one precise conjecture for scientific review. Continue the sustained research program in intent; launch no additional phase automatically.**
