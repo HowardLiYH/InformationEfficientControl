@@ -1,3 +1,9 @@
+# Current decision — complete the authorized LGP1 cycle
+
+The user authorized stages2–4 together: matched SPO+/squared-error fitting, fixed-score search integration and actual five-arm control evaluation. The contract and fitted methods are frozen before new outcomes. Unfavorable development results do not gate execution. Complete both prospective source episodes under the cumulative1,800-CPU-second cap, then return for scientific review. Assess PRISM/DemoProp and longer-term value/hierarchy conditionally; do not implement stages5–6 automatically. [Checklist](research/LGP1/PROGRESS.md).
+
+## Preserved literature-only decision
+
 # Post-DAC3 decision — literature-informed discussion, no execution
 
 The user requested reading comparable research before further development and explicitly prohibited experiments. The [completed review](research/DAC_LITERATURE_FOLLOWUP.md) recommends established planning/readout and decision-focused training references, with larger predictor/value changes kept conditional. No method is implemented or validated by this review. Preserve DAC3's conclusion, all results and the frozen infrastructure. Commit/push documentation on private main and return for discussion; no new scientific phase follows automatically.

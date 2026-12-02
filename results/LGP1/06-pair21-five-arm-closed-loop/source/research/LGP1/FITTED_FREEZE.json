@@ -1,0 +1,36 @@
+{
+  "base_commit": "1c8188cf7d242426937064d1b3ff6ce3832cb336",
+  "contract_commit": "e58fd4f",
+  "artifact": "results/LGP1/02-grouped-head-fitting/heads.npz",
+  "artifact_sha256": "bf5006e5fc24fd69e80f43be5ab1aa3210474e833b45068650cccb47d5f077ab",
+  "new_evaluation_outcomes_accessed": false,
+  "selected_lambdas": {
+    "SE": 1.0,
+    "SPO": 1.0
+  },
+  "frozen_files": {
+    "research/DAC3/EXPERIMENTAL_CONTRACT.md": "8d1bfb7aa97cf91b385e6831b9eff7dce5028009a309828990d74023c3d88ff2",
+    "research/DAC3/SPLIT.json": "38f52ded42a324e7784dfa50f9f58f27005774f5fbdfef64a01caeaec4e7ed91",
+    "research/LGP1/EXPERIMENTAL_CONTRACT.md": "867b7807b4a0fe2ddedce20edc78abc59e72664d9d7535288ee7f9300a4666b8",
+    "research/LGP1/SPLIT.json": "57590d772fa37f85f7ba9a4bbd1b5b6f69bc4684cf26ee8b2fd7b4f2bcaf5a78",
+    "results/LGP1/02-grouped-head-fitting/heads.npz": "bf5006e5fc24fd69e80f43be5ab1aa3210474e833b45068650cccb47d5f077ab",
+    "scripts/dac1/calibration.py": "461e77f0a93956fdeaedf0be55e1f521ff86e0bf9c3ee303249b8708464b9e2f",
+    "scripts/dac1/pusht_model.py": "706225950a7866e681dae634be19d535bb943457f30bab47762e17a251d1e7ea",
+    "scripts/dac1/pusht_runtime.py": "9714ad784f13fe0878faa82801a5400ee13be23401a760fbcdd2f13cefb2f789",
+    "scripts/dac2/diagnostics.py": "84d5ce26487aec76ef18242ab9af5cf53c030f4dc69a89bb1a4253e86ed6a6f4",
+    "scripts/dac3/cell.py": "a70a4028dca925e194f3b69a4c1ba629c4e9a580ceafcccccc744f5df733d203",
+    "scripts/dac3/context.py": "56a6358820b15cb16f609f7e17adebc4ef3378eefe1b6d54dd0ed6610146816f",
+    "scripts/dac3/fit.py": "f9d697313e1e89717ee46226e168812d368aef38f936ff128b338dd8e97b0776",
+    "scripts/dac3/native_calibration.py": "68b60d299af75d061271fcb32ce0ba87558df3c879d0599f636a9556f5319e8e",
+    "scripts/dac3/native_diagnostics.py": "bf46f435e8f06071ce55a21bcad079cbc829c877f0e92b2df8b47d6583d4d630",
+    "scripts/lgp1/audit_integration.py": "2bacac8f1e9be6809e12d2b2c7cd421d1a85c224cda8dfdedb3f6eb6c28bfc56",
+    "scripts/lgp1/audit_math.py": "574ff48aa2d01c616bac1257cf8cafa5551539711c3b2a4d5ed58ca75259e027",
+    "scripts/lgp1/audit_runtime.py": "e8e99d71d20734bd3927a41b32e408d0c9bbaa3dabf92e724f2d8f1abd3bef37",
+    "scripts/lgp1/cell.py": "ef39b10483bd39ecc01da5d85116a748d837db097bae23d8e9f70c7a0a3433c7",
+    "scripts/lgp1/fit.py": "2728b2adabda5c661e2006502fb238f06e9d5a426748c662bf9b5cbf022acf36",
+    "scripts/lgp1/inputs.py": "d116d2c23d4f3c9ec2f7bea4cf89a7c8093ab12931e180943ee68b485ba28dc7",
+    "scripts/lgp1/methods.py": "cc675b2b77a57b0a2e0c294d3de2d199330f15337b9d380cb4bf4b72fce5fe6b",
+    "scripts/lgp1/planning.py": "542aad064e99e205e44ff40d0c3521f4c2ffa465cee92cb7f8fb9ac8984c4ebf",
+    "scripts/lgp1/run.py": "3e0b09a02daa607963b7e94f9e7d6fa242888004a642efc5ed3f071dd758cd64"
+  }
+}

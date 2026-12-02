@@ -1,0 +1,32 @@
+{
+  "pairs": [
+    {
+      "pair_id": 21,
+      "episode_id": 5064,
+      "start_step": 16,
+      "mirror_split": "train",
+      "source_rows": [
+        570515,
+        570615
+      ],
+      "graph_excluded": true,
+      "sha256": "9d1a044b068647f5d45e2e9dde3d154379e059be7bc38fffb8e36c20632db066"
+    },
+    {
+      "pair_id": 22,
+      "episode_id": 5121,
+      "start_step": 54,
+      "mirror_split": "train",
+      "source_rows": [
+        580517,
+        580617
+      ],
+      "graph_excluded": true,
+      "sha256": "1d4f37a44112f720b5950a9f9c18843158241e4468eb9b2539d2a36ab26429b1"
+    }
+  ],
+  "mirror_revision": "6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a",
+  "original_source_audit": "research/DAC1/SOURCE_AND_PROTOCOL_AUDIT.md",
+  "checkpoint_training_holdout": false,
+  "local_future_outcomes_accessed": false
+}

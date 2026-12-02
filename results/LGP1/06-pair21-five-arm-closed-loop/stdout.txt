@@ -1,0 +1,83 @@
+CEM solve time: 12.4262 seconds
+REPLAN 21 NGC-best 0 success False steps 25 cpu 12.955
+CEM solve time: 14.9558 seconds
+REPLAN 21 NGC-best 1 success False steps 50 cpu 15.48
+CEM solve time: 15.2352 seconds
+REPLAN 21 NGC-best 2 success False steps 75 cpu 15.73
+CEM solve time: 15.0385 seconds
+REPLAN 21 NGC-best 3 success False steps 100 cpu 15.662
+CEM solve time: 18.8206 seconds
+REPLAN 21 NGC-best 4 success False steps 125 cpu 18.802
+CEM solve time: 17.3900 seconds
+REPLAN 21 NGC-best 5 success False steps 150 cpu 18.003
+CEM solve time: 16.8307 seconds
+REPLAN 21 NGC-best 6 success False steps 175 cpu 17.551
+CEM solve time: 17.2881 seconds
+REPLAN 21 NGC-best 7 success False steps 200 cpu 17.949
+EPISODE {"pair": 21, "method": "NGC-best", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 5.778377620335442, "minimum_margin": 5.703486535062392, "position_error": 114.4788720208548, "angle_error": 2.0170342979681664, "pusher_path_length": 2568.47310774498, "cpu_seconds": 132.139573, "logical_model_scoring_sequences": 72008, "actual_new_model_scoring_sequences": 72008, "deployed_head_scores": 0, "diagnostic_head_shortlist_scores": 256, "deployed_selection_uses_simulator": false}
+REPLAN 21 SE-rerank 0 success False steps 25 cpu 0.498
+CEM solve time: 16.7121 seconds
+REPLAN 21 SE-rerank 1 success False steps 50 cpu 17.376
+CEM solve time: 17.2327 seconds
+REPLAN 21 SE-rerank 2 success False steps 75 cpu 17.597
+CEM solve time: 17.2198 seconds
+REPLAN 21 SE-rerank 3 success False steps 100 cpu 17.724
+CEM solve time: 17.1707 seconds
+REPLAN 21 SE-rerank 4 success False steps 125 cpu 17.674
+CEM solve time: 17.1434 seconds
+REPLAN 21 SE-rerank 5 success False steps 150 cpu 17.791
+CEM solve time: 16.6934 seconds
+REPLAN 21 SE-rerank 6 success False steps 175 cpu 17.347
+CEM solve time: 16.7397 seconds
+REPLAN 21 SE-rerank 7 success False steps 200 cpu 17.529
+EPISODE {"pair": 21, "method": "SE-rerank", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 9.691153152934701, "minimum_margin": 5.544418845417715, "position_error": 193.82306305869403, "angle_error": 2.002681159962747, "pusher_path_length": 2337.1221632201464, "cpu_seconds": 123.54663899999997, "logical_model_scoring_sequences": 72008, "actual_new_model_scoring_sequences": 63007, "deployed_head_scores": 128, "diagnostic_head_shortlist_scores": 128, "deployed_selection_uses_simulator": false}
+REPLAN 21 SPO-rerank 0 success False steps 25 cpu 0.429
+CEM solve time: 17.5324 seconds
+REPLAN 21 SPO-rerank 1 success False steps 50 cpu 17.824
+CEM solve time: 19.5684 seconds
+REPLAN 21 SPO-rerank 2 success False steps 75 cpu 18.861
+CEM solve time: 17.6357 seconds
+REPLAN 21 SPO-rerank 3 success False steps 100 cpu 18.123
+CEM solve time: 17.2215 seconds
+REPLAN 21 SPO-rerank 4 success False steps 125 cpu 17.895
+CEM solve time: 17.6955 seconds
+REPLAN 21 SPO-rerank 5 success False steps 150 cpu 18.137
+CEM solve time: 16.9232 seconds
+REPLAN 21 SPO-rerank 6 success False steps 175 cpu 17.711
+CEM solve time: 17.4412 seconds
+REPLAN 21 SPO-rerank 7 success False steps 200 cpu 17.954
+EPISODE {"pair": 21, "method": "SPO-rerank", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 5.56378044171636, "minimum_margin": 5.406219241197305, "position_error": 111.2756088343272, "angle_error": 0.7685187893782199, "pusher_path_length": 2045.817130668871, "cpu_seconds": 126.94212899999997, "logical_model_scoring_sequences": 72008, "actual_new_model_scoring_sequences": 63007, "deployed_head_scores": 128, "diagnostic_head_shortlist_scores": 128, "deployed_selection_uses_simulator": false}
+CEM solve time: 14.6610 seconds
+REPLAN 21 SE-search 0 success False steps 25 cpu 15.003
+CEM solve time: 17.6166 seconds
+REPLAN 21 SE-search 1 success False steps 50 cpu 18.035
+CEM solve time: 17.1952 seconds
+REPLAN 21 SE-search 2 success False steps 75 cpu 17.678
+CEM solve time: 17.5230 seconds
+REPLAN 21 SE-search 3 success False steps 100 cpu 18.073
+CEM solve time: 17.4414 seconds
+REPLAN 21 SE-search 4 success False steps 125 cpu 17.962
+CEM solve time: 18.7088 seconds
+REPLAN 21 SE-search 5 success False steps 150 cpu 18.731
+CEM solve time: 18.5334 seconds
+REPLAN 21 SE-search 6 success False steps 175 cpu 18.953
+CEM solve time: 18.1898 seconds
+REPLAN 21 SE-search 7 success False steps 200 cpu 18.435
+EPISODE {"pair": 21, "method": "SE-search", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 321.9414618866233, "minimum_margin": 8.483018967853507, "position_error": 6438.829237732466, "angle_error": 2.507809421044753, "pusher_path_length": 8275.296728475025, "cpu_seconds": 142.879236, "logical_model_scoring_sequences": 72008, "actual_new_model_scoring_sequences": 72008, "deployed_head_scores": 72008, "diagnostic_head_shortlist_scores": 256, "deployed_selection_uses_simulator": false}
+CEM solve time: 14.8859 seconds
+REPLAN 21 SPO-search 0 success False steps 25 cpu 15.117
+CEM solve time: 19.0119 seconds
+REPLAN 21 SPO-search 1 success False steps 50 cpu 17.372
+CEM solve time: 19.0994 seconds
+REPLAN 21 SPO-search 2 success False steps 75 cpu 17.734
+CEM solve time: 15.1304 seconds
+REPLAN 21 SPO-search 3 success False steps 100 cpu 15.755
+CEM solve time: 14.6049 seconds
+REPLAN 21 SPO-search 4 success False steps 125 cpu 15.276
+CEM solve time: 14.7058 seconds
+REPLAN 21 SPO-search 5 success False steps 150 cpu 15.304
+CEM solve time: 14.8074 seconds
+REPLAN 21 SPO-search 6 success False steps 175 cpu 15.512
+CEM solve time: 14.7718 seconds
+REPLAN 21 SPO-search 7 success False steps 200 cpu 15.464
+EPISODE {"pair": 21, "method": "SPO-search", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 280.62464020296454, "minimum_margin": 3.004258117240435, "position_error": 5612.49280405929, "angle_error": 0.04584136633861746, "pusher_path_length": 6939.2620450316745, "cpu_seconds": 127.54221300000006, "logical_model_scoring_sequences": 72008, "actual_new_model_scoring_sequences": 72008, "deployed_head_scores": 72008, "diagnostic_head_shortlist_scores": 256, "deployed_selection_uses_simulator": false}
