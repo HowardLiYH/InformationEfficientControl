@@ -1,3 +1,9 @@
+# Post-DAC3 decision — literature-informed discussion, no execution
+
+The user requested reading comparable research before further development and explicitly prohibited experiments. The [completed review](research/DAC_LITERATURE_FOLLOWUP.md) recommends established planning/readout and decision-focused training references, with larger predictor/value changes kept conditional. No method is implemented or validated by this review. Preserve DAC3's conclusion, all results and the frozen infrastructure. Commit/push documentation on private main and return for discussion; no new scientific phase follows automatically.
+
+## Preserved DAC3 final decision
+
 # DAC3 final decision — conclude the current calibration formulation
 
 All four matched controllers completed both prospectively selected new PushT episodes; each achieved 0/2 native successes. Both relative variants have worse terminal goal margins than NGC-best on both cases. Every learned selector has worse mean physical candidate regret on each source episode's common pools. The modest uncertainty-versus-nominal improvement does not rescue efficacy, and uncertainty coverage is neither consistently valid nor a closed-loop certificate.

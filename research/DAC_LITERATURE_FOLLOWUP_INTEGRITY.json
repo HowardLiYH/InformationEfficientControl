@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "administrative_only": true,
+  "base_commit": "d233553492aad178f9d29ebcfc21cc01f1729ff4",
+  "unchanged_prior_tracked_blobs_verified": 10357,
+  "historical_index_text_preserved_by_additions_only": [
+    "AGENTS.md",
+    "README.md",
+    "decision.md",
+    "literature/MATHEMATICAL_PROVENANCE.md",
+    "literature/README.md",
+    "research/DECISION_LOG.md",
+    "research/PROGRESS.md"
+  ],
+  "new_documents": [
+    "governance/POST_DAC3_LITERATURE_REQUEST.md",
+    "research/DAC_LITERATURE_FOLLOWUP.md",
+    "literature/DAC_LITERATURE_READING_REGISTER.md"
+  ],
+  "broken_local_links": [],
+  "mismatches": [],
+  "unexpected_existing_file_changes": [],
+  "new_scientific_runs": 0,
+  "new_scientific_cpu_seconds": 0,
+  "algorithm_and_result_files_unchanged": true,
+  "calibration_artifacts_and_resource_ledgers_unchanged": true,
+  "scope": "Literature/source reading and documentation only; no scientific execution, fitting, implementation or experimental authorization.",
+  "limitations": "Checks cover tracked files in this repository. Ignored caches and other repositories were not rehashed; no writes to them were performed in this review."
+}

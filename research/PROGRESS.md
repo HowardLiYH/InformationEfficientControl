@@ -1,3 +1,16 @@
+# Post-DAC3 literature-only review complete
+
+- [x] Read targeted primary methods and relevant positive/negative outcomes against DAC3's actual implementation.
+- [x] Check revised TRM and train–test-gap sources; preserve the older version-specific records.
+- [x] Inspect author source references and verify the limited mathematical claims used.
+- [x] Document applicability, supervision/compute differences, untested options and reading limits.
+- [x] Update current indices and retain all earlier scientific evidence.
+- [ ] Any further experiment or method implementation — not authorized by this review.
+
+[Synthesis](DAC_LITERATURE_FOLLOWUP.md) · [reading/source register](../literature/DAC_LITERATURE_READING_REGISTER.md). No scientific execution occurred.
+
+## Preserved DAC3 progress
+
 # DAC3 complete for scientific review
 
 All fitting, grouped validation, calibration, eight actual episodes, candidate diagnostics and independent checks are complete. Nine runs used 1,069.360536 CPU seconds. Every method achieved 0/2 native successes; conclude the current DAC formulation. [Report](DAC3/SCIENTIFIC_REPORT.md) · [completed checklist](DAC3/PROGRESS.md). Private-main delivery is authorized; no DAC4 or further scientific execution.

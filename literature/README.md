@@ -1,3 +1,9 @@
+# Post-DAC3 literature-guided improvement review
+
+[Reading register](DAC_LITERATURE_READING_REGISTER.md) · [synthesis and recommendations](../research/DAC_LITERATURE_FOLLOWUP.md). Seven primary papers address related loss, planning, distribution-shift and uncertainty limitations. Exact versions, source pins and proof-reading limits are recorded. No experiment or implementation change; no validated new method or theorem.
+
+## Preserved DAC3 register
+
 # DAC3 targeted native-goal verification
 
 [DAC3 register](DAC3_TARGETED_VERIFICATION.md) compares direct task-cost supervision, value/cost-aware model learning, TRM, AD-WM and conformal regret. No originality claim; mathematical assumptions and empirical validation remain separate. The completed native-goal test is negative for the fitted formulation; [the report](../research/DAC3/SCIENTIFIC_REPORT.md) closes it without promoting a contribution.

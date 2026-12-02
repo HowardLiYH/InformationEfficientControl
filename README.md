@@ -4,6 +4,12 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
+## Current review — learn from established methods before further development
+
+The [post-DAC3 literature review](research/DAC_LITERATURE_FOLLOWUP.md) compares seven closely relevant primary papers and selected author code. Prioritize TRM as the closest planning/readout reference and SPO/SPO+ as an established training-objective reference. These are options for scientific discussion, not demonstrated improvements or a new combined method. [Versioned reading/source register](literature/DAC_LITERATURE_READING_REGISTER.md).
+
+**No experiment, fit, model/simulator execution or implementation change was undertaken.** DAC3's negative findings and stopping decision remain unchanged. No DAC4 or new architecture is authorized by the review; the implemented architecture below remains the completed DAC3 system.
+
 ## Current result — DAC3 complete; current calibration formulation closed
 
 **Native-goal supervision did not improve the completed matched control evaluation.** All four controllers ran both new PushT offset-100 episodes; every method achieved **0/2 native successes** within 200 actions. Relative-native and relative-regret-native finished farther from the goal than NGC-best on both cases. On common saved pools, every learned selector had higher average physical candidate regret than NGC-best on each source episode. Pointwise calibration had a small terminal-margin improvement on one case and a substantial deterioration on the other.

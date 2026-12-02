@@ -1,3 +1,15 @@
+# Literature-only follow-up decisions — 2026-12-02
+
+- LF-01: follow the user's explicit request to read comparable work before further algorithm development. Start no experiment, fit or new phase.
+- LF-02: prioritize the closest published planning/readout reference and established decision-focused learning objective for discussion. Do not combine them into an untested new method or claim they outperform full NGC under our contract.
+- LF-03: preserve negative task-specific findings and distinguish predictor retraining, value learning and selection uncertainty from lightweight post-hoc calibration. No unmeasured CPU-feasibility claim.
+- LF-04: record newer source versions and exact author-code pins in a new register, leaving every earlier phase report unchanged. Mathematical properties remain attributed; no novelty claim.
+- LF-05: deliver documentation directly on private main. Existing DAC3 outcomes and stopping decision remain binding; recommendations are not experimental authorization.
+
+[Review](DAC_LITERATURE_FOLLOWUP.md) · [request](../governance/POST_DAC3_LITERATURE_REQUEST.md).
+
+## Preserved DAC3 decisions
+
 # DAC3 completion decisions — 2026-12-02
 
 - DAC3-01: freeze the native-M target, episode-balanced regressions, nine-group calibration and source pairs 19/20 at `4b4bb9e9baf2ab1badcb96eaf34c6c44461953fc`.

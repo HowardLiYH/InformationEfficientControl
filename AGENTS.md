@@ -1,3 +1,9 @@
+# Current task — post-DAC3 literature review only
+
+Read governance/POST_DAC3_LITERATURE_REQUEST.md and research/DAC_LITERATURE_FOLLOWUP.md. The user asks for existing methods addressing comparable failures and explicitly prohibits starting experiments. Targeted reading/source inspection and documentation are authorized; no fitting, simulator/model/planner execution, algorithm change, new phase or scientific worker. Preserve every earlier result and stop. Private-main documentation commit/push remains authorized without pre-push inspection.
+
+## Preserved DAC3 completion instructions
+
 # DAC3 scientific execution complete — stop for review
 
 Read research/DAC3/SCIENTIFIC_REPORT.md. All eight actual episodes and independent checks are complete. Every method achieved 0/2 native successes; both relative variants have worse terminal margins than NGC on both cases and every learned selector has worse common-pool mean physical regret on both. Conclude the current DAC formulation; no DAC4, retuning, new target, architecture, learner, extra episode or benchmark campaign follows from unused resources. Nine runs used 1,069.360536/1,800 scientific CPU seconds. Only administrative preservation/documentation and user-authorized private-main commit/push remain. Preserve the frozen sources, fitted artifact and every older scientific result. Return for scientific review.

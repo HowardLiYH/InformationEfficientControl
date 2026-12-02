@@ -1,3 +1,20 @@
+# Post-DAC3 literature-only provenance
+
+## LF-M1 — SPO loss properties
+
+For a fixed finite shortlist, let c,s∈R^K be true and predicted costs; i*=argmin c and i_hat=argmin s, with fixed tie handling. Established SPO+ specializes to
+
+\[
+L_+(s,c)=\max_j\{c_j-c_{i^*}-2(s_j-s_{i^*})\}
+\ge c_{\hat i}-c_{i^*}.
+\]
+
+It is convex in s. **Classification: standard consequence**, entirely implied by Elmachtoub–Grigas v5, Definition3/Proposition3 and Appendix B.3. Max-affine convexity and the j=i_hat term independently verify it. No novelty uncertainty. Significance: an attributed training-loss reference, not a control guarantee. Theorem1's full-support, symmetry, unique-mean-optimizer and interior assumptions do not automatically hold here; no consistency transfer. [Source/reading record](DAC_LITERATURE_READING_REGISTER.md).
+
+All proposed applications remain untested. This review introduces no theorem, new conjecture or scientific result. Other mathematical caveats reuse the preserved DAC3 entries below.
+
+## Preserved DAC3 provenance
+
 # DAC3 provenance additions
 
 - **DAC3-M1:** With a positive weight constant within each pool, eliminating its unpenalized intercept gives centered ridge; the all-pair squared loss divided by2K gives the same objective. Assumptions: equal K=16, finite features/targets, same penalty, weights1/C_e. Established weighted projection/FWL and DAC-M1 imply it. Independent augmented least-squares, fixed-effects and all-pair calculations agree. Classification: **standard consequence**; no novelty uncertainty. Significance: groups, not candidate pairs, determine effective data units.
