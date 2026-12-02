@@ -1,3 +1,15 @@
+# DAC2 completion decisions — 2026-12-02
+
+- DAC2-02: freeze the new native-goal contract at `aba25e40150e7ff9fdb7ee7c4c4e4f68ca853f8a`; preserve the historical failed gate and fit without another gate.
+- DAC2-03: complete nine calibration contexts and actual ridge fitting. Fixed-effects/all-pair references agree. Commit coefficients and radii at `5cc929e733dbea9beb0d666dd0afe060158ad64d` before evaluation.
+- DAC2-04: finish all eight principal episodes with their own closed-loop replanning; all fail native success by200. Preserve every outcome, including relative-regret's lower terminal margin.
+- DAC2-05: after the principal comparisons, freeze both optional L2 references and their complete resource reserve at `e62cf19`, before either L2 outcome. Both complete and fail native success. No extra cases selected.
+- DAC2-06: relative-cost prediction/ranking is mixed; selected latent regret is worse than NGC on both common-pool source comparisons. Broad relative bands cover55/55 distinct NGC pools; no90% closed-loop guarantee follows. Native and realized-NGC oracle choices differ, and no observed25-step NGC shortlist contains a native hit.
+- DAC2-07: independent arithmetic/native-source audit passes all80 solves and35,290 states. No deployed information leak or changed fitted artifact is found by these checks. This is local verification, not external replication.
+- DAC2-08: close ten scientific runs at1,423.558320/1,800 CPU seconds. Do not scale or promote the unchanged prototype; preserve mixed evidence and return for review. No new target, method, architecture or campaign begins automatically. Private-main commit/push remains authorized.
+
+## Preserved DAC2 entry and earlier decisions
+
 # DAC2 entry — 2026-12-02
 
 Accept DAC1 at a82e981159e5e5e94bcf3ed236f8b135b30b32b0. Separately authorize fitting unchanged pointwise/centered-relative ridge, nine-context max-score calibration and actual native-goal evaluation on reserved pairs17/18. No new headroom gate or target redesign. Freeze M and all evaluation definitions before new outcomes; freeze fitted artifacts before evaluation. Preserve the failed proxy gate. Prioritize complete four-method comparisons under1,800 additional CPU seconds.

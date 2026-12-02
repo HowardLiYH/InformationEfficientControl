@@ -1,6 +1,15 @@
-# DAC2 active
+# DAC2 complete for scientific review
 
-See [the DAC2 checklist](DAC2/PROGRESS.md). The new authorization permits actual fitting and two complete four-method native-goal evaluation cells; it does not retrospectively pass DAC1's failed gate.
+- [x] Freeze native endpoints, unchanged method and two reserved evaluation episodes before outcomes.
+- [x] Fit both ridge models on eight development contexts; calibrate on nine source episodes.
+- [x] Commit all fitted artifacts before evaluation.
+- [x] Complete eight principal actual episodes, then both prospectively budgeted L2 references.
+- [x] Analyze every visited query; preserve native/latent oracle distinctions and negative findings.
+- [x] Independently check selection, source success, all80 executed prefixes and frozen sources.
+- [x] Complete targeted provenance, results, resource accounting and scientific decision.
+- [x] Prepare authorized private-main evidence delivery and stop for review.
+
+Ten runs;1,423.558320 CPU seconds. All controllers0/2 native successes. No extra cases, retuning, world-model training or new architecture. [DAC2 report](DAC2/SCIENTIFIC_REPORT.md) · [detailed checklist](DAC2/PROGRESS.md).
 
 ## Preserved DAC1 progress
 

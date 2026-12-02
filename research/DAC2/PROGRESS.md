@@ -1,11 +1,13 @@
-# DAC2 progress
+# DAC2 complete for scientific review
 
-- [x] Preserve accepted DAC1 and freeze native-goal definitions, fixed methods, reserved episodes and full matched-comparison budget.
-- [x] Generate nine reserved calibration pools; fit unchanged pointwise/relative ridge and calibrate one max score per context.
-- [x] Commit all fitted artifacts and normalizers before evaluation.
-- [ ] Execute four actual controllers on both reserved evaluation episodes, including every visited replan's common-pool diagnostics.
-- [ ] Conditional resource check: two separate L2 reference episodes.
-- [ ] Finish matched outcomes, uncertainty/prediction/readout attribution, targeted provenance and development decision.
-- [ ] Verify historical preservation and resource limits; commit/push private main; stop for review.
+- [x] Preserve accepted DAC1 and freeze native endpoints, fixed methods and complete matched-comparison budget.
+- [x] Generate all nine reserved calibration pools; fit unchanged pointwise/relative ridge.
+- [x] Commit coefficients, development normalizers and context radii before evaluation.
+- [x] Complete all four actual controllers on both reserved episodes, with every visited replan diagnosed.
+- [x] Freeze complete optional L2 budget before its outcomes; complete both reference episodes.
+- [x] Finish actual outcomes, uncertainty/prediction/readout attribution and targeted provenance.
+- [x] Independently check all 80 deployed prefixes and source-native flags on 35,290 saved states.
+- [x] Document the mixed/negative decision and close scientific execution at 1,423.558320 CPU seconds.
+- [x] Prepare preservation inventory and authorized private-main delivery for review.
 
-Fitted point radius q=45.755337503; relative radius q=43.938574100. These are normalized error scales, not physical error bounds. Independent fixed-effects and explicit all-pair coefficient calculations agree. No evaluation outcome has been accessed at this freeze.
+Every controller achieves 0/2 native successes. No cases or fitted parameters were changed after evaluation. DAC1's failed gate remains failed. See [the full report](SCIENTIFIC_REPORT.md). No further scientific run, revised method, architecture or application is authorized by unused resources.

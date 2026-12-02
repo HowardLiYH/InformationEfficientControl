@@ -1,3 +1,11 @@
+# DAC2 completed scope
+
+The separately authorized prototype study is complete: unchanged pointwise/relative fitting on eight development contexts, nine-context calibration, and four matched selectors plus L2 on both reserved evaluation episodes. Native full-episode success is primary. All five controllers achieved0/2 successes; physical-margin and latent-ranking evidence is mixed. The world model, target, task and planner settings remain unchanged. No new method or theorem is validated.
+
+Ten runs used1,423.558320/1,800 scientific CPU seconds. Only administrative preservation, documentation and authorized private-main delivery remain. The next scientific action requires review and subsequent authorization. [Report](DAC2/SCIENTIFIC_REPORT.md) · [authorization](../governance/DAC2_AUTHORIZATION.md).
+
+## Preserved DAC1 scope
+
 # DAC1 completed scope
 
 The user accepts AB4 and authorizes decision-aware calibration on original PushT long-offset contexts, within a new 1,800 scientific CPU-second ceiling, one numerical worker/thread and the existing5-GiB reserve. The world model remains frozen. Only lightweight residual fitting and context calibration may follow the prospectively frozen physical-headroom gate. Private main commits/pushes are authorized. Preserve all historical evidence and return the bounded result for review; no automatic architecture or next phase. See [authorization](../governance/DAC1_AUTHORIZATION.md) and [contract](DAC1/EXPERIMENTAL_CONTRACT.md).

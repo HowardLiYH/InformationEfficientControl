@@ -1,3 +1,9 @@
+# DAC2 scientific execution complete — stop for review
+
+Read research/DAC2/SCIENTIFIC_REPORT.md. Actual fitting and all ten complete episodes are finished. Every controller achieved0/2 native successes; mixed margin/ranking evidence does not validate the method. Ten runs used1,423.558320/1,800 scientific CPU seconds. Only administrative integrity, documentation, authorized private-main commit/push and scientific review remain. No more learner fit, simulator/model run, target change, case expansion, architecture or next phase follows from unused CPU. Preserve all earlier evidence and the frozen fitted artifact. Direct private-main delivery is authorized without pre-push inspection.
+
+## Preserved DAC2 entry instructions
+
 # Current phase: DAC2 authorized
 
 The user authorizes actual fitting and native-goal evaluation under governance/DAC2_AUTHORIZATION.md and research/DAC2/EXPERIMENTAL_CONTRACT.md. This supersedes DAC1's stop for this bounded phase only; the failed gate remains historical evidence. No new headroom gate. Additional1,800 scientific CPU seconds, one worker/thread,5-GiB reserve. Preserve DAC1 code/results; import unchanged calibration/runtime components. Fit8 development contexts, calibrate9 reserved contexts, freeze before two reserved evaluation episodes; prioritize complete four-method closed-loop comparisons. Private-main commit/push authorized without pre-push inspection.

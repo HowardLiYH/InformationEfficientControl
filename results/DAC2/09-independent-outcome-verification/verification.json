@@ -1,0 +1,712 @@
+{
+  "all_checks_passed": true,
+  "episodes": [
+    {
+      "pair": 17,
+      "method": "NGC-best",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 17,
+      "method": "pointwise",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 17,
+      "method": "pointwise-upper",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 17,
+      "method": "relative-regret",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 18,
+      "method": "NGC-best",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 18,
+      "method": "pointwise",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 18,
+      "method": "pointwise-upper",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 18,
+      "method": "relative-regret",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 17,
+      "method": "L2-best",
+      "success": false,
+      "steps": 200
+    },
+    {
+      "pair": 18,
+      "method": "L2-best",
+      "success": false,
+      "steps": 200
+    }
+  ],
+  "solves_checked": 80,
+  "native_state_checks": 35290,
+  "max_independent_selector_score_difference": 1.4210854715202004e-13,
+  "frozen_coefficients_and_sources_unchanged": true,
+  "checks": [
+    {
+      "pair": 17,
+      "method": "NGC-best",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "NGC-best",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "NGC-best",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "NGC-best",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "NGC-best",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "NGC-best",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "NGC-best",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "NGC-best",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise-upper",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise-upper",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise-upper",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise-upper",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise-upper",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise-upper",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise-upper",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "pointwise-upper",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "relative-regret",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "relative-regret",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "relative-regret",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "relative-regret",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "relative-regret",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "relative-regret",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "relative-regret",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "relative-regret",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "NGC-best",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "NGC-best",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "NGC-best",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "NGC-best",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "NGC-best",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "NGC-best",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "NGC-best",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "NGC-best",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise-upper",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise-upper",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise-upper",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise-upper",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise-upper",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise-upper",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise-upper",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "pointwise-upper",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "relative-regret",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "relative-regret",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "relative-regret",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "relative-regret",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "relative-regret",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "relative-regret",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "relative-regret",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "relative-regret",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "L2-best",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "L2-best",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "L2-best",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "L2-best",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "L2-best",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "L2-best",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "L2-best",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 17,
+      "method": "L2-best",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "L2-best",
+      "replan": 0,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "L2-best",
+      "replan": 1,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "L2-best",
+      "replan": 2,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "L2-best",
+      "replan": 3,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "L2-best",
+      "replan": 4,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "L2-best",
+      "replan": 5,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "L2-best",
+      "replan": 6,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    },
+    {
+      "pair": 18,
+      "method": "L2-best",
+      "replan": 7,
+      "selection_reference_agrees": true,
+      "native_source_agrees": true,
+      "executed_contact_prefix_exact": true
+    }
+  ],
+  "claim": "Independent arithmetic/source-conformance checks, not independent experimental replication or theorem-originality certification."
+}

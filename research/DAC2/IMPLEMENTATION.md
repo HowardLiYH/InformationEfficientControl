@@ -1,0 +1,13 @@
+# DAC2 implementation and information boundaries
+
+The algorithm functions are imported from unchanged `scripts/dac1/calibration.py`; source SHA256 is in SOURCE_FREEZE.json and the fitted artifact manifest. DAC2's new code adds authorized execution, native-goal metrics and evidence recording. It does not modify the ridge target, regularizer, features, scales, graph, CEM settings, world-model weights or action interface.
+
+The independent fitted-coefficient checks compare the centered solution with an augmented context-fixed-effects solve and an explicit normalized all-pair design. Both agree; fit.json retains numerical differences. The NPZ stores all coefficients, development standardizers, inverse-Gram normalizers and both calibration radii. Its hash is committed before evaluation. Only future encoded-outcome NGC scores supervise fitting/calibration; native state, workload proxy and M are evaluator-only.
+
+Each actual episode starts a fresh source simulator and seed42 CEM generator. The first NGC search is shared from the initial evaluation query only when the hash of every planner input matches; the saved CEM RNG state is restored. Subsequent searches run at that controller's own history and visited state. Initial reuse saves actual compute, but logical standalone costs remain9,001 scored sequences per solve. Full search actions/scores and the final-mean score remain available.
+
+Before replaying any future candidate, the code writes the selected index using only frozen coefficients, current images/action history, candidate actions and model/graph outputs. Evaluator replays use another simulator restored through complete contact history. The actual deployed prefix is checked bitwise against its corresponding recorded candidate trace. No oracle choice is used to deploy or replan.
+
+All16 candidates are diagnosed at every visited replan, including later stages prospectively specified in the contract. Predicted NGC, realized NGC and native terminal/minimum margin oracles remain separate. Each common pool also reports the four selectors' counterfactual outcomes and coverage; these are not four additional deployed episodes. Shared/identical pools are deduplicated by source pair, input hash and shortlist hash for diagnostic summaries. Dependence within source episodes remains.
+
+Pointwise and relative context coverage refer to the complete16-candidate pool and all240 ordered differences, respectively. Selected-index/row coverage has separate fields. Mean-score ranking and the final decision-score ranking are separate because uncertainty-aware scores also encode radius penalties. Native M/first-hit success are not fitted targets, calibration scores or guaranteed consequences of latent regret bounds.

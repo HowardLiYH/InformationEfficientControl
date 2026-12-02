@@ -1,0 +1,17 @@
+CEM solve time: 11.4108 seconds
+REPLAN 17 L2-best 0 success False steps 25 cpu 11.654
+CEM solve time: 14.5085 seconds
+REPLAN 17 L2-best 1 success False steps 50 cpu 14.501
+CEM solve time: 14.3027 seconds
+REPLAN 17 L2-best 2 success False steps 75 cpu 14.686
+CEM solve time: 17.3890 seconds
+REPLAN 17 L2-best 3 success False steps 100 cpu 16.264
+CEM solve time: 16.5217 seconds
+REPLAN 17 L2-best 4 success False steps 125 cpu 15.238
+CEM solve time: 14.0076 seconds
+REPLAN 17 L2-best 5 success False steps 150 cpu 14.133
+CEM solve time: 17.9216 seconds
+REPLAN 17 L2-best 6 success False steps 175 cpu 15.888
+CEM solve time: 14.0222 seconds
+REPLAN 17 L2-best 7 success False steps 200 cpu 14.166
+EPISODE {"pair": 17, "method": "L2-best", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 7.325480110611522, "minimum_margin": 3.773235812623824, "native_joint_position_error": 146.50960221223045, "angular_error_rad": 0.2813377675147768, "physical_proxy": 358.8867410450457, "pusher_path_length": 3090.382198952644, "cpu_seconds": 116.53830699999999, "logical_model_scoring_sequences": 72008, "actual_new_model_scoring_sequences": 72008, "simulator_diagnostic_steps": 3200, "deployed_selection_uses_simulator": false}

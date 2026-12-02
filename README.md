@@ -2,13 +2,40 @@
 
 **Control-relevant latent representations for reliable physical decisions, supported by performance certification and information-efficient control.**
 
-Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. The current question is whether learned representations retain information needed for downstream control, and whether the predictor and planner use that information reliably. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
+Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Active investigation — DAC2 actual prototype evaluation
+## Current result — DAC2 fitted prototype evaluated
 
-DAC1 is accepted at `a82e981159e5e5e94bcf3ed236f8b135b30b32b0`. The user now authorizes fitting the unchanged inexpensive calibration prototype without another oracle gate. Use the eight existing development contexts, nine reserved calibration contexts and two reserved evaluation episodes. Native full-episode success is primary; normalized goal margin, position and angle supplement it. The workload proxy remains secondary.
+**The current calibration prototype has not demonstrated a native-success benefit.** Both ridge models were fitted on eight development contexts, calibrated on nine separate contexts, and committed before evaluation. All four principal controllers and the separate L2 reference then ran both reserved PushT offset-100 episodes, with the original 200-action budget and their own closed-loop replanning. Every controller achieved **0/2 native successes**.
 
-[DAC2 authorization](governance/DAC2_AUTHORIZATION.md) · [prospective contract](research/DAC2/EXPERIMENTAL_CONTRACT.md) · [progress](research/DAC2/PROGRESS.md). The additional1,800-CPU-second allowance prioritizes complete four-method closed-loop comparisons. No world-model retraining or novelty claim. Both ridge models are now fitted; the nine-context uncertainty radii are frozen in the [artifact manifest](research/DAC2/FITTED_ARTIFACT_FREEZE.json) before evaluation.
+Relative-regret reduced terminal native goal margin versus NGC from **8.071 to 2.443** on pair 17 and **7.206 to 6.244** on pair 18. This is mixed evidence: pointwise correction and L2 finished closer on pair 18, and relative-regret had worse average selected realized latent regret than NGC on both sets of common pools. The calibrated relative bands covered all 55 distinct visited NGC pools but were broad. No native-success candidate was present in those 25-step diagnostic shortlists. Queries are dependent; the evaluation units are two source episodes, not 55 replications.
+
+Independent selector arithmetic, source-native success checks and all 80 actual simulator prefixes passed. Scientific CPU: **1,423.558320 / 1,800 seconds**, ten runs, one worker/thread. No world-model retraining, GPU or paid service. The existing method, task and targets were unchanged; no new theorem or algorithm is claimed. DAC1's failed gate and all previous evidence remain preserved.
+
+**Stop for scientific review.** Do not scale or promote this unchanged prototype as effective. The result leaves open how to obtain transferable corrections that improve native physical decisions; it does not establish a need for a new representation or authorize another phase.
+
+[Scientific report and decision](research/DAC2/SCIENTIFIC_REPORT.md) · [all measured outcomes](research/DAC2/RESULTS.md) · [fitted coefficients](research/DAC2/FITTED_ALGORITHM.md) · [prospective contract](research/DAC2/EXPERIMENTAL_CONTRACT.md) · [fitted freeze](research/DAC2/FITTED_ARTIFACT_FREEZE.json) · [evidence and resources](results/DAC2/README.md) · [progress](research/DAC2/PROGRESS.md).
+
+```mermaid
+flowchart LR
+  O[Current and goal images plus executed history] --> W[Frozen LeWM encoder and predictor]
+  W --> C[Action-consistent CEM with full NGC]
+  C --> S[Best retained plus fixed 16-candidate shortlist]
+  S --> F[Frozen deployable feature map]
+  D[8 development contexts: encoded outcome residuals] --> R[Pointwise and centered-relative ridge]
+  K[9 calibration contexts: one max score each] --> Q[Frozen uncertainty radii]
+  R --> U[Four matched selection rules]
+  Q --> U
+  F --> U
+  U --> X[Execute selected plan and replan at own state]
+  X --> O
+  S -. evaluator only .-> P[Complete-contact simulator replays]
+  P --> Z[Realized NGC, native margin and source success]
+  Z --> A[Prediction, readout, coverage and decision audit]
+  X -. actual trajectory .-> A
+```
+
+The training/calibration contexts precede evaluation, and future simulator outcomes never enter deployed selection. L2 remains a separate equally budgeted reference with its own search objective. The following sections preserve the conclusions at each earlier snapshot; their phase-specific stops and unfitted status describe those historical stages.
 
 ## Accepted result — DAC1 PushT calibration gate complete
 
@@ -143,7 +170,8 @@ The history branch above records a reviewed protocol distinction; it was not use
 | AB2 | Action-interface audit and matched original/effective-action/bounded CEM diagnostics | Complete; 557.160866 CPU seconds; all authorized results committed to main |
 | AB3 entry gate | Consolidate best-retention baselines, reconstruct and compare NGC, select a contribution | Complete; 1,044.872257 CPU seconds; no original method justified by tested success failures |
 | AB4 | Independent audit and published offset 75 investigation | Complete: 298.994461 CPU s; NGC 4/4, B1-best 2/4; bounded attribution study closed |
-| DAC1 | Frozen PushT cost calibration and physical headroom | Complete: proxy gate failed; native-error evidence mixed; prototype unfitted; scientific review |
+| DAC1 | Frozen PushT cost calibration and physical headroom | Accepted at `a82e981159e5e5e94bcf3ed236f8b135b30b32b0`; proxy gate failed; prototype unfitted at that snapshot |
+| DAC2 | Fit the unchanged prototype; actual native-goal closed-loop comparison | Complete: five controllers × two episodes, all 0/2 successes; mixed margin/ranking evidence; scientific review |
 | AB5 | Correctness/originality audit, manuscript and author/public-release review | Conditional; not authorized |
 
 AB1 tests whether an actual decision error remains after accounting for the existing model, cost and optimizer. It must preserve the published configuration or explicitly identify the one justified fallback. Small prospective pair/candidate subsets are development diagnostics, not full published-evaluation reproductions. The [AB1 authorization](governance/AB1_AUTHORIZATION.md) and [continuity instruction](governance/AB1_CONTINUITY.md) governed AB1; the accepted AB0 findings below remain historical evidence. The completed AB4 authorization and current review stop are linked above.

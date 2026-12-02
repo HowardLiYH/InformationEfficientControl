@@ -1,3 +1,9 @@
+# DAC2 final decision — fitted method not validated
+
+All four principal controllers plus L2 completed both reserved PushT episodes. Every controller achieved0/2 native successes. Relative-regret improves terminal margin against NGC on both cases, but does not beat all established alternatives and has worse common-pool selected latent regret on both source episodes. Do not scale or promote the unchanged prototype as effective. Preserve the mixed result and verified pipeline; stop for scientific review before any revision. No novelty claim. [Full report and decision](research/DAC2/SCIENTIFIC_REPORT.md).
+
+## Preserved DAC1 decision
+
 # DAC1 final decision — mixed headroom; prototype not advanced
 
 The frozen8-context PushT proxy gate failed: realized-NGC selection improves the proxy on1/8 contexts and worsens its mean. Native errors improve slightly, and the workload proxy is not zero at the exact goal. This limits the negative interpretation. No learner was fitted, no calibration coverage measured and no new method validated. Preserve the verified PushT pipeline and all evidence; stop for scientific review. A goal-aligned prospective headroom contract is the specific remaining evidence requirement, not an automatic next campaign. [Full report and decision](research/DAC1/SCIENTIFIC_REPORT.md).
