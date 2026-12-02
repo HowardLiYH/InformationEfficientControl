@@ -1,0 +1,224 @@
+{
+  "records": [
+    {
+      "pair": 0,
+      "method": "B1-best",
+      "source": "results/AB3/02-pair0-seed42/B1-best",
+      "constants": {
+        "border": 14,
+        "image_size": 224,
+        "radius": 7.0,
+        "speed": 5.0,
+        "axis": 1,
+        "wall_center": 112,
+        "wall_thickness": 10,
+        "doors": [
+          49.0
+        ],
+        "half_sizes": [
+          14.0
+        ]
+      },
+      "steps": 21,
+      "reference_state_max_error": 0.0,
+      "first_hit": 21,
+      "solves": [
+        {
+          "replan": "solve-0",
+          "pool_size": 9001,
+          "flat_argmin": 803,
+          "argmin_exact": true,
+          "all_effective_actions_exact": true,
+          "ngc": []
+        }
+      ]
+    },
+    {
+      "pair": 0,
+      "method": "NGC-B1-best",
+      "source": "results/AB3/17-ngc-pair0-seed42",
+      "constants": {
+        "border": 14,
+        "image_size": 224,
+        "radius": 7.0,
+        "speed": 5.0,
+        "axis": 1,
+        "wall_center": 112,
+        "wall_thickness": 10,
+        "doors": [
+          49.0
+        ],
+        "half_sizes": [
+          14.0
+        ]
+      },
+      "steps": 17,
+      "reference_state_max_error": 0.0,
+      "first_hit": 17,
+      "solves": [
+        {
+          "replan": "solve-0",
+          "pool_size": 9001,
+          "flat_argmin": 3467,
+          "argmin_exact": true,
+          "all_effective_actions_exact": true,
+          "ngc": [
+            {
+              "kind": "predicted",
+              "reference_scores": [
+                180.6165070333168,
+                204.6042526152863,
+                30.971337168367395,
+                14.93686532999866,
+                3.412988464712801
+              ],
+              "float32_scores": [
+                180.6165008544922,
+                204.604248046875,
+                30.97134017944336,
+                14.936851501464844,
+                3.4129884243011475
+              ],
+              "max_abs_difference": 1.3828533816706567e-05
+            },
+            {
+              "kind": "actual",
+              "reference_scores": [
+                182.43844876632738,
+                201.90861752311213,
+                27.512456249746545,
+                7.721896476679936,
+                3.927092104118558
+              ],
+              "float32_scores": [
+                182.4384307861328,
+                201.90850830078125,
+                27.512378692626953,
+                7.721896648406982,
+                3.9270920753479004
+              ],
+              "max_abs_difference": 0.00010922233087740096
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "method": "B1-best",
+      "source": "results/AB3/28-additional-pair5-seed42/B1-best",
+      "constants": {
+        "border": 14,
+        "image_size": 224,
+        "radius": 7.0,
+        "speed": 5.0,
+        "axis": 1,
+        "wall_center": 112,
+        "wall_thickness": 10,
+        "doors": [
+          49.0
+        ],
+        "half_sizes": [
+          14.0
+        ]
+      },
+      "steps": 20,
+      "reference_state_max_error": 0.0,
+      "first_hit": 20,
+      "solves": [
+        {
+          "replan": "solve-0",
+          "pool_size": 9001,
+          "flat_argmin": 468,
+          "argmin_exact": true,
+          "all_effective_actions_exact": true,
+          "ngc": []
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "method": "NGC-B1-best",
+      "source": "results/AB3/32-ngc-additional-pair5-seed42",
+      "constants": {
+        "border": 14,
+        "image_size": 224,
+        "radius": 7.0,
+        "speed": 5.0,
+        "axis": 1,
+        "wall_center": 112,
+        "wall_thickness": 10,
+        "doors": [
+          49.0
+        ],
+        "half_sizes": [
+          14.0
+        ]
+      },
+      "steps": 21,
+      "reference_state_max_error": 0.0,
+      "first_hit": 21,
+      "solves": [
+        {
+          "replan": "solve-0",
+          "pool_size": 9001,
+          "flat_argmin": 3182,
+          "argmin_exact": true,
+          "all_effective_actions_exact": true,
+          "ngc": [
+            {
+              "kind": "predicted",
+              "reference_scores": [
+                159.42109538273203,
+                165.72821211382998,
+                60.197060640714284,
+                6.1121526169066405,
+                2.9318100693079527
+              ],
+              "float32_scores": [
+                159.4210968017578,
+                165.7281951904297,
+                60.19707107543945,
+                6.112152576446533,
+                2.931810140609741
+              ],
+              "max_abs_difference": 1.692340029535444e-05
+            },
+            {
+              "kind": "actual",
+              "reference_scores": [
+                157.257115450912,
+                163.7416673417458,
+                60.027639983298556,
+                5.186019927747192,
+                0.9951246134237175
+              ],
+              "float32_scores": [
+                157.2571258544922,
+                163.7416534423828,
+                60.02762222290039,
+                5.186020374298096,
+                0.9951245784759521
+              ],
+              "max_abs_difference": 1.7760398165478364e-05
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "graph_checks": [
+    {
+      "source_node": 0,
+      "all_5000_distances_float32_exact": true,
+      "max_float64_rounding_difference": 1.5247872454438038e-05
+    },
+    {
+      "source_node": 1,
+      "all_5000_distances_float32_exact": true,
+      "max_float64_rounding_difference": 1.5211885624921706e-05
+    }
+  ],
+  "independence": "Different reference arithmetic and graph traversal; shared source specification and standard NumPy/SciPy primitives, same agent, no independent human/laboratory replication.",
+  "checks_passed": true
+}

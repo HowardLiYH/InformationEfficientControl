@@ -1,3 +1,9 @@
+# Current phase: AB4 authorized
+
+Read governance/AB4_AUTHORIZATION.md and research/AB4/AUDIT_AND_SELECTION_RULE.md. Preserve all earlier science. Execute only bounded independent validation and justified prospective published long-offset comparisons, 1,800 new scientific CPU seconds, one worker/thread, 5 GiB free reserve. No training or original method. Commit/push directly to private main and stop for scientific review.
+
+## Historical phase instructions (preserved)
+
 # AB3 completed — stop for scientific review
 
 All AB3 scientific execution is closed: 39 runs, 1,044.872257 / 1,800 scientific CPU seconds. B1-best and controlled NGC-B1-best each succeed on ten old and four new cells. No original method is selected. Read research/AB3/SCIENTIFIC_DECISION.md and research/AB3/CONTRIBUTION_PROPOSAL.md before future work. Only integrity/documentation/private-main commit and push remain authorized in this phase. No new controller run, training, learner, original method or AB4 execution follows from unused CPU.

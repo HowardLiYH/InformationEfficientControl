@@ -1,0 +1,405 @@
+{
+  "checkpoint": "project seed3072, not official LeWM",
+  "archive_sha256": "e3fe9c98353d064b56ee260620070c2719831227a5da5fa5806ce6d82f08ab4f",
+  "summary": [
+    {
+      "offset": 50,
+      "method": "l2",
+      "physical_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "episode_outcomes": 900,
+      "successes": 593,
+      "rate": 0.6588888888888889
+    },
+    {
+      "offset": 50,
+      "method": "ngc",
+      "physical_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "episode_outcomes": 900,
+      "successes": 900,
+      "rate": 1.0
+    },
+    {
+      "offset": 75,
+      "method": "l2",
+      "physical_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "episode_outcomes": 900,
+      "successes": 246,
+      "rate": 0.2733333333333333
+    },
+    {
+      "offset": 75,
+      "method": "ngc",
+      "physical_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "episode_outcomes": 900,
+      "successes": 851,
+      "rate": 0.9455555555555556
+    }
+  ],
+  "cells": [
+    {
+      "source": "results/ladder/tworoom/l2-offset50-seed0-planner42.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 65,
+      "sha256": "c9a1e97fc8e6b9d905301242df8016159f130a7476950ca08c815032b628a014"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset50-seed0-planner43.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 67,
+      "sha256": "180495425738a52562a677a883aca2fa800a5e01aa498448d1e858a8856959b7"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset50-seed0-planner44.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 69,
+      "sha256": "43937d11daa21f309fc68310c7c3e50b03dfb4dca6335233e96733d30f76849e"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset50-seed1-planner42.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 67,
+      "sha256": "8dd730fa31381a573afe47e79233eca623e54461ef46c4a14f9cb21bc24ffcb6"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset50-seed1-planner43.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 66,
+      "sha256": "a3516e0bd1c4a0cfa1182245b8703180d434792430d0cd1d8be24cfcd884a045"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset50-seed1-planner44.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 67,
+      "sha256": "d3453328043b5e1ec1c38620cceee29798b9789f461ea2c64c2c82ae31202543"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset50-seed2-planner42.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 66,
+      "sha256": "5070abda384eb2222bd788ff1a652f7c287eea0a2275dcbd1046ca89cff6b458"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset50-seed2-planner43.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 65,
+      "sha256": "e94ea8ce1418311d90882c77aaf5c324ac273f25976f91c7eb8c3e7d04f11462"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset50-seed2-planner44.json",
+      "offset": 50,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 61,
+      "sha256": "484b684885a40c0829e26df79d34726f93ea06ef77874e7f98839303a383d568"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset75-seed0-planner42.json",
+      "offset": 75,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 24,
+      "sha256": "b8257cb620e6000071956762e67205e941d12d9e7ece74d0471f64159bf91d1f"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset75-seed0-planner43.json",
+      "offset": 75,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 23,
+      "sha256": "46efb0ea6dae1b38bed205c897de08f477bee2fdc8404e45371a6ca3ee5f7286"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset75-seed0-planner44.json",
+      "offset": 75,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 24,
+      "sha256": "677ec6ae417f59b9b79f903c259d201a4f4f235c741012141d42654e4418e72f"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset75-seed1-planner42.json",
+      "offset": 75,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 33,
+      "sha256": "1bf40fd55a3061c7c1b75dbc9c48a5b76593a7b447bc8289fbda52e2cb8dda4b"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset75-seed1-planner43.json",
+      "offset": 75,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 29,
+      "sha256": "190409342fd8555d927d63d6806386fc2b0e24993713825a650c12eb8286674b"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset75-seed1-planner44.json",
+      "offset": 75,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 37,
+      "sha256": "37bdcdeae7d95d0ce6491c652401f721b2eae06c80c205f35b76e3308022a4f0"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset75-seed2-planner42.json",
+      "offset": 75,
+      "method": "l2",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 25,
+      "sha256": "7b18247f38b6fc94748dc0bdebef6c0c736dea90fec0cd16da7a5535da0e0514"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset75-seed2-planner43.json",
+      "offset": 75,
+      "method": "l2",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 26,
+      "sha256": "9760901b83e96d13bb092083ac87ea97e7320aea830207dbb998f53a58881ab5"
+    },
+    {
+      "source": "results/ladder/tworoom/l2-offset75-seed2-planner44.json",
+      "offset": 75,
+      "method": "l2",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 25,
+      "sha256": "339f4882c23a5c121cbc364e10ec39a7611bd6707f4b0aaaf69fa73826785f3d"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset50-seed0-planner42.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 100,
+      "sha256": "69678969a5a8bfbed3243de0f93761391d25cd3cf067c59b459c6e65c3e884ae"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset50-seed0-planner43.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 100,
+      "sha256": "f25619d17edf5e5639383c79889169249d09fb702ab81250b6673ed3879f26b9"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset50-seed0-planner44.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 100,
+      "sha256": "5d5b79f5a1726575627d423ba87c0fcd8756e45de85831f5c8d830fc203c9ae7"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset50-seed1-planner42.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 100,
+      "sha256": "2cf04aecc5e9a8953b2ff4b0488c3533a8c68a24c8e0b2da5ce7b75b4e455fc6"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset50-seed1-planner43.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 100,
+      "sha256": "02049df0863969c04ecbf547c24743448b7fac12af80fbc40e8074e0358905fe"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset50-seed1-planner44.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 100,
+      "sha256": "5a8aa94ed1b2aa07fd4c7806eb0091bb054cb57137b754ace6c9781bc1bd0e0f"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset50-seed2-planner42.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 100,
+      "sha256": "b4c3427b89076e54c46d86094f8d7981c683becaf939831db7c53c7d992d97aa"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset50-seed2-planner43.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 100,
+      "sha256": "081c229c6c15fa51be4f3e86e5c0403475746054c22f597aba3a12bd7de6b08b"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset50-seed2-planner44.json",
+      "offset": 50,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 100,
+      "sha256": "c5f40103fa3a9bedad7b9159109102957701b2f14b89a2610d14c19774e598fc"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset75-seed0-planner42.json",
+      "offset": 75,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 94,
+      "sha256": "71b630d706e18c1b41016669068c6535dcbcb7adcca249485c23f9c96752b0c2"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset75-seed0-planner43.json",
+      "offset": 75,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 96,
+      "sha256": "2421507945c5914cef1f950b2d97daac870b515f77376259a8d164b8d1539a34"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset75-seed0-planner44.json",
+      "offset": 75,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 97,
+      "sha256": "a23419c2e3beedc43094ea11155d1c5fe205d4ffef4184b8b9569c82ba715b70"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset75-seed1-planner42.json",
+      "offset": 75,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 95,
+      "sha256": "31d1fa74f651d766473726952e10f15eabeb01c7bbcd2ed3e89244e5b5f07207"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset75-seed1-planner43.json",
+      "offset": 75,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 94,
+      "sha256": "b4a3a29f9f0668b1554944023a128d8f2f430945d96ef1b91012ee76d65160d5"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset75-seed1-planner44.json",
+      "offset": 75,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 96,
+      "sha256": "198ad3ff6f2fbefd55aac10566dc33923672e357549118f4e50adb5cd9d9c69b"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset75-seed2-planner42.json",
+      "offset": 75,
+      "method": "ngc",
+      "planner_seed": 42,
+      "pairs": 100,
+      "successes": 95,
+      "sha256": "926252cc04c417972441792a30e33d9839bbb22d74e20c5fad59cebc67eade66"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset75-seed2-planner43.json",
+      "offset": 75,
+      "method": "ngc",
+      "planner_seed": 43,
+      "pairs": 100,
+      "successes": 94,
+      "sha256": "a1ba25e12d1de31304237b4cd38b5cc32fe37e2e8e7c786ce0f52cc67bd265ef"
+    },
+    {
+      "source": "results/ladder/tworoom/ngc-offset75-seed2-planner44.json",
+      "offset": 75,
+      "method": "ngc",
+      "planner_seed": 44,
+      "pairs": 100,
+      "successes": 90,
+      "sha256": "b8a578d831f79ebc4c6f53222ee1983b09e4fc60139ddd31034cfa4be9bc5195"
+    }
+  ],
+  "selected_pairs": [
+    {
+      "pair_id": 0,
+      "episode_id": 27,
+      "start_step": 21
+    },
+    {
+      "pair_id": 2,
+      "episode_id": 82,
+      "start_step": 12
+    },
+    {
+      "pair_id": 3,
+      "episode_id": 170,
+      "start_step": 6
+    },
+    {
+      "pair_id": 4,
+      "episode_id": 218,
+      "start_step": 2
+    }
+  ],
+  "planner_seeds": [
+    42
+  ],
+  "node_episode_overlap": 0,
+  "old_episodes": [
+    26,
+    54,
+    83,
+    164,
+    215,
+    277,
+    329
+  ],
+  "selection_rule": "first four new episodes in offset75-seed0 source order; fixed before outcome access",
+  "exposure_note": "One raw offset75 seed0/planner42 JSON was inadvertently displayed during schema inspection after the identity selection rule was written. The rule and number were not changed; selection is outcome-independent, not fully blinded."
+}

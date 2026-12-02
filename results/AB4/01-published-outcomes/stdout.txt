@@ -1,0 +1,79 @@
+{
+  "checkpoint": "project seed3072, not official LeWM",
+  "archive_sha256": "e3fe9c98353d064b56ee260620070c2719831227a5da5fa5806ce6d82f08ab4f",
+  "summary": [
+    {
+      "offset": 50,
+      "method": "l2",
+      "physical_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "episode_outcomes": 900,
+      "successes": 593,
+      "rate": 0.6588888888888889
+    },
+    {
+      "offset": 50,
+      "method": "ngc",
+      "physical_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "episode_outcomes": 900,
+      "successes": 900,
+      "rate": 1.0
+    },
+    {
+      "offset": 75,
+      "method": "l2",
+      "physical_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "episode_outcomes": 900,
+      "successes": 246,
+      "rate": 0.2733333333333333
+    },
+    {
+      "offset": 75,
+      "method": "ngc",
+      "physical_pairs": 300,
+      "planner_seeds_per_pair": 3,
+      "episode_outcomes": 900,
+      "successes": 851,
+      "rate": 0.9455555555555556
+    }
+  ],
+  "selected_pairs": [
+    {
+      "pair_id": 0,
+      "episode_id": 27,
+      "start_step": 21
+    },
+    {
+      "pair_id": 2,
+      "episode_id": 82,
+      "start_step": 12
+    },
+    {
+      "pair_id": 3,
+      "episode_id": 170,
+      "start_step": 6
+    },
+    {
+      "pair_id": 4,
+      "episode_id": 218,
+      "start_step": 2
+    }
+  ],
+  "planner_seeds": [
+    42
+  ],
+  "node_episode_overlap": 0,
+  "old_episodes": [
+    26,
+    54,
+    83,
+    164,
+    215,
+    277,
+    329
+  ],
+  "selection_rule": "first four new episodes in offset75-seed0 source order; fixed before outcome access",
+  "exposure_note": "One raw offset75 seed0/planner42 JSON was inadvertently displayed during schema inspection after the identity selection rule was written. The rule and number were not changed; selection is outcome-independent, not fully blinded."
+}
