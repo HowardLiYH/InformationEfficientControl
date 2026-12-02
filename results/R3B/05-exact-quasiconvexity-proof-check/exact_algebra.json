@@ -1,0 +1,30 @@
+{
+  "symbolic_stein_residual": "Matrix([[0, 0], [0, 0]])",
+  "trace_formula_identity": true,
+  "sublevel_equivalence_identity": true,
+  "rank_one_determinant_affine": true,
+  "perspective_hessian": "Matrix([[2/y, -2*x/y**2], [-2*x/y**2, 2*x**2/y**3]])",
+  "convexity_counterexample": {
+    "A": "Matrix([[-91/100, -219/100], [1/50, -4/25]])",
+    "b": "Matrix([[-8], [31/10]])",
+    "v": "Matrix([[-3/50, -1]])",
+    "cost": "J(A+t*b*v, I+t^2*v^T*v)",
+    "second_derivative_exact": "-2952787509819918688476684700342/46313073301407140882709968913",
+    "second_derivative_float": -63.75710570108513,
+    "independent_differentiated_Stein_check": true,
+    "Jury_slacks_A": [
+      "4053/5000",
+      "11297/5000",
+      "597/5000"
+    ],
+    "beta": 9,
+    "feasible_gain_scale": "1/1000",
+    "robust_Jury_squared_slacks": [
+      "16425579634407/25000000000000",
+      "127615786821607/25000000000000",
+      "356307867207/25000000000000"
+    ],
+    "meaning": "Disproves convexity even on an open full-ball robustly stable gain neighborhood; does not disprove quasiconvexity or C*."
+  },
+  "interpretation": "Exact symbolic identity checks supplement the written human-readable proof; no originality certificate."
+}

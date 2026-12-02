@@ -1,3 +1,15 @@
+# R3B delivery status
+
+R3B is complete for scientific review. No further scientific execution on this branch is authorized automatically. ApplicationBridge is separately authorized on codex/application-bridge; it has an independent ledger and does not require C* as an input. Maintain the permanent provenance requirement.
+
+# Current phase: R3B
+
+Read `governance/R3B_AUTHORIZATION.md` and `governance/MATHEMATICAL_PRIOR_ART_REQUIREMENT.md` first. Maintain `literature/MATHEMATICAL_PROVENANCE.md` continuously. Check theorem-level equivalences in textbooks, classical/contemporary research and relevant adjacent disciplines before promoting any mathematical claim. Independent derivation does not establish originality. R3A is accepted at `9aee459ad54eeafb22d2b3be9719fa84fc1e3f86`. R3B authorizes one substantial bounded investigation of the same finite-radius conjecture: independent proof audit, analytical work, audited numerical search and rigorous verification if a candidate emerges. Maximum additional scientific CPU 1,800 seconds, one scientific worker and one configured numerical thread. Use the separate R3B ledger. No subagent scientific delegation, neural training, benchmark campaign or historical scientific edits. Keep the existing repository private; commit the R3B package and stop for review.
+
+All earlier scientific artifacts, including invalid attempts and the linear-representation appendix, are frozen. Update current indices/logs, and use an R3B conjecture register instead of rewriting R3A history. A failed conjecture or related literature is not an automatic stop condition for the program. Explicitly note that one nonzero-input exact transition identifies the entire single actuator in the known-drift model; this is post-data deployment regret, not a demonstrated acquisition bottleneck.
+
+## Earlier instructions, preserved as phase history
+
 # Research instructions
 
 Read `governance/R3A_AUTHORIZATION.md`, `governance/R3A_AMENDMENT.md`, `governance/R3A_LATENT_CONNECTION_AMENDMENT.md`, `governance/R2B_AUTHORIZATION.md`, `governance/R2A_AUTHORIZATION.md`, `governance/R1_AUTHORIZATION.md`, `governance/R1_AMENDMENT.md`, `research/OBJECTIVES_SCOPE.md`, `research/PROGRESS.md` and `decision.md` before scientific work. The user's current authorization prevails over historical lifecycle examples.

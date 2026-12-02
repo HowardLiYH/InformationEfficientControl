@@ -105,3 +105,15 @@ The known-delay final publisher PDF was inaccessible; inspect the preprint and j
 ## R3A-07 — Delivery integrity verified
 
 2026-12-01. All 105 protected R1/R2A/R2B artifacts retain their starting SHA-256 hashes; only eight permitted current governance/index files change. Seven historical snapshots,54 present source files and three expected absences pass preservation checks. All 14 scientific source/test hashes match the final run. The final administrative audit passes134 local-link checks; its initial filename/self-output link failures are retained and corrected. GitHub reports private visibility; the three accepted remote branches retain their exact hashes. Deliver only the R3A branch.
+
+## R3B-01 — Deeper finite-radius investigation authorized
+
+2026-12-01. R3A accepted at 9aee459ad54eeafb22d2b3be9719fa84fc1e3f86. Preserve its complete evidence, including failed numerical work. Independent reconstruction will seek alternative proof mechanisms, not claim external peer verification. Retain the full two-state actuator ball and all common static gains. Separate 1,800-second scientific CPU allowance; one worker/configured numerical thread. No new project, latent architecture or automatic next stage.
+
+## R3B-02 — Permanent mathematical provenance requirement
+
+2026-12-01. User requires iterative prior-art checks for substantive mathematics, including textbooks and equivalent formulations, with a persistent provenance register. Add the three named econometrics/informativity/controller-identifiability sources and matrix geometric-mean/polar and Riccati-perturbation comparisons. Preserve the original R3B objective and 1,800-second boundary; neither literature overlap nor a failed conjecture ends the program. No result will be promoted as a paper contribution before explicit correctness/originality assessment.
+
+## R3B-03 — exact sublevel proof and bounded close, 2026-12-01
+
+The failed convexity route led to an exact quadratic-over-linear sublevel representation. This proves C* and the compact symmetric extension under the stated two-state weights. No novelty is asserted; B2/B4 are independently derived specializations pending external review. Preserve all failed routes. Six runs use16.623390 CPU seconds and12 final tests pass. Close R3B; the user's later ApplicationBridge authorization creates a separate branch and ledger without making C* a prerequisite.

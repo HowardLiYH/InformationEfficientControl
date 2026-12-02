@@ -1,6 +1,6 @@
 # Progress checklist
 
-Updated: 2026-12-01. Status: R1, R2A and R2B accepted; R3A complete for scientific review. Repository private.
+Updated: 2026-12-01. Status: R1, R2A and R2B accepted; R3A accepted; R3B complete for scientific review. Repository private.
 
 - [x] Read and preserve the explicit R1 authorization and contemporary amendment.
 - [x] Recover the governing lifecycle from its hash-verified historical copy.
@@ -76,3 +76,15 @@ R2B final verification: 19 tests/23 fixtures, two retained runs, 1.686574 scient
 - [x] Document the conditional linear-representation connection and the three named primary works; no latent training or second target.
 
 R3A: 13 final mathematical checks passed; seven retained runs, 16.648416 scientific CPU seconds. The first two searches are invalid for inference due to a diagnosed Riccati reference failure. One finite-radius underactuated conjecture is recommended for review, with full-actuation, small-radius and planar exact partial results. No verified novelty is asserted. Further execution stops at delivery; the broader program is not abandoned.
+
+## R3B — authorized 2026-12-01, complete for scientific review
+
+- [x] Preserve authorization and fingerprint accepted R3A evidence.
+- [x] Independently audit D9–D11/D13–D14 using alternative arguments where possible.
+- [x] Derive exact finite-radius cost and structural conditions; challenge C*.
+- [x] Execute bounded audited counterexample search; distinguish rigorous certificates from grids.
+- [x] Assess strongest results against targeted primary literature.
+- [x] Complete all mathematical reports, conjecture register and researcher guide.
+- [x] Verify preservation/resources/private delivery; commit and stop for review.
+
+R3B: C* locally proved through rank-one state-cost quasiconvexity; originality unresolved. Six runs,16.623390 scientific CPU seconds,12 final tests. The numerical search alone is inconclusive. Permanent provenance register maintained. ApplicationBridge is a separately authorized branch and ledger.

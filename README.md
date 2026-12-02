@@ -1,20 +1,21 @@
 # InformationEfficientControl
 
-**Information-efficient system identification, task-optimal experiment design and constrained learning-based control.**
+Research on information-efficient system identification, task-optimal experiment design and control-oriented world models. **Private; R3B complete for scientific review. No verified originality or new algorithm is claimed.**
 
-Principal research workspace for Yuhao Li's study of how much information a physical control task requires, how to acquire it within operational restrictions, and how estimation uncertainty affects controller performance. The broader doctoral direction is control-oriented world models for physical dynamical systems.
+R3B locally proves C*: for any Schur two-state drift and a compact centrally symmetric set of single actuators, with Q=M0=I and R=1, zero feedback uniquely minimizes plant-wise additive LQR regret. Every common stabilizing gain k has regret at least Phi(0)+||k||². The proof uses state-cost quasiconvexity; cost convexity is false. The exact-data model identifies the actuator from one nonzero-input transition, so this is a deployment-regret result, not an established acquisition bottleneck.
 
-## Scientific status
+Start with the [R3B review](research/R3B_REVIEW.md), [complete proof](mathematics/R3B/CONJECTURE_PROOFS.md), [alternative proof audit](mathematics/R3B/INDEPENDENT_PROOF_AUDIT.md), [researcher guide](research/R3B_RESEARCHER_GUIDE.md) and [decision](decision.md).
 
-**R3A mathematical investigation complete for scientific review · 2026-12-01 · private repository.**
+| R3B material | Purpose |
+|---|---|
+| [Finite-radius analysis](mathematics/R3B/FINITE_RADIUS_ANALYSIS.md) / [structural characterization](mathematics/R3B/STRUCTURAL_CHARACTERIZATION.md) | Exact cost, domain, bounds and limits |
+| [Counterexamples](mathematics/R3B/COUNTEREXAMPLES.md) / [current register](mathematics/R3B/CONJECTURE_REGISTER.md) | Failed convexity route and updated C* status |
+| [Novelty assessment](literature/R3B_NOVELTY_ASSESSMENT.md) / [permanent provenance](literature/MATHEMATICAL_PROVENANCE.md) | Exact prior-art comparisons and unresolved originality |
+| [Evidence](results/R3B/README.md) / [resource ledger](results/R3B/RESOURCE_LEDGER.md) | Six runs;12 final tests;16.623390 scientific CPU seconds |
 
-R1 is accepted at [`adccb3c8962847cced188996b493b25aa73e540b`](https://github.com/HowardLiYH/InformationEfficientControl/tree/adccb3c8962847cced188996b493b25aa73e540b), R2A at [`26ed94a42c3fb012acc00baefc7c62cac9055e92`](https://github.com/HowardLiYH/InformationEfficientControl/tree/26ed94a42c3fb012acc00baefc7c62cac9055e92), and R2B at [`ada7719325f573ee08e92eaab18d9aa08065e1dd`](https://github.com/HowardLiYH/InformationEfficientControl/tree/ada7719325f573ee08e92eaab18d9aa08065e1dd). Their scientific artifacts and all historical stopping decisions are preserved.
+The accepted R3A snapshot is `9aee459ad54eeafb22d2b3be9719fa84fc1e3f86`; its scientific files and representation appendix remain unchanged. This branch closes the [R3B authorization](governance/R3B_AUTHORIZATION.md). The separately authorized `codex/application-bridge` branch prioritizes control-relevant latent representations; it does not depend on C* and has its own resource ledger. No further R3B development starts automatically.
 
-R3A investigates **data informativity for near-optimal control**. It derives exact passive-data regret radii in several cases, develops a full-actuation proof and a tight small-uncertainty result, and characterizes the exact robust gain domain for two states and one actuator. One finite-radius underactuated conjecture remains unresolved. Failed proof attempts, an exact symmetry counterexample and a numerical-reference failure are preserved. **No novel algorithm or verified new contribution is claimed; locally developed proofs and originality are separate questions.**
-
-Start with the [R3A scientific review](research/R3A_REVIEW.md), [researcher discussion guide](research/R3A_DISCUSSION_GUIDE.md), [decision](decision.md) and [progress](research/PROGRESS.md). The sustained research program continues in intent; execution stops after this bounded package for scientific review.
-
-## R3A research package
+## Accepted R3A research package
 
 | Material | Purpose |
 |---|---|

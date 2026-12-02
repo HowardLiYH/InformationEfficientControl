@@ -1,0 +1,7292 @@
+[
+  {
+    "index": 0,
+    "A": [
+      [
+        0.29906115418223755,
+        0.3165950466390473
+      ],
+      [
+        0.005158821451613228,
+        0.26107973684780855
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.5507797228117911,
+    "oracle": 2.3062272756462203,
+    "oracle_angular_curvature": 0.007546141489456204,
+    "fixed_plant_curvature": 2.1997487881481472,
+    "mixed_derivative": 0.037272017034192265,
+    "envelope_curvature_estimate": 2.383843302641173,
+    "direction": [
+      [
+        -0.8046964262573814,
+        0.5936865010833571
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 0,
+    "A": [
+      [
+        0.29906115418223755,
+        0.3165950466390473
+      ],
+      [
+        0.005158821451613228,
+        0.26107973684780855
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.49273261333607865,
+    "oracle": 2.1481087578247573,
+    "oracle_angular_curvature": 0.25222970378990794,
+    "fixed_plant_curvature": 5.03981364204393,
+    "mixed_derivative": 0.37278350294413043,
+    "envelope_curvature_estimate": 5.590769925063824,
+    "direction": [
+      [
+        -0.7955950382781352,
+        0.6058288001302123
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 0,
+    "A": [
+      [
+        0.29906115418223755,
+        0.3165950466390473
+      ],
+      [
+        0.005158821451613228,
+        0.26107973684780855
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.4756229517752393,
+    "oracle": 2.0279133923728336,
+    "oracle_angular_curvature": 0.4249807616929502,
+    "fixed_plant_curvature": 287.8052903012088,
+    "mixed_derivative": 3.730256686081301,
+    "envelope_curvature_estimate": 320.54751347531976,
+    "direction": [
+      [
+        -0.7928737697484747,
+        0.609385908308391
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 1,
+    "A": [
+      [
+        -0.011408522232309209,
+        -0.805784567953289
+      ],
+      [
+        -0.530419571450334,
+        -0.30310386412420476
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.9328259663060084,
+    "oracle": 4.455046911715895,
+    "oracle_angular_curvature": 0.32993181520168946,
+    "fixed_plant_curvature": 2.7768329261116245,
+    "mixed_derivative": -0.19383635883243366,
+    "envelope_curvature_estimate": 2.890712619655115,
+    "direction": [
+      [
+        0.7389034702725912,
+        -0.673811295259379
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 1,
+    "A": [
+      [
+        -0.011408522232309209,
+        -0.805784567953289
+      ],
+      [
+        -0.530419571450334,
+        -0.30310386412420476
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.5546563853293098,
+    "oracle": 2.772862882325881,
+    "oracle_angular_curvature": 1.049589748447488,
+    "fixed_plant_curvature": 7.382762175239166,
+    "mixed_derivative": -2.1035874786628814,
+    "envelope_curvature_estimate": 11.59877160838451,
+    "direction": [
+      [
+        0.7683191089878378,
+        -0.6400669861538985
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 1,
+    "A": [
+      [
+        -0.011408522232309209,
+        -0.805784567953289
+      ],
+      [
+        -0.530419571450334,
+        -0.30310386412420476
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.426397633783315,
+    "oracle": 2.2540800573306026,
+    "oracle_angular_curvature": 1.6725129725614352,
+    "fixed_plant_curvature": 554.787006305223,
+    "mixed_derivative": -22.418968783985996,
+    "envelope_curvature_estimate": 855.298972181097,
+    "direction": [
+      [
+        0.7796731889266384,
+        -0.6261866482678837
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 2,
+    "A": [
+      [
+        1.2753766612452504,
+        -3.931297284593066
+      ],
+      [
+        0.4942246821714026,
+        -1.5184014942213044
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.08336480084705,
+    "oracle": 22.410130451179956,
+    "oracle_angular_curvature": 0.8552191843591572,
+    "fixed_plant_curvature": 22.75260617834202,
+    "mixed_derivative": 0.05954438536584318,
+    "envelope_curvature_estimate": 22.75675193874291,
+    "direction": [
+      [
+        0.8895317738408144,
+        -0.45687331212012633
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 2,
+    "A": [
+      [
+        1.2753766612452504,
+        -3.931297284593066
+      ],
+      [
+        0.4942246821714026,
+        -1.5184014942213044
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.414006972889727,
+    "oracle": 11.840381764852566,
+    "oracle_angular_curvature": 110.99142902537551,
+    "fixed_plant_curvature": 42.74826289552592,
+    "mixed_derivative": 0.8046596570698501,
+    "envelope_curvature_estimate": 42.75409647357245,
+    "direction": [
+      [
+        0.8781722423312038,
+        -0.47834455447823937
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 2,
+    "A": [
+      [
+        1.2753766612452504,
+        -3.931297284593066
+      ],
+      [
+        0.4942246821714026,
+        -1.5184014942213044
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.36877758849245357,
+    "oracle": 2.1943745653919358,
+    "oracle_angular_curvature": 46.32353016731372,
+    "fixed_plant_curvature": 2051.8722656706946,
+    "mixed_derivative": 8.402155999721373,
+    "envelope_curvature_estimate": 2053.396247655415,
+    "direction": [
+      [
+        0.8769748351569744,
+        -0.4805363030005096
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 3,
+    "A": [
+      [
+        3.5929711478771083,
+        -10.226765857533463
+      ],
+      [
+        1.0300802834251261,
+        -2.942466758477485
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.1773813784935125,
+    "oracle": 153.9739323475617,
+    "oracle_angular_curvature": 39.969393128558295,
+    "fixed_plant_curvature": 12.15045293871225,
+    "mixed_derivative": -0.17564672035672046,
+    "envelope_curvature_estimate": 12.151224823596088,
+    "direction": [
+      [
+        0.21085452909502841,
+        -0.9775174512816197
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 3,
+    "A": [
+      [
+        3.5929711478771083,
+        -10.226765857533463
+      ],
+      [
+        1.0300802834251261,
+        -2.942466758477485
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.2243962419412205,
+    "oracle": 65.82991468007566,
+    "oracle_angular_curvature": 3080.7158566403814,
+    "fixed_plant_curvature": 20.437779496570876,
+    "mixed_derivative": -9.565260279778613,
+    "envelope_curvature_estimate": 20.46747850435918,
+    "direction": [
+      [
+        -0.20904580463996061,
+        0.9779058500502138
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 3,
+    "A": [
+      [
+        3.5929711478771083,
+        -10.226765857533463
+      ],
+      [
+        1.0300802834251261,
+        -2.942466758477485
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.27973086319665297,
+    "oracle": 3.259606748214874,
+    "oracle_angular_curvature": 564.1559509328431,
+    "fixed_plant_curvature": 782.4354715058648,
+    "mixed_derivative": -137.412808765077,
+    "envelope_curvature_estimate": 815.905436648456,
+    "direction": [
+      [
+        -0.2082021148885815,
+        0.9780858241258391
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 4,
+    "A": [
+      [
+        0.7761060698119716,
+        -0.01746503356891882
+      ],
+      [
+        -0.13849293708961005,
+        0.40664540684262285
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.955747721271711,
+    "oracle": 3.752022316855642,
+    "oracle_angular_curvature": 0.18788250955026342,
+    "fixed_plant_curvature": 2.517293344780359,
+    "mixed_derivative": 0.1134979899442994,
+    "envelope_curvature_estimate": 2.5858563725588977,
+    "direction": [
+      [
+        -0.2038827427493649,
+        -0.9789953152129974
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 4,
+    "A": [
+      [
+        0.7761060698119716,
+        -0.01746503356891882
+      ],
+      [
+        -0.13849293708961005,
+        0.40664540684262285
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.903274218647477,
+    "oracle": 2.5484612996203455,
+    "oracle_angular_curvature": 1.06246789144393,
+    "fixed_plant_curvature": 14.332982490323797,
+    "mixed_derivative": 1.1360852171674216,
+    "envelope_curvature_estimate": 15.547785903264828,
+    "direction": [
+      [
+        -0.20914872179648977,
+        -0.9778838439052435
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 4,
+    "A": [
+      [
+        0.7761060698119716,
+        -0.01746503356891882
+      ],
+      [
+        -0.13849293708961005,
+        0.40664540684262285
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.8973872741167073,
+    "oracle": 2.1895408184209426,
+    "oracle_angular_curvature": 1.2440704466598618,
+    "fixed_plant_curvature": 1194.3759739294235,
+    "mixed_derivative": 11.364026295133733,
+    "envelope_curvature_estimate": 1298.1812640423868,
+    "direction": [
+      [
+        -0.20974013621847226,
+        -0.9777571657927426
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 5,
+    "A": [
+      [
+        -0.4057084165345413,
+        -0.8872782886689933
+      ],
+      [
+        0.5243499673298188,
+        -0.3667352327951388
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.0383296401548268,
+    "oracle": 5.334694125698011,
+    "oracle_angular_curvature": 0.050826720610075427,
+    "fixed_plant_curvature": 5.928057281580902,
+    "mixed_derivative": 1.103461153299372,
+    "envelope_curvature_estimate": 29.88448221369445,
+    "direction": [
+      [
+        0.8199841956148395,
+        0.5723861624304737
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 5,
+    "A": [
+      [
+        -0.4057084165345413,
+        -0.8872782886689933
+      ],
+      [
+        0.5243499673298188,
+        -0.3667352327951388
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.3312603731368014,
+    "oracle": 3.215523341294178,
+    "oracle_angular_curvature": 0.8471809920251872,
+    "fixed_plant_curvature": 11.752538497025121,
+    "mixed_derivative": 12.233093600359188,
+    "envelope_curvature_estimate": 188.3955232238352,
+    "direction": [
+      [
+        0.9869845018387405,
+        -0.16081540078653245
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 5,
+    "A": [
+      [
+        -0.4057084165345413,
+        -0.8872782886689933
+      ],
+      [
+        0.5243499673298188,
+        -0.3667352327951388
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.24570902553541155,
+    "oracle": 2.426367298845122,
+    "oracle_angular_curvature": 1.3734698711687088,
+    "fixed_plant_curvature": 489.9369131048871,
+    "mixed_derivative": 122.7059157098905,
+    "envelope_curvature_estimate": 11452.493912910582,
+    "direction": [
+      [
+        0.9654543279256186,
+        -0.26057233293212845
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 6,
+    "A": [
+      [
+        0.342919173324766,
+        -1.886095976725603
+      ],
+      [
+        0.04146334575467653,
+        -0.8375777026889215
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.3399798160487633,
+    "oracle": 9.174904542834634,
+    "oracle_angular_curvature": 1.137541616458293,
+    "fixed_plant_curvature": 3.191630945113485,
+    "mixed_derivative": -0.15200435477491936,
+    "envelope_curvature_estimate": 3.211942574627733,
+    "direction": [
+      [
+        0.6579701206209022,
+        -0.7530440361427182
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 6,
+    "A": [
+      [
+        0.342919173324766,
+        -1.886095976725603
+      ],
+      [
+        0.04146334575467653,
+        -0.8375777026889215
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.5431361004720255,
+    "oracle": 4.314312208275031,
+    "oracle_angular_curvature": 10.06178695917015,
+    "fixed_plant_curvature": 10.460311534835192,
+    "mixed_derivative": -2.3797700033014557,
+    "envelope_curvature_estimate": 11.023164365211606,
+    "direction": [
+      [
+        0.6845058927960675,
+        -0.7290073269367453
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 6,
+    "A": [
+      [
+        0.342919173324766,
+        -1.886095976725603
+      ],
+      [
+        0.04146334575467653,
+        -0.8375777026889215
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.410224612040051,
+    "oracle": 2.053667892974045,
+    "oracle_angular_curvature": 9.107175635847398,
+    "fixed_plant_curvature": 639.3656509893343,
+    "mixed_derivative": -28.64286259307309,
+    "envelope_curvature_estimate": 729.4499548756432,
+    "direction": [
+      [
+        0.6935648697179729,
+        -0.720394177858963
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 7,
+    "A": [
+      [
+        0.046900574089982605,
+        -1.0811000014033187
+      ],
+      [
+        0.10133496518342718,
+        -0.275830644249798
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.44003085152968613,
+    "oracle": 3.3220180890928153,
+    "oracle_angular_curvature": 0.028476332403215565,
+    "fixed_plant_curvature": 4.477559941853645,
+    "mixed_derivative": 0.08468388678734261,
+    "envelope_curvature_estimate": 4.729395767474281,
+    "direction": [
+      [
+        0.9987765059929193,
+        -0.04945190670313611
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 7,
+    "A": [
+      [
+        0.046900574089982605,
+        -1.0811000014033187
+      ],
+      [
+        0.10133496518342718,
+        -0.275830644249798
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.2949067989077808,
+    "oracle": 2.645661682868064,
+    "oracle_angular_curvature": 1.5801505881540834,
+    "fixed_plant_curvature": 8.361957534887253,
+    "mixed_derivative": 0.8488414224908646,
+    "envelope_curvature_estimate": 8.817946834855196,
+    "direction": [
+      [
+        0.9952186739380549,
+        -0.0976718539036696
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 7,
+    "A": [
+      [
+        0.046900574089982605,
+        -1.0811000014033187
+      ],
+      [
+        0.10133496518342718,
+        -0.275830644249798
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.2548438046044551,
+    "oracle": 2.019935551962992,
+    "oracle_angular_curvature": 2.501049767289487,
+    "fixed_plant_curvature": 391.16426578307653,
+    "mixed_derivative": 8.522109228801739,
+    "envelope_curvature_estimate": 420.2026106642888,
+    "direction": [
+      [
+        0.9938124994067474,
+        -0.11107077033546464
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 8,
+    "A": [
+      [
+        -0.05154892746670834,
+        1.0065785757247465
+      ],
+      [
+        -0.43443131764318177,
+        -0.009435665809716554
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 3.013449053981433,
+    "oracle": 3.9334575766906923,
+    "oracle_angular_curvature": 0.007156497616733759,
+    "fixed_plant_curvature": 4.978394079974745,
+    "mixed_derivative": 0.5372884468922787,
+    "envelope_curvature_estimate": 45.31640446216372,
+    "direction": [
+      [
+        0.9935159913437824,
+        -0.11369245772777237
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 8,
+    "A": [
+      [
+        -0.05154892746670834,
+        1.0065785757247465
+      ],
+      [
+        -0.43443131764318177,
+        -0.009435665809716554
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.005019952423703409,
+    "oracle": 2.8704495875899227,
+    "oracle_angular_curvature": 0.921405085563265,
+    "fixed_plant_curvature": 7.8689689677443795,
+    "mixed_derivative": 5.401097630853993,
+    "envelope_curvature_estimate": 39.529154129608926,
+    "direction": [
+      [
+        -0.9987341826116679,
+        -0.05029942825722443
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 8,
+    "A": [
+      [
+        -0.05154892746670834,
+        1.0065785757247465
+      ],
+      [
+        -0.43443131764318177,
+        -0.009435665809716554
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.01366791925982304,
+    "oracle": 2.2006431106846573,
+    "oracle_angular_curvature": 1.7482656211598169,
+    "fixed_plant_curvature": 292.592816957841,
+    "mixed_derivative": 54.01191668543614,
+    "envelope_curvature_estimate": 1961.2678219031066,
+    "direction": [
+      [
+        -0.9981383813275723,
+        -0.060989931306518856
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 9,
+    "A": [
+      [
+        -0.39869509985902657,
+        -0.06712226995307707
+      ],
+      [
+        0.1151158957190536,
+        -0.06921588080282506
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.933620062311361,
+    "oracle": 2.209916593259365,
+    "oracle_angular_curvature": 0.0054292570439429255,
+    "fixed_plant_curvature": 2.08546986757039,
+    "mixed_derivative": 0.017965218965067392,
+    "envelope_curvature_estimate": 2.1449161398412686,
+    "direction": [
+      [
+        -0.07311074399832687,
+        0.9973238286093495
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 9,
+    "A": [
+      [
+        -0.39869509985902657,
+        -0.06712226995307707
+      ],
+      [
+        0.1151158957190536,
+        -0.06921588080282506
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.8956969435144884,
+    "oracle": 2.09776799774499,
+    "oracle_angular_curvature": 0.19190968814086773,
+    "fixed_plant_curvature": 4.620992499320682,
+    "mixed_derivative": 0.17972157900005012,
+    "envelope_curvature_estimate": 4.7893000312185094,
+    "direction": [
+      [
+        -0.06724883602447906,
+        0.9977362347100324
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 9,
+    "A": [
+      [
+        -0.39869509985902657,
+        -0.06712226995307707
+      ],
+      [
+        0.1151158957190536,
+        -0.06921588080282506
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.8839855473588423,
+    "oracle": 2.008928952455243,
+    "oracle_angular_curvature": 0.3343081367290779,
+    "fixed_plant_curvature": 257.7325404598257,
+    "mixed_derivative": 1.7979403348325191,
+    "envelope_curvature_estimate": 267.40203124532025,
+    "direction": [
+      [
+        -0.06543627281955246,
+        0.9978567503401905
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 10,
+    "A": [
+      [
+        -1.8754698433205574,
+        -2.442496864013283
+      ],
+      [
+        0.9602065936405559,
+        1.4092621578744042
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.6380310808223981,
+    "oracle": 21.68569829436624,
+    "oracle_angular_curvature": 5.719738993548162,
+    "fixed_plant_curvature": 3.511341552471151,
+    "mixed_derivative": -0.3404936455310952,
+    "envelope_curvature_estimate": 3.5316109953212234,
+    "direction": [
+      [
+        -0.3117104625224796,
+        -0.9501771348301442
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 10,
+    "A": [
+      [
+        -1.8754698433205574,
+        -2.442496864013283
+      ],
+      [
+        0.9602065936405559,
+        1.4092621578744042
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.740399986466573,
+    "oracle": 8.458347618099918,
+    "oracle_angular_curvature": 58.056154372820856,
+    "fixed_plant_curvature": 11.958963378685926,
+    "mixed_derivative": -8.165980396888557,
+    "envelope_curvature_estimate": 13.107562292319553,
+    "direction": [
+      [
+        0.2881544022813025,
+        0.9575839599982371
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 10,
+    "A": [
+      [
+        -1.8754698433205574,
+        -2.442496864013283
+      ],
+      [
+        0.9602065936405559,
+        1.4092621578744042
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.636351299722505,
+    "oracle": 2.1306447732516762,
+    "oracle_angular_curvature": 27.786719325462172,
+    "fixed_plant_curvature": 767.0495950798413,
+    "mixed_derivative": -106.49070044884922,
+    "envelope_curvature_estimate": 1175.1679176950252,
+    "direction": [
+      [
+        0.27923225389777073,
+        0.9602235929111359
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 11,
+    "A": [
+      [
+        -0.6023940319143193,
+        0.8714438273547853
+      ],
+      [
+        0.04422809318611514,
+        -0.12039503544099873
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.541529490243399,
+    "oracle": 4.074398179918684,
+    "oracle_angular_curvature": 0.17346035718901476,
+    "fixed_plant_curvature": 2.6690037572935816,
+    "mixed_derivative": 0.013820924046986458,
+    "envelope_curvature_estimate": 2.670104976872557,
+    "direction": [
+      [
+        0.4593382948013259,
+        0.8882614091184027
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 11,
+    "A": [
+      [
+        -0.6023940319143193,
+        0.8714438273547853
+      ],
+      [
+        0.04422809318611514,
+        -0.12039503544099873
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.9211871479872373,
+    "oracle": 2.628738727058656,
+    "oracle_angular_curvature": 1.6918141554356225,
+    "fixed_plant_curvature": 8.249911348046368,
+    "mixed_derivative": 0.1493288548004852,
+    "envelope_curvature_estimate": 8.263091936945202,
+    "direction": [
+      [
+        0.45435869926114464,
+        0.8908188213131336
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 11,
+    "A": [
+      [
+        -0.6023940319143193,
+        0.8714438273547853
+      ],
+      [
+        0.04422809318611514,
+        -0.12039503544099873
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 3.024728400972553,
+    "oracle": 2.0122871929666823,
+    "oracle_angular_curvature": 2.267501120201132,
+    "fixed_plant_curvature": 504.2404958661765,
+    "mixed_derivative": 1.5679979787487177,
+    "envelope_curvature_estimate": 505.3247809584555,
+    "direction": [
+      [
+        0.4527801875055659,
+        0.8916221743554972
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 12,
+    "A": [
+      [
+        0.3536322568708509,
+        0.43328387926938383
+      ],
+      [
+        0.20799739590834232,
+        -0.3933596222988457
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.3901843862717103,
+    "oracle": 2.646053902051918,
+    "oracle_angular_curvature": 0.005439648731453417,
+    "fixed_plant_curvature": 2.8292120328704646,
+    "mixed_derivative": -0.15103779987433874,
+    "envelope_curvature_estimate": 7.022941833652208,
+    "direction": [
+      [
+        0.9973235470272542,
+        -0.0731145850359301
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 12,
+    "A": [
+      [
+        0.3536322568708509,
+        0.43328387926938383
+      ],
+      [
+        0.20799739590834232,
+        -0.3933596222988457
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.6276399235207575,
+    "oracle": 2.3695585237077594,
+    "oracle_angular_curvature": 0.454297577334728,
+    "fixed_plant_curvature": 8.212658952788624,
+    "mixed_derivative": -1.5485576730469741,
+    "envelope_curvature_estimate": 13.491205408663255,
+    "direction": [
+      [
+        0.9633243558644672,
+        -0.26833968286168436
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 12,
+    "A": [
+      [
+        0.3536322568708509,
+        0.43328387926938383
+      ],
+      [
+        0.20799739590834232,
+        -0.3933596222988457
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.6470319454782367,
+    "oracle": 2.147298789912824,
+    "oracle_angular_curvature": 0.6889177228686094,
+    "fixed_plant_curvature": 543.7157438810295,
+    "mixed_derivative": -15.528842878212972,
+    "envelope_curvature_estimate": 893.7502300488603,
+    "direction": [
+      [
+        0.9587052313286982,
+        -0.28440161642119255
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 13,
+    "A": [
+      [
+        0.4811696741628854,
+        -0.997705839093876
+      ],
+      [
+        -0.2676224697540863,
+        0.24619028702116363
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.2628689633035712,
+    "oracle": 6.784473646186023,
+    "oracle_angular_curvature": 1.651869574459397,
+    "fixed_plant_curvature": 2.294898806989073,
+    "mixed_derivative": -0.043181011393872426,
+    "envelope_curvature_estimate": 2.296027588446052,
+    "direction": [
+      [
+        -0.46061892370497387,
+        -0.887597998603462
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 13,
+    "A": [
+      [
+        0.4811696741628854,
+        -0.997705839093876
+      ],
+      [
+        -0.2676224697540863,
+        0.24619028702116363
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.7086609060207696,
+    "oracle": 2.790826725555589,
+    "oracle_angular_curvature": 2.160274359397363,
+    "fixed_plant_curvature": 10.91186279934169,
+    "mixed_derivative": -0.48553068186200754,
+    "envelope_curvature_estimate": 11.020987847280114,
+    "direction": [
+      [
+        -0.4632460504995312,
+        -0.8862297087643733
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 13,
+    "A": [
+      [
+        0.4811696741628854,
+        -0.997705839093876
+      ],
+      [
+        -0.2676224697540863,
+        0.24619028702116363
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.8425851711186985,
+    "oracle": 2.029975609141111,
+    "oracle_angular_curvature": 2.6885924597763733,
+    "fixed_plant_curvature": 768.1467170685576,
+    "mixed_derivative": -5.264595010510618,
+    "envelope_curvature_estimate": 778.455442187499,
+    "direction": [
+      [
+        -0.4642368808365947,
+        -0.8857110806979381
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 14,
+    "A": [
+      [
+        0.08919772025939911,
+        0.2171433296122304
+      ],
+      [
+        0.017090534059772605,
+        0.2984614631803767
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.9611685407024838,
+    "oracle": 2.1601822726133584,
+    "oracle_angular_curvature": 0.0038599345941747742,
+    "fixed_plant_curvature": 2.0888943691764656,
+    "mixed_derivative": 0.01303691019917704,
+    "envelope_curvature_estimate": 2.1329264695643593,
+    "direction": [
+      [
+        -0.975012440198798,
+        0.22215026774142202
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 14,
+    "A": [
+      [
+        0.08919772025939911,
+        0.2171433296122304
+      ],
+      [
+        0.017090534059772605,
+        0.2984614631803767
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.9238964345964982,
+    "oracle": 2.0761329833209055,
+    "oracle_angular_curvature": 0.15136123465708806,
+    "fixed_plant_curvature": 4.454965504500362,
+    "mixed_derivative": 0.13042445582682977,
+    "envelope_curvature_estimate": 4.567349224917696,
+    "direction": [
+      [
+        -0.9738637073647176,
+        0.22713317564338262
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 14,
+    "A": [
+      [
+        0.08919772025939911,
+        0.2171433296122304
+      ],
+      [
+        0.017090534059772605,
+        0.2984614631803767
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.9119899892184518,
+    "oracle": 2.005135104283891,
+    "oracle_angular_curvature": 0.2726658010487881,
+    "fixed_plant_curvature": 240.67047703370366,
+    "mixed_derivative": 1.3047964060280222,
+    "envelope_curvature_estimate": 246.9143611388431,
+    "direction": [
+      [
+        -0.9734909873254415,
+        0.2287253759339721
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 15,
+    "A": [
+      [
+        0.37321604284160803,
+        -0.7572856962473155
+      ],
+      [
+        0.055357025719444564,
+        -0.3262863444616273
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.3013565559419555,
+    "oracle": 2.834462700222719,
+    "oracle_angular_curvature": 0.01631370594168402,
+    "fixed_plant_curvature": 3.668678987568425,
+    "mixed_derivative": -0.05851582425137741,
+    "envelope_curvature_estimate": 3.8785700877303437,
+    "direction": [
+      [
+        0.8782106486915351,
+        0.47827403914993466
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 15,
+    "A": [
+      [
+        0.37321604284160803,
+        -0.7572856962473155
+      ],
+      [
+        0.055357025719444564,
+        -0.3262863444616273
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.3519234028980907,
+    "oracle": 2.420716510584321,
+    "oracle_angular_curvature": 1.0330495570087805,
+    "fixed_plant_curvature": 7.960752089421505,
+    "mixed_derivative": -0.5864718197326773,
+    "envelope_curvature_estimate": 8.29369758366911,
+    "direction": [
+      [
+        0.8856507347328737,
+        0.4643519958685663
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 15,
+    "A": [
+      [
+        0.37321604284160803,
+        -0.7572856962473155
+      ],
+      [
+        0.055357025719444564,
+        -0.3262863444616273
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.3630342566687241,
+    "oracle": 2.0159570768794204,
+    "oracle_angular_curvature": 1.6278880465847578,
+    "fixed_plant_curvature": 436.5422543422026,
+    "mixed_derivative": -5.869429272657245,
+    "envelope_curvature_estimate": 457.7047661371635,
+    "direction": [
+      [
+        0.8872614739293598,
+        0.4612668174502689
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 16,
+    "A": [
+      [
+        0.4522886483063984,
+        -0.5058538703920831
+      ],
+      [
+        -0.39106433940976904,
+        0.22343140757763058
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.465403335329692,
+    "oracle": 3.6682298399171596,
+    "oracle_angular_curvature": 0.21554029672188335,
+    "fixed_plant_curvature": 2.084675849759004,
+    "mixed_derivative": -0.025188924758815907,
+    "envelope_curvature_estimate": 2.087619531010979,
+    "direction": [
+      [
+        -0.5972854964059947,
+        -0.8020287000993446
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 16,
+    "A": [
+      [
+        0.4522886483063984,
+        -0.5058538703920831
+      ],
+      [
+        -0.39106433940976904,
+        0.22343140757763058
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.5403157105430325,
+    "oracle": 2.3890025598155686,
+    "oracle_angular_curvature": 0.9315280102839552,
+    "fixed_plant_curvature": 6.656554081961036,
+    "mixed_derivative": -0.25268770475593577,
+    "envelope_curvature_estimate": 6.725098533045614,
+    "direction": [
+      [
+        -0.5985311280697292,
+        -0.8010995498260984
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 16,
+    "A": [
+      [
+        0.4522886483063984,
+        -0.5058538703920831
+      ],
+      [
+        -0.39106433940976904,
+        0.22343140757763058
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.5656609294381867,
+    "oracle": 2.021063287548508,
+    "oracle_angular_curvature": 1.2664888693336707,
+    "fixed_plant_curvature": 462.3239652538364,
+    "mixed_derivative": -2.5328130952514822,
+    "envelope_curvature_estimate": 467.3892621789112,
+    "direction": [
+      [
+        -0.5989549149559683,
+        -0.8007827482220685
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 17,
+    "A": [
+      [
+        -0.06515979619900829,
+        -0.3160224917555091
+      ],
+      [
+        -0.04359374235408886,
+        -0.13431760466183676
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.47135150769481465,
+    "oracle": 2.128321942852419,
+    "oracle_angular_curvature": 0.0028038016353093553,
+    "fixed_plant_curvature": 2.1747920006599317,
+    "mixed_derivative": -0.003319720180352758,
+    "envelope_curvature_estimate": 2.178722571901868,
+    "direction": [
+      [
+        0.9596520172224352,
+        -0.28119033738894866
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 17,
+    "A": [
+      [
+        -0.06515979619900829,
+        -0.3160224917555091
+      ],
+      [
+        -0.04359374235408886,
+        -0.13431760466183676
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.4259281054662393,
+    "oracle": 2.062799988821882,
+    "oracle_angular_curvature": 0.13025349687723065,
+    "fixed_plant_curvature": 4.412194673831816,
+    "mixed_derivative": -0.03323720355672693,
+    "envelope_curvature_estimate": 4.420675917919355,
+    "direction": [
+      [
+        0.9601993923533005,
+        -0.27931546130558627
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 17,
+    "A": [
+      [
+        -0.06515979619900829,
+        -0.3160224917555091
+      ],
+      [
+        -0.04359374235408886,
+        -0.13431760466183676
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.4110089739720515,
+    "oracle": 2.0014302928466794,
+    "oracle_angular_curvature": 0.24510686813528082,
+    "fixed_plant_curvature": 227.80031553670568,
+    "mixed_derivative": -0.3326532036625289,
+    "envelope_curvature_estimate": 228.25178454183316,
+    "direction": [
+      [
+        0.960378798203781,
+        -0.2786979798288125
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 18,
+    "A": [
+      [
+        -1.2246718594987656,
+        1.7123221853762047
+      ],
+      [
+        -0.5117705874325329,
+        0.7034755859399487
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.7313245780687896,
+    "oracle": 8.777875466847451,
+    "oracle_angular_curvature": 0.48362664983869763,
+    "fixed_plant_curvature": 5.722791134109548,
+    "mixed_derivative": 0.020528862343202326,
+    "envelope_curvature_estimate": 5.723662538092862,
+    "direction": [
+      [
+        0.11684826030791665,
+        0.9931497792694782
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 18,
+    "A": [
+      [
+        -1.2246718594987656,
+        1.7123221853762047
+      ],
+      [
+        -0.5117705874325329,
+        0.7034755859399487
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.2697849811366506,
+    "oracle": 4.671595412994202,
+    "oracle_angular_curvature": 11.305756153490165,
+    "fixed_plant_curvature": 14.894508052603946,
+    "mixed_derivative": 0.2703988096443084,
+    "envelope_curvature_estimate": 14.900975157967304,
+    "direction": [
+      [
+        -0.10777974941669984,
+        -0.9941747963088148
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 18,
+    "A": [
+      [
+        -1.2246718594987656,
+        1.7123221853762047
+      ],
+      [
+        -0.5117705874325329,
+        0.7034755859399487
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.3917451506747407,
+    "oracle": 2.051417927182472,
+    "oracle_angular_curvature": 10.766933655759203,
+    "fixed_plant_curvature": 708.1323314266308,
+    "mixed_derivative": 3.044391609125878,
+    "envelope_curvature_estimate": 708.9931447803714,
+    "direction": [
+      [
+        -0.10517627816116017,
+        -0.9944535939460254
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 19,
+    "A": [
+      [
+        1.1040270518896924,
+        0.98324710901034
+      ],
+      [
+        -0.9998025475551491,
+        -1.3171350725315105
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.2965513169688114,
+    "oracle": 9.690930912279873,
+    "oracle_angular_curvature": 0.9508372755817618,
+    "fixed_plant_curvature": 3.6867991218209326,
+    "mixed_derivative": -0.5571067501413174,
+    "envelope_curvature_estimate": 4.013214523302878,
+    "direction": [
+      [
+        0.9204099759203201,
+        0.39095457054030697
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 19,
+    "A": [
+      [
+        1.1040270518896924,
+        0.98324710901034
+      ],
+      [
+        -0.9998025475551491,
+        -1.3171350725315105
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.2379928353211054,
+    "oracle": 4.791221076270338,
+    "oracle_angular_curvature": 18.677381774523383,
+    "fixed_plant_curvature": 20.37320021692092,
+    "mixed_derivative": -11.704295307532439,
+    "envelope_curvature_estimate": 27.707768321792337,
+    "direction": [
+      [
+        0.97867077407867,
+        0.20543494338660365
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 19,
+    "A": [
+      [
+        1.1040270518896924,
+        0.98324710901034
+      ],
+      [
+        -0.9998025475551491,
+        -1.3171350725315105
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.2996903783796503,
+    "oracle": 2.096011033365728,
+    "oracle_angular_curvature": 10.642926273618514,
+    "fixed_plant_curvature": 1818.537700742407,
+    "mixed_derivative": -132.054157573649,
+    "envelope_curvature_estimate": 3457.0250945442276,
+    "direction": [
+      [
+        0.9852594348158864,
+        0.17106678843738202
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 20,
+    "A": [
+      [
+        -0.2021445601261695,
+        0.34655276796884404
+      ],
+      [
+        -0.031325636177924616,
+        -0.22550702000983497
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.6048430282998294,
+    "oracle": 2.2367347990525195,
+    "oracle_angular_curvature": 0.00510897990579906,
+    "fixed_plant_curvature": 2.2340852819493975,
+    "mixed_derivative": 0.030996073872722386,
+    "envelope_curvature_estimate": 2.422137811659435,
+    "direction": [
+      [
+        0.9088432163401668,
+        0.4171378766217001
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 20,
+    "A": [
+      [
+        -0.2021445601261695,
+        0.34655276796884404
+      ],
+      [
+        -0.031325636177924616,
+        -0.22550702000983497
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.661377669522953,
+    "oracle": 2.1183533077738876,
+    "oracle_angular_curvature": 0.20390382715618216,
+    "fixed_plant_curvature": 4.740476381019463,
+    "mixed_derivative": 0.310006051801348,
+    "envelope_curvature_estimate": 5.211795401823562,
+    "direction": [
+      [
+        0.9022452505662942,
+        0.4312232691200291
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 20,
+    "A": [
+      [
+        -0.2021445601261695,
+        0.34655276796884404
+      ],
+      [
+        -0.031325636177924616,
+        -0.22550702000983497
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.6792436016308194,
+    "oracle": 2.0183119520421,
+    "oracle_angular_curvature": 0.3637202539152895,
+    "fixed_plant_curvature": 254.30998418542657,
+    "mixed_derivative": 3.1021097336705545,
+    "envelope_curvature_estimate": 280.76736371308635,
+    "direction": [
+      [
+        0.9001120322944008,
+        0.4356585007994721
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 21,
+    "A": [
+      [
+        -0.6816356856408577,
+        1.4542713275940728
+      ],
+      [
+        -0.5984795081684785,
+        1.2685789028819243
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.5494960765399264,
+    "oracle": 8.556445942617287,
+    "oracle_angular_curvature": 0.6017891962528665,
+    "fixed_plant_curvature": 4.621705479010039,
+    "mixed_derivative": 0.005969554410456809,
+    "envelope_curvature_estimate": 4.621764695061243,
+    "direction": [
+      [
+        -0.9089374731553147,
+        0.4169324524356812
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 21,
+    "A": [
+      [
+        -0.6816356856408577,
+        1.4542713275940728
+      ],
+      [
+        -0.5984795081684785,
+        1.2685789028819243
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.8543405568696026,
+    "oracle": 4.366549098337115,
+    "oracle_angular_curvature": 9.335961514977953,
+    "fixed_plant_curvature": 13.446119023196545,
+    "mixed_derivative": 0.08026160459286391,
+    "envelope_curvature_estimate": 13.44680903516387,
+    "direction": [
+      [
+        -0.9080249242070428,
+        0.4189161455694854
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 21,
+    "A": [
+      [
+        -0.6816356856408577,
+        1.4542713275940728
+      ],
+      [
+        -0.5984795081684785,
+        1.2685789028819243
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.7180017648584122,
+    "oracle": 2.0450285054092467,
+    "oracle_angular_curvature": 9.373771447940271,
+    "fixed_plant_curvature": 655.4012262818098,
+    "mixed_derivative": 0.9242754062186407,
+    "envelope_curvature_estimate": 655.4923619608996,
+    "direction": [
+      [
+        -0.9077241553605914,
+        0.4195674651053167
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 22,
+    "A": [
+      [
+        0.4189069247916404,
+        1.0020494749880748
+      ],
+      [
+        0.27007856841399297,
+        0.4698242956474953
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.0369273603352558,
+    "oracle": 10.726440898090788,
+    "oracle_angular_curvature": 6.531224627792653,
+    "fixed_plant_curvature": 2.4342527308543653,
+    "mixed_derivative": -0.018976430246569143,
+    "envelope_curvature_estimate": 2.4343078667477736,
+    "direction": [
+      [
+        -0.5053007504497611,
+        0.8629433072890178
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 22,
+    "A": [
+      [
+        0.4189069247916404,
+        1.0020494749880748
+      ],
+      [
+        0.27007856841399297,
+        0.4698242956474953
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.5912999628948085,
+    "oracle": 2.873922047162119,
+    "oracle_angular_curvature": 2.5331338804335246,
+    "fixed_plant_curvature": 31.157362458449132,
+    "mixed_derivative": -0.21483645325096745,
+    "envelope_curvature_estimate": 31.175582854142373,
+    "direction": [
+      [
+        -0.505411334257511,
+        0.8628785448740991
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 22,
+    "A": [
+      [
+        0.4189069247916404,
+        1.0020494749880748
+      ],
+      [
+        0.27007856841399297,
+        0.4698242956474953
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.4608899424565846,
+    "oracle": 2.0182895907537377,
+    "oracle_angular_curvature": 2.9300483816996348,
+    "fixed_plant_curvature": 2484.4826318231517,
+    "mixed_derivative": -2.3296509949173014,
+    "envelope_curvature_estimate": 2486.334913100149,
+    "direction": [
+      [
+        -0.5054522907991412,
+        0.8628545542128755
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 23,
+    "A": [
+      [
+        0.25259282914245457,
+        -1.7282057656669696
+      ],
+      [
+        -0.10858197888167571,
+        -0.7211070903811673
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.3362963653008784,
+    "oracle": 10.312238089161026,
+    "oracle_angular_curvature": 2.8092234316545728,
+    "fixed_plant_curvature": 2.886208373988598,
+    "mixed_derivative": -0.21031072149542535,
+    "envelope_curvature_estimate": 2.9019531520925868,
+    "direction": [
+      [
+        0.6143678758188059,
+        -0.7890197165862767
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 23,
+    "A": [
+      [
+        0.25259282914245457,
+        -1.7282057656669696
+      ],
+      [
+        -0.10858197888167571,
+        -0.7211070903811673
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.5219297960610103,
+    "oracle": 4.012280782555752,
+    "oracle_angular_curvature": 8.48057162272653,
+    "fixed_plant_curvature": 10.240494275773141,
+    "mixed_derivative": -3.277061069836087,
+    "envelope_curvature_estimate": 11.50681566696995,
+    "direction": [
+      [
+        0.6289350624935915,
+        -0.7774578362626375
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 23,
+    "A": [
+      [
+        0.25259282914245457,
+        -1.7282057656669696
+      ],
+      [
+        -0.10858197888167571,
+        -0.7211070903811673
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.38346067788311855,
+    "oracle": 2.075054041733294,
+    "oracle_angular_curvature": 7.535897061927699,
+    "fixed_plant_curvature": 708.2871954682831,
+    "mixed_derivative": -39.720400334313865,
+    "envelope_curvature_estimate": 917.6465046192735,
+    "direction": [
+      [
+        0.6341034664220846,
+        -0.7732482097434796
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 24,
+    "A": [
+      [
+        -0.4136959173458569,
+        -0.8381900341033146
+      ],
+      [
+        -0.06961796512284572,
+        -0.7788517079827784
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.2372285514140748,
+    "oracle": 9.196723974229073,
+    "oracle_angular_curvature": 3.3319516035135166,
+    "fixed_plant_curvature": 2.8561499029481867,
+    "mixed_derivative": 0.10126398151944843,
+    "envelope_curvature_estimate": 2.8592274968551203,
+    "direction": [
+      [
+        0.6217835939442485,
+        -0.7831890974099256
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 24,
+    "A": [
+      [
+        -0.4136959173458569,
+        -0.8381900341033146
+      ],
+      [
+        -0.06961796512284572,
+        -0.7788517079827784
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.7884244180431,
+    "oracle": 2.933971335955053,
+    "oracle_angular_curvature": 2.7485987708075754,
+    "fixed_plant_curvature": 32.655179230156975,
+    "mixed_derivative": 1.1486734223171382,
+    "envelope_curvature_estimate": 33.13522406069079,
+    "direction": [
+      [
+        0.6191496573467947,
+        -0.7852730110014904
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 24,
+    "A": [
+      [
+        -0.4136959173458569,
+        -0.8381900341033146
+      ],
+      [
+        -0.06961796512284572,
+        -0.7788517079827784
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.693941775700674,
+    "oracle": 2.0645794869390226,
+    "oracle_angular_curvature": 2.9213181207410344,
+    "fixed_plant_curvature": 2625.125177873589,
+    "mixed_derivative": 12.157857558494754,
+    "envelope_curvature_estimate": 2675.7233990543596,
+    "direction": [
+      [
+        0.6184609091081463,
+        -0.7858155660873137
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 25,
+    "A": [
+      [
+        -0.37647773068893586,
+        -0.2630053738393438
+      ],
+      [
+        -0.2221306363219943,
+        -0.029515249126042684
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.4518339999268859,
+    "oracle": 2.3394559571045295,
+    "oracle_angular_curvature": 0.011381384723563315,
+    "fixed_plant_curvature": 2.045363117192342,
+    "mixed_derivative": -0.01924802977331514,
+    "envelope_curvature_estimate": 2.077915100905483,
+    "direction": [
+      [
+        0.47549670157252877,
+        -0.8797175039713859
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 25,
+    "A": [
+      [
+        -0.37647773068893586,
+        -0.2630053738393438
+      ],
+      [
+        -0.2221306363219943,
+        -0.029515249126042684
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.4316753446384187,
+    "oracle": 2.142931331845998,
+    "oracle_angular_curvature": 0.2871815674154732,
+    "fixed_plant_curvature": 4.475747054465807,
+    "mixed_derivative": -0.19253008912232283,
+    "envelope_curvature_estimate": 4.6048216171233145,
+    "direction": [
+      [
+        0.4774056899666079,
+        -0.8786829958452064
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 25,
+    "A": [
+      [
+        -0.37647773068893586,
+        -0.2630053738393438
+      ],
+      [
+        -0.2221306363219943,
+        -0.029515249126042684
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.4246002477291141,
+    "oracle": 2.0114494771226528,
+    "oracle_angular_curvature": 0.4838361711279049,
+    "fixed_plant_curvature": 247.48052951216687,
+    "mixed_derivative": -1.9256591019587703,
+    "envelope_curvature_estimate": 255.14461747878642,
+    "direction": [
+      [
+        0.47807549280556083,
+        -0.8783187480514805
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 26,
+    "A": [
+      [
+        -0.22750254258621966,
+        0.3453168036178995
+      ],
+      [
+        1.1159255321204018,
+        0.03724424506624635
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.4619103508967557,
+    "oracle": 4.254734727816542,
+    "oracle_angular_curvature": 0.11804335287024514,
+    "fixed_plant_curvature": 3.178883310253294,
+    "mixed_derivative": -0.2700215531990172,
+    "envelope_curvature_estimate": 3.7965516280293503,
+    "direction": [
+      [
+        0.7287328377992774,
+        0.6847981097469619
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 26,
+    "A": [
+      [
+        -0.22750254258621966,
+        0.3453168036178995
+      ],
+      [
+        1.1159255321204018,
+        0.03724424506624635
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 1.8398487593760715,
+    "oracle": 2.9135139565820745,
+    "oracle_angular_curvature": 2.6576406852996115,
+    "fixed_plant_curvature": 12.756129645596406,
+    "mixed_derivative": -3.5833020224745713,
+    "envelope_curvature_estimate": 17.587502620616473,
+    "direction": [
+      [
+        0.5513716970405393,
+        0.8342597027920237
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 26,
+    "A": [
+      [
+        -0.22750254258621966,
+        0.3453168036178995
+      ],
+      [
+        1.1159255321204018,
+        0.03724424506624635
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 1.7721455045574384,
+    "oracle": 2.1344324543976327,
+    "oracle_angular_curvature": 2.8483356118158554,
+    "fixed_plant_curvature": 1013.9057574996169,
+    "mixed_derivative": -38.00682535232735,
+    "envelope_curvature_estimate": 1521.0506204048036,
+    "direction": [
+      [
+        0.5195741647567723,
+        0.854425355029509
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 27,
+    "A": [
+      [
+        -0.26467778665076214,
+        -0.4789607035941187
+      ],
+      [
+        -0.09497488633945596,
+        -0.19472083105575094
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.5390813401027106,
+    "oracle": 2.427671037191487,
+    "oracle_angular_curvature": 0.013639667173492853,
+    "fixed_plant_curvature": 2.255791432053935,
+    "mixed_derivative": 0.0026171388857535957,
+    "envelope_curvature_estimate": 2.2562936009016203,
+    "direction": [
+      [
+        0.788797800144607,
+        -0.6146527722926405
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 27,
+    "A": [
+      [
+        -0.26467778665076214,
+        -0.4789607035941187
+      ],
+      [
+        -0.09497488633945596,
+        -0.19472083105575094
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.4150246011700194,
+    "oracle": 2.1817371855571714,
+    "oracle_angular_curvature": 0.4116335716730646,
+    "fixed_plant_curvature": 5.066199223329869,
+    "mixed_derivative": 0.02637914172147536,
+    "envelope_curvature_estimate": 5.067889705267806,
+    "direction": [
+      [
+        0.7877422253811778,
+        -0.6160050213687464
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 27,
+    "A": [
+      [
+        -0.26467778665076214,
+        -0.4789607035941187
+      ],
+      [
+        -0.09497488633945596,
+        -0.19472083105575094
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.3766604362172298,
+    "oracle": 2.0035344895202973,
+    "oracle_angular_curvature": 0.6865942481226739,
+    "fixed_plant_curvature": 282.4392651288689,
+    "mixed_derivative": 0.2652710746480662,
+    "envelope_curvature_estimate": 282.5417546898248,
+    "direction": [
+      [
+        0.7874101078683192,
+        -0.6164294947735726
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 28,
+    "A": [
+      [
+        0.8687120886296625,
+        0.1923151507645301
+      ],
+      [
+        -0.5624928291418122,
+        -0.5340842271603079
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 3.0982883673160506,
+    "oracle": 4.615676535216099,
+    "oracle_angular_curvature": 0.27382149880850193,
+    "fixed_plant_curvature": 2.790389462847843,
+    "mixed_derivative": -0.17581421790602328,
+    "envelope_curvature_estimate": 2.9032755559866588,
+    "direction": [
+      [
+        -0.2716924650316117,
+        -0.9623841252041966
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 28,
+    "A": [
+      [
+        0.8687120886296625,
+        0.1923151507645301
+      ],
+      [
+        -0.5624928291418122,
+        -0.5340842271603079
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.537249737625296,
+    "oracle": 2.868374404076313,
+    "oracle_angular_curvature": 2.243258645506785,
+    "fixed_plant_curvature": 8.262057462026679,
+    "mixed_derivative": -2.1622393086751837,
+    "envelope_curvature_estimate": 10.346203593523665,
+    "direction": [
+      [
+        -0.19770980237495936,
+        -0.9802605949668968
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 28,
+    "A": [
+      [
+        0.8687120886296625,
+        0.1923151507645301
+      ],
+      [
+        -0.5624928291418122,
+        -0.5340842271603079
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.424311070874708,
+    "oracle": 2.112930558968946,
+    "oracle_angular_curvature": 2.765609430355198,
+    "fixed_plant_curvature": 605.6108510624392,
+    "mixed_derivative": -23.67127586465253,
+    "envelope_curvature_estimate": 808.2169366905591,
+    "direction": [
+      [
+        -0.17640149361364998,
+        -0.9843182986467708
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 29,
+    "A": [
+      [
+        0.7754943070832688,
+        -2.5108909728911124
+      ],
+      [
+        0.11950422626839871,
+        -0.5878165449914678
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.733059295184433,
+    "oracle": 9.76013908548325,
+    "oracle_angular_curvature": 0.2535578857987275,
+    "fixed_plant_curvature": 6.743007637499895,
+    "mixed_derivative": -0.40023627758575553,
+    "envelope_curvature_estimate": 7.374772953696209,
+    "direction": [
+      [
+        -0.345680472925301,
+        -0.9383522849325515
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 29,
+    "A": [
+      [
+        0.7754943070832688,
+        -2.5108909728911124
+      ],
+      [
+        0.11950422626839871,
+        -0.5878165449914678
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.17572720248843188,
+    "oracle": 5.685780321642764,
+    "oracle_angular_curvature": 23.2896240959235,
+    "fixed_plant_curvature": 26.228431700074424,
+    "mixed_derivative": -6.245611897630967,
+    "envelope_curvature_estimate": 27.90332640061436,
+    "direction": [
+      [
+        0.5827824822256876,
+        0.8126281919862649
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 29,
+    "A": [
+      [
+        0.7754943070832688,
+        -2.5108909728911124
+      ],
+      [
+        0.11950422626839871,
+        -0.5878165449914678
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.2234120850053789,
+    "oracle": 2.07548887687405,
+    "oracle_angular_curvature": 15.49331063444015,
+    "fixed_plant_curvature": 1618.7822865409312,
+    "mixed_derivative": -66.32752228074784,
+    "envelope_curvature_estimate": 1902.7332325784932,
+    "direction": [
+      [
+        0.6133101155617903,
+        0.7898422007905017
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 30,
+    "A": [
+      [
+        0.14308269898421455,
+        0.22805756128049587
+      ],
+      [
+        0.14567157077802556,
+        0.01873467593176059
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.43621712559678466,
+    "oracle": 2.0994442860613636,
+    "oracle_angular_curvature": 0.0017850609879133117,
+    "fixed_plant_curvature": 2.0681578395667595,
+    "mixed_derivative": -0.022284986616020176,
+    "envelope_curvature_estimate": 2.346367173499229,
+    "direction": [
+      [
+        -0.7214350426314018,
+        0.6924821147606828
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 30,
+    "A": [
+      [
+        0.14308269898421455,
+        0.22805756128049587
+      ],
+      [
+        0.14567157077802556,
+        0.01873467593176059
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.39957154039582576,
+    "oracle": 2.0535854111458614,
+    "oracle_angular_curvature": 0.0754186046947325,
+    "fixed_plant_curvature": 4.164504917720141,
+    "mixed_derivative": -0.2230647026987322,
+    "envelope_curvature_estimate": 4.824260713938803,
+    "direction": [
+      [
+        -0.729889526640126,
+        0.6835651241111216
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 30,
+    "A": [
+      [
+        0.14308269898421455,
+        0.22805756128049587
+      ],
+      [
+        0.14567157077802556,
+        0.01873467593176059
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.3866230592076762,
+    "oracle": 2.012189399020914,
+    "oracle_angular_curvature": 0.14211973820010826,
+    "fixed_plant_curvature": 213.90070330591652,
+    "mixed_derivative": -2.2320434988727555,
+    "envelope_curvature_estimate": 248.95577900444704,
+    "direction": [
+      [
+        -0.7328557927569047,
+        0.6803839996815392
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 31,
+    "A": [
+      [
+        0.31520181554583876,
+        -4.974733502523036
+      ],
+      [
+        0.1342020586387566,
+        -0.9501347871223194
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.3435840170805184,
+    "oracle": 36.825339975084226,
+    "oracle_angular_curvature": 4.57725519709129,
+    "fixed_plant_curvature": 31.657503462188803,
+    "mixed_derivative": 3.4928589449347704,
+    "envelope_curvature_estimate": 34.322870168629734,
+    "direction": [
+      [
+        0.3710335581147454,
+        0.9286194585257795
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 31,
+    "A": [
+      [
+        0.31520181554583876,
+        -4.974733502523036
+      ],
+      [
+        0.1342020586387566,
+        -0.9501347871223194
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.2923981397318953,
+    "oracle": 15.456455626362372,
+    "oracle_angular_curvature": 124.0344790431891,
+    "fixed_plant_curvature": 123.36379304975307,
+    "mixed_derivative": 94.96277615393859,
+    "envelope_curvature_estimate": 196.0688096260148,
+    "direction": [
+      [
+        0.7815759759208176,
+        -0.6238100623294094
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 31,
+    "A": [
+      [
+        0.31520181554583876,
+        -4.974733502523036
+      ],
+      [
+        0.1342020586387566,
+        -0.9501347871223194
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.18991703555377,
+    "oracle": 2.2616792363534834,
+    "oracle_angular_curvature": 63.5324006736937,
+    "fixed_plant_curvature": 1722.5275531179527,
+    "mixed_derivative": 800.488662231555,
+    "envelope_curvature_estimate": 11808.43791643573,
+    "direction": [
+      [
+        0.5937105646417606,
+        -0.8046786721622251
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 32,
+    "A": [
+      [
+        -0.3674279777588394,
+        -0.6008086501701035
+      ],
+      [
+        -0.07422148475130955,
+        0.533619269684367
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.1041201576864403,
+    "oracle": 3.009150100865473,
+    "oracle_angular_curvature": 0.02483142580445019,
+    "fixed_plant_curvature": 2.892577186010963,
+    "mixed_derivative": -0.14103686213089756,
+    "envelope_curvature_estimate": 3.69363454922387,
+    "direction": [
+      [
+        -0.9808904733226039,
+        -0.1945607343349574
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 32,
+    "A": [
+      [
+        -0.3674279777588394,
+        -0.6008086501701035
+      ],
+      [
+        -0.07422148475130955,
+        0.533619269684367
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.476403103554371,
+    "oracle": 2.484232638329911,
+    "oracle_angular_curvature": 0.9933443401166642,
+    "fixed_plant_curvature": 8.278660949392119,
+    "mixed_derivative": -1.5656279829230284,
+    "envelope_curvature_estimate": 10.746275533700063,
+    "direction": [
+      [
+        -0.9998982160945507,
+        -0.014267356129829621
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 32,
+    "A": [
+      [
+        -0.3674279777588394,
+        -0.6008086501701035
+      ],
+      [
+        -0.07422148475130955,
+        0.533619269684367
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.5349789615223917,
+    "oracle": 2.0902832969514122,
+    "oracle_angular_curvature": 1.428532847569386,
+    "fixed_plant_curvature": 549.4087356346122,
+    "mixed_derivative": -16.090505250970736,
+    "envelope_curvature_estimate": 730.6466817357721,
+    "direction": [
+      [
+        -0.9998215972035197,
+        0.018888455876616018
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 33,
+    "A": [
+      [
+        -1.5158023974553732,
+        2.3809149666873197
+      ],
+      [
+        -0.9377185410019269,
+        1.3207734399710656
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 3.043968675293821,
+    "oracle": 13.401706504557957,
+    "oracle_angular_curvature": 0.22060326898554194,
+    "fixed_plant_curvature": 13.538358883983047,
+    "mixed_derivative": 1.329592024800126,
+    "envelope_curvature_estimate": 21.55190718968816,
+    "direction": [
+      [
+        0.9588332605324179,
+        -0.28396967883344915
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 33,
+    "A": [
+      [
+        -1.5158023974553732,
+        2.3809149666873197
+      ],
+      [
+        -0.9377185410019269,
+        1.3207734399710656
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.4799374550553257,
+    "oracle": 7.41774281643673,
+    "oracle_angular_curvature": 32.51769804535343,
+    "fixed_plant_curvature": 40.679986264805436,
+    "mixed_derivative": 20.243276050328493,
+    "envelope_curvature_estimate": 53.282053750586755,
+    "direction": [
+      [
+        -0.6674828947446249,
+        -0.7446251306686716
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 33,
+    "A": [
+      [
+        -1.5158023974553732,
+        2.3809149666873197
+      ],
+      [
+        -0.9377185410019269,
+        1.3207734399710656
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.5206636000489775,
+    "oracle": 2.1103576432423505,
+    "oracle_angular_curvature": 23.124792569717556,
+    "fixed_plant_curvature": 1511.524134012223,
+    "mixed_derivative": 198.8200065274931,
+    "envelope_curvature_estimate": 3220.9187102626947,
+    "direction": [
+      [
+        -0.5890642746937398,
+        -0.8080861836954882
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 34,
+    "A": [
+      [
+        -0.3907240341661838,
+        -0.6573741782276248
+      ],
+      [
+        0.0343508121409361,
+        0.3529552016040859
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.792355511478781,
+    "oracle": 2.7412180447970265,
+    "oracle_angular_curvature": 0.013539924736960529,
+    "fixed_plant_curvature": 3.449223694777033,
+    "mixed_derivative": -0.08089013836816916,
+    "envelope_curvature_estimate": 3.93247708150822,
+    "direction": [
+      [
+        -0.8561926741006437,
+        0.5166566604781059
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 34,
+    "A": [
+      [
+        -0.3907240341661838,
+        -0.6573741782276248
+      ],
+      [
+        0.0343508121409361,
+        0.3529552016040859
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.7418479110456855,
+    "oracle": 2.376184475839229,
+    "oracle_angular_curvature": 0.8754200031546588,
+    "fixed_plant_curvature": 7.855121804057934,
+    "mixed_derivative": -0.8108370267711376,
+    "envelope_curvature_estimate": 8.6061403798431,
+    "direction": [
+      [
+        -0.867774565845754,
+        0.4969580494078078
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 34,
+    "A": [
+      [
+        -0.3907240341661838,
+        -0.6573741782276248
+      ],
+      [
+        0.0343508121409361,
+        0.3529552016040859
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.7319422890486518,
+    "oracle": 2.0262172787207815,
+    "oracle_angular_curvature": 1.378587377587337,
+    "fixed_plant_curvature": 447.9305570763004,
+    "mixed_derivative": -8.114109436871018,
+    "envelope_curvature_estimate": 495.6886992324716,
+    "direction": [
+      [
+        -0.8700006364887194,
+        0.4930505983255909
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 35,
+    "A": [
+      [
+        -0.012671035156471225,
+        -0.2510158204026113
+      ],
+      [
+        -0.02749549047432797,
+        0.18785318163875286
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.4454400494531567,
+    "oracle": 2.102099824636092,
+    "oracle_angular_curvature": 0.0021721291432186263,
+    "fixed_plant_curvature": 2.137290231263575,
+    "mixed_derivative": -0.006642010414689661,
+    "envelope_curvature_estimate": 2.157600396746404,
+    "direction": [
+      [
+        -0.9970092247524315,
+        -0.07728263555647905
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 35,
+    "A": [
+      [
+        -0.012671035156471225,
+        -0.2510158204026113
+      ],
+      [
+        -0.02749549047432797,
+        0.18785318163875286
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.4843864762859833,
+    "oracle": 2.0505398707018827,
+    "oracle_angular_curvature": 0.10189129540094655,
+    "fixed_plant_curvature": 4.3254581254890425,
+    "mixed_derivative": -0.06648487485469969,
+    "envelope_curvature_estimate": 4.36884003134323,
+    "direction": [
+      [
+        -0.9972960282300505,
+        -0.0734889928939457
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 35,
+    "A": [
+      [
+        -0.012671035156471225,
+        -0.2510158204026113
+      ],
+      [
+        -0.02749549047432797,
+        0.18785318163875286
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.497250767586749,
+    "oracle": 2.0018506078796197,
+    "oracle_angular_curvature": 0.19329871037143675,
+    "fixed_plant_curvature": 222.941092047754,
+    "mixed_derivative": -0.6652826924061719,
+    "envelope_curvature_estimate": 225.23081793348143,
+    "direction": [
+      [
+        -0.9973877584262513,
+        -0.07223336723051169
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 36,
+    "A": [
+      [
+        0.8493347156924278,
+        -2.246142485451584
+      ],
+      [
+        0.24982665018925554,
+        -0.9331069514192263
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.8714927692478798,
+    "oracle": 9.182887290977785,
+    "oracle_angular_curvature": 0.13932250908510468,
+    "fixed_plant_curvature": 7.3388116694280825,
+    "mixed_derivative": -0.7018959217135343,
+    "envelope_curvature_estimate": 10.874908515180074,
+    "direction": [
+      [
+        0.8567001218231145,
+        -0.5158147935725196
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 36,
+    "A": [
+      [
+        0.8493347156924278,
+        -2.246142485451584
+      ],
+      [
+        0.24982665018925554,
+        -0.9331069514192263
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.4035262678230862,
+    "oracle": 5.440858904120953,
+    "oracle_angular_curvature": 22.669327748303658,
+    "fixed_plant_curvature": 37.70080639517106,
+    "mixed_derivative": -10.791957769918925,
+    "envelope_curvature_estimate": 42.838424669556304,
+    "direction": [
+      [
+        0.999242052275895,
+        -0.03892712375012256
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 36,
+    "A": [
+      [
+        0.8493347156924278,
+        -2.246142485451584
+      ],
+      [
+        0.24982665018925554,
+        -0.9331069514192263
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.3812160268475217,
+    "oracle": 2.074788984232839,
+    "oracle_angular_curvature": 14.287885186092808,
+    "fixed_plant_curvature": 2459.6032114977033,
+    "mixed_derivative": -110.352235928899,
+    "envelope_curvature_estimate": 3311.9068110787343,
+    "direction": [
+      [
+        0.9999989570615508,
+        -0.001444256144360633
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 37,
+    "A": [
+      [
+        -12.377419877451649,
+        32.271541624413636
+      ],
+      [
+        -4.378991285238067,
+        11.34464215341505
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.1620905133034847,
+    "oracle": 1497.1692763383792,
+    "oracle_angular_curvature": 309.6560703852447,
+    "fixed_plant_curvature": 255.63340566477854,
+    "mixed_derivative": 309.1236246811786,
+    "envelope_curvature_estimate": 564.22550016868,
+    "direction": [
+      [
+        0.3608456320196471,
+        -0.9326255571516049
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 37,
+    "A": [
+      [
+        -12.377419877451649,
+        32.271541624413636
+      ],
+      [
+        -4.378991285238067,
+        11.34464215341505
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.30662110186827785,
+    "oracle": 739.9168137668661,
+    "oracle_angular_curvature": 136149.14735171624,
+    "fixed_plant_curvature": 411.57616884565095,
+    "mixed_derivative": 102340.08544036048,
+    "envelope_curvature_estimate": 77338.19151432368,
+    "direction": [
+      [
+        -0.38952207352771245,
+        0.9210171302612515
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 37,
+    "A": [
+      [
+        -12.377419877451649,
+        32.271541624413636
+      ],
+      [
+        -4.378991285238067,
+        11.34464215341505
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.3380410863562921,
+    "oracle": 15.302096112348803,
+    "oracle_angular_curvature": 36642.780068874,
+    "fixed_plant_curvature": 273413.4793445946,
+    "mixed_derivative": 12536959.97484368,
+    "envelope_curvature_estimate": 4289668626.2717323,
+    "direction": [
+      [
+        -0.023040047514752908,
+        -0.9997345428715155
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 38,
+    "A": [
+      [
+        -1.7462856797837358,
+        -2.3243505608521273
+      ],
+      [
+        0.6322063048186383,
+        0.9025247954064437
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.7761593146260406,
+    "oracle": 29.896271673876385,
+    "oracle_angular_curvature": 20.09828818927417,
+    "fixed_plant_curvature": 3.8200613771151612,
+    "mixed_derivative": -0.06875275055257823,
+    "envelope_curvature_estimate": 3.820296568324683,
+    "direction": [
+      [
+        -0.29641491824629956,
+        -0.9550592632088543
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 38,
+    "A": [
+      [
+        -1.7462856797837358,
+        -2.3243505608521273
+      ],
+      [
+        0.6322063048186383,
+        0.9025247954064437
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.961150651703216,
+    "oracle": 7.112290834026509,
+    "oracle_angular_curvature": 27.78285139726222,
+    "fixed_plant_curvature": 40.82719078773977,
+    "mixed_derivative": -1.375459614915826,
+    "envelope_curvature_estimate": 40.89528635954457,
+    "direction": [
+      [
+        0.29622054279718,
+        0.9551195684441524
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 38,
+    "A": [
+      [
+        -1.7462856797837358,
+        -2.3243505608521273
+      ],
+      [
+        0.6322063048186383,
+        0.9025247954064437
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.7796616017093423,
+    "oracle": 2.096981280322595,
+    "oracle_angular_curvature": 20.867157513038137,
+    "fixed_plant_curvature": 1768.5123724184548,
+    "mixed_derivative": -20.55965340711009,
+    "envelope_curvature_estimate": 1788.769053183738,
+    "direction": [
+      [
+        0.2960921604896264,
+        0.9551593754429599
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 39,
+    "A": [
+      [
+        0.7310010370791383,
+        -2.754086155367296
+      ],
+      [
+        0.3088462373081655,
+        -1.0546502173743062
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.0322097106424162,
+    "oracle": 12.110494700831552,
+    "oracle_angular_curvature": 0.385982801276441,
+    "fixed_plant_curvature": 18.29427760186532,
+    "mixed_derivative": 0.38772894112429557,
+    "envelope_curvature_estimate": 18.683760582164485,
+    "direction": [
+      [
+        0.9839012510860828,
+        -0.17871297689658944
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 39,
+    "A": [
+      [
+        0.7310010370791383,
+        -2.754086155367296
+      ],
+      [
+        0.3088462373081655,
+        -1.0546502173743062
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.4392278449536451,
+    "oracle": 6.710744307737605,
+    "oracle_angular_curvature": 28.18311664043449,
+    "fixed_plant_curvature": 28.150352141797875,
+    "mixed_derivative": 4.160647562882383,
+    "envelope_curvature_estimate": 28.76458471101213,
+    "direction": [
+      [
+        0.9211060355797134,
+        -0.3893117917795759
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 39,
+    "A": [
+      [
+        0.7310010370791383,
+        -2.754086155367296
+      ],
+      [
+        0.3088462373081655,
+        -1.0546502173743062
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.3680976715832096,
+    "oracle": 2.0930836751616835,
+    "oracle_angular_curvature": 20.118097765475795,
+    "fixed_plant_curvature": 1197.0593463008213,
+    "mixed_derivative": 42.88359369594122,
+    "envelope_curvature_estimate": 1288.4697087374946,
+    "direction": [
+      [
+        0.9087099137772703,
+        -0.4174281885581111
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 40,
+    "A": [
+      [
+        1.145699409558455,
+        -2.103168681238308
+      ],
+      [
+        0.395868625688456,
+        -0.6655016848268515
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.687809623819882,
+    "oracle": 9.714668100089284,
+    "oracle_angular_curvature": 0.4369397288428445,
+    "fixed_plant_curvature": 9.001069831787728,
+    "mixed_derivative": 0.15424130354241067,
+    "envelope_curvature_estimate": 9.055517569423,
+    "direction": [
+      [
+        -0.35567163584097145,
+        -0.9346109818840175
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 40,
+    "A": [
+      [
+        1.145699409558455,
+        -2.103168681238308
+      ],
+      [
+        0.395868625688456,
+        -0.6655016848268515
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.20342805319584667,
+    "oracle": 5.243360407957219,
+    "oracle_angular_curvature": 14.891658750570969,
+    "fixed_plant_curvature": 18.850530543923906,
+    "mixed_derivative": 1.8630940481721918,
+    "envelope_curvature_estimate": 19.083622067875297,
+    "direction": [
+      [
+        0.2822273784012119,
+        0.9593475422810959
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 40,
+    "A": [
+      [
+        1.145699409558455,
+        -2.103168681238308
+      ],
+      [
+        0.395868625688456,
+        -0.6655016848268515
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.3124314096861861,
+    "oracle": 2.0635452153419642,
+    "oracle_angular_curvature": 13.286136546497573,
+    "fixed_plant_curvature": 814.507254908995,
+    "mixed_derivative": 20.234628214836157,
+    "envelope_curvature_estimate": 845.324353435698,
+    "direction": [
+      [
+        0.26482570839839936,
+        0.964296294803255
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 41,
+    "A": [
+      [
+        -0.10670023259429116,
+        0.42220706169336353
+      ],
+      [
+        0.1859512568217659,
+        0.009995565031322304
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.922299326241361,
+    "oracle": 2.2404806846492407,
+    "oracle_angular_curvature": 0.0036124880864463194,
+    "fixed_plant_curvature": 2.3410432983871226,
+    "mixed_derivative": -0.04938204879515415,
+    "envelope_curvature_estimate": 3.016086837591116,
+    "direction": [
+      [
+        0.9082304916595055,
+        0.41847027853831265
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 41,
+    "A": [
+      [
+        -0.10670023259429116,
+        0.42220706169336353
+      ],
+      [
+        0.1859512568217659,
+        0.009995565031322304
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 3.0236881007477874,
+    "oracle": 2.1337304339708854,
+    "oracle_angular_curvature": 0.18407355639737943,
+    "fixed_plant_curvature": 5.07327104223814,
+    "mixed_derivative": -0.4974762825382784,
+    "envelope_curvature_estimate": 6.417747981412594,
+    "direction": [
+      [
+        0.9279943679259385,
+        0.37259422042986384
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 41,
+    "A": [
+      [
+        -0.10670023259429116,
+        0.42220706169336353
+      ],
+      [
+        0.1859512568217659,
+        0.009995565031322304
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 3.0497656209800112,
+    "oracle": 2.035211114606711,
+    "oracle_angular_curvature": 0.33517997266585553,
+    "fixed_plant_curvature": 278.90228118786325,
+    "mixed_derivative": -4.9905433442423135,
+    "envelope_curvature_estimate": 353.2072066065124,
+    "direction": [
+      [
+        0.9327599558402399,
+        0.3604980787478813
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 42,
+    "A": [
+      [
+        0.4563735865872391,
+        0.7185346110989895
+      ],
+      [
+        -0.1997484714963586,
+        -0.46429787820580426
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.598071944112199,
+    "oracle": 2.98418049352827,
+    "oracle_angular_curvature": 0.019389823080473434,
+    "fixed_plant_curvature": 4.014192019124034,
+    "mixed_derivative": -0.05451731142813183,
+    "envelope_curvature_estimate": 4.167475379834273,
+    "direction": [
+      [
+        0.8719982777391506,
+        -0.48950894130746503
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 42,
+    "A": [
+      [
+        0.4563735865872391,
+        0.7185346110989895
+      ],
+      [
+        -0.1997484714963586,
+        -0.46429787820580426
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.6065849531403007,
+    "oracle": 2.496503108817027,
+    "oracle_angular_curvature": 1.2694570727944665,
+    "fixed_plant_curvature": 8.56283316938362,
+    "mixed_derivative": -0.5452068178065141,
+    "envelope_curvature_estimate": 8.796988762788889,
+    "direction": [
+      [
+        0.8708675774782674,
+        -0.4915177133096364
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 42,
+    "A": [
+      [
+        0.4563735865872391,
+        0.7185346110989895
+      ],
+      [
+        -0.1997484714963586,
+        -0.46429787820580426
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.60845145546539,
+    "oracle": 2.014495348809766,
+    "oracle_angular_curvature": 1.9534245332408773,
+    "fixed_plant_curvature": 463.4058919751714,
+    "mixed_derivative": -5.452191022358044,
+    "envelope_curvature_estimate": 478.62346830762556,
+    "direction": [
+      [
+        0.8706190257594043,
+        -0.49195783557714134
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 43,
+    "A": [
+      [
+        0.2298407366249987,
+        0.41621580135575886
+      ],
+      [
+        0.13117270450256496,
+        0.5313693236830841
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.0162063977855256,
+    "oracle": 2.913469760480405,
+    "oracle_angular_curvature": 0.056844129403543775,
+    "fixed_plant_curvature": 2.158135900406344,
+    "mixed_derivative": 0.021508171250008284,
+    "envelope_curvature_estimate": 2.1662739691106,
+    "direction": [
+      [
+        -0.8732733036219652,
+        0.48723068169110517
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 43,
+    "A": [
+      [
+        0.2298407366249987,
+        0.41621580135575886
+      ],
+      [
+        0.13117270450256496,
+        0.5313693236830841
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.8914439378134131,
+    "oracle": 2.296017490379503,
+    "oracle_angular_curvature": 0.7189763451265208,
+    "fixed_plant_curvature": 6.436462078646233,
+    "mixed_derivative": 0.21666464146058872,
+    "envelope_curvature_estimate": 6.501754305820946,
+    "direction": [
+      [
+        -0.8705142433332236,
+        0.4921432232124963
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 43,
+    "A": [
+      [
+        0.2298407366249987,
+        0.41621580135575886
+      ],
+      [
+        0.13117270450256496,
+        0.5313693236830841
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.8583490366087252,
+    "oracle": 2.0140166916915607,
+    "oracle_angular_curvature": 1.0181359755279118,
+    "fixed_plant_curvature": 428.5166747778626,
+    "mixed_derivative": 2.176584615147477,
+    "envelope_curvature_estimate": 433.1698062856067,
+    "direction": [
+      [
+        -0.8697670897520056,
+        0.4934624702896122
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 44,
+    "A": [
+      [
+        -0.0904122444698836,
+        -0.12265891859534983
+      ],
+      [
+        -0.40657640246472987,
+        0.031611689228687706
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.301857934700956,
+    "oracle": 2.1949114406014623,
+    "oracle_angular_curvature": 0.003226396927402675,
+    "fixed_plant_curvature": 2.357960423052646,
+    "mixed_derivative": -0.03452467228564418,
+    "envelope_curvature_estimate": 2.727398227281736,
+    "direction": [
+      [
+        0.05339938525390497,
+        -0.9985732349980672
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 44,
+    "A": [
+      [
+        -0.0904122444698836,
+        -0.12265891859534983
+      ],
+      [
+        -0.40657640246472987,
+        0.031611689228687706
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 1.3449072752330133,
+    "oracle": 2.104994941257088,
+    "oracle_angular_curvature": 0.17394530260617103,
+    "fixed_plant_curvature": 4.966564291645074,
+    "mixed_derivative": -0.34574750972435325,
+    "envelope_curvature_estimate": 5.653799524155175,
+    "direction": [
+      [
+        0.03650461036495411,
+        -0.9993334845896552
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 44,
+    "A": [
+      [
+        -0.0904122444698836,
+        -0.12265891859534983
+      ],
+      [
+        -0.40657640246472987,
+        0.031611689228687706
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 1.3567148233486197,
+    "oracle": 2.0177794245186145,
+    "oracle_angular_curvature": 0.32161269203356824,
+    "fixed_plant_curvature": 265.81933384294246,
+    "mixed_derivative": -3.459799260844543,
+    "envelope_curvature_estimate": 303.03867008758004,
+    "direction": [
+      [
+        0.031857723708364545,
+        -0.9994924138982353
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 45,
+    "A": [
+      [
+        -0.02071815351748846,
+        0.14062832516873847
+      ],
+      [
+        0.22173077071855152,
+        0.16581778320048615
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.225989204263259,
+    "oracle": 2.102221136788919,
+    "oracle_angular_curvature": 0.0016889600829017581,
+    "fixed_plant_curvature": 2.077101681197905,
+    "mixed_derivative": -0.025561281920131858,
+    "envelope_curvature_estimate": 2.46395459738874,
+    "direction": [
+      [
+        -0.7369011373109622,
+        0.6760005279804231
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 45,
+    "A": [
+      [
+        -0.02071815351748846,
+        0.14062832516873847
+      ],
+      [
+        0.22173077071855152,
+        0.16581778320048615
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 1.2677134301877464,
+    "oracle": 2.05673547801601,
+    "oracle_angular_curvature": 0.07143574620727122,
+    "fixed_plant_curvature": 4.177335240023777,
+    "mixed_derivative": -0.2559245599396498,
+    "envelope_curvature_estimate": 5.0942064684737804,
+    "direction": [
+      [
+        -0.7258859760705446,
+        0.6878150548978356
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 45,
+    "A": [
+      [
+        -0.02071815351748846,
+        0.14062832516873847
+      ],
+      [
+        0.22173077071855152,
+        0.16581778320048615
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 1.2825527539494657,
+    "oracle": 2.015538789973803,
+    "oracle_angular_curvature": 0.1346590394746272,
+    "fixed_plant_curvature": 214.4024360299369,
+    "mixed_derivative": -2.5612703928274128,
+    "envelope_curvature_estimate": 263.1188538119779,
+    "direction": [
+      [
+        -0.7219137429690312,
+        0.6919830544980443
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 46,
+    "A": [
+      [
+        -0.9879778641279942,
+        -1.2427160560038553
+      ],
+      [
+        0.21264733148339784,
+        0.15585578388661941
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.588461656678558,
+    "oracle": 7.296534413079224,
+    "oracle_angular_curvature": 0.7362189080595272,
+    "fixed_plant_curvature": 3.5545185748310373,
+    "mixed_derivative": 0.0713569601449272,
+    "envelope_curvature_estimate": 3.561434745694599,
+    "direction": [
+      [
+        0.1376199373169898,
+        -0.9904851098592385
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 46,
+    "A": [
+      [
+        -0.9879778641279942,
+        -1.2427160560038553
+      ],
+      [
+        0.21264733148339784,
+        0.15585578388661941
+      ]
+    ],
+    "beta": 1.0,
+    "theta": -0.006703864023624678,
+    "oracle": 3.434157472429371,
+    "oracle_angular_curvature": 4.464815894777985,
+    "fixed_plant_curvature": 13.829752082083145,
+    "mixed_derivative": 0.8653843919871,
+    "envelope_curvature_estimate": 13.997483554901716,
+    "direction": [
+      [
+        0.12080394105418757,
+        -0.9926763862537359
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 46,
+    "A": [
+      [
+        -0.9879778641279942,
+        -1.2427160560038553
+      ],
+      [
+        0.21264733148339784,
+        0.15585578388661941
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.9826355469040973,
+    "oracle": 2.0303990138938834,
+    "oracle_angular_curvature": 5.22584899798062,
+    "fixed_plant_curvature": 738.3278228141718,
+    "mixed_derivative": 9.784677883249877,
+    "envelope_curvature_estimate": 756.6482758766225,
+    "direction": [
+      [
+        -0.11455730601801851,
+        0.9934166415144725
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 47,
+    "A": [
+      [
+        0.10027086371889946,
+        -0.3930061548020401
+      ],
+      [
+        0.03965290629805699,
+        -0.31740415872550903
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.779551270121537,
+    "oracle": 2.279590924023781,
+    "oracle_angular_curvature": 0.0062942540068888775,
+    "fixed_plant_curvature": 2.4133048184660524,
+    "mixed_derivative": -0.009111743549355528,
+    "envelope_curvature_estimate": 2.4264952410988783,
+    "direction": [
+      [
+        0.9968954038501091,
+        0.07873724520535189
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 47,
+    "A": [
+      [
+        0.10027086371889946,
+        -0.3930061548020401
+      ],
+      [
+        0.03965290629805699,
+        -0.31740415872550903
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.6935501987144214,
+    "oracle": 2.135767623058264,
+    "oracle_angular_curvature": 0.29100419851602055,
+    "fixed_plant_curvature": 4.974573609678096,
+    "mixed_derivative": -0.09154063579692706,
+    "envelope_curvature_estimate": 5.0033693729173825,
+    "direction": [
+      [
+        0.9963456504442364,
+        0.08541279085038433
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 47,
+    "A": [
+      [
+        0.10027086371889946,
+        -0.3930061548020401
+      ],
+      [
+        0.03965290629805699,
+        -0.31740415872550903
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.6668659144135941,
+    "oracle": 2.0036267610711436,
+    "oracle_angular_curvature": 0.5262033475617045,
+    "fixed_plant_curvature": 259.8514693539089,
+    "mixed_derivative": -0.9181033199816536,
+    "envelope_curvature_estimate": 261.4533476203,
+    "direction": [
+      [
+        0.9961644001170402,
+        0.08750135964347738
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 48,
+    "A": [
+      [
+        0.1339742804132286,
+        0.09888501520637119
+      ],
+      [
+        -0.1739160362586852,
+        -0.6127496459074302
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.5900114801911855,
+    "oracle": 2.6303018143718724,
+    "oracle_angular_curvature": 0.02786828545708886,
+    "fixed_plant_curvature": 2.150735187846653,
+    "mixed_derivative": -0.023285647632438636,
+    "envelope_curvature_estimate": 2.1701917628303202,
+    "direction": [
+      [
+        0.9946011495111059,
+        -0.10377164059215266
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 48,
+    "A": [
+      [
+        0.1339742804132286,
+        0.09888501520637119
+      ],
+      [
+        -0.1739160362586852,
+        -0.6127496459074302
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 1.733179654798703,
+    "oracle": 2.2389875791648803,
+    "oracle_angular_curvature": 0.5225936128283593,
+    "fixed_plant_curvature": 5.0580003000220595,
+    "mixed_derivative": -0.23581272109787182,
+    "envelope_curvature_estimate": 5.164407339960082,
+    "direction": [
+      [
+        0.9933921229897218,
+        -0.11476972589482588
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 48,
+    "A": [
+      [
+        0.1339742804132286,
+        0.09888501520637119
+      ],
+      [
+        -0.1739160362586852,
+        -0.6127496459074302
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 1.7804398489913662,
+    "oracle": 2.014222822336144,
+    "oracle_angular_curvature": 0.8260076178601139,
+    "fixed_plant_curvature": 293.29909705398313,
+    "mixed_derivative": -2.3787757486277767,
+    "envelope_curvature_estimate": 300.1496077997786,
+    "direction": [
+      [
+        0.9929556462806813,
+        -0.11848664278860564
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 49,
+    "A": [
+      [
+        0.08513538457227862,
+        0.4161942168474845
+      ],
+      [
+        -0.15245676928159757,
+        -0.5545907111503237
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.9751320066557045,
+    "oracle": 2.6314517492687584,
+    "oracle_angular_curvature": 0.02063247350747588,
+    "fixed_plant_curvature": 2.517033906469317,
+    "mixed_derivative": 0.007376409708994159,
+    "envelope_curvature_estimate": 2.5196710803484077,
+    "direction": [
+      [
+        0.9998838280293064,
+        -0.015242389755561246
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 49,
+    "A": [
+      [
+        0.08513538457227862,
+        0.4161942168474845
+      ],
+      [
+        -0.15245676928159757,
+        -0.5545907111503237
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.1531778888806645,
+    "oracle": 2.2681779155854143,
+    "oracle_angular_curvature": 0.6246867911841036,
+    "fixed_plant_curvature": 5.679925579964293,
+    "mixed_derivative": 0.07492236164090994,
+    "envelope_curvature_estimate": 5.688911459533175,
+    "direction": [
+      [
+        0.9999533885604271,
+        -0.009655087079854446
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 49,
+    "A": [
+      [
+        0.08513538457227862,
+        0.4161942168474845
+      ],
+      [
+        -0.15245676928159757,
+        -0.5545907111503237
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.2066143774151947,
+    "oracle": 2.005574965733129,
+    "oracle_angular_curvature": 1.0139133976849735,
+    "fixed_plant_curvature": 313.2630227224339,
+    "mixed_derivative": 0.757498501455126,
+    "envelope_curvature_estimate": 313.82895269339286,
+    "direction": [
+      [
+        0.9999685993016821,
+        -0.007924671010949543
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 50,
+    "A": [
+      [
+        -0.2553662029419581,
+        0.38275456214683823
+      ],
+      [
+        -0.2436875908155239,
+        0.6417425381576367
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.3161851274846994,
+    "oracle": 2.8540004722798873,
+    "oracle_angular_curvature": 0.030036151343892925,
+    "fixed_plant_curvature": 2.6245882575043997,
+    "mixed_derivative": -0.0328508048446554,
+    "envelope_curvature_estimate": 2.660517473820626,
+    "direction": [
+      [
+        -0.9980405151686604,
+        -0.06257100032662831
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 50,
+    "A": [
+      [
+        -0.2553662029419581,
+        0.38275456214683823
+      ],
+      [
+        -0.2436875908155239,
+        0.6417425381576367
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 1.0566366257851558,
+    "oracle": 2.362191205837151,
+    "oracle_angular_curvature": 0.8566751752425716,
+    "fixed_plant_curvature": 6.1047366477199745,
+    "mixed_derivative": -0.3436141963783972,
+    "envelope_curvature_estimate": 6.242561017288451,
+    "direction": [
+      [
+        -0.9958007908742457,
+        -0.09154662688612228
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 50,
+    "A": [
+      [
+        -0.2553662029419581,
+        0.38275456214683823
+      ],
+      [
+        -0.2436875908155239,
+        0.6417425381576367
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.9844840335714148,
+    "oracle": 2.014119528098022,
+    "oracle_angular_curvature": 1.3412957855507557,
+    "fixed_plant_curvature": 344.4557580111639,
+    "mixed_derivative": -3.5234004285552096,
+    "envelope_curvature_estimate": 353.7112486446825,
+    "direction": [
+      [
+        -0.9949611677628712,
+        -0.10026103252980961
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 51,
+    "A": [
+      [
+        0.7174320644554129,
+        0.7298715406480139
+      ],
+      [
+        -1.1893247811471037,
+        -0.594770698160727
+      ]
+    ],
+    "beta": 0.1,
+    "theta": -0.0009900449288492484,
+    "oracle": 5.927039029019891,
+    "oracle_angular_curvature": 0.022104629238128837,
+    "fixed_plant_curvature": 3.971731130782763,
+    "mixed_derivative": 0.6970150064766447,
+    "envelope_curvature_estimate": 25.9503815763472,
+    "direction": [
+      [
+        -0.9829340132377483,
+        -0.18395848885097416
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 51,
+    "A": [
+      [
+        0.7174320644554129,
+        0.7298715406480139
+      ],
+      [
+        -1.1893247811471037,
+        -0.594770698160727
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.2444865027673067,
+    "oracle": 3.660187069157859,
+    "oracle_angular_curvature": 3.800299097633797,
+    "fixed_plant_curvature": 14.298724643774186,
+    "mixed_derivative": 11.51127063088027,
+    "envelope_curvature_estimate": 49.166862159548074,
+    "direction": [
+      [
+        0.5520109391493397,
+        -0.8338368683738226
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 51,
+    "A": [
+      [
+        0.7174320644554129,
+        0.7298715406480139
+      ],
+      [
+        -1.1893247811471037,
+        -0.594770698160727
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.2202946121948393,
+    "oracle": 2.1001033673771263,
+    "oracle_angular_curvature": 5.6532573289302945,
+    "fixed_plant_curvature": 495.31414965996714,
+    "mixed_derivative": 115.08315061616403,
+    "envelope_curvature_estimate": 2838.057595631626,
+    "direction": [
+      [
+        0.5121144148104789,
+        -0.858917240567053
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 52,
+    "A": [
+      [
+        -0.8489273047319659,
+        1.9047402492421663
+      ],
+      [
+        -0.00857174826816139,
+        0.01909169072197122
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.1999618931718405,
+    "oracle": 13.001929553742245,
+    "oracle_angular_curvature": 3.7154624266122482,
+    "fixed_plant_curvature": 3.028372218588446,
+    "mixed_derivative": 7.084047016578388e-05,
+    "envelope_curvature_estimate": 3.0283722199391185,
+    "direction": [
+      [
+        0.142399028993084,
+        0.9898093334283259
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 52,
+    "A": [
+      [
+        -0.8489273047319659,
+        1.9047402492421663
+      ],
+      [
+        -0.00857174826816139,
+        0.01909169072197122
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.9715780008595694,
+    "oracle": 4.360967556487479,
+    "oracle_angular_curvature": 8.780830995647193,
+    "fixed_plant_curvature": 16.715465191721567,
+    "mixed_derivative": 0.0010463724524267803,
+    "envelope_curvature_estimate": 16.715465316413102,
+    "direction": [
+      [
+        0.14239424630745293,
+        0.9898100214781281
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 52,
+    "A": [
+      [
+        -0.8489273047319659,
+        1.9047402492421663
+      ],
+      [
+        -0.00857174826816139,
+        0.01909169072197122
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.009885891978787675,
+    "oracle": 2.0430636919155365,
+    "oracle_angular_curvature": 8.920824345892697,
+    "fixed_plant_curvature": 853.1313266358256,
+    "mixed_derivative": 0.01326600146487067,
+    "envelope_curvature_estimate": 853.1313463634638,
+    "direction": [
+      [
+        -0.14239194803378838,
+        -0.9898103521054641
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 53,
+    "A": [
+      [
+        -0.025732168756988288,
+        1.1229269175858236
+      ],
+      [
+        -0.005233969547848858,
+        -0.4804179448656138
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.2585616300083338,
+    "oracle": 3.9292140170311747,
+    "oracle_angular_curvature": 0.08297602605011889,
+    "fixed_plant_curvature": 3.6108837530546425,
+    "mixed_derivative": 0.011836234782746908,
+    "envelope_curvature_estimate": 3.612572149818157,
+    "direction": [
+      [
+        0.8772437387349148,
+        0.48004523000482807
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 53,
+    "A": [
+      [
+        -0.025732168756988288,
+        1.1229269175858236
+      ],
+      [
+        -0.005233969547848858,
+        -0.4804179448656138
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.6392942616319544,
+    "oracle": 2.7814926253446677,
+    "oracle_angular_curvature": 2.1513596237809907,
+    "fixed_plant_curvature": 8.653474675717169,
+    "mixed_derivative": 0.12768866162705106,
+    "envelope_curvature_estimate": 8.661053322321798,
+    "direction": [
+      [
+        0.8730284971457783,
+        0.4876691944047558
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 53,
+    "A": [
+      [
+        -0.025732168756988288,
+        1.1229269175858236
+      ],
+      [
+        -0.005233969547848858,
+        -0.4804179448656138
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.7374923238481803,
+    "oracle": 2.0150006531500706,
+    "oracle_angular_curvature": 2.99053137808869,
+    "fixed_plant_curvature": 459.7513679383086,
+    "mixed_derivative": 1.3363326409936302,
+    "envelope_curvature_estimate": 460.3485142984736,
+    "direction": [
+      [
+        0.8717600888540955,
+        0.48993300305358034
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 54,
+    "A": [
+      [
+        -0.8446398809115857,
+        -1.0516263032363573
+      ],
+      [
+        0.5354811341085952,
+        0.7610035482456718
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.704817881269574,
+    "oracle": 4.71014288023332,
+    "oracle_angular_curvature": 0.0570262059795823,
+    "fixed_plant_curvature": 7.1157260497890125,
+    "mixed_derivative": -0.12759549133789722,
+    "envelope_curvature_estimate": 7.401219519503419,
+    "direction": [
+      [
+        -0.6330856402497278,
+        0.7740817606103325
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 54,
+    "A": [
+      [
+        -0.8446398809115857,
+        -1.0516263032363573
+      ],
+      [
+        0.5354811341085952,
+        0.7610035482456718
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.560264167274551,
+    "oracle": 3.3521519235317934,
+    "oracle_angular_curvature": 4.7689376003745565,
+    "fixed_plant_curvature": 15.735121922318967,
+    "mixed_derivative": -1.3036847088665173,
+    "envelope_curvature_estimate": 16.09151027598476,
+    "direction": [
+      [
+        -0.6733114226300257,
+        0.7393589981571408
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 54,
+    "A": [
+      [
+        -0.8446398809115857,
+        -1.0516263032363573
+      ],
+      [
+        0.5354811341085952,
+        0.7610035482456718
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.5380407477880222,
+    "oracle": 2.0289906213709825,
+    "oracle_angular_curvature": 5.4693336082323185,
+    "fixed_plant_curvature": 862.2852656924329,
+    "mixed_derivative": -13.101708335917152,
+    "envelope_curvature_estimate": 893.6702155995057,
+    "direction": [
+      [
+        -0.6795087241022332,
+        0.7336674272917909
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 55,
+    "A": [
+      [
+        0.13949352671107404,
+        -0.07889234460070993
+      ],
+      [
+        -0.2670375343783673,
+        -0.505220236713361
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.4107595483378848,
+    "oracle": 2.4680350174153336,
+    "oracle_angular_curvature": 0.01610249711347933,
+    "fixed_plant_curvature": 2.14138732095849,
+    "mixed_derivative": -0.03665465449997391,
+    "envelope_curvature_estimate": 2.224825540946604,
+    "direction": [
+      [
+        0.9507246982896294,
+        -0.3100363657090782
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 55,
+    "A": [
+      [
+        0.13949352671107404,
+        -0.07889234460070993
+      ],
+      [
+        -0.2670375343783673,
+        -0.505220236713361
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 1.5248644744429407,
+    "oracle": 2.2011656219587374,
+    "oracle_angular_curvature": 0.36478873255418875,
+    "fixed_plant_curvature": 4.677258741604921,
+    "mixed_derivative": -0.3697286484486798,
+    "envelope_curvature_estimate": 5.051994201569768,
+    "direction": [
+      [
+        0.9446603313921474,
+        -0.3280500850389744
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 55,
+    "A": [
+      [
+        0.13949352671107404,
+        -0.07889234460070993
+      ],
+      [
+        -0.2670375343783673,
+        -0.505220236713361
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 1.5663387721863185,
+    "oracle": 2.029435277853573,
+    "oracle_angular_curvature": 0.6043866740412795,
+    "fixed_plant_curvature": 258.4014954112567,
+    "mixed_derivative": -3.72072164332754,
+    "envelope_curvature_estimate": 281.30697983327167,
+    "direction": [
+      [
+        0.9423322453591759,
+        -0.33467886003799774
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 56,
+    "A": [
+      [
+        0.8564883440903022,
+        -1.6809559302751869
+      ],
+      [
+        0.6122147655939493,
+        -1.4830262814931798
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.763480000342134,
+    "oracle": 16.428290955399245,
+    "oracle_angular_curvature": 6.553177911428065,
+    "fixed_plant_curvature": 2.8792541885707017,
+    "mixed_derivative": -0.1479457373304245,
+    "envelope_curvature_estimate": 2.882594238465589,
+    "direction": [
+      [
+        0.7696830805506742,
+        -0.6384261550986334
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 56,
+    "A": [
+      [
+        0.8564883440903022,
+        -1.6809559302751869
+      ],
+      [
+        0.6122147655939493,
+        -1.4830262814931798
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.8631847884256083,
+    "oracle": 5.271477454993126,
+    "oracle_angular_curvature": 16.131310687228506,
+    "fixed_plant_curvature": 13.339690068607911,
+    "mixed_derivative": -2.617379784873492,
+    "envelope_curvature_estimate": 13.764372047096382,
+    "direction": [
+      [
+        0.7731390981806409,
+        -0.634236497581482
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 56,
+    "A": [
+      [
+        0.8564883440903022,
+        -1.6809559302751869
+      ],
+      [
+        0.6122147655939493,
+        -1.4830262814931798
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.7045428210030312,
+    "oracle": 2.0706722251654983,
+    "oracle_angular_curvature": 12.965657880670278,
+    "fixed_plant_curvature": 742.8259568631742,
+    "mixed_derivative": -34.62012865927022,
+    "envelope_curvature_estimate": 835.2665656942366,
+    "direction": [
+      [
+        0.7747617980006251,
+        -0.632253237523414
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 57,
+    "A": [
+      [
+        0.6234340309173091,
+        1.0701422570968913
+      ],
+      [
+        -0.18847097896719328,
+        -0.15955476688703757
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.20956757799799092,
+    "oracle": 3.903935595687172,
+    "oracle_angular_curvature": 0.06057074841692156,
+    "fixed_plant_curvature": 4.621324581179722,
+    "mixed_derivative": 0.08773818990859603,
+    "envelope_curvature_estimate": 4.748415465305008,
+    "direction": [
+      [
+        -0.6653939919902078,
+        0.7464923545645564
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 57,
+    "A": [
+      [
+        0.6234340309173091,
+        1.0701422570968913
+      ],
+      [
+        -0.18847097896719328,
+        -0.15955476688703757
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 3.0388075584147534,
+    "oracle": 2.835638722090825,
+    "oracle_angular_curvature": 2.217030647955198,
+    "fixed_plant_curvature": 9.540233676216937,
+    "mixed_derivative": 0.898631442103525,
+    "envelope_curvature_estimate": 9.904476935317513,
+    "direction": [
+      [
+        0.6136085666872612,
+        -0.7896103639694737
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 57,
+    "A": [
+      [
+        0.6234340309173091,
+        1.0701422570968913
+      ],
+      [
+        -0.18847097896719328,
+        -0.15955476688703757
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.955233266943726,
+    "oracle": 2.0224015859491793,
+    "oracle_angular_curvature": 3.1893167218299823,
+    "fixed_plant_curvature": 461.412760386525,
+    "mixed_derivative": 9.192241780615129,
+    "envelope_curvature_estimate": 487.9066198313791,
+    "direction": [
+      [
+        0.5983610486247415,
+        -0.8012265943468799
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 58,
+    "A": [
+      [
+        0.49157343552779914,
+        -1.042412822108031
+      ],
+      [
+        0.2325342341339256,
+        -0.67287153924963
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.8571055788838222,
+    "oracle": 3.92510660128993,
+    "oracle_angular_curvature": 0.04619495896918124,
+    "fixed_plant_curvature": 4.913437153257991,
+    "mixed_derivative": -0.09076244334834116,
+    "envelope_curvature_estimate": 5.091764427626969,
+    "direction": [
+      [
+        0.9997500392078742,
+        0.022357529019419113
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 58,
+    "A": [
+      [
+        0.49157343552779914,
+        -1.042412822108031
+      ],
+      [
+        0.2325342341339256,
+        -0.67287153924963
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.5992823868005429,
+    "oracle": 2.932932076471237,
+    "oracle_angular_curvature": 2.8533412965714433,
+    "fixed_plant_curvature": 11.430822895995291,
+    "mixed_derivative": -0.9631606366006812,
+    "envelope_curvature_estimate": 11.755942927381556,
+    "direction": [
+      [
+        0.9956028507374814,
+        0.0936747757050978
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 58,
+    "A": [
+      [
+        0.49157343552779914,
+        -1.042412822108031
+      ],
+      [
+        0.2325342341339256,
+        -0.67287153924963
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.5521683972631167,
+    "oracle": 2.0224693394653297,
+    "oracle_angular_curvature": 3.704089657219356,
+    "fixed_plant_curvature": 637.1611516846151,
+    "mixed_derivative": -9.80732472684829,
+    "envelope_curvature_estimate": 663.1280226836434,
+    "direction": [
+      [
+        0.9941670038783735,
+        0.10785160360188421
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 59,
+    "A": [
+      [
+        -0.1239162032707737,
+        -0.6722295497312796
+      ],
+      [
+        -0.1566439956911703,
+        0.04435674773479778
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.09489771710453457,
+    "oracle": 2.5251284753427186,
+    "oracle_angular_curvature": 0.009374545584250882,
+    "fixed_plant_curvature": 2.929868130040789,
+    "mixed_derivative": -0.06915110106026151,
+    "envelope_curvature_estimate": 3.4399594976565155,
+    "direction": [
+      [
+        0.9470908906536318,
+        -0.3209654885511995
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 59,
+    "A": [
+      [
+        -0.1239162032707737,
+        -0.6722295497312796
+      ],
+      [
+        -0.1566439956911703,
+        0.04435674773479778
+      ]
+    ],
+    "beta": 1.0,
+    "theta": -0.0038934499190323877,
+    "oracle": 2.270318849667332,
+    "oracle_angular_curvature": 0.5514127821015791,
+    "fixed_plant_curvature": 6.674128695001347,
+    "mixed_derivative": -0.6973673994987007,
+    "envelope_curvature_estimate": 7.556083748763579,
+    "direction": [
+      [
+        0.9604893397789863,
+        -0.2783167766609248
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 59,
+    "A": [
+      [
+        -0.1239162032707737,
+        -0.6722295497312796
+      ],
+      [
+        -0.1566439956911703,
+        0.04435674773479778
+      ]
+    ],
+    "beta": 10.0,
+    "theta": -0.024745172324806067,
+    "oracle": 2.0310230765390282,
+    "oracle_angular_curvature": 0.9156834401835567,
+    "fixed_plant_curvature": 380.1618684196949,
+    "mixed_derivative": -6.993114253537344,
+    "envelope_curvature_estimate": 433.56858608756494,
+    "direction": [
+      [
+        0.963104667549692,
+        -0.26912710629737263
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 60,
+    "A": [
+      [
+        -0.31294007597997736,
+        0.13996892260114008
+      ],
+      [
+        0.46842977917020756,
+        -0.48658982405833634
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.2043292739737494,
+    "oracle": 3.0330605174502887,
+    "oracle_angular_curvature": 0.06911999861358709,
+    "fixed_plant_curvature": 2.203568300106189,
+    "mixed_derivative": 0.027759983181089846,
+    "envelope_curvature_estimate": 2.2147172683016674,
+    "direction": [
+      [
+        0.7868333293509302,
+        0.6171655465290741
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 60,
+    "A": [
+      [
+        -0.31294007597997736,
+        0.13996892260114008
+      ],
+      [
+        0.46842977917020756,
+        -0.48658982405833634
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.06002276478372,
+    "oracle": 2.326740712360465,
+    "oracle_angular_curvature": 0.795500554318096,
+    "fixed_plant_curvature": 6.886220674073648,
+    "mixed_derivative": 0.2802797858915379,
+    "envelope_curvature_estimate": 6.9849720300004146,
+    "direction": [
+      [
+        0.7913921699497285,
+        0.6113087872280752
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 60,
+    "A": [
+      [
+        -0.31294007597997736,
+        0.13996892260114008
+      ],
+      [
+        0.46842977917020756,
+        -0.48658982405833634
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.0229382689907474,
+    "oracle": 2.0191324866907845,
+    "oracle_angular_curvature": 1.102716673528903,
+    "fixed_plant_curvature": 466.69878340495325,
+    "mixed_derivative": 2.819283057872934,
+    "envelope_curvature_estimate": 473.90676089474044,
+    "direction": [
+      [
+        0.7925786517593381,
+        0.6097696948646677
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 61,
+    "A": [
+      [
+        -0.05079889871540869,
+        0.7619683785191794
+      ],
+      [
+        -0.07150367569234202,
+        -0.48857536771441984
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.266414580739357,
+    "oracle": 3.0503796140894703,
+    "oracle_angular_curvature": 0.035847946833200695,
+    "fixed_plant_curvature": 3.086160628483416,
+    "mixed_derivative": 0.04273319519920602,
+    "envelope_curvature_estimate": 3.1371015088755443,
+    "direction": [
+      [
+        0.9645933718700269,
+        0.2637415912297715
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 61,
+    "A": [
+      [
+        -0.05079889871540869,
+        0.7619683785191794
+      ],
+      [
+        -0.07150367569234202,
+        -0.48857536771441984
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.5024923218706183,
+    "oracle": 2.4418201979060816,
+    "oracle_angular_curvature": 1.0523310223220506,
+    "fixed_plant_curvature": 6.96780724117081,
+    "mixed_derivative": 0.43537578677805616,
+    "envelope_curvature_estimate": 7.147933144229669,
+    "direction": [
+      [
+        0.955762468136027,
+        0.2941396003644014
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 61,
+    "A": [
+      [
+        -0.05079889871540869,
+        0.7619683785191794
+      ],
+      [
+        -0.07150367569234202,
+        -0.48857536771441984
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.5715361841799496,
+    "oracle": 2.0158497950205687,
+    "oracle_angular_curvature": 1.6269511959876581,
+    "fixed_plant_curvature": 372.9845863801202,
+    "mixed_derivative": 4.4241894628982035,
+    "envelope_curvature_estimate": 385.01534209786456,
+    "direction": [
+      [
+        0.9528748488704051,
+        0.30336368007756426
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 62,
+    "A": [
+      [
+        -0.1047754375557745,
+        0.09071411349528175
+      ],
+      [
+        0.19407715431910763,
+        0.1785849283723577
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.5928578006065395,
+    "oracle": 2.09170060629842,
+    "oracle_angular_curvature": 0.0011196377158739779,
+    "fixed_plant_curvature": 2.1228753746912576,
+    "mixed_derivative": -0.030386492788229306,
+    "envelope_curvature_estimate": 2.94755190253434,
+    "direction": [
+      [
+        -0.6962225501659616,
+        0.7178259960745398
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 62,
+    "A": [
+      [
+        -0.1047754375557745,
+        0.09071411349528175
+      ],
+      [
+        0.19407715431910763,
+        0.1785849283723577
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 1.6451452810473741,
+    "oracle": 2.0548097912744394,
+    "oracle_angular_curvature": 0.05454356966083651,
+    "fixed_plant_curvature": 4.333207782922977,
+    "mixed_derivative": -0.3043900448938966,
+    "envelope_curvature_estimate": 6.031910306550349,
+    "direction": [
+      [
+        -0.6759919361466821,
+        0.7369090189871881
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 62,
+    "A": [
+      [
+        -0.1047754375557745,
+        0.09071411349528175
+      ],
+      [
+        0.19407715431910763,
+        0.1785849283723577
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 1.6615669680324356,
+    "oracle": 2.0196856333372004,
+    "oracle_angular_curvature": 0.10459970667398011,
+    "fixed_plant_curvature": 225.74807888480393,
+    "mixed_derivative": -3.0467862133379637,
+    "envelope_curvature_estimate": 314.4950412326006,
+    "direction": [
+      [
+        -0.6695102721527155,
+        0.7428027971689368
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 63,
+    "A": [
+      [
+        -0.18077202120760624,
+        -0.6718006106749472
+      ],
+      [
+        0.9591696830090921,
+        0.3756753887484727
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.7673746141074567,
+    "oracle": 5.2202576467324135,
+    "oracle_angular_curvature": 0.030731506228676153,
+    "fixed_plant_curvature": 4.035715121665458,
+    "mixed_derivative": 0.8276783010501588,
+    "envelope_curvature_estimate": 26.32721508693702,
+    "direction": [
+      [
+        0.691265455360109,
+        0.7226009066045941
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 63,
+    "A": [
+      [
+        -0.18077202120760624,
+        -0.6718006106749472
+      ],
+      [
+        0.9591696830090921,
+        0.3756753887484727
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.0176403475889413,
+    "oracle": 3.2167031464468616,
+    "oracle_angular_curvature": 1.1721461135039135,
+    "fixed_plant_curvature": 10.490463620354834,
+    "mixed_derivative": 11.900679355577614,
+    "envelope_curvature_estimate": 131.3168414009423,
+    "direction": [
+      [
+        -0.5297426776758789,
+        0.8481584141236763
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 63,
+    "A": [
+      [
+        -0.18077202120760624,
+        -0.6718006106749472
+      ],
+      [
+        0.9591696830090921,
+        0.3756753887484727
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.0512999101239773,
+    "oracle": 2.274952359552401,
+    "oracle_angular_curvature": 2.2131471766329014,
+    "fixed_plant_curvature": 362.6707282659038,
+    "mixed_derivative": 119.09602758734255,
+    "envelope_curvature_estimate": 6771.581955157056,
+    "direction": [
+      [
+        -0.5710327287549093,
+        0.820927294399889
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 64,
+    "A": [
+      [
+        -0.8145733915667089,
+        -2.4948866919155535
+      ],
+      [
+        0.6321287580552144,
+        1.818705967423082
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.3762073027457562,
+    "oracle": 32.690913283866735,
+    "oracle_angular_curvature": 19.26473487401381,
+    "fixed_plant_curvature": 4.405693668842072,
+    "mixed_derivative": 0.08478174279115613,
+    "envelope_curvature_estimate": 4.406066782926315,
+    "direction": [
+      [
+        -0.6171820485398651,
+        -0.7868203854502853
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 64,
+    "A": [
+      [
+        -0.8145733915667089,
+        -2.4948866919155535
+      ],
+      [
+        0.6321287580552144,
+        1.818705967423082
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.313661129562509,
+    "oracle": 7.670058670737641,
+    "oracle_angular_curvature": 28.580925715004923,
+    "fixed_plant_curvature": 46.08748668304576,
+    "mixed_derivative": 1.647023749345749,
+    "envelope_curvature_estimate": 46.1823991872088,
+    "direction": [
+      [
+        -0.6166728206629156,
+        -0.7872195578462488
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 64,
+    "A": [
+      [
+        -0.8145733915667089,
+        -2.4948866919155535
+      ],
+      [
+        0.6321287580552144,
+        1.818705967423082
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.5083982688348434,
+    "oracle": 2.1058495906743153,
+    "oracle_angular_curvature": 22.92404275294757,
+    "fixed_plant_curvature": 1740.220837314543,
+    "mixed_derivative": 25.076171559445356,
+    "envelope_curvature_estimate": 1767.6511813797442,
+    "direction": [
+      [
+        -0.6163110814032704,
+        -0.7875027942423641
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 65,
+    "A": [
+      [
+        0.6276506765769765,
+        1.419321180203244
+      ],
+      [
+        0.12884850280812268,
+        0.11774393839275316
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.9150342432286002,
+    "oracle": 8.970124071885603,
+    "oracle_angular_curvature": 2.34427162126849,
+    "fixed_plant_curvature": 2.540380124959798,
+    "mixed_derivative": -0.04321777797479821,
+    "envelope_curvature_estimate": 2.5411768655405966,
+    "direction": [
+      [
+        -0.28723247606276747,
+        0.9578609004938303
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 65,
+    "A": [
+      [
+        0.6276506765769765,
+        1.419321180203244
+      ],
+      [
+        0.12884850280812268,
+        0.11774393839275316
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.2682566530646,
+    "oracle": 3.3542651773507908,
+    "oracle_angular_curvature": 4.3163520757616425,
+    "fixed_plant_curvature": 12.33035286138275,
+    "mixed_derivative": -0.5612566079372918,
+    "envelope_curvature_estimate": 12.403333233332063,
+    "direction": [
+      [
+        -0.2905224620625109,
+        0.9568681722354112
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 65,
+    "A": [
+      [
+        0.6276506765769765,
+        1.419321180203244
+      ],
+      [
+        0.12884850280812268,
+        0.11774393839275316
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.10281791811373941,
+    "oracle": 2.0290742883196455,
+    "oracle_angular_curvature": 4.927002006382963,
+    "fixed_plant_curvature": 753.0465012670492,
+    "mixed_derivative": -6.606651323690528,
+    "envelope_curvature_estimate": 761.9054060647894,
+    "direction": [
+      [
+        -0.29189588420834334,
+        0.9564500994731661
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 66,
+    "A": [
+      [
+        -0.25094020259562383,
+        0.5821670577323665
+      ],
+      [
+        0.11553419424964623,
+        0.1861481047608633
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.10888544196167793,
+    "oracle": 2.4809223706438104,
+    "oracle_angular_curvature": 0.008111733507121244,
+    "fixed_plant_curvature": 2.856853077019543,
+    "mixed_derivative": -0.07101028006387203,
+    "envelope_curvature_estimate": 3.4784785126089632,
+    "direction": [
+      [
+        -0.8880859991161616,
+        -0.4596773413752836
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 66,
+    "A": [
+      [
+        -0.25094020259562383,
+        0.5821670577323665
+      ],
+      [
+        0.11553419424964623,
+        0.1861481047608633
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.1946344705785096,
+    "oracle": 2.251117121821225,
+    "oracle_angular_curvature": 0.48528763230137884,
+    "fixed_plant_curvature": 6.537839189774564,
+    "mixed_derivative": -0.7145465300268572,
+    "envelope_curvature_estimate": 7.589950782134985,
+    "direction": [
+      [
+        -0.9066353556353086,
+        -0.42191507665884326
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 66,
+    "A": [
+      [
+        -0.25094020259562383,
+        0.5821670577323665
+      ],
+      [
+        0.11553419424964623,
+        0.1861481047608633
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.21230104575522768,
+    "oracle": 2.0353024111240794,
+    "oracle_angular_curvature": 0.8131908479924732,
+    "fixed_plant_curvature": 374.0723504072043,
+    "mixed_derivative": -7.159661743876736,
+    "envelope_curvature_estimate": 437.1089136116226,
+    "direction": [
+      [
+        -0.910291528373766,
+        -0.4139677926734798
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 67,
+    "A": [
+      [
+        0.7949716451290354,
+        -0.6933375872139322
+      ],
+      [
+        0.1917401701909832,
+        0.20364546048207577
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.7427967995058666,
+    "oracle": 4.368222778275872,
+    "oracle_angular_curvature": 0.1690867890147274,
+    "fixed_plant_curvature": 3.7722150676063864,
+    "mixed_derivative": 0.18599466392922548,
+    "envelope_curvature_estimate": 3.976808313546685,
+    "direction": [
+      [
+        -0.4154793256282218,
+        -0.9096026220144257
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 67,
+    "A": [
+      [
+        0.7949716451290354,
+        -0.6933375872139322
+      ],
+      [
+        0.1917401701909832,
+        0.20364546048207577
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 3.064578591041412,
+    "oracle": 2.7418897721883084,
+    "oracle_angular_curvature": 1.7611013980456391,
+    "fixed_plant_curvature": 12.825118517807063,
+    "mixed_derivative": 1.8938193604292473,
+    "envelope_curvature_estimate": 14.861657568833184,
+    "direction": [
+      [
+        -0.354792567217355,
+        -0.9349450434369492
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 67,
+    "A": [
+      [
+        0.7949716451290354,
+        -0.6933375872139322
+      ],
+      [
+        0.1917401701909832,
+        0.20364546048207577
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.0026231584749003894,
+    "oracle": 2.092925837599518,
+    "oracle_angular_curvature": 2.232219031839122,
+    "fixed_plant_curvature": 814.0565606778013,
+    "mixed_derivative": 19.323955597107748,
+    "envelope_curvature_estimate": 981.3408883323932,
+    "direction": [
+      [
+        0.3386796040615204,
+        0.940901762030836
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 68,
+    "A": [
+      [
+        -1.4412261113978568,
+        -1.426325057295061
+      ],
+      [
+        0.7744526602946663,
+        0.4346003155622651
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.49523276254428705,
+    "oracle": 12.541468805409881,
+    "oracle_angular_curvature": 1.3005525545395358,
+    "fixed_plant_curvature": 26.952768319237723,
+    "mixed_derivative": 2.13133132319852,
+    "envelope_curvature_estimate": 30.445570815677755,
+    "direction": [
+      [
+        0.7453544406788628,
+        -0.6666684016513003
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 68,
+    "A": [
+      [
+        -1.4412261113978568,
+        -1.426325057295061
+      ],
+      [
+        0.7744526602946663,
+        0.4346003155622651
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.911292735173887,
+    "oracle": 4.887522029217944,
+    "oracle_angular_curvature": 9.328491934468275,
+    "fixed_plant_curvature": 59.766167382164994,
+    "mixed_derivative": 20.69806778508935,
+    "envelope_curvature_estimate": 105.69106210745298,
+    "direction": [
+      [
+        -0.20233185002660198,
+        0.9793170183678076
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 68,
+    "A": [
+      [
+        -1.4412261113978568,
+        -1.426325057295061
+      ],
+      [
+        0.7744526602946663,
+        0.4346003155622651
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.7396272439397236,
+    "oracle": 2.0974663957013244,
+    "oracle_angular_curvature": 10.234252467711258,
+    "fixed_plant_curvature": 1686.8251392125026,
+    "mixed_derivative": 209.44429082665923,
+    "envelope_curvature_estimate": 5973.108978533541,
+    "direction": [
+      [
+        -0.052598354258901525,
+        0.998615748488504
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 69,
+    "A": [
+      [
+        2.241876003618346,
+        2.8580516710094495
+      ],
+      [
+        -1.307633901453107,
+        -1.5606208526420533
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.5489867850162197,
+    "oracle": 26.23408083124251,
+    "oracle_angular_curvature": 3.183456698252485,
+    "fixed_plant_curvature": 38.3468309931261,
+    "mixed_derivative": 1.734577296411231,
+    "envelope_curvature_estimate": 39.29195407234904,
+    "direction": [
+      [
+        -0.2503825026288735,
+        0.9681469941993841
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 69,
+    "A": [
+      [
+        2.241876003618346,
+        2.8580516710094495
+      ],
+      [
+        -1.307633901453107,
+        -1.5606208526420533
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.753828903710252,
+    "oracle": 10.972342664166808,
+    "oracle_angular_curvature": 65.37684988927595,
+    "fixed_plant_curvature": 44.74572258193632,
+    "mixed_derivative": 19.97614544870936,
+    "envelope_curvature_estimate": 50.84950989600587,
+    "direction": [
+      [
+        -0.10435711280041798,
+        -0.9945398901039421
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 69,
+    "A": [
+      [
+        2.241876003618346,
+        2.8580516710094495
+      ],
+      [
+        -1.307633901453107,
+        -1.5606208526420533
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.6310615247637585,
+    "oracle": 2.1754923242841713,
+    "oracle_angular_curvature": 39.93649704270297,
+    "fixed_plant_curvature": 1125.1704384077732,
+    "mixed_derivative": 216.99396912238262,
+    "envelope_curvature_estimate": 2304.201803756051,
+    "direction": [
+      [
+        -0.17032540347774802,
+        -0.9853878713126838
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 70,
+    "A": [
+      [
+        -0.3138816305035418,
+        -0.4869776414884136
+      ],
+      [
+        0.02787690825093856,
+        -0.5331904364347295
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.9379363806564331,
+    "oracle": 2.9696556729469297,
+    "oracle_angular_curvature": 0.0435454339253738,
+    "fixed_plant_curvature": 2.5784587805175128,
+    "mixed_derivative": 0.0771758094032679,
+    "envelope_curvature_estimate": 2.715237887306455,
+    "direction": [
+      [
+        0.9077785745893844,
+        -0.41944971035448975
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 70,
+    "A": [
+      [
+        -0.3138816305035418,
+        -0.4869776414884136
+      ],
+      [
+        0.02787690825093856,
+        -0.5331904364347295
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.7806228226651943,
+    "oracle": 2.37628312023487,
+    "oracle_angular_curvature": 0.7604368690294905,
+    "fixed_plant_curvature": 7.518154827064418,
+    "mixed_derivative": 0.7751432750857468,
+    "envelope_curvature_estimate": 8.308288921532366,
+    "direction": [
+      [
+        0.8945628906962751,
+        -0.44694209310505084
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 70,
+    "A": [
+      [
+        -0.3138816305035418,
+        -0.4869776414884136
+      ],
+      [
+        0.02787690825093856,
+        -0.5331904364347295
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.7416885664043376,
+    "oracle": 2.0663790311173402,
+    "oracle_angular_curvature": 1.0754360957321296,
+    "fixed_plant_curvature": 488.038250841088,
+    "mixed_derivative": 7.788587777982444,
+    "envelope_curvature_estimate": 544.4452282673387,
+    "direction": [
+      [
+        0.891118653244749,
+        -0.45377036685890454
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 71,
+    "A": [
+      [
+        -0.12641222706440705,
+        0.9814501831446132
+      ],
+      [
+        -0.43427576069087026,
+        -1.1156898376316318
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.5451619411095265,
+    "oracle": 9.091449003556539,
+    "oracle_angular_curvature": 0.9111676746442754,
+    "fixed_plant_curvature": 15.08336616510758,
+    "mixed_derivative": 1.6311071200275493,
+    "envelope_curvature_estimate": 18.00325732349755,
+    "direction": [
+      [
+        0.9835052631240896,
+        -0.18087951074462655
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 71,
+    "A": [
+      [
+        -0.12641222706440705,
+        0.9814501831446132
+      ],
+      [
+        -0.43427576069087026,
+        -1.1156898376316318
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.1048567888323944,
+    "oracle": 3.636806503379055,
+    "oracle_angular_curvature": 4.295521804920099,
+    "fixed_plant_curvature": 48.6596646417008,
+    "mixed_derivative": 15.54297462604665,
+    "envelope_curvature_estimate": 104.90057580393007,
+    "direction": [
+      [
+        0.9823944905212099,
+        0.18681826729089604
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 71,
+    "A": [
+      [
+        -0.12641222706440705,
+        0.9814501831446132
+      ],
+      [
+        -0.43427576069087026,
+        -1.1156898376316318
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.235158725047888,
+    "oracle": 2.1743669660312737,
+    "oracle_angular_curvature": 4.831472111277435,
+    "fixed_plant_curvature": 2354.2050332380422,
+    "mixed_derivative": 157.78336151143526,
+    "envelope_curvature_estimate": 7507.000826416264,
+    "direction": [
+      [
+        0.9628068203405347,
+        0.27019072283435186
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 72,
+    "A": [
+      [
+        0.09243408719538555,
+        -0.04816820169788319
+      ],
+      [
+        -0.09189996380509571,
+        -0.23413507103435385
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.4918235705629168,
+    "oracle": 2.077519431978231,
+    "oracle_angular_curvature": 0.0012803980098397005,
+    "fixed_plant_curvature": 2.049960730370221,
+    "mixed_derivative": -0.021328777576979818,
+    "envelope_curvature_estimate": 2.4052539668734787,
+    "direction": [
+      [
+        0.9485824023116148,
+        -0.3165302924282691
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 72,
+    "A": [
+      [
+        0.09243408719538555,
+        -0.04816820169788319
+      ],
+      [
+        -0.09189996380509571,
+        -0.23413507103435385
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 1.5125558679481508,
+    "oracle": 2.0430319382389843,
+    "oracle_angular_curvature": 0.05482867493356025,
+    "fixed_plant_curvature": 4.094098978598178,
+    "mixed_derivative": -0.21335232325270548,
+    "envelope_curvature_estimate": 4.924307147817766,
+    "direction": [
+      [
+        0.9460941430042251,
+        -0.3238917605822982
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 72,
+    "A": [
+      [
+        0.09243408719538555,
+        -0.04816820169788319
+      ],
+      [
+        -0.09189996380509571,
+        -0.23413507103435385
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 1.5200502823563158,
+    "oracle": 2.0114508412333296,
+    "oracle_angular_curvature": 0.10412186668418144,
+    "fixed_plant_curvature": 208.5544644104054,
+    "mixed_derivative": -2.1339506845485503,
+    "envelope_curvature_estimate": 252.28923088263429,
+    "direction": [
+      [
+        0.9451800982007276,
+        -0.32654950920995574
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 73,
+    "A": [
+      [
+        0.3462255284823356,
+        -1.9265940770056529
+      ],
+      [
+        0.5458520032926891,
+        -1.651231572435972
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.7373604214856484,
+    "oracle": 27.655375802824167,
+    "oracle_angular_curvature": 11.767685492714008,
+    "fixed_plant_curvature": 12.423840028547252,
+    "mixed_derivative": 1.3149893289507029,
+    "envelope_curvature_estimate": 12.570784551862806,
+    "direction": [
+      [
+        0.7320607416259749,
+        -0.6812393636380882
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 73,
+    "A": [
+      [
+        0.3462255284823356,
+        -1.9265940770056529
+      ],
+      [
+        0.5458520032926891,
+        -1.651231572435972
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.9373113410697272,
+    "oracle": 6.076087087157321,
+    "oracle_angular_curvature": 14.958699701139722,
+    "fixed_plant_curvature": 123.62801741614615,
+    "mixed_derivative": 18.460109328886645,
+    "envelope_curvature_estimate": 146.4091175948257,
+    "direction": [
+      [
+        0.7051840971484596,
+        -0.7090242514391957
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 73,
+    "A": [
+      [
+        0.3462255284823356,
+        -1.9265940770056529
+      ],
+      [
+        0.5458520032926891,
+        -1.651231572435972
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.7269633220880617,
+    "oracle": 2.103372414136669,
+    "oracle_angular_curvature": 14.506209655706925,
+    "fixed_plant_curvature": 4118.804999901681,
+    "mixed_derivative": 238.93331195680025,
+    "envelope_curvature_estimate": 8054.300826696522,
+    "direction": [
+      [
+        0.6905444945912586,
+        -0.723289914895613
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 74,
+    "A": [
+      [
+        0.8972929051579801,
+        -0.19306094091320902
+      ],
+      [
+        -0.06635537944674344,
+        -0.09333491923784543
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.97672099528406,
+    "oracle": 5.83865643436053,
+    "oracle_angular_curvature": 1.4379974544453944,
+    "fixed_plant_curvature": 2.125850242317292,
+    "mixed_derivative": -0.02187709691643181,
+    "envelope_curvature_estimate": 2.1261830713970733,
+    "direction": [
+      [
+        -0.08525534923443269,
+        -0.9963591347636228
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 74,
+    "A": [
+      [
+        0.8972929051579801,
+        -0.19306094091320902
+      ],
+      [
+        -0.06635537944674344,
+        -0.09333491923784543
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 3.0638856900342453,
+    "oracle": 2.516737396406079,
+    "oracle_angular_curvature": 1.345521472018163,
+    "fixed_plant_curvature": 11.782316740383704,
+    "mixed_derivative": -0.21971813627337594,
+    "envelope_curvature_estimate": 11.818195810626289,
+    "direction": [
+      [
+        -0.08555863078709655,
+        -0.9963331374082853
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 74,
+    "A": [
+      [
+        0.8972929051579801,
+        -0.19306094091320902
+      ],
+      [
+        -0.06635537944674344,
+        -0.09333491923784543
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 3.091899740773937,
+    "oracle": 2.019525120614418,
+    "oracle_angular_curvature": 1.661800475005748,
+    "fixed_plant_curvature": 972.22463583227,
+    "mixed_derivative": -2.2038080505287887,
+    "envelope_curvature_estimate": 975.1472309311544,
+    "direction": [
+      [
+        -0.08565693024494164,
+        -0.9963246912031304
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 75,
+    "A": [
+      [
+        -1.297844781061912,
+        -1.6353098658382785
+      ],
+      [
+        0.8998885983570112,
+        1.3353510908329984
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.135500878159023,
+    "oracle": 9.5353005314433,
+    "oracle_angular_curvature": 0.09458780425575242,
+    "fixed_plant_curvature": 9.720809313770328,
+    "mixed_derivative": -1.033764652574897,
+    "envelope_curvature_estimate": 21.018982110167656,
+    "direction": [
+      [
+        -0.9918204508685886,
+        -0.12764087605007138
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 75,
+    "A": [
+      [
+        -1.297844781061912,
+        -1.6353098658382785
+      ],
+      [
+        0.8998885983570112,
+        1.3353510908329984
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.474976854327725,
+    "oracle": 5.592036086500768,
+    "oracle_angular_curvature": 25.18364130565942,
+    "fixed_plant_curvature": 46.69751851976428,
+    "mixed_derivative": -14.097324408634679,
+    "envelope_curvature_estimate": 54.58893315159619,
+    "direction": [
+      [
+        -0.903307067322728,
+        0.428994571206691
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 75,
+    "A": [
+      [
+        -1.297844781061912,
+        -1.6353098658382785
+      ],
+      [
+        0.8998885983570112,
+        1.3353510908329984
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.4849686026677844,
+    "oracle": 2.0792636970351803,
+    "oracle_angular_curvature": 14.892450117542921,
+    "fixed_plant_curvature": 3074.399134982612,
+    "mixed_derivative": -141.81409786980964,
+    "envelope_curvature_estimate": 4424.830944113699,
+    "direction": [
+      [
+        -0.8935339163872541,
+        0.44899570183427784
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 76,
+    "A": [
+      [
+        1.2549168715689871,
+        -0.802018818304526
+      ],
+      [
+        0.5535776975201046,
+        -0.34816831899981454
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.726839995249417,
+    "oracle": 11.561149448506017,
+    "oracle_angular_curvature": 4.523919017174194,
+    "fixed_plant_curvature": 2.6235873766824,
+    "mixed_derivative": 0.002827314445664253,
+    "envelope_curvature_estimate": 2.6235891436695953,
+    "direction": [
+      [
+        0.31034286526443927,
+        -0.9506246924940768
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 76,
+    "A": [
+      [
+        1.2549168715689871,
+        -0.802018818304526
+      ],
+      [
+        0.5535776975201046,
+        -0.34816831899981454
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.24128812461922877,
+    "oracle": 3.497746416949137,
+    "oracle_angular_curvature": 4.823114263530215,
+    "fixed_plant_curvature": 19.835680330428303,
+    "mixed_derivative": 0.03724526158052299,
+    "envelope_curvature_estimate": 19.835967947398252,
+    "direction": [
+      [
+        -0.31044005731701585,
+        0.9505929574812807
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 76,
+    "A": [
+      [
+        1.2549168715689871,
+        -0.802018818304526
+      ],
+      [
+        0.5535776975201046,
+        -0.34816831899981454
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.41363372826120504,
+    "oracle": 2.0262162754177444,
+    "oracle_angular_curvature": 5.333157293563318,
+    "fixed_plant_curvature": 1217.0424105985437,
+    "mixed_derivative": 0.4446633164587297,
+    "envelope_curvature_estimate": 1217.0794853469752,
+    "direction": [
+      [
+        -0.3104830314308324,
+        0.9505789221277321
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 77,
+    "A": [
+      [
+        -0.2613042568027257,
+        1.5498873133283335
+      ],
+      [
+        -0.050794195140118216,
+        0.8121156175779639
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.305694621410143,
+    "oracle": 7.189391667519699,
+    "oracle_angular_curvature": 0.6564974341927154,
+    "fixed_plant_curvature": 3.1364354395218963,
+    "mixed_derivative": -0.08389802395140286,
+    "envelope_curvature_estimate": 3.1471573068991936,
+    "direction": [
+      [
+        -0.7319090871184073,
+        0.6814022954125555
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 77,
+    "A": [
+      [
+        -0.2613042568027257,
+        1.5498873133283335
+      ],
+      [
+        -0.050794195140118216,
+        0.8121156175779639
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.6168191491559529,
+    "oracle": 3.6614117017592376,
+    "oracle_angular_curvature": 5.952001291831266,
+    "fixed_plant_curvature": 9.969349284823107,
+    "mixed_derivative": -1.1503186097692968,
+    "envelope_curvature_estimate": 10.191666592750714,
+    "direction": [
+      [
+        -0.749152180474007,
+        0.6623979245823773
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 77,
+    "A": [
+      [
+        -0.2613042568027257,
+        1.5498873133283335
+      ],
+      [
+        -0.050794195140118216,
+        0.8121156175779639
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.47643197950959026,
+    "oracle": 2.036820747157251,
+    "oracle_angular_curvature": 6.402064034460864,
+    "fixed_plant_curvature": 576.7076187146185,
+    "mixed_derivative": -13.400527489053246,
+    "envelope_curvature_estimate": 604.7570315318388,
+    "direction": [
+      [
+        -0.7550975024056289,
+        0.6556125089264094
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 78,
+    "A": [
+      [
+        0.2561942954684241,
+        -2.931433274860758
+      ],
+      [
+        -0.19122604892500755,
+        -0.1353444450942839
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.9681566732618898,
+    "oracle": 16.198286218550425,
+    "oracle_angular_curvature": 2.210224891996404,
+    "fixed_plant_curvature": 4.921705269586905,
+    "mixed_derivative": -1.2981333206896786,
+    "envelope_curvature_estimate": 5.68413904923848,
+    "direction": [
+      [
+        -0.16959512356846287,
+        -0.9855138223595842
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 78,
+    "A": [
+      [
+        0.2561942954684241,
+        -2.931433274860758
+      ],
+      [
+        -0.19122604892500755,
+        -0.1353444450942839
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.011850122988920941,
+    "oracle": 7.030175313950606,
+    "oracle_angular_curvature": 62.53493030072832,
+    "fixed_plant_curvature": 58.55805432372086,
+    "mixed_derivative": -45.21913347397585,
+    "envelope_curvature_estimate": 91.25610039659588,
+    "direction": [
+      [
+        0.48155147130955106,
+        0.8764178115942228
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 78,
+    "A": [
+      [
+        0.2561942954684241,
+        -2.931433274860758
+      ],
+      [
+        -0.19122604892500755,
+        -0.1353444450942839
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.040427407968653496,
+    "oracle": 2.1302655465786726,
+    "oracle_angular_curvature": 19.612403256985544,
+    "fixed_plant_curvature": 5845.905781055532,
+    "mixed_derivative": -496.74400866939015,
+    "envelope_curvature_estimate": 18427.46485444681,
+    "direction": [
+      [
+        0.5149027821187762,
+        0.857248578281903
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 79,
+    "A": [
+      [
+        -1.650821575221407,
+        1.3599765991855977
+      ],
+      [
+        -1.0249867321420087,
+        0.9124120619465816
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.6581171355227897,
+    "oracle": 17.266187620736076,
+    "oracle_angular_curvature": 6.4578713931950915,
+    "fixed_plant_curvature": 2.998000333947692,
+    "mixed_derivative": -0.07267944426577133,
+    "envelope_curvature_estimate": 2.998818297220288,
+    "direction": [
+      [
+        -0.412795042190409,
+        0.9108239419026152
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 79,
+    "A": [
+      [
+        -1.650821575221407,
+        1.3599765991855977
+      ],
+      [
+        -1.0249867321420087,
+        0.9124120619465816
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.3978535431408585,
+    "oracle": 5.424234077227736,
+    "oracle_angular_curvature": 15.826995181100756,
+    "fixed_plant_curvature": 15.904764340553026,
+    "mixed_derivative": -1.2523250025123502,
+    "envelope_curvature_estimate": 16.003855664836127,
+    "direction": [
+      [
+        0.41011321905674325,
+        -0.9120346197129336
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 79,
+    "A": [
+      [
+        -1.650821575221407,
+        1.3599765991855977
+      ],
+      [
+        -1.0249867321420087,
+        0.9124120619465816
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.5701356175632143,
+    "oracle": 2.0659903278872473,
+    "oracle_angular_curvature": 13.56801444529765,
+    "fixed_plant_curvature": 790.1726515914911,
+    "mixed_derivative": -16.8391432630292,
+    "envelope_curvature_estimate": 811.0715640282401,
+    "direction": [
+      [
+        0.40873130956953596,
+        -0.9126547630827181
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 80,
+    "A": [
+      [
+        0.20386745461231678,
+        0.30821735354240126
+      ],
+      [
+        -0.18994123719651226,
+        1.0038021247206752
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.687304320350859,
+    "oracle": 8.101937904878003,
+    "oracle_angular_curvature": 3.043657059720317,
+    "fixed_plant_curvature": 2.6544115069189633,
+    "mixed_derivative": 0.08154713675354439,
+    "envelope_curvature_estimate": 2.6565963573742613,
+    "direction": [
+      [
+        -0.9550344576268572,
+        0.2964948308914922
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 80,
+    "A": [
+      [
+        0.20386745461231678,
+        0.30821735354240126
+      ],
+      [
+        -0.18994123719651226,
+        1.0038021247206752
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 1.3640773847398528,
+    "oracle": 2.7520162491985625,
+    "oracle_angular_curvature": 2.1502561509123552,
+    "fixed_plant_curvature": 33.31073061698072,
+    "mixed_derivative": 0.8709528206074637,
+    "envelope_curvature_estimate": 33.66350664108475,
+    "direction": [
+      [
+        -0.9544696592718239,
+        0.29830801117222516
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 80,
+    "A": [
+      [
+        0.20386745461231678,
+        0.30821735354240126
+      ],
+      [
+        -0.18994123719651226,
+        1.0038021247206752
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 1.3062481038219238,
+    "oracle": 2.0765314766693326,
+    "oracle_angular_curvature": 2.2752232098355307,
+    "fixed_plant_curvature": 2931.0019928663637,
+    "mixed_derivative": 8.918893372580328,
+    "envelope_curvature_estimate": 2965.9641269759254,
+    "direction": [
+      [
+        -0.9543568443490023,
+        0.29866873563232893
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 81,
+    "A": [
+      [
+        0.8369995451509403,
+        2.000245958091142
+      ],
+      [
+        -0.8678556981370836,
+        -1.2660969744619357
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.1483805647186192,
+    "oracle": 15.747105697872998,
+    "oracle_angular_curvature": 1.7959703058068044,
+    "fixed_plant_curvature": 4.773503269841121,
+    "mixed_derivative": 2.237197350220116,
+    "envelope_curvature_estimate": 7.560326619675676,
+    "direction": [
+      [
+        -0.38453113802603867,
+        -0.9231120213107398
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 81,
+    "A": [
+      [
+        0.8369995451509403,
+        2.000245958091142
+      ],
+      [
+        -0.8678556981370836,
+        -1.2660969744619357
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.431121429382311,
+    "oracle": 6.289069199872032,
+    "oracle_angular_curvature": 13.843142987468582,
+    "fixed_plant_curvature": 50.31289830704574,
+    "mixed_derivative": 106.59983210564491,
+    "envelope_curvature_estimate": 871.1903692136484,
+    "direction": [
+      [
+        0.7040642576163977,
+        -0.7101362694209264
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 81,
+    "A": [
+      [
+        0.8369995451509403,
+        2.000245958091142
+      ],
+      [
+        -0.8678556981370836,
+        -1.2660969744619357
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.5280151292687454,
+    "oracle": 2.1391939056286065,
+    "oracle_angular_curvature": 15.202268777159134,
+    "fixed_plant_curvature": 1377.6039022290788,
+    "mixed_derivative": 1123.1672810541697,
+    "envelope_curvature_estimate": 84358.95094471672,
+    "direction": [
+      [
+        0.9543943357130753,
+        -0.298548910496752
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 82,
+    "A": [
+      [
+        1.9648726980644131,
+        -4.2579762972495585
+      ],
+      [
+        0.6173637557969064,
+        -1.3636704160822557
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.2879959772194316,
+    "oracle": 35.73739212634295,
+    "oracle_angular_curvature": 7.933626022804674,
+    "fixed_plant_curvature": 5.626280171608433,
+    "mixed_derivative": -0.10884951504936125,
+    "envelope_curvature_estimate": 5.6277735892326595,
+    "direction": [
+      [
+        0.13800509856525092,
+        -0.9904315184655602
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 82,
+    "A": [
+      [
+        1.9648726980644131,
+        -4.2579762972495585
+      ],
+      [
+        0.6173637557969064,
+        -1.3636704160822557
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.20567227547498104,
+    "oracle": 14.27986292449074,
+    "oracle_angular_curvature": 142.03161953219023,
+    "fixed_plant_curvature": 17.61982179534582,
+    "mixed_derivative": -2.802067514908657,
+    "envelope_curvature_estimate": 17.675102319386646,
+    "direction": [
+      [
+        -0.13055044629685425,
+        0.9914416679622116
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 82,
+    "A": [
+      [
+        1.9648726980644131,
+        -4.2579762972495585
+      ],
+      [
+        0.6173637557969064,
+        -1.3636704160822557
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.3087433652084783,
+    "oracle": 2.240056337443245,
+    "oracle_angular_curvature": 59.23870354251903,
+    "fixed_plant_curvature": 766.5954133447291,
+    "mixed_derivative": -37.42469604443977,
+    "envelope_curvature_estimate": 790.2388726080367,
+    "direction": [
+      [
+        -0.12752413364219073,
+        0.9918354678770107
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 83,
+    "A": [
+      [
+        0.04495824406273322,
+        0.27403298810489085
+      ],
+      [
+        0.0715764080478967,
+        0.13299714241923202
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.5405186381395238,
+    "oracle": 2.103482555131453,
+    "oracle_angular_curvature": 0.002184119551884578,
+    "fixed_plant_curvature": 2.1257669823128573,
+    "mixed_derivative": -0.009670678088139891,
+    "envelope_curvature_estimate": 2.168586073696263,
+    "direction": [
+      [
+        -0.9559299066164202,
+        0.2935949823078082
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 83,
+    "A": [
+      [
+        0.04495824406273322,
+        0.27403298810489085
+      ],
+      [
+        0.0715764080478967,
+        0.13299714241923202
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.4988756387591632,
+    "oracle": 2.0515100666214634,
+    "oracle_angular_curvature": 0.10085647872415393,
+    "fixed_plant_curvature": 4.312801235450176,
+    "mixed_derivative": -0.09682076792152594,
+    "envelope_curvature_estimate": 4.40574777908822,
+    "direction": [
+      [
+        -0.9576326400670337,
+        0.28799258094305663
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 83,
+    "A": [
+      [
+        0.04495824406273322,
+        0.27403298810489085
+      ],
+      [
+        0.0715764080478967,
+        0.13299714241923202
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.4851088044757197,
+    "oracle": 2.0028696991448385,
+    "oracle_angular_curvature": 0.19085524272099974,
+    "fixed_plant_curvature": 222.84044714201872,
+    "mixed_derivative": -0.9689476147224726,
+    "envelope_curvature_estimate": 227.75967003938933,
+    "direction": [
+      [
+        -0.958189547898188,
+        0.28613421728039795
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 84,
+    "A": [
+      [
+        0.8019886385322867,
+        3.3313229294441697
+      ],
+      [
+        -0.026004081196536216,
+        0.0309303365808606
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.10435520177712,
+    "oracle": 23.993721989072775,
+    "oracle_angular_curvature": 6.190106205394841,
+    "fixed_plant_curvature": 5.451312739219185,
+    "mixed_derivative": 0.16736912069658874,
+    "envelope_curvature_estimate": 5.455838093329965,
+    "direction": [
+      [
+        -0.18097036392119276,
+        0.9834885496955372
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 84,
+    "A": [
+      [
+        0.8019886385322867,
+        3.3313229294441697
+      ],
+      [
+        -0.026004081196536216,
+        0.0309303365808606
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.17084032672462077,
+    "oracle": 8.142554884270833,
+    "oracle_angular_curvature": 34.77905288207239,
+    "fixed_plant_curvature": 24.999499954044925,
+    "mixed_derivative": 3.037999378647875,
+    "envelope_curvature_estimate": 25.264873489545153,
+    "direction": [
+      [
+        -0.16962695354485108,
+        0.985508344272687
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 84,
+    "A": [
+      [
+        0.8019886385322867,
+        3.3313229294441697
+      ],
+      [
+        -0.026004081196536216,
+        0.0309303365808606
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.007241569997065379,
+    "oracle": 2.1174331465475884,
+    "oracle_angular_curvature": 25.73434709773892,
+    "fixed_plant_curvature": 896.2903204929125,
+    "mixed_derivative": 41.08579221989106,
+    "envelope_curvature_estimate": 961.8852359545283,
+    "direction": [
+      [
+        -0.16397572059401372,
+        0.9864643749551598
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 85,
+    "A": [
+      [
+        0.19386790652503685,
+        -0.6072796669704528
+      ],
+      [
+        -0.180298659160665,
+        0.4320403901225981
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.2288743915737657,
+    "oracle": 3.0676829607871916,
+    "oracle_angular_curvature": 0.06858877910076444,
+    "fixed_plant_curvature": 2.230192308012322,
+    "mixed_derivative": -0.00848067559842891,
+    "envelope_curvature_estimate": 2.231240903125819,
+    "direction": [
+      [
+        -0.8073083678027866,
+        -0.5901298156131418
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 85,
+    "A": [
+      [
+        0.19386790652503685,
+        -0.6072796669704528
+      ],
+      [
+        -0.180298659160665,
+        0.4320403901225981
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.444435857882782,
+    "oracle": 2.344797592662835,
+    "oracle_angular_curvature": 0.8510954607743315,
+    "fixed_plant_curvature": 6.052903491274071,
+    "mixed_derivative": -0.0870510845294663,
+    "envelope_curvature_estimate": 6.061807182654191,
+    "direction": [
+      [
+        -0.8093471019951908,
+        -0.5873306296218395
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 85,
+    "A": [
+      [
+        0.19386790652503685,
+        -0.6072796669704528
+      ],
+      [
+        -0.180298659160665,
+        0.4320403901225981
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.508684811547169,
+    "oracle": 2.0072464661262854,
+    "oracle_angular_curvature": 1.2380860781036063,
+    "fixed_plant_curvature": 376.5882646099535,
+    "mixed_derivative": -0.8855217184570803,
+    "envelope_curvature_estimate": 377.2216201800769,
+    "direction": [
+      [
+        -0.8099840943105449,
+        -0.5864518453922081
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 86,
+    "A": [
+      [
+        -0.33030159882341104,
+        -0.6073875561076703
+      ],
+      [
+        0.3218159280284164,
+        0.5765786245928883
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 2.165654330713146,
+    "oracle": 2.9604888251424653,
+    "oracle_angular_curvature": 0.022793322784764314,
+    "fixed_plant_curvature": 3.5807993915318685,
+    "mixed_derivative": 0.0034457976040699265,
+    "envelope_curvature_estimate": 3.5813203125595017,
+    "direction": [
+      [
+        -0.9590890832183147,
+        0.2831044514864659
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 86,
+    "A": [
+      [
+        -0.33030159882341104,
+        -0.6073875561076703
+      ],
+      [
+        0.3218159280284164,
+        0.5765786245928883
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.333591072110083,
+    "oracle": 2.462671466564043,
+    "oracle_angular_curvature": 1.1406577904438109,
+    "fixed_plant_curvature": 7.349580490735379,
+    "mixed_derivative": 0.0349656746025345,
+    "envelope_curvature_estimate": 7.350652327013229,
+    "direction": [
+      [
+        -0.9598157912002637,
+        0.280630801877862
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 86,
+    "A": [
+      [
+        -0.33030159882341104,
+        -0.6073875561076703
+      ],
+      [
+        0.3218159280284164,
+        0.5765786245928883
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.37916299966165,
+    "oracle": 2.0090773844451375,
+    "oracle_angular_curvature": 1.824914264147992,
+    "fixed_plant_curvature": 376.35240938668494,
+    "mixed_derivative": 0.3527920202292609,
+    "envelope_curvature_estimate": 376.4206110616801,
+    "direction": [
+      [
+        -0.96001743661127,
+        0.2799402104063046
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 87,
+    "A": [
+      [
+        -4.864475896276133,
+        -7.808660182890094
+      ],
+      [
+        2.546161245843943,
+        3.8999384500594623
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.9295176565550348,
+    "oracle": 186.01066501670755,
+    "oracle_angular_curvature": 95.06523497293529,
+    "fixed_plant_curvature": 34.02721096937433,
+    "mixed_derivative": 101.09946459347475,
+    "envelope_curvature_estimate": 141.54392561271544,
+    "direction": [
+      [
+        0.5394804934736565,
+        0.8419980980747047
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 87,
+    "A": [
+      [
+        -4.864475896276133,
+        -7.808660182890094
+      ],
+      [
+        2.546161245843943,
+        3.8999384500594623
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 2.7722843837655327,
+    "oracle": 61.86913645573724,
+    "oracle_angular_curvature": 1021.9393729471449,
+    "fixed_plant_curvature": 331.94146262543325,
+    "mixed_derivative": 10648.2235930866,
+    "envelope_curvature_estimate": 111282.4231544884,
+    "direction": [
+      [
+        -0.6329313717384146,
+        -0.7742079040343934
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 87,
+    "A": [
+      [
+        -4.864475896276133,
+        -7.808660182890094
+      ],
+      [
+        2.546161245843943,
+        3.8999384500594623
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 2.6734785165625228,
+    "oracle": 3.068792709569185,
+    "oracle_angular_curvature": 422.17012889977923,
+    "fixed_plant_curvature": 102567.1556923365,
+    "mixed_derivative": 797305.7116873875,
+    "envelope_curvature_estimate": 1505885080.8215094,
+    "direction": [
+      [
+        -0.48941386667276016,
+        0.8720516424549739
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 88,
+    "A": [
+      [
+        -0.16462991200474922,
+        -0.21471378779524586
+      ],
+      [
+        -0.026712879186113297,
+        -0.20939919158825127
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 0.6798165203431551,
+    "oracle": 2.1272706520671587,
+    "oracle_angular_curvature": 0.002707700730297802,
+    "fixed_plant_curvature": 2.082485061135416,
+    "mixed_derivative": 0.018344726900355927,
+    "envelope_curvature_estimate": 2.206770954802708,
+    "direction": [
+      [
+        0.8849105439687784,
+        -0.4657610215259328
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 88,
+    "A": [
+      [
+        -0.16462991200474922,
+        -0.21471378779524586
+      ],
+      [
+        -0.026712879186113297,
+        -0.20939919158825127
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.653315238177682,
+    "oracle": 2.0640023920571413,
+    "oracle_angular_curvature": 0.11241061415034892,
+    "fixed_plant_curvature": 4.399115995723891,
+    "mixed_derivative": 0.18346346197473146,
+    "envelope_curvature_estimate": 4.698543608802627,
+    "direction": [
+      [
+        0.8820624973635034,
+        -0.47113241317580723
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 88,
+    "A": [
+      [
+        -0.16462991200474922,
+        -0.21471378779524586
+      ],
+      [
+        -0.026712879186113297,
+        -0.20939919158825127
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.6448260451321449,
+    "oracle": 2.0086273833600483,
+    "oracle_angular_curvature": 0.20557280322464067,
+    "fixed_plant_curvature": 235.84534715033215,
+    "mixed_derivative": 1.8349446985546858,
+    "envelope_curvature_estimate": 252.22408010497605,
+    "direction": [
+      [
+        0.8811429500898064,
+        -0.4728499778016629
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 89,
+    "A": [
+      [
+        -2.0107344900307407,
+        3.1735686804326835
+      ],
+      [
+        -1.4733325193991222,
+        2.3899196357040275
+      ]
+    ],
+    "beta": 0.1,
+    "theta": 1.6984390688451683,
+    "oracle": 27.7163522548321,
+    "oracle_angular_curvature": 2.9054454842025734,
+    "fixed_plant_curvature": 5.975425720675885,
+    "mixed_derivative": -0.3810529492054766,
+    "envelope_curvature_estimate": 6.02540130992293,
+    "direction": [
+      [
+        -0.7762300712182267,
+        0.6304497414834481
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 89,
+    "A": [
+      [
+        -2.0107344900307407,
+        3.1735686804326835
+      ],
+      [
+        -1.4733325193991222,
+        2.3899196357040275
+      ]
+    ],
+    "beta": 1.0,
+    "theta": 0.7108778949036073,
+    "oracle": 13.113128481881034,
+    "oracle_angular_curvature": 145.31150114294178,
+    "fixed_plant_curvature": 19.658489095954426,
+    "mixed_derivative": -9.779290402398004,
+    "envelope_curvature_estimate": 20.316623655312938,
+    "direction": [
+      [
+        -0.8186021262217912,
+        0.5743610005433539
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  },
+  {
+    "index": 89,
+    "A": [
+      [
+        -2.0107344900307407,
+        3.1735686804326835
+      ],
+      [
+        -1.4733325193991222,
+        2.3899196357040275
+      ]
+    ],
+    "beta": 10.0,
+    "theta": 0.64190550213774,
+    "oracle": 2.2187202302573947,
+    "oracle_angular_curvature": 53.04809533868138,
+    "fixed_plant_curvature": 1130.936699171075,
+    "mixed_derivative": -117.56052433360185,
+    "envelope_curvature_estimate": 1391.4639960203897,
+    "direction": [
+      [
+        -0.8287493840094444,
+        0.5596199232550307
+      ]
+    ],
+    "scope": "Local floating diagnostic; active global optimality and curvature signs not rigorously certified."
+  }
+]
