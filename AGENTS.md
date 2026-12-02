@@ -1,3 +1,9 @@
+# Current phase — LGP1 authorized
+
+Read governance/LGP1_AUTHORIZATION.md and research/LGP1/EXPERIMENTAL_CONTRACT.md. The user supersedes the literature-only stop with lightweight SPO+/squared-error fitting and matched search-integration experiments. Maximum new scientific CPU 1,800 seconds; one worker/thread, 5-GiB reserve. Freeze fit and new episodes before evaluation. Preserve DAC1–DAC3 and every earlier scientific artifact. Direct private-main commit/push authorized. No world-model retraining or automatic next phase.
+
+## Preserved literature-only instructions
+
 # Current task — post-DAC3 literature review only
 
 Read governance/POST_DAC3_LITERATURE_REQUEST.md and research/DAC_LITERATURE_FOLLOWUP.md. The user asks for existing methods addressing comparable failures and explicitly prohibits starting experiments. Targeted reading/source inspection and documentation are authorized; no fitting, simulator/model/planner execution, algorithm change, new phase or scientific worker. Preserve every earlier result and stop. Private-main documentation commit/push remains authorized without pre-push inspection.
