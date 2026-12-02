@@ -45,7 +45,7 @@ Simulator state and physical costs are evaluator-only information. The planner u
 |---|---|---|
 | AB0 | Select the application; audit released outcomes and mathematical/source assumptions | Accepted at `b43b2fcf7c94aebd08633f50233798f5df908283` |
 | AB1 | Verify access and execute bounded frozen-model planning-query/simulator diagnostics | Completed for review; 31.347004 CPU seconds; one development pair |
-| AB2 | Validate and attribute a residual failure with matched established baselines | Conditional roadmap only; not authorized |
+| AB2 | Action-interface audit and matched original/effective-action/bounded CEM diagnostics | Authorized; fixed five-pair/two-seed contract executing on main |
 | AB3 | Formulate and assess a focused contribution justified by AB1–AB2 evidence | Conditional; no predetermined architecture or algorithm |
 | AB4 | Independently validate the resulting claim under a frozen evaluation contract | Conditional; not authorized |
 | AB5 | Correctness/originality audit, manuscript and author/public-release review | Conditional; not authorized |

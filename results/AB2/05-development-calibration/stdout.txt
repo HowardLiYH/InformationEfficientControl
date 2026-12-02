@@ -1,0 +1,29 @@
+{
+  "kind": "nonnegative-affine-least-squares-evaluator-only",
+  "slope": 0.0006228207674346506,
+  "intercept": 0.0421512512262108,
+  "development_pair": 0,
+  "planner_seeds": [
+    42,
+    43
+  ],
+  "n_candidate_records": 22,
+  "sources": [
+    {
+      "path": "results/AB2/03-pair0-seed42/common/data.npz",
+      "sha256": "f01f61d31c91546d45cdcfdc4bfca5672789025e35010ac921ac7394d4b760ef"
+    },
+    {
+      "path": "results/AB2/04-pair0-seed43/common/data.npz",
+      "sha256": "cf60b339b97195c1af6d2ee0fe0415403943854f8e41175a6111f8e58ca8ab8d"
+    }
+  ],
+  "development_rmse": 0.07343667151406233,
+  "evaluation_pairs_not_executed_at_fit": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "warning": "Neither a population calibration guarantee nor a control intervention; development records are dependent."
+}

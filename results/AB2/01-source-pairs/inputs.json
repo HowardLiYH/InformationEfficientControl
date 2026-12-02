@@ -1,0 +1,106 @@
+{
+  "pairs": [
+    {
+      "pair_id": 0,
+      "episode_id": 26,
+      "start_step": 50,
+      "goal_step": 75,
+      "local_episode": 23,
+      "mirror_split": "train",
+      "offset": 2020,
+      "length": 101,
+      "input_sha256": "8787b90c1ca71ba8fdb5601e18ebec5c34a0b7604bd5dede30090e16a88ed857",
+      "physical_start": [
+        105.26191711425781,
+        58.478092193603516
+      ],
+      "physical_goal": [
+        141.99490356445312,
+        106.01496887207031
+      ],
+      "checkpoint_training_holdout_verified": false
+    },
+    {
+      "pair_id": 1,
+      "episode_id": 54,
+      "start_step": 29,
+      "goal_step": 54,
+      "local_episode": 46,
+      "mirror_split": "train",
+      "offset": 4062,
+      "length": 91,
+      "input_sha256": "f7c61446d58b1db44e86e2a3e03c2c495dd5358cbb545882a2611ff9821dfd66",
+      "physical_start": [
+        79.92449951171875,
+        49.836090087890625
+      ],
+      "physical_goal": [
+        117.3940658569336,
+        60.38702392578125
+      ],
+      "checkpoint_training_holdout_verified": false
+    },
+    {
+      "pair_id": 2,
+      "episode_id": 83,
+      "start_step": 44,
+      "goal_step": 69,
+      "local_episode": 71,
+      "mirror_split": "train",
+      "offset": 6482,
+      "length": 76,
+      "input_sha256": "d62b268c1b628a218b3c7ee4654bae1f6f72d4f817ed0b8bc97cd83dc5436e28",
+      "physical_start": [
+        145.69996643066406,
+        49.84928894042969
+      ],
+      "physical_goal": [
+        97.16780853271484,
+        51.30680465698242
+      ],
+      "checkpoint_training_holdout_verified": false
+    },
+    {
+      "pair_id": 3,
+      "episode_id": 164,
+      "start_step": 53,
+      "goal_step": 78,
+      "local_episode": 144,
+      "mirror_split": "train",
+      "offset": 12973,
+      "length": 101,
+      "input_sha256": "80511b4e449d490613c952d3256c89b09c8ade69fc1400e8edb8bb0e04fa3e2c",
+      "physical_start": [
+        129.5,
+        75.27511596679688
+      ],
+      "physical_goal": [
+        72.04762268066406,
+        63.619850158691406
+      ],
+      "checkpoint_training_holdout_verified": false
+    },
+    {
+      "pair_id": 4,
+      "episode_id": 215,
+      "start_step": 66,
+      "goal_step": 91,
+      "local_episode": 188,
+      "mirror_split": "train",
+      "offset": 17126,
+      "length": 101,
+      "input_sha256": "7a87133cc81f716a0116375745fbd97084cbe667ca6910facd49ecc7a37a7a08",
+      "physical_start": [
+        91.09025573730469,
+        79.8658218383789
+      ],
+      "physical_goal": [
+        129.5,
+        66.39637756347656
+      ],
+      "checkpoint_training_holdout_verified": false
+    }
+  ],
+  "pair_source_sha256": "cb7d10a1aea3487223e7305f95ae5ee3f5a34c2e7453404241850f83e1676716",
+  "model_training_overlap": "Not certified held out. Mirror splits are not original checkpoint training membership."
+}

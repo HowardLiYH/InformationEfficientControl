@@ -1,3 +1,14 @@
+# Current progress — AB2
+
+- [x] All research branches integrated into private main; direct pushes authorized.
+- [x] Fixed matched contract before outcomes; five source pairs and two seeds.
+- [x] Exact source-state replay and bounded-CEM/scaler checks passed.
+- [ ] Three matched baselines, full episodes and finite candidate diagnostics.
+- [ ] Separate development calibration and prospective evaluation.
+- [ ] Residual attribution, provenance, resource/preservation checks and final main push.
+
+## Preserved completed-phase progress
+
 # Current progress — AB1
 
 - [x] Accepted AB0/R3B preserved; separate AB1 authorization and CPU ledger.

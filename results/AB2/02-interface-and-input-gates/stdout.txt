@@ -1,0 +1,90 @@
+Fidelity {'pair': 0, 'state_max_error': 0.0, 'pixel_max_error': 1, 'pixel_mae': 0.00013235462454212453, 'input_sha256': '8787b90c1ca71ba8fdb5601e18ebec5c34a0b7604bd5dede30090e16a88ed857', 'source_render_latent_norms': [0.007203960791230202, 0.012273747473955154]}
+Fidelity {'pair': 1, 'state_max_error': 0.0, 'pixel_max_error': 1, 'pixel_mae': 5.237972592883307e-05, 'input_sha256': 'f7c61446d58b1db44e86e2a3e03c2c495dd5358cbb545882a2611ff9821dfd66', 'source_render_latent_norms': [0.009484359994530678, 0.004806068725883961]}
+Fidelity {'pair': 2, 'state_max_error': 0.0, 'pixel_max_error': 1, 'pixel_mae': 5.697892137624281e-05, 'input_sha256': 'd62b268c1b628a218b3c7ee4654bae1f6f72d4f817ed0b8bc97cd83dc5436e28', 'source_render_latent_norms': [0.011250417679548264, 0.009662142023444176]}
+Fidelity {'pair': 3, 'state_max_error': 0.0, 'pixel_max_error': 1, 'pixel_mae': 8.71292026425955e-05, 'input_sha256': '80511b4e449d490613c952d3256c89b09c8ade69fc1400e8edb8bb0e04fa3e2c', 'source_render_latent_norms': [0.009406723082065582, 0.008578186854720116]}
+Fidelity {'pair': 4, 'state_max_error': 0.0, 'pixel_max_error': 1, 'pixel_mae': 6.183362768184197e-05, 'input_sha256': '7a87133cc81f716a0116375745fbd97084cbe667ca6910facd49ecc7a37a7a08', 'source_render_latent_norms': [0.008821949362754822, 0.0063105616718530655]}
+{
+  "threads": 1,
+  "interop_threads": 1,
+  "source_inverse_matches_independent_torch": true,
+  "effective_matches_independent_torch": true,
+  "normalized_lower": [
+    -1.1562405295412461,
+    -1.0902322082496663
+  ],
+  "normalized_upper": [
+    1.1491091241397176,
+    1.2122220845696885
+  ],
+  "normalized_endpoint_physical_rounding": [
+    [
+      -1.0000001192092896,
+      -1.0
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "action_block_order_verified": true,
+  "pets_exact_recurrence_agreement": true,
+  "pets_original_source_sha256": "08677f27c99d3270833ff4c6d9c5c040df8499aa4876f01b007734fb564864b9",
+  "fidelity": [
+    {
+      "pair": 0,
+      "state_max_error": 0.0,
+      "pixel_max_error": 1,
+      "pixel_mae": 0.00013235462454212453,
+      "input_sha256": "8787b90c1ca71ba8fdb5601e18ebec5c34a0b7604bd5dede30090e16a88ed857",
+      "source_render_latent_norms": [
+        0.007203960791230202,
+        0.012273747473955154
+      ]
+    },
+    {
+      "pair": 1,
+      "state_max_error": 0.0,
+      "pixel_max_error": 1,
+      "pixel_mae": 5.237972592883307e-05,
+      "input_sha256": "f7c61446d58b1db44e86e2a3e03c2c495dd5358cbb545882a2611ff9821dfd66",
+      "source_render_latent_norms": [
+        0.009484359994530678,
+        0.004806068725883961
+      ]
+    },
+    {
+      "pair": 2,
+      "state_max_error": 0.0,
+      "pixel_max_error": 1,
+      "pixel_mae": 5.697892137624281e-05,
+      "input_sha256": "d62b268c1b628a218b3c7ee4654bae1f6f72d4f817ed0b8bc97cd83dc5436e28",
+      "source_render_latent_norms": [
+        0.011250417679548264,
+        0.009662142023444176
+      ]
+    },
+    {
+      "pair": 3,
+      "state_max_error": 0.0,
+      "pixel_max_error": 1,
+      "pixel_mae": 8.71292026425955e-05,
+      "input_sha256": "80511b4e449d490613c952d3256c89b09c8ade69fc1400e8edb8bb0e04fa3e2c",
+      "source_render_latent_norms": [
+        0.009406723082065582,
+        0.008578186854720116
+      ]
+    },
+    {
+      "pair": 4,
+      "state_max_error": 0.0,
+      "pixel_max_error": 1,
+      "pixel_mae": 6.183362768184197e-05,
+      "input_sha256": "7a87133cc81f716a0116375745fbd97084cbe667ca6910facd49ecc7a37a7a08",
+      "source_render_latent_norms": [
+        0.008821949362754822,
+        0.0063105616718530655
+      ]
+    }
+  ],
+  "all_checks_passed": true
+}
