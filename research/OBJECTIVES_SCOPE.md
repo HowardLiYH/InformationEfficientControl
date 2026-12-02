@@ -1,6 +1,39 @@
+# Current scope — AB1 complete for scientific review
+
+Principal direction: control-relevant decision reliability in latent world models. One actual frozen LeWM/TwoRoom development pilot is complete. Certification supports interpretation; acquisition is conditional. See [AB1 report](AB1/SCIENTIFIC_REPORT.md) and [decision](AB1/SCIENTIFIC_DECISION.md). No AB2–AB5 execution, learner, new readout or theory generalization follows automatically.
+
+## Historical scope records
+
 # Research objectives and scope
 
-Status: R1 foundational study complete for scientific review. Date: 2026-12-01.
+Status: ApplicationBridge complete for scientific review. Date: 2026-12-01.
+
+## Current priority and completed scope
+
+Control-relevant latent representations are principal; performance certification supports their evaluation, and information acquisition remains conditional. See the [portfolio amendment](../governance/APPLICATION_BRIDGE_PORTFOLIO_AMENDMENT.md). The bounded work selected LeWM/NGC Reacher, reanalyzed released outcomes and investigated the existing readout mathematically and numerically. It did not train a learner or rerun physical control. The synthetic readout sensitivity is proved, but a consequential practical bottleneck and original contribution remain unestablished.
+
+[Next decision](../NEXT_CONTRIBUTION_PROPOSAL.md): review one concrete candidate-level measurement contract before any new rollout or method work. Preserve all earlier stopping decisions; keep private. No automatic branch, architecture or study phase follows.
+
+## Historical phase-specific scope
+
+## Current phase: R3A, completed bounded investigation
+
+Accepted R2B: `ada7719325f573ee08e92eaab18d9aa08065e1dd`. The [authorization](../governance/R3A_AUTHORIZATION.md) and amendments authorize mathematical exploration within data informativity for near-optimal control. The [review](R3A_REVIEW.md) records exact cases, locally developed proofs, failed attempts, one unresolved conjecture and a conditional linear-representation appendix. No originality-certified theorem, learner training or new algorithm is claimed.
+
+Scientific CPU: 16.648416 seconds of the separate 600-second ceiling; one worker and numerical limits configured to one. Final 13 tests passed. Stop at delivery for scientific review, preserving the sustained-program intent. A failed conjecture or related prior result is not by itself a reason to terminate the broader research direction. No additional phase, latent architecture, experiment campaign or public release is authorized.
+
+
+## Accepted R2B scope (historical record)
+
+Accepted R1: `adccb3c8962847cced188996b493b25aa73e540b`. Accepted R2A: `26ed94a42c3fb012acc00baefc7c62cac9055e92`. Their scientific evidence remains unchanged. The [R2B authorization](../governance/R2B_AUTHORIZATION.md) permitted established satisfactory-control proofs, a selected noisy-performance certificate, targeted literature and small fixtures only, with a separate 600 scientific CPU-second cap, one worker and one configured numerical thread.
+
+Completed scope: exact satisfactory LQR, original noisy common-storage H2 certificate, absolute-versus-relative comparison, bounded primary-source audit, 23 fixtures, final 19 tests and a two-page supervisor brief. Total scientific CPU: 1.686574 seconds. No original question, theorem or algorithm is promoted. Recommend a focused physical-requirement/comparator discussion, not automatic extension of the foundational sequence. Stop at the committed R2B snapshot for scientific review. No R2C, candidate development, full TOPLE/Active Informativity reproduction, benchmark campaign, historical continuation or public release is authorized.
+
+The prior [R2A authorization](../governance/R2A_AUTHORIZATION.md) and [review](R2A_REVIEW.md) remain historical records of the accepted exact/noisy stabilization phase. Their recommendations do not independently authorize later work.
+
+## Accepted R1 scope (historical record)
+
+The following R1-specific objectives and prohibitions describe that frozen phase; the explicit R2A and R2B authorizations are the bounded later exceptions.
 
 The principal specialization is information acquisition for control, with particular attention to closed-loop identifiability, task-dependent accuracy and constrained operation. The aim is personal mathematical understanding sufficient to formulate a consequential problem; algorithm production is not an objective of R1.
 

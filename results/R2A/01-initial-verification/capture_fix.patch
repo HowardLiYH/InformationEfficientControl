@@ -1,0 +1,19 @@
+--- a/scripts/verify_r2a.py
++++ b/scripts/verify_r2a.py
+@@ -19 +19 @@
+-    norm_bound, right_inverse_audit, solve_exact_lmi, solve_noisy_lmi,
++    norm_bound, right_inverse_audit, solve_exact_lmi, solve_noisy_lmi, noisy_data_matrix, pi_audit,
+@@ -77,3 +77,10 @@
+-        result=solve_noisy_lmi(transform@xm,transform@xp,u,phi,solver=solver,tolerance=tolerance,max_iterations=max_iterations)
+-        result['coordinate_transform']=transform.tolist()
+-        result['nominal_data_condition']=float(np.linalg.cond(np.vstack((transform@xm,u))))
++        metadata={'coordinate_transform':transform.tolist(),
++                  'nominal_data_condition':float(np.linalg.cond(np.vstack((transform@xm,u)))),
++                  'input_Pi_checks':{'Phi':pi_audit(phi,2),
++                      'N':pi_audit(noisy_data_matrix(transform@xm,transform@xp,u,phi),2)}}
++        try:
++            result=solve_noisy_lmi(transform@xm,transform@xp,u,phi,solver=solver,tolerance=tolerance,max_iterations=max_iterations)
++        except ValueError as exc:
++            result={'classification':'indeterminate','raw_status':None,'solver_invoked':False,
++                    'exception':type(exc).__name__,'message':str(exc)}
++        result.update(metadata)

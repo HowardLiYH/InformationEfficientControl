@@ -1,0 +1,5 @@
+# Setup/access history
+
+The initial GitHub source archive request hit its25,000,000-byte in-memory cap and was discarded; no archive was written. A subsequent selected-file fetch encountered a TLS EOF. Both exceptions were visible in the task tool transcript; standalone complete stderr files were not captured for those first two setup attempts. The corrected downloader uses only selected pinned source files, retries transport failures and checks Git blob hashes. `runtime-fetch.*` contains the successful resumed invocation, not the first failures. Do not describe these as benchmark or learner failures.
+
+All uncompressed HDF5 reads used HTTP206 with an exact Content-Range check,262,144-byte blocks and per-handle transfer ceilings. The mirror is immutable at6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a. Source archive and full HDF5 were never downloaded. Range caching occurred only under cache/AB1. Metadata and dependency installation did not run numerical learners. Their commands are in the authoring transcript and setup scripts/logs.

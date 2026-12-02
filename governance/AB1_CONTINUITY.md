@@ -1,0 +1,5 @@
+# AB1 continuity instruction — 2026-12-02
+
+Principal direction: control-relevant decision reliability in latent world models. Keep LeWM/NGC as the initial framework. Generate candidate action sequences using the existing planner; predict terminal latents with the frozen model; independently replay the same sequences in the physical simulator; compare predicted costs, actual latent costs and physical performance; use existing mathematics to separate representation, prediction, readout and optimization failure; identify the component that warrants improvement.
+
+Prioritize actual evidence. If Reacher cannot run within the limits, investigate at most one tractable published alternative preserving this question, without broad rediscovery. Targeted prior-art checks only; additional mathematics must serve this investigation. Update README workflow, architecture diagram, objectives and AB0–AB5 roadmap. Execute AB1 only under its additional 1,800 scientific CPU seconds, one worker/thread, private delivery and scientific-review stop.

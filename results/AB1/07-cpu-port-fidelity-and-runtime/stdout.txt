@@ -1,0 +1,47 @@
+INPUT_FIDELITY {"python": "3.11.7", "platform": "macOS-15.3.1-arm64-arm-64bit", "torch_threads": 1, "interop_threads": 1, "source_input_sha256": "8787b90c1ca71ba8fdb5601e18ebec5c34a0b7604bd5dede30090e16a88ed857", "source_replay_max_position_error": 0.0, "source_replay_pixel_mae": 0.00013235462454212453, "source_replay_pixel_max": 1.0, "source_replay_pixels_identical": false, "initial_position": [105.26191711425781, 58.478092193603516], "goal_position": [141.99490356445312, 106.01496887207031], "goal_offset": 25, "versions": {"torch": "2.12.0", "torchvision": "0.27.0", "numpy": "1.26.4", "transformers": "4.57.6", "stable-pretraining": "0.1.8", "gymnasium": "1.3.0", "einops": "0.8.2", "h5py": "3.9.0"}}
+{
+  "python": "3.11.7",
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "torch_threads": 1,
+  "interop_threads": 1,
+  "source_input_sha256": "8787b90c1ca71ba8fdb5601e18ebec5c34a0b7604bd5dede30090e16a88ed857",
+  "source_replay_max_position_error": 0.0,
+  "source_replay_pixel_mae": 0.00013235462454212453,
+  "source_replay_pixel_max": 1.0,
+  "source_replay_pixels_identical": false,
+  "initial_position": [
+    105.26191711425781,
+    58.478092193603516
+  ],
+  "goal_position": [
+    141.99490356445312,
+    106.01496887207031
+  ],
+  "goal_offset": 25,
+  "versions": {
+    "torch": "2.12.0",
+    "torchvision": "0.27.0",
+    "numpy": "1.26.4",
+    "transformers": "4.57.6",
+    "stable-pretraining": "0.1.8",
+    "gymnasium": "1.3.0",
+    "einops": "0.8.2",
+    "h5py": "3.9.0"
+  },
+  "load_cpu_seconds": 1.985571,
+  "two_frame_encode_cpu": 0.03848899999999977,
+  "batch_single_latent_max_difference": 1.6927719116210938e-05,
+  "source_vs_cpu_render_latent_norms": [
+    0.007202017121016979,
+    0.012301617302000523
+  ],
+  "source_vs_cpu_render_latent_max_difference": 0.0025784671306610107,
+  "one_300_candidate_rollout_cpu": 0.5166029999999999,
+  "predicted_shape": [
+    1,
+    300,
+    6,
+    192
+  ],
+  "parameters": 18034478
+}

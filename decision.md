@@ -1,25 +1,31 @@
-# R1 scientific decision
+# Current decision — AB1
 
-**R1 foundational study package complete for review. Stop before R2.**
+Retain the latent decision-reliability program. The one-pair frozen LeWM/TwoRoom diagnostic identifies a consequential decision mismatch and a strong action-interface lead. Existing bounded planners and matched NGC must be accounted for before proposing a representation change. No practical NGC discontinuity, general representation insufficiency or new contribution is established. See [AB1 scientific decision](research/AB1/SCIENTIFIC_DECISION.md). Stop for scientific review; no AB2 execution.
 
-Date: 2026-12-01. Principal specialization: information-efficient system identification, task-optimal experiment design and constrained learning-based control. Repository visibility: private; public release requires later scientific and author review.
+## Preserved previous decisions
 
-## Decision
+# ApplicationBridge scientific decision
 
-No original algorithm, theorem or sufficiently justified new research problem is promoted. The contemporary review found close existing results for control sufficiency without full identification, least-costly identification, task-optimal exploration, active informativity, safe learning, dual MPC and stopping. The exact joint application contract remains unvalidated. This is not a claim that no open problems exist.
+**Complete the bounded latent-representation investigation and stop for scientific review.** Keep one coherent program: representations principal, certification supporting, acquisition conditional.
 
-Recommend mathematical reproduction of the noisy informativity certificate (matrix S-lemma and book Theorem 6.25), followed by satisfactory-control certification and application/supervisor review. Keep the TOPLE Figure 2 numerical reproduction as a **proposal only**: original code and several settings were not located/fully recovered. Do not replace them silently with an independent demonstration.
+LeWM/NGC Reacher is the selected published case. A source-pinned audit reconstructs 5,400 released outcomes and checks the existing readout mathematically. Strong NGC performance leaves little basis for a new representation method on this case. A synthetic discontinuity and conditional local bound sharpen the remaining measurement question; real-query impact and originality remain unestablished.
 
-## Evidence and limits
+Recommend review of [one candidate-level instrumentation proposal](NEXT_CONTRIBUTION_PROPOSAL.md), not an automatic algorithm, architecture, benchmark modification or new branch. The live control stack is not demonstrated CPU-feasible within this phase; the portable evidence/cost audit is complete. No new training or physical-control run occurred. Total scientific CPU: 5.727948 seconds; all failures retained.
 
-- The six original R1 deliverables and all seven amendment deliverables are present, with exact source versions, reading/proof-depth disclosures and a bibliography.
-- Mathematical notes derive regression, identifiability, excitation, task geometry, finite-horizon LQR, robust MPC, informativity and sequential correctness. These are established mathematics and teaching examples.
-- The successful fixed-fixture run passed 49 checks. Both the initial dependency failure and the successful run are preserved; total recorded scientific CPU was 0.166470 seconds. Thread settings and the runtime observation limitation are in the [resource ledger](results/R1/RESOURCE_LEDGER.md).
-- No full published experiment was reproduced, no candidate learner was trained, and no benchmark was modified or run.
-- The five previous repositories' local HEAD/status and seven pinned trees were unchanged; 54 present file hashes and three expected absences matched. The joint PDF/HTML were preserved byte-for-byte.
+The repository stays private. All historical scientific artifacts and the five previous repositories/stopping decisions remain unchanged. R3B is separately preserved at `34d35994b2848376ce42bd73f1f55e43db662bef`, where C* is proved under its exact assumptions without a verified novelty claim. It is not a latent-control guarantee.
 
-“Complete for review” describes delivery of the bounded R1 study and audit. It does not mean every cited dependency was independently proved, every source implementation reproduced, or personal mastery achieved. Remaining proof questions and source gaps are explicit in the reading register and plan.
+## Historical R3A decision (unchanged text)
 
-## Authorization gate
+# R3A scientific decision
 
-R2, full numerical reproduction, new methods, new candidate experiments, A3/B3/C3/D3, further Learning Allocation development and public release are **not authorized**. This decision does not request or imply approval for them. Return the committed private snapshot for scientific review and stop.
+**Complete the bounded R3A investigation and return one precise conjecture for scientific review. Continue the sustained research program in intent; launch no additional phase automatically.**
+
+Date: 2026-12-01. Repository remains private. Accepted R1, R2A and R2B snapshots and all five historical repositories remain unchanged; the accepted [R2B decision](https://github.com/HowardLiYH/InformationEfficientControl/blob/ada7719325f573ee08e92eaab18d9aa08065e1dd/decision.md) is preserved as history.
+
+The [review](research/R3A_REVIEW.md) presents exact regret radii in isotropic and planar cases, a locally developed full-actuation proof, a weak-actuation minimax result with tight spectral asymptotics, and an exact two-state robust-stability domain. Standard consequences, local proofs, failed conjectures and numerical checks are classified separately. No verified new contribution or algorithm is claimed.
+
+Recommend **C*** only: for every stable two-state drift and one norm-bounded unknown actuator, with fixed identity state/initial weights and unit input cost, is zero feedback minimax for plant-wise additive LQR regret? The full mathematical contract, closest prior results, proof obstacle, falsification criterion and review gates are explicit. A counterexample would refine the same research question, not justify abandoning the broader direction. The conditional linear-representation appendix does not introduce a second target.
+
+Seven numerical runs consumed 16.648416 scientific CPU seconds; final 13 checks passed. Two initial searches remain invalid for inference because their Riccati reference failed residual/direct-cost checks. Corrected finite searches do not prove the conjecture. No new learner training, architecture, benchmark campaign or historical-development branch ran.
+
+Deliver the private `codex/r3a-near-optimal` snapshot and stop for scientific review. No R2C, new algorithm stage, further experiment or public release follows automatically.

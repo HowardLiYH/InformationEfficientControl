@@ -1,0 +1,59 @@
+{
+  "phase": "R2A",
+  "date": "2026-12-01",
+  "scope": "Two authorized new primary texts and one direct proof dependency; three reused R1 sources. No unrestricted search.",
+  "sources": [
+    {
+      "id": "data-book-ed1",
+      "retrieved": "2026-12-01",
+      "url": "https://henkvanwaarde.github.io/papers/DBCbook/DBCbook.pdf",
+      "sha256": "c0952bd7450230885f376fd608b5af07ee0638cdf683d4ed0853407e7ba3446b",
+      "bytes": 2145068,
+      "pages": 393,
+      "redistributed": false
+    },
+    {
+      "id": "informativity-tutorial-v1",
+      "retrieved": "2026-12-01",
+      "url": "https://arxiv.org/pdf/2302.10488v1",
+      "sha256": "a75ad0cb8527c17235b914a7b0a2e6a24ac41b67a399915b74d2457dadd4ac25",
+      "bytes": 604388,
+      "pages": 33,
+      "redistributed": false
+    },
+    {
+      "id": "informativity-v3",
+      "retrieved": "2026-12-01",
+      "url": "https://arxiv.org/pdf/1908.00468v3",
+      "sha256": "f1c607a04ca423685c724e7bd99c2679c1b5fcd07ea561a7cf6cafa624e3fe04",
+      "bytes": 344877,
+      "pages": 16,
+      "redistributed": false
+    },
+    {
+      "id": "matrix-slemma-v2",
+      "url": "https://arxiv.org/pdf/2006.00870v2",
+      "sha256": "6a67b24bb3b21e3018f11303aaf33c3290cd7c673bc782e22e6f02f0617559ac",
+      "bytes": 348301,
+      "date": "2026-12-01",
+      "redistributed": false
+    },
+    {
+      "id": "frobenius-noise-v1",
+      "url": "https://arxiv.org/pdf/2606.28557v1",
+      "sha256": "c88cb401ea13dde21c2a5887120f7c7c68af800320737860f992e6ff52446050",
+      "bytes": 545265,
+      "date": "2026-12-01",
+      "redistributed": false
+    },
+    {
+      "id": "qmi-2023-v3",
+      "url": "https://arxiv.org/pdf/2203.12959v3",
+      "sha256": "b69226a19a32c38266d2abf5475aea03719cb224d4fc644e762f2f6635dbd257",
+      "bytes": 639541,
+      "date": "2026-12-01",
+      "reason": "Direct dependency of tutorial Theorem 15 and book Corollary A.23",
+      "redistributed": false
+    }
+  ]
+}

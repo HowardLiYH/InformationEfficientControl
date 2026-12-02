@@ -6,3 +6,8 @@ __pycache__/
 .env.*
 literature/cache/
 *.tmp
+.venv-r2a/
+.pytest_cache/
+
+# AB1 reproducible upstream runtime/checkpoint/data cache (hashes committed)
+cache/AB1/

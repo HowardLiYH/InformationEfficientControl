@@ -1,6 +1,22 @@
+# Current progress — AB1
+
+- [x] Accepted AB0/R3B preserved; separate AB1 authorization and CPU ledger.
+- [x] Reacher source/cache access reviewed; one TwoRoom fallback selected prospectively.
+- [x] Exact source slice, frozen checkpoint hash, action scaler and simulator replay checked.
+- [x] Original300/30/30 planner executed once; all 9,000 candidates retained.
+- [x] Five fixed candidate sequences replayed; prediction/readout/physical scores recorded.
+- [x] Source arithmetic, finite-candidate math and targeted prior art checked.
+- [x] README workflow/diagram and conditional AB0–AB5 roadmap updated.
+- [x] Reports, failures, raw evidence and source provenance packaged for review.
+- [ ] AB2 or algorithm development — not authorized.
+
+[Scientific report](AB1/SCIENTIFIC_REPORT.md) · [decision](AB1/SCIENTIFIC_DECISION.md).
+
+## Historical progress records
+
 # Progress checklist
 
-Updated: 2026-12-01. Status: R1 complete for scientific review. Private repository created and uploaded; R2 not started.
+Updated: 2026-12-01. Status: R1, R2A and R2B accepted; R3A complete for scientific review. Repository private.
 
 - [x] Read and preserve the explicit R1 authorization and contemporary amendment.
 - [x] Recover the governing lifecycle from its hash-verified historical copy.
@@ -22,7 +38,7 @@ Updated: 2026-12-01. Status: R1 complete for scientific review. Private reposito
 
 ## Remaining scientific study, not incomplete delivery promises
 
-- General matrix S-lemma proof and all TOPLE technical dependencies are not independently reconstructed.
+- R2A reconstructs the relevant matrix S-lemma chain; scalar separation foundations and all TOPLE technical dependencies are not independently reconstructed.
 - Two Lu–Cannon proof-audit questions and earlier-paper dependencies remain open for review.
 - Original TOPLE numerical code/settings are incomplete; a faithful reproduction is not yet execution-ready.
 - No selected physical application has established a limitation surviving the strongest existing methods.
@@ -32,5 +48,57 @@ Updated: 2026-12-01. Status: R1 complete for scientific review. Private reposito
 
 - [ ] Full published-experiment reproduction — not authorized.
 - [ ] Candidate method development/training — not authorized.
-- [ ] R2 — not authorized.
+- [ ] R2C or an algorithm-development stage — not authorized.
 - [ ] Public release — not authorized.
+
+## R2A — authorized 2026-12-01, complete for review
+
+R1 is accepted and frozen at `adccb3c8962847cced188996b493b25aa73e540b`. The new authorization supersedes the earlier R2 prohibition only for the narrow R2A phase.
+
+- [x] Read and preserve the R2A authorization; create an independent continuation branch.
+- [x] Reconstruct exact-data necessity, sufficiency and LMI equivalence.
+- [x] Reconstruct the relevant matrix S-lemma variants and document dependencies.
+- [x] Reconstruct book Theorem 6.25 with the exact edition and notation.
+- [x] Implement and audit established numerical certificates under the new resource ledger.
+- [x] Review only the named 2026 noise-model update and direct proof dependencies.
+- [x] Prepare exercises, separate solutions, proof map and supervisor questions.
+- [x] Verify frozen evidence and private repository visibility.
+- [x] Package the R2A continuation commit for scientific review; stop before any extension.
+
+## R2B — authorized 2026-12-01, complete for scientific review
+
+- [x] Read and preserve authorization; branch from accepted R2A and fingerprint its evidence.
+- [x] Reconstruct exact satisfactory LQR and its LMI, with exact-optimality comparison.
+- [x] Reconstruct one noisy-data performance certificate and distinguish other guarantees.
+- [x] Complete targeted required-source and relative-performance literature review.
+- [x] Derive absolute-versus-relative certificates and analytic separating examples.
+- [x] Verify small performance fixtures under the separate 600 CPU-second ledger.
+- [x] Prepare exercises, separate solutions, proof map and a two-page supervisor brief.
+- [x] Close the research-boundary assessment and verify preservation/private visibility; package the authorized continuation commit for the review stop.
+
+R2B final verification: 19 tests/23 fixtures, two retained runs, 1.686574 scientific CPU seconds. Zero promoted original questions. Known-delay journal proof equivalence and selected imported dependencies remain explicit reading limits; these do not trigger an automatic next phase.
+
+## R3A — authorized 2026-12-01, complete for scientific review
+
+- [x] Preserve authorization, branch from accepted R2B and fingerprint historical artifacts.
+- [x] Specify one exact information/objective/controller/comparator contract.
+- [x] Attempt derivations, attainment arguments and counterexamples.
+- [x] Verify the closest primary theorems in a bounded novelty audit.
+- [x] Run only small accounted fixtures and retain all outcomes.
+- [x] Complete formulation, derivations, counterexamples, conjecture register and discussion guide.
+- [x] Establish a research decision, verify preservation/private visibility, commit and stop.
+
+- [x] Incorporate the sustained-research amendment through generalization, failed-proof preservation and conjecture refinement.
+- [x] Document the conditional linear-representation connection and the three named primary works; no latent training or second target.
+
+R3A: 13 final mathematical checks passed; seven retained runs, 16.648416 scientific CPU seconds. The first two searches are invalid for inference due to a diagnosed Riccati reference failure. One finite-radius underactuated conjecture is recommended for review, with full-actuation, small-radius and planar exact partial results. No verified novelty is asserted. Further execution stops at delivery; the broader program is not abandoned.
+
+## ApplicationBridge — complete for scientific review
+
+- [x] Create independent branch from accepted R3A; preserve authorization and historical evidence.
+- [x] Inventory capabilities; screen all three directions as one program and focus on latent representations.
+- [x] Select published LeWM/NGC Reacher; lock outcome/source diagnostic contract and live-reproduction limits.
+- [x] Complete released-outcome reanalysis, exact counterexample/local proof, provenance and concrete review decision.
+- [x] Verify 169 protected artifacts, all seven historical snapshots and private visibility; package the authorized review commit.
+
+ApplicationBridge: three retained audit runs, 5.727948 scientific CPU seconds, final contract checks passed. Source records cover 5,400 planner outcomes; 300 pairs/297 episodes per offset, no pooling. Synthetic readout counterexample and twelve local checks are separate from physical evidence. No new training, checkpoint inference or physical-control rollout. New contribution remains unestablished.

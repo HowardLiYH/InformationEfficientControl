@@ -1,0 +1,32 @@
+[
+  {
+    "epsilon": 0.01,
+    "query_distance": 0.02,
+    "source_cost_left": 0.9900000095367432,
+    "source_cost_right": 2.6100008487701416,
+    "exact_cost_left": 0.99,
+    "exact_cost_right": 2.6100000000000003,
+    "amplification": 81.00004196166992,
+    "source_vs_exact_max_error": 8.487701412818183e-07
+  },
+  {
+    "epsilon": 0.001,
+    "query_distance": 0.002,
+    "source_cost_left": 0.9990000128746033,
+    "source_cost_right": 2.6009764671325684,
+    "exact_cost_left": 0.999,
+    "exact_cost_right": 2.601,
+    "amplification": 800.9882271289825,
+    "source_vs_exact_max_error": 2.353286743161931e-05
+  },
+  {
+    "epsilon": 0.0001,
+    "query_distance": 0.0002,
+    "source_cost_left": 0.9998999834060669,
+    "source_cost_right": 2.5999999046325684,
+    "exact_cost_left": 0.9999,
+    "exact_cost_right": 2.6001000000000003,
+    "amplification": 8000.499606132507,
+    "source_vs_exact_max_error": 0.00010009536743194047
+  }
+]

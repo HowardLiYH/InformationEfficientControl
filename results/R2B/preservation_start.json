@@ -1,0 +1,170 @@
+{
+  "accepted_r2a_commit": "26ed94a42c3fb012acc00baefc7c62cac9055e92",
+  "accepted_r2a_tree": "be5103cddd4bfc2b3cf031c19da0d9acc07f6035",
+  "protected_artifacts": [
+    {
+      "path": "mathematics/R2A/EXACT_DATA_INFORMATIVITY.md",
+      "sha256": "eee3d7c219cbb2cb2de30a56285f7c80bc3471ad47a539d1db46f9aea0b7e30e"
+    },
+    {
+      "path": "mathematics/R2A/EXERCISES.md",
+      "sha256": "587e7d1e72f9186c8e4e36300df5171851b80bf9fa1bdc56cac10fd4fa850a4c"
+    },
+    {
+      "path": "mathematics/R2A/MATRIX_S_LEMMA.md",
+      "sha256": "2d2156a30ec518fae6801330d4f6b199876557c036df5134a4fedf7b54aefb18"
+    },
+    {
+      "path": "mathematics/R2A/NOISY_INFORMATIVITY.md",
+      "sha256": "1d73db7223e2ac945908a8b7a5e0657650ed1905079531c52153ac6e079bf6d3"
+    },
+    {
+      "path": "mathematics/R2A/PROOF_DEPENDENCY_MATRIX.md",
+      "sha256": "42ab67b16ecff912baa823afcaa746d08192b79f50264066e976e9bb10563776"
+    },
+    {
+      "path": "mathematics/R2A/SOLUTIONS.md",
+      "sha256": "950b9ab09244df47a13ff71b75282fedfd1f84945525e0ecd381e97b8c11c082"
+    },
+    {
+      "path": "references/HISTORICAL_SNAPSHOTS.md",
+      "sha256": "29633060cba7d975586a5676b0a501689aa410dc3fd5dfac70f82d230b91767f"
+    },
+    {
+      "path": "references/preservation_after.json",
+      "sha256": "64f78d78236adac867ba24225de03dddb6271cf95873f8eba8535c8b10a901fa"
+    },
+    {
+      "path": "references/preservation_before.json",
+      "sha256": "307397b8f392aa249f55f51d919cf51de0f1381b026be6f2e7e16930b839deb7"
+    },
+    {
+      "path": "reports/joint-review/Joint_Problem_Discovery_Report.html",
+      "sha256": "bb0e6a48e511ac2b86fd41fe64f88ceb6ec1ecb62d2bd15a710957fa7d9f9560"
+    },
+    {
+      "path": "reports/joint-review/Joint_Problem_Discovery_Report.pdf",
+      "sha256": "dae8c781c971f12357673338b5df6aed794881207e05b86c96ef9de9578e7c63"
+    },
+    {
+      "path": "reports/joint-review/README.md",
+      "sha256": "40fedceed5b29a9614786f797336511326172d0e68c4fc46178457a42caee02b"
+    },
+    {
+      "path": "reports/joint-review/provenance.json",
+      "sha256": "9f76eb8ab8fbfbd6173b3abd2130eb2342912ae50cc878dc03b1b89a161ccff2"
+    },
+    {
+      "path": "requirements-r2a.lock",
+      "sha256": "f2bafec146bcc58451a6297e9ec5a1414333f7a2bf1ffd045f89c7501065c519"
+    },
+    {
+      "path": "research/R2A_REVIEW.md",
+      "sha256": "bb822e38a57750c4f4fb3ad0c79009c8c22ef1e9dbaa039bd0b678430a9db42b"
+    },
+    {
+      "path": "results/R1/RESOURCE_LEDGER.md",
+      "sha256": "554df4bfc7fa08c102e2985365d8de52e9ab3f242c01dd0337fe5f1c275902fc"
+    },
+    {
+      "path": "results/R1/document_checks.json",
+      "sha256": "383d1d09755738754364ffa5340e6b269b7cd44c2f2f63934037991a6e984097"
+    },
+    {
+      "path": "results/R1/publication_verification.json",
+      "sha256": "9e3ccb0f8755139e0afebf35f44c0ee487661c0734206c6dedef2e59b7143dd0"
+    },
+    {
+      "path": "results/R1/runs.jsonl",
+      "sha256": "4ee936f1742796a1824648b45a44978c42dee7d014e661b8b6642063a3855bda"
+    },
+    {
+      "path": "results/R2A/01-initial-verification/capture_fix.patch",
+      "sha256": "90535420f981f21d9742f62e9db866b18bae5bd5642ee5b7b466a6bb15ce984f"
+    },
+    {
+      "path": "results/R2A/01-initial-verification/fixtures.json",
+      "sha256": "73e86deebe0a52744fda9da6a51fbfb6a1b5ab780dbe0d6e006e0815950d103b"
+    },
+    {
+      "path": "results/R2A/01-initial-verification/runtime.json",
+      "sha256": "ac4d06636120b94f058c4113bd50cb7dd73cca33a286ceacbcc5c29afb02a6c8"
+    },
+    {
+      "path": "results/R2A/01-initial-verification/source_manifest.json",
+      "sha256": "39799f9c5406bdba58eeae845c77e2aa31627bc357bbb8a24ffb0d9341f40a25"
+    },
+    {
+      "path": "results/R2A/01-initial-verification/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/R2A/01-initial-verification/stdout.txt",
+      "sha256": "54c1e08b761169984eaf944acad3448c86681249bef64848db2864cd60c95f91"
+    },
+    {
+      "path": "results/R2A/01-initial-verification/test_exit.json",
+      "sha256": "2b54c330ff9ef0d7ce185809b8e3ffeda97ed8ba636b5836911b55a1816c1a96"
+    },
+    {
+      "path": "results/R2A/02-diagnostic-capture-fix/fixtures.json",
+      "sha256": "556c664b64dc5a29f52534bd400f8a30a21c5a1cbed688b9a0e5c058e094bc69"
+    },
+    {
+      "path": "results/R2A/02-diagnostic-capture-fix/runtime.json",
+      "sha256": "ac4d06636120b94f058c4113bd50cb7dd73cca33a286ceacbcc5c29afb02a6c8"
+    },
+    {
+      "path": "results/R2A/02-diagnostic-capture-fix/source_manifest.json",
+      "sha256": "3c782c34a6d912c394c3c70a16c460d4c84a88b6dd305f6a88c327c9d206a43a"
+    },
+    {
+      "path": "results/R2A/02-diagnostic-capture-fix/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/R2A/02-diagnostic-capture-fix/stdout.txt",
+      "sha256": "5d5cdbdb33a4e532e10e757f161c15d8a23e97c1b88eddef7d4469a609a2a88e"
+    },
+    {
+      "path": "results/R2A/02-diagnostic-capture-fix/test_exit.json",
+      "sha256": "5888f5311c761b6eb95d68c5e308f686ce95453a4f1b31a06c32ca03054095c8"
+    },
+    {
+      "path": "results/R2A/README.md",
+      "sha256": "eb7795429805dd050a79aa84c1d7891301c27100ca11ae67bb21391172351ad8"
+    },
+    {
+      "path": "results/R2A/RESOURCE_LEDGER.md",
+      "sha256": "53b08257d433ef9a91509f7818126c98019935e3d8993d409be53e2ee1fa2dc3"
+    },
+    {
+      "path": "results/R2A/historical_preservation.json",
+      "sha256": "64f78d78236adac867ba24225de03dddb6271cf95873f8eba8535c8b10a901fa"
+    },
+    {
+      "path": "results/R2A/package_validation.json",
+      "sha256": "345f9b2aabaa079e9a5c065796c906487758ec624b8ab868e24203ee1e9e1e9d"
+    },
+    {
+      "path": "results/R2A/preservation_start.json",
+      "sha256": "5dda11f7ac99e82343db49f38f0d5246da90922ae45b459eb76a8d2dd3d1ee35"
+    },
+    {
+      "path": "results/R2A/runs.jsonl",
+      "sha256": "a73e695a784b875190a4409066561bf6e3a9cbe62ae26fb1c9b5fd55366f4afc"
+    },
+    {
+      "path": "src/information_efficient_control/__init__.py",
+      "sha256": "ae68d8bf248b48549e614c62605679b308e59920529e4cb87893aad3e0aa5155"
+    },
+    {
+      "path": "src/information_efficient_control/certificates.py",
+      "sha256": "281519ba5a3a88bc4e1aa94da2c0bde19108fb7e88213a98496b8af8d98ec7ca"
+    },
+    {
+      "path": "tests/test_r2a_certificates.py",
+      "sha256": "5f68a2e6d7d7422d01656a311bb5980bc985b299b2aa16ece1d8ecc15ced0103"
+    }
+  ]
+}

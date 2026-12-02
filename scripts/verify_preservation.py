@@ -10,6 +10,8 @@ import subprocess
 parser = argparse.ArgumentParser()
 parser.add_argument("--source-manifest", type=Path, required=True,
                     help="Original joint-review manifest with local repository paths")
+parser.add_argument("--output", type=Path, default=Path("references/preservation_after.json"),
+                    help="Result path relative to this repository; use a phase-specific path to preserve prior evidence")
 args = parser.parse_args()
 root = Path(__file__).resolve().parents[1]
 before = json.loads((root / "references/preservation_before.json").read_text())
@@ -47,7 +49,11 @@ for row in before:
                   "files": checked})
 out = {"date": "2026-12-01", "read_only": True, "errors": errors, "snapshots": after,
        "all_preserved": not errors}
-(root / "references/preservation_after.json").write_text(json.dumps(out, indent=2)+"\n")
+destination = (root / args.output).resolve()
+if not destination.is_relative_to(root):
+    raise SystemExit("Output must remain inside this repository.")
+destination.parent.mkdir(parents=True, exist_ok=True)
+destination.write_text(json.dumps(out, indent=2)+"\n")
 print(json.dumps({"all_preserved": not errors, "snapshots": len(after),
                   "present_file_checks": sum("sha256" in f for r in after for f in r["files"]),
                   "absent_file_checks": sum("present" in f for r in after for f in r["files"]),

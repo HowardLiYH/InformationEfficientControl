@@ -1,0 +1,203 @@
+{
+  "dare_regression": {
+    "audited_value": 10.3407718576501,
+    "riccati_iteration_error": 6.435464048854839e-15,
+    "balanced_residual_this_runtime": 4.296275654510204
+  },
+  "sign_pair": {
+    "zero_cost_exact": "200/19",
+    "nonzero_cost_exact": "38480/4071",
+    "improvement": 1.0740927484518223,
+    "oracle_cost": 2.9677998053572994
+  },
+  "full_actuation": [
+    {
+      "m": 2,
+      "coisometry_residual": 2.387624894196368e-16,
+      "uniform_stability_bound": 0.9103247669379216,
+      "cost_excess_over_zero": 0.14027670042047902,
+      "strict_lower_bound": 4.990094165149238e-05,
+      "zero_radius": 6.666872960172483
+    },
+    {
+      "m": 3,
+      "coisometry_residual": 2.233532094509974e-15,
+      "uniform_stability_bound": 0.9105831477247508,
+      "cost_excess_over_zero": 0.1438016644937541,
+      "strict_lower_bound": 5.1968266377054184e-05,
+      "zero_radius": 6.66687296017248
+    }
+  ],
+  "isotropic_witness": {
+    "cost": 3.710576024271428,
+    "oracle": 3.474784535106206,
+    "regret": 0.23579148916522197,
+    "radius": 0.09664403632236507
+  },
+  "isotropic": {
+    "unbounded": {
+      "radius": 0.33333333333333326,
+      "zero_cost": 2.6666666666666665,
+      "optimistic_comparator": 2.333333333333333,
+      "controller": "zero",
+      "worst_plant_attained": false
+    },
+    "bounded": {
+      "radius": 0.14564129159230754,
+      "zero_cost": 2.6666666666666665,
+      "optimistic_comparator": 2.521025375074359,
+      "controller": "zero",
+      "worst_plant_attained": true
+    }
+  },
+  "boundary_stress": [
+    {
+      "t": 0.2,
+      "t_squared_radius": 0.1224625937031465,
+      "gain_over_t": -0.4946933258293895,
+      "t_fourth_p": 0.49550181650806246
+    },
+    {
+      "t": 0.1,
+      "t_squared_radius": 0.12437265954242323,
+      "gain_over_t": -0.4987311477695959,
+      "t_fourth_p": 0.49878127465481903
+    },
+    {
+      "t": 0.05,
+      "t_squared_radius": 0.12484360357604603,
+      "gain_over_t": -0.49968632653788847,
+      "t_fourth_p": 0.4996894534983476
+    },
+    {
+      "t": 0.025,
+      "t_squared_radius": 0.12496092831250283,
+      "gain_over_t": -0.4999218016887514,
+      "t_fourth_p": 0.4999219970317975
+    }
+  ],
+  "performance_difference": {
+    "excess": 0.07311125921003914,
+    "identity": 0.0731112592100418,
+    "scalar_pair_lower": 0.2500000000000001,
+    "scalar_radius": 1.1111111111111116
+  },
+  "planar_alignment": [
+    {
+      "b": [
+        0.5025663581031685,
+        0.32776066832815337
+      ],
+      "cost_above_zero": 0.23687985376055298,
+      "oracle": 4.142615984034604
+    },
+    {
+      "b": [
+        0.47769731647386154,
+        -0.36304996052013466
+      ],
+      "cost_above_zero": 0.2730628313320036,
+      "oracle": 4.142615984034604
+    }
+  ],
+  "scalar_formula": [
+    {
+      "a": 0.5,
+      "b": 0.7,
+      "value": 1.1876920417410253
+    },
+    {
+      "a": -0.8,
+      "b": 0.2,
+      "value": 3.7431266766402187
+    },
+    {
+      "a": 0.9,
+      "b": 0.0,
+      "value": 5.263157894736843
+    },
+    {
+      "a": 0.0,
+      "b": 3.0,
+      "value": 2.0
+    }
+  ],
+  "singular_moment": {
+    "zero_excess_on_supported_states": -2.220446049250313e-16,
+    "value_matrix_gap": 0.20055111479601462
+  },
+  "exact_robust_feasibility": [
+    {
+      "A": [
+        [
+          0.8,
+          2.0
+        ],
+        [
+          0.0,
+          -0.5
+        ]
+      ],
+      "active_inequality": 2,
+      "boundary_radius": 1.0000000000000002,
+      "direction_scale_to_boundary": 0.7769935060708122
+    },
+    {
+      "A": [
+        [
+          0.3,
+          -0.7
+        ],
+        [
+          0.7,
+          0.3
+        ]
+      ],
+      "active_inequality": 1,
+      "boundary_radius": 1.0,
+      "direction_scale_to_boundary": 1.2068965517241381
+    },
+    {
+      "A": [
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "active_inequality": 3,
+      "boundary_radius": 0.9999999999999999,
+      "direction_scale_to_boundary": 1.8077538151554682
+    }
+  ],
+  "weak_actuation": [
+    {
+      "m": 1,
+      "beta": 0.002,
+      "predicted_coefficient": 114.95699778139891,
+      "observed_at_leading_actuator": 114.94417985675386
+    },
+    {
+      "m": 1,
+      "beta": 0.001,
+      "predicted_coefficient": 114.95699778139891,
+      "observed_at_leading_actuator": 114.95379296961879
+    },
+    {
+      "m": 2,
+      "beta": 0.002,
+      "predicted_coefficient": 115.19037284327993,
+      "observed_at_leading_actuator": 115.17754073404062
+    },
+    {
+      "m": 2,
+      "beta": 0.001,
+      "predicted_coefficient": 115.19037284327993,
+      "observed_at_leading_actuator": 115.18716447763393
+    }
+  ],
+  "singular_boundary": "Numerical direct construction rejects singular cases; compactness proof handles them."
+}

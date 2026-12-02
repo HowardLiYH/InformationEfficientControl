@@ -1,0 +1,292 @@
+{
+  "train": {
+    "action_rows": 828678,
+    "finite_rows": 819678,
+    "action_sha256": "8941ef9ff168e7c5a9c4bfc76445161923cfab31759f23387632dbe2bd0581f2",
+    "dataset_shapes": {
+      "action": [
+        828678,
+        2
+      ],
+      "distance_to_target": [
+        828678
+      ],
+      "ep_idx": [
+        828678
+      ],
+      "ep_len": [
+        9000
+      ],
+      "ep_offset": [
+        9000
+      ],
+      "id": [
+        828678
+      ],
+      "observation": [
+        828678,
+        10
+      ],
+      "pixels": [
+        828678,
+        224,
+        224,
+        3
+      ],
+      "pos_agent": [
+        828678,
+        2
+      ],
+      "pos_target": [
+        828678,
+        2
+      ],
+      "proprio": [
+        828678,
+        2
+      ],
+      "render_time": [
+        828678
+      ],
+      "reward": [
+        828678
+      ],
+      "step_idx": [
+        828678
+      ],
+      "terminated": [
+        828678
+      ],
+      "truncated": [
+        828678
+      ]
+    },
+    "range_requests": [
+      {
+        "start": 262144,
+        "end": 524287,
+        "bytes": 262144,
+        "wall_seconds": 3.001488916008384
+      },
+      {
+        "start": 524288,
+        "end": 786431,
+        "bytes": 262144,
+        "wall_seconds": 2.593831416001194
+      },
+      {
+        "start": 786432,
+        "end": 1048575,
+        "bytes": 262144,
+        "wall_seconds": 2.397832874994492
+      },
+      {
+        "start": 1310720,
+        "end": 1572863,
+        "bytes": 262144,
+        "wall_seconds": 2.5119867920002434
+      },
+      {
+        "start": 1572864,
+        "end": 1835007,
+        "bytes": 262144,
+        "wall_seconds": 2.5497312910010805
+      },
+      {
+        "start": 1835008,
+        "end": 2097151,
+        "bytes": 262144,
+        "wall_seconds": 2.7335489580000285
+      },
+      {
+        "start": 2359296,
+        "end": 2621439,
+        "bytes": 262144,
+        "wall_seconds": 2.6230630420031957
+      },
+      {
+        "start": 2621440,
+        "end": 2883583,
+        "bytes": 262144,
+        "wall_seconds": 2.4373868749971734
+      },
+      {
+        "start": 3407872,
+        "end": 3670015,
+        "bytes": 262144,
+        "wall_seconds": 2.206217041995842
+      },
+      {
+        "start": 30408704,
+        "end": 30670847,
+        "bytes": 262144,
+        "wall_seconds": 2.7490737500047544
+      },
+      {
+        "start": 30146560,
+        "end": 30408703,
+        "bytes": 262144,
+        "wall_seconds": 2.9518434169876855
+      },
+      {
+        "start": 6468141056,
+        "end": 6468403199,
+        "bytes": 262144,
+        "wall_seconds": 2.8195705830003135
+      },
+      {
+        "start": 6469451776,
+        "end": 6469713919,
+        "bytes": 262144,
+        "wall_seconds": 2.75487050000811
+      },
+      {
+        "start": 6472335360,
+        "end": 6472597503,
+        "bytes": 262144,
+        "wall_seconds": 2.679355250002118
+      },
+      {
+        "start": 6473908224,
+        "end": 6474170367,
+        "bytes": 262144,
+        "wall_seconds": 2.709617790998891
+      },
+      {
+        "start": 6472597504,
+        "end": 6472859647,
+        "bytes": 262144,
+        "wall_seconds": 2.7493746670079418
+      },
+      {
+        "start": 6815744,
+        "end": 7077887,
+        "bytes": 262144,
+        "wall_seconds": 2.5276326659950428
+      },
+      {
+        "start": 6477840384,
+        "end": 6478102527,
+        "bytes": 262144,
+        "wall_seconds": 2.5707933329977095
+      }
+    ]
+  },
+  "selected": {
+    "source_episode": 26,
+    "local_episode": 23,
+    "split": "train",
+    "offset": 2020,
+    "length": 101,
+    "start_step": 50,
+    "goal_step": 75,
+    "row_start": 2070,
+    "row_goal": 2095
+  },
+  "eval": {
+    "action_rows": 92131,
+    "finite_rows": 91131,
+    "action_sha256": "57b5a079acb227095f2f59e207323f7b816d184317573d74bfa45e3721289f9b",
+    "dataset_shapes": {
+      "action": [
+        92131,
+        2
+      ],
+      "distance_to_target": [
+        92131
+      ],
+      "ep_idx": [
+        92131
+      ],
+      "ep_len": [
+        1000
+      ],
+      "ep_offset": [
+        1000
+      ],
+      "id": [
+        92131
+      ],
+      "observation": [
+        92131,
+        10
+      ],
+      "pixels": [
+        92131,
+        224,
+        224,
+        3
+      ],
+      "pos_agent": [
+        92131,
+        2
+      ],
+      "pos_target": [
+        92131,
+        2
+      ],
+      "proprio": [
+        92131,
+        2
+      ],
+      "render_time": [
+        92131
+      ],
+      "reward": [
+        92131
+      ],
+      "step_idx": [
+        92131
+      ],
+      "terminated": [
+        92131
+      ],
+      "truncated": [
+        92131
+      ]
+    },
+    "range_requests": [
+      {
+        "start": 0,
+        "end": 262143,
+        "bytes": 262144,
+        "wall_seconds": 3.8174147910031024
+      },
+      {
+        "start": 718798848,
+        "end": 719060991,
+        "bytes": 262144,
+        "wall_seconds": 2.9455169580032816
+      },
+      {
+        "start": 262144,
+        "end": 524287,
+        "bytes": 262144,
+        "wall_seconds": 2.4780884579959093
+      },
+      {
+        "start": 719847424,
+        "end": 720109567,
+        "bytes": 262144,
+        "wall_seconds": 2.655911958005163
+      }
+    ]
+  },
+  "action_scaler": {
+    "finite_count": 910809,
+    "mean": [
+      0.0030934159554243212,
+      -0.05298253984909538
+    ],
+    "scale": [
+      0.8675473574286615,
+      0.8686383074953468
+    ],
+    "var": [
+      0.7526384173814538,
+      0.7545325092483807
+    ],
+    "fit_domain": "all source episodes reconstructed from disjoint train/eval split; NaN action rows excluded as upstream"
+  },
+  "inputs_sha256": "8787b90c1ca71ba8fdb5601e18ebec5c34a0b7604bd5dede30090e16a88ed857"
+}

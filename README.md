@@ -1,18 +1,130 @@
 # InformationEfficientControl
 
-**Information-efficient system identification, task-optimal experiment design and constrained learning-based control.**
+**Control-relevant latent representations for reliable physical decisions, supported by performance certification and information-efficient control.**
 
-Principal research workspace for Yuhao Li's study of how much information a physical control task requires, how to acquire it within operational restrictions, and how estimation uncertainty affects controller performance. The broader doctoral direction is control-oriented world models for physical dynamical systems.
+Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. The current question is whether learned representations retain information needed for downstream control, and whether the predictor and planner use that information reliably. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Scientific status
+## Current result — AB1 complete for review
 
-**R1 foundational study complete for scientific review · 2026-12-01 · private repository.**
+Actual frozen-model planning and simulator replay completed on the **single LeWM/TwoRoom fallback**. One unchanged CEM 300/30/30 solve retained 9,000 candidate predictions; five prospectively fixed sequences were physically replayed. The returned mean missed the 16-px goal threshold (18.03 px), while a fixed comparison candidate succeeded (10.13 px). Source action saturation is a strong diagnostic lead: feeding the predictor the actual effective actions reduces the returned latent error 21.42→2.67. No representation-information-loss or practical NGC-discontinuity claim follows.
 
-The selected specialization is **Q1: constrained information acquisition for control**. The review does not establish a defensible new theorem or algorithm gap. No novel method, original theorem, verified new scientific contribution or full published-experiment reproduction is claimed. The next recommendation is mathematical reproduction of informativity results, followed by application and supervisor review. **R2 has not started.**
+[AB1 scientific report](research/AB1/SCIENTIFIC_REPORT.md) · [execution readiness](research/AB1/EXECUTION_READINESS.md) · [frozen protocol](research/AB1/DIAGNOSTIC_CONTRACT.md) · [decision for review](research/AB1/SCIENTIFIC_DECISION.md) · [raw evidence and ledger](results/AB1/README.md).
 
-Read the [scientific decision](decision.md), [novelty assessment](research/NOVELTY_ASSESSMENT.md) and [progress checklist](research/PROGRESS.md) first. The repository preserves negative findings and uncertainty as part of the scientific record.
+This is a one-pair **CPU-port development diagnostic**, not a full benchmark reproduction. The original Reacher graph/cache path remains unresolved. Recorded physical states replay exactly; a one-level uint8 rendering discrepancy and CPU-library differences remain explicit limitations. Scientific CPU used: **31.347004 / 1,800 seconds**, including failures and audits. No training, new planner variant, encoder/readout modification or GPU execution occurred. R3B remains a candidate theoretical note pending independent correctness and originality review.
 
-## Study package
+## Agreed workflow and AB1 objectives
+
+**Principal direction: control-relevant decision reliability in latent world models.** Keep LeWM/NGC as the initial framework. Performance certification supports this investigation; information acquisition becomes active only if limited observations are shown to be a bottleneck.
+
+```mermaid
+flowchart LR
+  O[Observation history and image goal] --> E[Frozen encoder]
+  E --> P[Existing CEM planner]
+  P --> U[Candidate action sequences]
+  U --> W[Frozen latent predictor]
+  W --> Z[Predicted terminal latent]
+  Z --> C[Existing latent cost]
+  C --> P
+  U --> S[Independent physical simulator replay]
+  S --> I[Actual terminal image]
+  I --> E2[Same frozen encoder]
+  E2 --> A[Actual terminal latent cost]
+  S --> J[Physical goal error and success]
+  C --> D[Decision diagnostics]
+  A --> D
+  J --> D
+```
+
+Simulator state and physical costs are evaluator-only information. The planner uses its original observation and action interface. For the same action sequences, compare predicted and realized latents, both latent costs, and physical performance. Use candidate-level errors, local readout margins and finite-candidate performance comparisons to distinguish prediction mismatch, readout calibration, representation ambiguity and optimization limitations. A correlation or a failed sufficient condition is not causal attribution. No new encoder, decoder, readout or learner is introduced in AB1.
+
+| Phase | Scientific purpose | Authorization/status |
+|---|---|---|
+| AB0 | Select the application; audit released outcomes and mathematical/source assumptions | Accepted at `b43b2fcf7c94aebd08633f50233798f5df908283` |
+| AB1 | Verify access and execute bounded frozen-model planning-query/simulator diagnostics | Completed for review; 31.347004 CPU seconds; one development pair |
+| AB2 | Validate and attribute a residual failure with matched established baselines | Conditional roadmap only; not authorized |
+| AB3 | Formulate and assess a focused contribution justified by AB1–AB2 evidence | Conditional; no predetermined architecture or algorithm |
+| AB4 | Independently validate the resulting claim under a frozen evaluation contract | Conditional; not authorized |
+| AB5 | Correctness/originality audit, manuscript and author/public-release review | Conditional; not authorized |
+
+AB1 tests whether an actual decision error remains after accounting for the existing model, cost and optimizer. It must preserve the published configuration or explicitly identify the one justified fallback. Small prospective pair/candidate subsets are development diagnostics, not full published-evaluation reproductions. The [AB1 authorization](governance/AB1_AUTHORIZATION.md) and [continuity instruction](governance/AB1_CONTINUITY.md) govern this phase; the accepted AB0 findings below remain historical evidence.
+
+## Accepted AB0 scientific status — ApplicationBridge
+
+**Bounded application/source/mathematical investigation complete for review · private repository.**
+
+The selected case is LeWM/NGC Reacher. We reconstructed 5,400 author-released outcome records and executed the published NGC cost on analytical fixtures. NGC already nearly solves the studied main-protocol task; a new encoder is not justified. The readout audit proves a synthetic discontinuity and a conditional local bound, with classical provenance. Its importance on real planning queries remains untested. No new algorithm or originality-certified theorem is claimed.
+
+Start with [baseline findings](BASELINE_FEASIBILITY.md), [next research decision](NEXT_CONTRIBUTION_PROPOSAL.md) and the [mathematical audit](mathematics/ApplicationBridge/LATENT_READOUT_AUDIT.md). This is outcome reanalysis and source conformance, **not a fresh closed-loop reproduction**. No training, GPU run or benchmark alteration occurred.
+
+| Requested deliverable | Purpose |
+|---|---|
+| [Capability inventory](CAPABILITY_INVENTORY.md) | Source-pinned reusable mathematics and lessons |
+| [Application candidates](APPLICATION_CANDIDATES.md) | One program, ranked questions and falsifiers |
+| [Capability/application matrix](CAPABILITY_APPLICATION_MATRIX.md) | What applies and what does not |
+| [Targeted literature](TARGETED_LITERATURE_REVIEW.md) | Strong existing solutions and theorem assumptions |
+| [Selected application](SELECTED_APPLICATION.md) | Physical, information and reproducibility contract |
+| [Baseline feasibility](BASELINE_FEASIBILITY.md) | Raw evidence, results and limits |
+| [Next contribution proposal](NEXT_CONTRIBUTION_PROPOSAL.md) | Concrete review decision, no automatic development |
+
+[Mathematical provenance](literature/MATHEMATICAL_PROVENANCE.md) · [CPU ledger](results/ApplicationBridge/RESOURCE_LEDGER.md) · [progress](research/PROGRESS.md) · [decision log](research/DECISION_LOG.md).
+
+R3B is a separate preserved review snapshot at [`34d35994b2848376ce42bd73f1f55e43db662bef`](https://github.com/HowardLiYH/InformationEfficientControl/tree/34d35994b2848376ce42bd73f1f55e43db662bef); its finite-radius C* proof is not a prerequisite or nonlinear representation guarantee. ApplicationBridge starts from accepted R3A `9aee459ad54eeafb22d2b3be9719fa84fc1e3f86`. The historical sections below retain their phase-specific conclusions.
+
+## Historical R3A scientific status
+
+**R3A mathematical investigation complete for scientific review · 2026-12-01 · private repository.**
+
+R1 is accepted at [`adccb3c8962847cced188996b493b25aa73e540b`](https://github.com/HowardLiYH/InformationEfficientControl/tree/adccb3c8962847cced188996b493b25aa73e540b), R2A at [`26ed94a42c3fb012acc00baefc7c62cac9055e92`](https://github.com/HowardLiYH/InformationEfficientControl/tree/26ed94a42c3fb012acc00baefc7c62cac9055e92), and R2B at [`ada7719325f573ee08e92eaab18d9aa08065e1dd`](https://github.com/HowardLiYH/InformationEfficientControl/tree/ada7719325f573ee08e92eaab18d9aa08065e1dd). Their scientific artifacts and all historical stopping decisions are preserved.
+
+R3A investigates **data informativity for near-optimal control**. It derives exact passive-data regret radii in several cases, develops a full-actuation proof and a tight small-uncertainty result, and characterizes the exact robust gain domain for two states and one actuator. One finite-radius underactuated conjecture remains unresolved. Failed proof attempts, an exact symmetry counterexample and a numerical-reference failure are preserved. **No novel algorithm or verified new contribution is claimed; locally developed proofs and originality are separate questions.**
+
+Start with the [R3A scientific review](research/R3A_REVIEW.md), [researcher discussion guide](research/R3A_DISCUSSION_GUIDE.md), [decision](decision.md) and [progress](research/PROGRESS.md). The sustained research program continues in intent; execution stops after this bounded package for scientific review.
+
+## R3A research package
+
+| Material | Purpose |
+|---|---|
+| [Problem formulation](research/R3A_PROBLEM_FORMULATION.md) | Exact information, uncertainty, controller, objective and comparator contract; one conjecture C* |
+| [Derivations](mathematics/R3A/DERIVATIONS.md) | Fifteen sections: exact cases, proofs, bounds, stationarity, robust domain and the unresolved target |
+| [Counterexamples and failed attempts](mathematics/R3A/COUNTEREXAMPLES.md) | Mathematical refutations distinguished from numerical artifacts |
+| [Claim and conjecture register](mathematics/R3A/CONJECTURE_REGISTER.md) | Established consequences, local proofs, false statements and unresolved conjecture |
+| [Targeted novelty audit](literature/R3A_NOVELTY_AUDIT.md) / [source pins](literature/R3A_SOURCE_MANIFEST.json) | Closest theorem assumptions, reading limits, nine new primary PDFs and 21 targeted searches |
+| [Linear representation connection](mathematics/R3A/LINEAR_REPRESENTATIONS.md) | Conditional state sufficiency, regret-preserving reduction, uncertainty and constraint conditions; named latent-control prior art |
+| [Evidence](results/R3A/README.md) / [resource ledger](results/R3A/RESOURCE_LEDGER.md) | 13 final tests passed; 16.648416 scientific CPU seconds; seven runs retained, first two invalid for inference |
+
+The representation appendix introduces no encoder, decoder, training or separate architecture branch. The selected mathematical problem need not produce a new algorithm to be worth understanding. A failed conjecture should be analyzed and refined within the same question, not treated as automatic abandonment of the research direction.
+
+## Accepted R2B study package
+
+| Material | Purpose |
+|---|---|
+| [Satisfactory control](mathematics/R2B/SATISFACTORY_CONTROL.md) | Cost equation, telescoping, exact-data necessity/sufficiency, LMI and exact-optimality distinction |
+| [Noisy performance certificates](mathematics/R2B/PERFORMANCE_CERTIFICATES.md) | Selected Theorem 17 proof/LMI, uncertainty meanings, H-infinity/delay/Active Informativity survey |
+| [Absolute versus relative regret](mathematics/R2B/ABSOLUTE_VS_RELATIVE_REGRET.md) | Matched-plant upper/lower bounds, different minimax policies, theorem-level comparisons |
+| [Proof dependencies](mathematics/R2B/PROOF_DEPENDENCY_MATRIX.md) | Reconstructed arguments, imported results and unresolved reading limits |
+| [Exercises](mathematics/R2B/EXERCISES.md) / [solutions](mathematics/R2B/SOLUTIONS.md) | Twelve focused reconstruction exercises |
+| [Targeted literature register](literature/R2B_TARGETED_REVIEW.md) / [source pins](literature/R2B_SOURCE_MANIFEST.json) | Nine primary texts, exact versions, access limits and bounded search record |
+| [Implementation](src/information_efficient_control/performance.py) / [tests](tests/test_r2b_performance.py) | Established performance certificates, reusing unchanged R2A infrastructure |
+| [Diagnostics](results/R2B/README.md) / [CPU ledger](results/R2B/RESOURCE_LEDGER.md) | 23 fixtures; final 19 tests passed; 1.686574 total scientific CPU seconds; all outcomes retained |
+
+The selected exact/noisy proof chains are reconstructed with explicit dependencies. Numerical candidates are distinguished from analytic universal examples. The known-delay final journal proof was not fully accessible; selected SLS/robust-analysis/scenario foundations remain imported. Completion means a bounded review package, not personal mastery or a fully reproduced published experiment.
+
+## Accepted R2A study package
+
+| Material | Purpose |
+|---|---|
+| [Study route and proof-dependency map](mathematics/R2A/PROOF_DEPENDENCY_MATRIX.md) | Prerequisites, exact theorem versions, proof status and supervisor questions |
+| [Exact-data informativity](mathematics/R2A/EXACT_DATA_INFORMATIVITY.md) | Both directions of Theorems 16–17, rank/nullspace reasoning and worked examples |
+| [Matrix S-lemma](mathematics/R2A/MATRIX_S_LEMMA.md) | Schur complements, lifting, strictness, kernel conditions and the no-Slater extension |
+| [Noisy informativity](mathematics/R2A/NOISY_INFORMATIVITY.md) | Complete reduction for book edition 1, Theorem 6.25; historical versus future uncertainty |
+| [Exercises](mathematics/R2A/EXERCISES.md) / [separate solutions](mathematics/R2A/SOLUTIONS.md) | Fifteen mathematical reconstruction exercises |
+| [2026 noise-model update](literature/R2A_NOISE_MODEL_UPDATE.md) | Targeted generalized-Frobenius preprint comparison; no new-model implementation |
+| [Implementation](src/information_efficient_control/certificates.py) / [tests](tests/test_r2a_certificates.py) | Transparent established certificates with pinned numerical dependencies |
+| [Fixture diagnostics](results/R2A/README.md) / [CPU ledger](results/R2A/RESOURCE_LEDGER.md) | 20 fixtures; 21 checks passed; failed run and indeterminate outcomes retained |
+
+The central matrix reductions are reconstructed; scalar S-lemma/Dines/separation and basic linear-algebra foundations remain explicitly imported. Floating-point candidates are distinguished from analytic universal certificates. See the [run instructions](results/R2A/README.md) and [source fingerprints](literature/R2A_SOURCE_MANIFEST.json).
+
+## Accepted R1 study package
 
 | Material | Purpose |
 |---|---|
@@ -33,12 +145,12 @@ The [bibliography](literature/REFERENCES.bib) and [source fingerprints](literatu
 
 Learning Allocation and Options A–D remain concluded and unchanged. The [snapshot index](references/HISTORICAL_SNAPSHOTS.md) provides exact commits, comparative findings and links to reusable numerical infrastructure. Their complete experimental archives are not copied.
 
-The completed [Joint Problem Discovery Report — PDF](reports/joint-review/Joint_Problem_Discovery_Report.pdf) and [HTML](reports/joint-review/Joint_Problem_Discovery_Report.html) are preserved byte-for-byte. It includes the application and benchmark review, initially safe-control-gym and PDEControlGym. Later R1 literature findings are recorded separately. [Preservation verification](references/preservation_after.json) confirms seven pinned trees and the prior worktree states.
+The completed [Joint Problem Discovery Report — PDF](reports/joint-review/Joint_Problem_Discovery_Report.pdf) and [HTML](reports/joint-review/Joint_Problem_Discovery_Report.html) are preserved byte-for-byte. It includes the application and benchmark review, initially safe-control-gym and PDEControlGym. Later phase findings are recorded separately. [R3A preservation verification](results/R3A/historical_preservation.json) confirms seven pinned trees and the prior worktree states; the original R1 verification is retained.
 
 ## Governance and claim discipline
 
-The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The [R1 authorization](governance/R1_AUTHORIZATION.md), [contemporary amendment](governance/R1_AMENDMENT.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern this phase. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
+The [research lifecycle](governance/00_RESEARCH_LIFECYCLE.md) is preserved verbatim from its hash-verified archived copy. The [R3A authorization](governance/R3A_AUTHORIZATION.md), [sustained-research amendment](governance/R3A_AMENDMENT.md), [latent-connection amendment](governance/R3A_LATENT_CONNECTION_AMENDMENT.md) and [objectives/scope](research/OBJECTIVES_SCOPE.md) govern the current phase. The [R2B authorization](governance/R2B_AUTHORIZATION.md) remains preserved. The accepted [R2A authorization](governance/R2A_AUTHORIZATION.md) remains preserved. The accepted [R1 authorization](governance/R1_AUTHORIZATION.md) and [contemporary amendment](governance/R1_AMENDMENT.md) remain part of its history. The [decision log](research/DECISION_LOG.md) records the reasoning behind scope and stopping decisions.
 
 Use separate labels for **established mathematics**, **educational derivations**, **verified arithmetic fixtures**, **reproduced published experiments**, **original hypotheses**, **unproved conjectures** and **verified new contributions**. Passing a fixture is not a new theorem or a full reproduction.
 
-R1 permitted reading, derivation and small fixtures within 600 scientific CPU-seconds, one configured numerical thread and one worker. No training, candidate algorithms, broad benchmark campaign or historical continuation was performed. Full reproduction and R2 require separate authorization. Public release remains subject to later scientific and author review.
+R1 permitted reading, derivation and small fixtures within 600 scientific CPU-seconds, one configured numerical thread and one worker. No training, candidate algorithms, broad benchmark campaign or historical continuation was performed. R2A separately authorized the bounded proof and certificate work documented above. R2B separately authorized the bounded performance-certificate work above under its own 600-second ceiling. R3A separately authorized this bounded exploratory mathematical phase under its own 600-second ceiling, one worker and configured numerical thread limits of one. Further execution, full published-experiment reproduction or algorithm development requires subsequent authorization. Stop for scientific review. Public release remains subject to later scientific and author review.

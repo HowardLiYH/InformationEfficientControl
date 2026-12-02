@@ -1,0 +1,12 @@
+action statistics read train 819678
+slice pixels (26, 224, 224, 3)
+slice action (26, 2)
+slice pos_agent (26, 2)
+slice pos_target (26, 2)
+slice proprio (26, 2)
+slice observation (26, 10)
+slice step_idx (26,)
+slice ep_idx (26,)
+action statistics read eval 91131
+{"source_episode": 26, "local_episode": 23, "split": "train", "offset": 2020, "length": 101, "start_step": 50, "goal_step": 75, "row_start": 2070, "row_goal": 2095}
+{"finite_count": 910809, "mean": [0.0030934159554243212, -0.05298253984909538], "scale": [0.8675473574286615, 0.8686383074953468], "var": [0.7526384173814538, 0.7545325092483807], "fit_domain": "all source episodes reconstructed from disjoint train/eval split; NaN action rows excluded as upstream"}

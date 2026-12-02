@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/ab1/extract_inputs.py", line 8, in <module>
+    assert sorted(m['train_source_episodes']+m['eval_source_episodes'])==list(range(10000))
+                                             ~^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'eval_source_episodes'

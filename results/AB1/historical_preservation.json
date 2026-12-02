@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-01",
+  "read_only": true,
+  "errors": [
+    "P0-presentation:HEAD/status/tree",
+    "P0-evidence:HEAD/status/tree",
+    "P0-manuscript:HEAD/status/tree"
+  ],
+  "snapshots": [
+    {
+      "label": "A",
+      "commit": "53e488cfdececcd63d1f654b583be960df7d4681",
+      "head": "53e488cfdececcd63d1f654b583be960df7d4681",
+      "status": "",
+      "pinned_tree": "2cec8e612a19a9d8e8fc23e59541d00d23390bbb",
+      "unchanged": true,
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "0ae05e907f16ae88212959802dd24558dc252af34d9fbe2d226af635acfe7c64",
+          "matches": true
+        },
+        {
+          "path": "decision.md",
+          "sha256": "b7978b8f68e9ddb64806d93bb39524cbc8fa14a7985420e7e4dd79c5b8a77d27",
+          "matches": true
+        },
+        {
+          "path": "AGENTS.md",
+          "sha256": "0d88d0b0dce677bf9c32a202ee30b70aeffef5087f50c56f76b2b3c66a8a84ff",
+          "matches": true
+        },
+        {
+          "path": "research/baseline_feasibility.md",
+          "sha256": "6cf64bb66e62a412e0e87c05cdf100a88fd140a5075195a0083ba597e373aa99",
+          "matches": true
+        },
+        {
+          "path": "research/claim_matrix.md",
+          "sha256": "47fb7a256d7d626fb27abac43a593733a5d8d83689cdd97eeee28d3b9cdb7de4",
+          "matches": true
+        },
+        {
+          "path": "research/decisions.md",
+          "sha256": "ac84f8dcc7ae7273c9bd0d743f58d7adc2650905c79c5111e11385614e0aefe6",
+          "matches": true
+        },
+        {
+          "path": "research/mathematics.md",
+          "sha256": "35c5c94cd6ac9b43181ba44d039dd1d323baa4bec69b6e6920b5559eca005581",
+          "matches": true
+        },
+        {
+          "path": "research/prior_art.md",
+          "sha256": "78b7afe3971cbb87dfe8ecd6ff191e768f127ac137a5b45d74be909b58cdc099",
+          "matches": true
+        },
+        {
+          "path": "research/question.md",
+          "sha256": "57db85bf1b083eab9cc330fa24f29c9f022562a2ea3222d97533917a4a3e54e0",
+          "matches": true
+        },
+        {
+          "path": "research/search_log.md",
+          "sha256": "2b86953dba7c2f46159ed2b611aebef4f5a8aaeb9677ca5f886a92e0f1d186df",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "commit": "5f327fbf7ff6ce6af32b8ee3d103c51a68710077",
+      "head": "5f327fbf7ff6ce6af32b8ee3d103c51a68710077",
+      "status": "",
+      "pinned_tree": "460056707e59fc2e3968b942acc18ae1db8c1382",
+      "unchanged": true,
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "2f63a0ee365e36c68a96bd4065531f7653e1b423c494a8b609740fdc0f6ede83",
+          "matches": true
+        },
+        {
+          "path": "decision.md",
+          "sha256": "a0caf0ef97856897741c3a4b5eab2f332eb836f3ea60061161cf1e02c4e4e22f",
+          "matches": true
+        },
+        {
+          "path": "AGENTS.md",
+          "sha256": "eb7d36389dc67823b2f54a5126c1bb7d4346d697dd3cadf8dbfc8eb61378607b",
+          "matches": true
+        },
+        {
+          "path": "research/REPORT.md",
+          "sha256": "b9c81c75013624a44ce8cc609e6050a3fdd6db3186877fbf0722015c2b0845fa",
+          "matches": true
+        },
+        {
+          "path": "research/baseline_feasibility.md",
+          "sha256": "79218daa9f2dd2adbc75357d1f678d01989477c0776dcb296b4868091188e895",
+          "matches": true
+        },
+        {
+          "path": "research/claim_matrix.md",
+          "sha256": "6e33ff25b3578a925c8141f67c1bfaaebff0e769f2e319942a730c30eb4de9e9",
+          "matches": true
+        },
+        {
+          "path": "research/decisions.md",
+          "sha256": "911c2c5615c0b0214e0ed8c60cb5c0244af4f1b5ed76f90c29cf63cf3bdd8a41",
+          "matches": true
+        },
+        {
+          "path": "research/mathematics.md",
+          "sha256": "b9219f05f8fb5681f610f6b701761383f6547f25c278c93f3d96c3a7f41aa2cd",
+          "matches": true
+        },
+        {
+          "path": "research/prior_art.md",
+          "sha256": "4a05cc05878e59fa0642e568bb5164dc053f928b01d643bfe1b468a56ff0651e",
+          "matches": true
+        },
+        {
+          "path": "research/question.md",
+          "sha256": "947a6f847244a6ed8b60404df47ffd6caae262d680ee2bc7f3a2d0b589c3ec93",
+          "matches": true
+        },
+        {
+          "path": "research/reproducibility.md",
+          "sha256": "83a60d35d548e54a8de3eec9711cd951dff3807111f6b0879d350f217ebd134d",
+          "matches": true
+        },
+        {
+          "path": "research/resources.md",
+          "sha256": "07ea2a2014a955fc9952eeab4728fe01404412c8bb08e3050320c58331fc3a8a",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "commit": "acd1b2e7aebb28251c5d3add3be04aea011bd52e",
+      "head": "acd1b2e7aebb28251c5d3add3be04aea011bd52e",
+      "status": "",
+      "pinned_tree": "b36adca53be40ae0b85bf0218697548387dabb4e",
+      "unchanged": true,
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "8c89bf2806fd901d2081f775acca602181ad17a2287c7a6c4b4fc409e9d701b4",
+          "matches": true
+        },
+        {
+          "path": "decision.md",
+          "sha256": "e904d2d8340c1c7712bb5027e0c0badb3d6c0fe699e6032687672d3de00c9030",
+          "matches": true
+        },
+        {
+          "path": "AGENTS.md",
+          "sha256": "5c3c3e363f6d563901064617d93c12fe15e0393f88345a8a482ee46ab0f85a61",
+          "matches": true
+        },
+        {
+          "path": "research/baseline_feasibility.md",
+          "sha256": "6ae99bb5f09ca3725eb509abd288333789bab540feaac4d29481a49f8c5ded8e",
+          "matches": true
+        },
+        {
+          "path": "research/claim_matrix.md",
+          "sha256": "dd05df10281e654183e11675938dce48efcc8804714b2419d879626a6b83cf54",
+          "matches": true
+        },
+        {
+          "path": "research/decisions.md",
+          "sha256": "a992c82d53f688ca456a4fa7d6aea034c324e1c24bb870be5e81cd7687dc2e70",
+          "matches": true
+        },
+        {
+          "path": "research/mathematics.md",
+          "sha256": "7f66b40fa7a585599c7f0174a5089f0a8a07707ae49ce9a256366a0a26605a05",
+          "matches": true
+        },
+        {
+          "path": "research/prior_art.md",
+          "sha256": "4314bb20d35d0ca7f90603e081d02e0c7883635532be262ffcb7f1a8c2c6143a",
+          "matches": true
+        },
+        {
+          "path": "research/question.md",
+          "sha256": "2e40dabe956b1de26bcc33442afcffac63c61756f0993660891b4af95bef6e15",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "label": "D",
+      "commit": "c7ee5ce522b042b984f947137699b51e2fbddafe",
+      "head": "c7ee5ce522b042b984f947137699b51e2fbddafe",
+      "status": "",
+      "pinned_tree": "d635d66afa8642270e1034968ca9b446d9cb4830",
+      "unchanged": true,
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "83b265658ba064912e74eb62c0ab530abe4177bd069be94a46947b711ad87555",
+          "matches": true
+        },
+        {
+          "path": "decision.md",
+          "sha256": "3d1a2a5b3d31c18953093908667c393626c9d0eb67e5ce1be21952321113ce5e",
+          "matches": true
+        },
+        {
+          "path": "AGENTS.md",
+          "sha256": "b74073d63d64ffcc0acf31091621802c743216c2c049b3d2ad2f8b340068a965",
+          "matches": true
+        },
+        {
+          "path": "research/baseline_feasibility.md",
+          "sha256": "34a7550f3055c1bd9d75bf8ea49018ca00476755b1ba6aff72bb999b297528b9",
+          "matches": true
+        },
+        {
+          "path": "research/claim_matrix.md",
+          "sha256": "c41efbcbac0ef630bf0fc641528ceeb097de47050a875d851ff75e1fae2b6ebc",
+          "matches": true
+        },
+        {
+          "path": "research/decisions.md",
+          "sha256": "1520bdaff04146048561eabffa1de392fe9ac2cbd32a52d4f47ae807f33aa460",
+          "matches": true
+        },
+        {
+          "path": "research/external_benchmark.md",
+          "sha256": "64a6cba2650a50c76e25f0307d91d55f5fa27a714160d6dbb08a3ed99d0cf1e8",
+          "matches": true
+        },
+        {
+          "path": "research/mathematics.md",
+          "sha256": "f6c663f00d76e0944895325fff64180677d94123aeb93a1da4f7cec16c27206e",
+          "matches": true
+        },
+        {
+          "path": "research/prior_art.md",
+          "sha256": "94b9f00ca15caed6f2c222aebab5f7641bd526afe61cebd35ba3ab2e255819e9",
+          "matches": true
+        },
+        {
+          "path": "research/question.md",
+          "sha256": "a55d500af0ca4710c3547ff5d5d19047c25da1d01c7511d32e28f4dee00e1b6d",
+          "matches": true
+        },
+        {
+          "path": "research/resources.md",
+          "sha256": "6375dbd5fff3d06e3e96a200c23d961956039838faca8ff214f1689f62c0a111",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "label": "P0-presentation",
+      "commit": "8896559d23775da319b65a696d29b44327c3a20f",
+      "head": "715770a5028d3692b2598f9def7c4a1a89720c8b",
+      "status": "",
+      "pinned_tree": "d468b47cbff4ce428f5cec1f146fa3bd3f8e25ba",
+      "unchanged": false,
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "f3652e6a2c135a5486ff65c7708c1458abbe5394abacd998bb26a784e255a34e",
+          "matches": true
+        },
+        {
+          "path": "research/adaptive_modular_gause_stage9b/MANUSCRIPT.md",
+          "sha256": "b0bf4759d02f26b8c7bad362603fdf8ba97dd99df737744b96148c07b658a732",
+          "matches": true
+        },
+        {
+          "path": "research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md",
+          "sha256": "3de3c2e41019856c87243da0342c0343aae61b4f643a24973585e51ce5b0e34e",
+          "matches": true
+        },
+        {
+          "path": "research/adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md",
+          "sha256": "e38d1c5c4550872a0d59b70d2a8ce0464a9752680d0c603556687656c31ab4f0",
+          "matches": true
+        },
+        {
+          "path": "research/adaptive_modular_gause_stage9a_resolution/REPORT.md",
+          "sha256": "7f1a278c1d0dbb4978ed282b45699f3bb9faf0bfd84591373737098491dd3b56",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "label": "P0-evidence",
+      "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+      "head": "715770a5028d3692b2598f9def7c4a1a89720c8b",
+      "status": "",
+      "pinned_tree": "b3a13e53b983a93e49149f4bce982e36e80b8cb7",
+      "unchanged": false,
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "ad05ab0dd90509d419bf095db5b2d1684ef2bf4cefde1613aa22ea21e58133d1",
+          "matches": true
+        },
+        {
+          "path": "research/adaptive_modular_gause_stage9b/MANUSCRIPT.md",
+          "present": false,
+          "matches": true
+        },
+        {
+          "path": "research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md",
+          "present": false,
+          "matches": true
+        },
+        {
+          "path": "research/adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md",
+          "present": false,
+          "matches": true
+        },
+        {
+          "path": "research/adaptive_modular_gause_stage9a_resolution/REPORT.md",
+          "sha256": "7f1a278c1d0dbb4978ed282b45699f3bb9faf0bfd84591373737098491dd3b56",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "label": "P0-manuscript",
+      "commit": "c0b89ad685f168218290ad292a7917e042325b90",
+      "head": "715770a5028d3692b2598f9def7c4a1a89720c8b",
+      "status": "",
+      "pinned_tree": "68c5498399afa5461e786185bed2dfbc55cde0b1",
+      "unchanged": false,
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "24a425f2d09d7a00ef7112ea3c107addf8757653fa5602578ce22341727ddc59",
+          "matches": true
+        },
+        {
+          "path": "research/adaptive_modular_gause_stage9b/MANUSCRIPT.md",
+          "sha256": "b0bf4759d02f26b8c7bad362603fdf8ba97dd99df737744b96148c07b658a732",
+          "matches": true
+        },
+        {
+          "path": "research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md",
+          "sha256": "3de3c2e41019856c87243da0342c0343aae61b4f643a24973585e51ce5b0e34e",
+          "matches": true
+        },
+        {
+          "path": "research/adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md",
+          "sha256": "e38d1c5c4550872a0d59b70d2a8ce0464a9752680d0c603556687656c31ab4f0",
+          "matches": true
+        },
+        {
+          "path": "research/adaptive_modular_gause_stage9a_resolution/REPORT.md",
+          "sha256": "7f1a278c1d0dbb4978ed282b45699f3bb9faf0bfd84591373737098491dd3b56",
+          "matches": true
+        }
+      ]
+    }
+  ],
+  "all_preserved": false
+}

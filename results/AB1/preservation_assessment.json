@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "all_requested_pinned_trees_and_files_preserved": true,
+  "prior_verifier_comparison_passed": false,
+  "working_checkout_drift": {
+    "project": "Learning Allocation",
+    "stored_head": "ab7d58fcb181c9a945bfd5410b10b752d3a1043f",
+    "observed_head": "715770a5028d3692b2598f9def7c4a1a89720c8b",
+    "observed_commit_time": "2026-12-01T23:55:40-05:00",
+    "observed_commit_subject": "Record live diagram publication and completed presentation checks",
+    "status": "clean",
+    "interpretation": "Commit timestamp predates AB1 scientific execution. No writes to this repository occurred in AB1. All three requested immutable P0 tree hashes and file checks still match; prior all-preserved flag also compares mutable HEAD."
+  },
+  "options_A_D_unchanged": true,
+  "r3b_unchanged": true
+}

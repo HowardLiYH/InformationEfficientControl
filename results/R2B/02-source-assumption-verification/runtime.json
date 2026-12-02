@@ -1,0 +1,19 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "cvxpy": "1.7.5",
+  "threadpools": [],
+  "workers": 1,
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "scope": "Established certificates and deterministic analytic fixtures only; no learner training.",
+  "thread_observation_limit": "Apple Accelerate may not be enumerated; environment limits and Clarabel max_threads=1 are configured."
+}

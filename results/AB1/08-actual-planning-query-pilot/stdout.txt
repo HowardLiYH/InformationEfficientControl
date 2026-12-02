@@ -1,0 +1,149 @@
+CEM 0 cpu 0.4223460000000001 best 293.94696044921875
+CEM 1 cpu 0.39592099999999997 best 210.44512939453125
+CEM 2 cpu 0.4010959999999999 best 38.899253845214844
+CEM 3 cpu 0.366943 best 105.91450500488281
+CEM 4 cpu 0.3625500000000006 best 280.6202087402344
+CEM 5 cpu 0.3582390000000002 best 93.02803802490234
+CEM 6 cpu 0.3627159999999998 best 13.119731903076172
+CEM 7 cpu 0.36575199999999963 best 40.41670608520508
+CEM 8 cpu 0.3555929999999998 best 52.683040618896484
+CEM 9 cpu 0.391686 best 16.56198501586914
+CEM 10 cpu 0.36289200000000044 best 26.065555572509766
+CEM 11 cpu 0.41599199999999925 best 27.268653869628906
+CEM 12 cpu 0.42602399999999996 best 18.50384521484375
+CEM 13 cpu 0.36226299999999956 best 14.796064376831055
+CEM 14 cpu 0.34812700000000074 best 13.811314582824707
+CEM 15 cpu 0.36694400000000016 best 19.385257720947266
+CEM 16 cpu 0.341291 best 14.695034980773926
+CEM 17 cpu 0.3606510000000007 best 13.832977294921875
+CEM 18 cpu 0.3668849999999999 best 11.709634780883789
+CEM 19 cpu 0.36284700000000036 best 9.458271980285645
+CEM 20 cpu 0.36341400000000057 best 11.851886749267578
+CEM 21 cpu 0.39008100000000034 best 10.2721586227417
+CEM 22 cpu 0.39424600000000076 best 11.006497383117676
+CEM 23 cpu 0.3930540000000011 best 10.920380592346191
+CEM 24 cpu 0.3538130000000006 best 9.982259750366211
+CEM 25 cpu 0.36091599999999957 best 10.195533752441406
+CEM 26 cpu 0.3647960000000001 best 10.979507446289062
+CEM 27 cpu 0.3624690000000008 best 10.398752212524414
+CEM 28 cpu 0.38236500000000007 best 10.413222312927246
+CEM 29 cpu 0.36481599999999936 best 9.980461120605469
+CEM solve time: 11.5780 seconds
+{
+  "scope": "single prospective development pair, one initial solve; five fixed evaluator sequences",
+  "source_episode": 26,
+  "start_step": 50,
+  "goal_step": 75,
+  "pair_seed": 0,
+  "planner_seed": 42,
+  "cem": {
+    "samples": 300,
+    "iterations": 30,
+    "elites": 30,
+    "horizon_blocks": 5,
+    "action_block": 5
+  },
+  "solve_cpu_seconds": 11.504574999999999,
+  "solve_wall_seconds": 11.5777931670018,
+  "candidate_records": 9000,
+  "replayed_candidates": 5,
+  "rows": [
+    {
+      "label": "iteration0-candidate0",
+      "terminal_error_px": 65.22521209716797,
+      "terminal_success": false,
+      "any_step_success": false,
+      "first_success_step": null,
+      "clipped_action_entries": 50,
+      "strictly_outside_action_bounds": 0,
+      "predicted_score": 399.77740478515625,
+      "actual_latent_score": 389.3101806640625,
+      "prediction_error_norm": 4.314662933349609,
+      "effective_action_predicted_score": 399.77740478515625,
+      "effective_action_prediction_error_norm": 4.314662933349609,
+      "physical_normalized_cost": 0.29118398257664274
+    },
+    {
+      "label": "iteration0-candidate1",
+      "terminal_error_px": 60.11993408203125,
+      "terminal_success": false,
+      "any_step_success": false,
+      "first_success_step": null,
+      "clipped_action_entries": 50,
+      "strictly_outside_action_bounds": 12,
+      "predicted_score": 444.81329345703125,
+      "actual_latent_score": 419.9703369140625,
+      "prediction_error_norm": 20.37632942199707,
+      "effective_action_predicted_score": 435.8719787597656,
+      "effective_action_prediction_error_norm": 11.404462814331055,
+      "physical_normalized_cost": 0.26839256286621094
+    },
+    {
+      "label": "iteration0-candidate2",
+      "terminal_error_px": 10.133284568786621,
+      "terminal_success": true,
+      "any_step_success": true,
+      "first_success_step": 24,
+      "clipped_action_entries": 50,
+      "strictly_outside_action_bounds": 9,
+      "predicted_score": 337.74676513671875,
+      "actual_latent_score": 376.8840637207031,
+      "prediction_error_norm": 7.958486557006836,
+      "effective_action_predicted_score": 402.5572204589844,
+      "effective_action_prediction_error_norm": 3.9282732009887695,
+      "physical_normalized_cost": 0.045237877539225986
+    },
+    {
+      "label": "iteration0-candidate3",
+      "terminal_error_px": 77.97344207763672,
+      "terminal_success": false,
+      "any_step_success": false,
+      "first_success_step": null,
+      "clipped_action_entries": 50,
+      "strictly_outside_action_bounds": 16,
+      "predicted_score": 500.0079345703125,
+      "actual_latent_score": 432.8358459472656,
+      "prediction_error_norm": 20.505155563354492,
+      "effective_action_predicted_score": 458.50750732421875,
+      "effective_action_prediction_error_norm": 3.7624828815460205,
+      "physical_normalized_cost": 0.3480957235608782
+    },
+    {
+      "label": "returned-mean",
+      "terminal_error_px": 18.0252685546875,
+      "terminal_success": false,
+      "any_step_success": false,
+      "first_success_step": null,
+      "clipped_action_entries": 50,
+      "strictly_outside_action_bounds": 7,
+      "predicted_score": 10.376802444458008,
+      "actual_latent_score": 476.1147155761719,
+      "prediction_error_norm": 21.423778533935547,
+      "effective_action_predicted_score": 467.1904296875,
+      "effective_action_prediction_error_norm": 2.672966718673706,
+      "physical_normalized_cost": 0.08046994890485491
+    }
+  ],
+  "returned_predicted_gap_vs_sampled_pool": 0.9185304641723633,
+  "best_sampled_predicted_score": 9.458271980285645,
+  "batch_single_score_max_difference": 6.103515625e-05,
+  "repeated_simulator_states_identical": true,
+  "ngc_margins": "not applicable: published LeWM squared-L2 fallback, no graph used",
+  "finite_subset_comparison": {
+    "alpha": 476.034245627267,
+    "e": 465.73791313171387,
+    "delta": 0.0,
+    "actual_normalized_regret": 0.03523207136562893,
+    "upper_bound": 1883.5443175179616,
+    "bound_is_population_certificate": false
+  },
+  "squared_norm_bound": [
+    188.88107299804688,
+    1250.3463134765625,
+    372.3417053222656,
+    1273.6689453125,
+    1393.914306640625
+  ],
+  "torch_threads": 1,
+  "interop_threads": 1
+}

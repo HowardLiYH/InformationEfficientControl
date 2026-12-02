@@ -39,3 +39,111 @@ Complete the R1 package, maintain private visibility, commit and push the author
 ## R1-07 — Private repository verified, 2026-12-01
 
 Created `HowardLiYH/InformationEfficientControl` as private and uploaded the complete R1 package on `codex/r1-foundations`. GitHub's reported initial package commit matched local commit `715042942adf032ad772ac81ca16c73eeeb4ef4e`; visibility was verified as PRIVATE. This closure update records completed delivery status and does not add scientific work. The final delivered commit includes this entry. Stop before R2.
+
+## R2A-01 — Mathematical reproduction authorized, 2026-12-01
+
+The user accepted R1 and authorized exact/noisy data-informativity proof reproduction, established-certificate numerical fixtures and the named generalized-Frobenius-noise dependency review. Work continues on `codex/r2a-informativity` from frozen R1. Budget: 600 additional scientific CPU-seconds, one numerical thread, one worker. No novel method, full TOPLE/Active Informativity reproduction, broad search or public release is authorized. Historical evidence and previous stopping decisions remain unchanged.
+
+## R2A-02 — Resolve the correct matrix S-lemma dependency
+
+2026-12-01. The original 2006.00870v2 result uses generalized Slater for its necessity direction. Book edition 1 Theorem 6.25 instead uses Appendix A.23, equivalent to 2203.12959v3 Corollary 4.13. Read that direct dependency and reconstruct the kernel/compactness plus degenerate Finsler branches. Preserve the scalar S-lemma/Dines/separation foundations as explicit imported dependencies. This resolves a proof-chain gap; it is not a new theorem.
+
+## R2A-03 — Retain numerical boundaries and fix diagnostic capture
+
+2026-12-01. Execute the 20 fixed fixtures serially under the new CPU ledger. The first run passed 20 tests and failed one because conditioning metadata was discarded on a pre-solver validation exception. Preserve its output and patch only the capture path, then repeat the same fixtures. Final run: 21 tests passed. Keep marginal `infeasible_inaccurate`, deliberately truncated `optimal_inaccurate`, genuine infeasible and rank-tolerance indeterminate cases. No favorable-case filtering or benchmark changes. Total scientific CPU: 1.879902 seconds, including failure.
+
+## R2A-04 — Close the phase without promoting novelty
+
+2026-12-01. Exact-data Theorems 16–17, the relevant matrix S-lemma chain and book Theorem 6.25 are reconstructed with explicit dependencies. Deliver study exercises/solutions, source-pinned targeted 2026 comparison and transparent numerical checks. The 2026 noise model is not implemented. Historical evidence and R1 artifacts remain unchanged. Recommend satisfactory-control certification only as a separately authorized foundational study; no new contribution or application gap is established. Keep the repository private and stop at the committed R2A review snapshot.
+
+## R2B-01 — Accept R2A and bound the performance study
+
+2026-12-01. User accepts R2A at 26ed94a42c3fb012acc00baefc7c62cac9055e92 and authorizes only the R2B performance-certificate reproduction, targeted review and small fixtures. Create a separate continuation branch and 600 CPU-second ledger. Preserve R1/R2A evidence and all historical repositories; no R2C, new algorithm or benchmark campaign.
+
+## R2B-02 — Select the noisy performance contract and preserve its assumptions
+
+2026-12-01. Reconstruct book ed.1 Theorem7.14/Corollary7.15 and original 2006.00870v2 Theorem17/Remark18. Keep state storage distinct from its inverse, original negative-definite historical-noise block and generalized Slater explicit, and common-storage necessity separate from unrestricted robust performance. The final source audit added the missing explicit Phi22 strict-negativity guard in the new R2B module and a regression test. No R2A code was changed and no fixture data/threshold was adjusted.
+
+## R2B-03 — Retain solver boundaries and source-reading limits
+
+2026-12-01. Initial run: 18 tests/23 fixtures; final run after the guard: 19 tests/23 fixtures. Both succeeded as test runs, while solver errors, inaccurate statuses, infeasible problems and an out-of-contract Slater case remain visible. Total scientific CPU: 1.686574 seconds. Single-thread limits were configured; Apple Accelerate did not expose an independently inspectable pool. Rational and norm-bound universal examples are separate from floating-point candidates.
+
+The known-delay final publisher PDF was inaccessible; inspect the preprint and journal metadata/available text, record the unresolved necessity dependency and dimension issue without treating them as a research gap. Relative-performance comparisons include true-plant robust SLS, nominal-oracle robust regret and plant-specific scenario regret. Check norm-versus-squared-cost normalization before comparing results.
+
+## R2B-04 — Stop foundational expansion; promote zero original questions
+
+2026-12-01. No application evidence yet establishes that the retained S1 conjunction needs a new contribution. The absence of a verified theorem matching every clause is not novelty evidence. Recommend a focused supervisor discussion about the physical requirement, comparator and adequacy of existing absolute/relative certificates. Deliver the six-part memorandum, two-page brief, study materials and source-pinned diagnostics. No R2C, algorithm, benchmark or historical continuation follows automatically. Keep the repository private, verify preservation, commit the bounded package and stop for scientific review.
+
+## R2B-05 — Preservation and private delivery checks
+
+2026-12-01. Read-only historical verification confirms all seven pinned trees across five prior repositories,54 present source hashes and three expected absences are unchanged. Accepted R1/R2A branches remain at their exact hashes; GitHub visibility is PRIVATE. The new package is delivered on `codex/r2b-performance`, preserving the earlier default branch and accepted snapshots. The final source/test hashes match the final numerical run. Both pages of the supervisor PDF were rendered and visually checked. Commit and push the authorized R2B package, verify the resulting remote hash, and stop for scientific review.
+
+## R3A-01 — Focused mathematical investigation authorized
+
+2026-12-01. User accepts R2B at ada7719325f573ee08e92eaab18d9aa08065e1dd and authorizes one bounded investigation of Data Informativity for Near-Optimal Control. Begin from exact full-state, deterministic infinite-horizon LQR to isolate non-identification from estimation, safety and acquisition. Do not silently transfer this idealized contract to the earlier S1 application formulation. Preserve accepted derivations, code, results and stopping decisions. Separate 600 CPU-second cap, one worker and one numerical thread; no R2C or automatic algorithm stage.
+
+## R3A-02 — Sustained-research amendment and generalization
+
+2026-12-01. User clarifies that absence of immediate novelty or failure of an initial conjecture must not terminate exploration. Preserve the solved isotropic actuator-ambiguity case and continue within the same regret-radius question: test general stable drift and underactuation, attempt a full-actuation proof, and actively search for counterexamples. Preserve failed steps and separate partial mathematical progress from novelty status. No broader research abandonment or new algorithm stage follows from this bounded phase.
+
+## R3A-03 — Preserve exact and local mathematical progress
+
+2026-12-01. The isotropic passive-data radius is solved analytically. Extend within the same question: arbitrary Schur drift with full actuation via Riccati ordering and a coisometry alignment lemma; any actuator dimension at sufficiently small radius via uniform local strong convexity and coercivity; a tight spectral leading coefficient; a planar underactuated exact case. Derive the exact two-state one-actuator robust domain using the Jury criterion. These are written local proof arguments/established consequences, not novelty-certified contributions.
+
+## R3A-04 — Invalidate numerical comparator artifacts without deleting evidence
+
+2026-12-01. The first search and refinement appeared to find a triangular counterexample. Independent residual, recovered-gain Lyapunov and Riccati-iteration checks exposed a balanced-DARE numerical reference failure near a zero actuator component. Retain both invalid runs and original scripts. Repeat the fixed search with an audited unbalanced reference; no improvement exceeds floating-point scale. Neither a successful exit nor a finite grid establishes C*. Preserve the exact sign-pair mathematical counterexample separately.
+
+## R3A-05 — Conditional state-representation connection authorized and bounded
+
+2026-12-01. User requests a future latent-world-model connection without architectures or training. Document linear gain factorization, invariant-kernel dynamics, uncertainty-image preservation, positive-definite cost obstruction, additive hidden-cost cancellation and constraints. Account for E2C, PCC and Tian et al. LQG, including history dependence and the 2023 short version's combined-policy qualification. Screen the 2026 follow-up without claiming its proof reproduced. No second conjecture or latent-model branch is created.
+
+## R3A-06 — Recommend one conjecture; stop the phase for review
+
+2026-12-01. Recommend the exact C* two-state/one-actuator finite-ball minimax statement for scientific review, with the proved special cases and explicit rank/alignment obstruction. Related literature and failed conjectures guide refinement rather than automatic termination. Final 13 tests pass; seven runs total 16.648416 scientific CPU seconds, including invalid work. Preserve all prior scientific artifacts; verify seven historical snapshots, private visibility and source hashes; commit and push the R3A branch. Further research execution requires subsequent authorization. The sustained broader direction is not abandoned.
+
+## R3A-07 — Delivery integrity verified
+
+2026-12-01. All 105 protected R1/R2A/R2B artifacts retain their starting SHA-256 hashes; only eight permitted current governance/index files change. Seven historical snapshots,54 present source files and three expected absences pass preservation checks. All 14 scientific source/test hashes match the final run. The final administrative audit passes134 local-link checks; its initial filename/self-output link failures are retained and corrected. GitHub reports private visibility; the three accepted remote branches retain their exact hashes. Deliver only the R3A branch.
+
+## AB-01 — independent application bridge, 2026-12-01
+
+The user authorizes the separate ApplicationBridge branch and conditional baseline-only investigation. R3B remains a separate bounded mathematical investigation. Its outcome is not required for this selection. No new learner or architecture is authorized.
+
+
+## AB-02 — Portfolio integration and direct prior-art challenge
+
+Direction 1 is principal. LeWM/Reacher is the leading source-inspection case; PC3 lacks an identified released checkpoint, and the controllable-Koopman release includes physical state explicitly (so compression loss is not its question). The October 2026 NGC paper directly studies latent-distance/planning mismatch and must be accounted for before proposing a contribution. Dataset/planner costs and a changed evaluation protocol prevent treating headline performance differences as matched evidence. No scientific run yet.
+
+## AB-03 — Execute the complete portable audit, preserve live-reproduction limits
+
+The pre-run contract selected all released Reacher outcomes and the existing NGC cost function. No model training/inference or physical rollout was launched. The full published control stack and 23.75 GB dataset were not assumed CPU-feasible or replaced by weaker settings.
+
+## AB-04 — Strong comparator and protocol-sensitive interpretation
+
+NGC main-protocol recorded success reaches 100% at offsets 50/100; offset 25 is tied within uncertainty. Do not infer a need for a new encoder. Main/rest/circular and original/recorded-velocity/raw-angle protocols remain separate. Source scrutiny found 297 episodes across 300 pairs per offset; retain the pair bootstrap and add an explicitly labeled episode-cluster sensitivity. No qualitative conclusion changes.
+
+## AB-05 — Mathematical progress without novelty inflation
+
+The inferred global-Lipschitz conjecture for NGC is false; an exact synthetic witness and published-code check show a discontinuity. A branch/anchor-margin local bound follows from standard metric analysis. The initial float32 agreement failure is retained and explained. Generic decision comparison is already supplied by AIS, Predictability D4 and contemporary calibration work. Real-query consequence is untested; no theorem/algorithm is promoted as original.
+
+## AB-06 — Review stop
+
+Keep control-relevant representations principal, certification supporting and acquisition conditional. Deliver the seven reports, mathematical provenance and all audit records. Recommend scientific review of one unchanged-baseline query-instrumentation measurement before further execution. No new architecture, method, benchmark alteration, public release or automatic branch.
+
+
+## AB1-01 — Accepted continuation and prospective fallback
+
+2026-12-02. Accept AB0 b43b2fcf7c94aebd08633f50233798f5df908283 and preserve R3B34d35994b2848376ce42bd73f1f55e43db662bef. User authorizes actual frozen-model queries, one worker/thread and additional 1,800 CPU seconds. Keep the existing branch. Reacher original graph/input access remains unresolved; do not infer GPU necessity. Select only the published LeWM TwoRoom fallback, first published pair/file order, before outcomes.
+
+## AB1-02 — Establish exact state replay and record CPU image limitation
+
+Source-preserving HDF5 byte ranges avoid full archives and lossy converted pixels. All 26 source physical states match. Exact RGB equality fails by at most one quantization level; retain the failure and a pre-planning CPU-port amendment, measure frozen-encoder differences and prohibit bitwise reproduction claims. This is an explicit development fidelity limit, not a benchmark noise change.
+
+## AB1-03 — Concrete decision mismatch and targeted component diagnosis
+
+One original300/30/30 solve produces9,000 candidates. Replay the four predeclared first-iteration candidates and returned mean. Returned18.025 px misses 16 px threshold; candidate 2 reaches 10.133 px. The same-sequence effective-action query reduces returned latent error 21.424→2.673, but rescoring the fixed subset still favors a failing candidate. Existing action-bounded CEM is prior art; no remedy is executed. Representation loss and NGC instability remain untested.
+
+## AB1-04 — Close the bounded investigation
+
+All 9,000 scores reconstruct from saved latents. Source-scaler arithmetic leaves terminal outcomes unchanged. Preserve the misnamed raw clipping-count field with an explicit correction, not overwritten evidence. Standard finite-subset bound is vacuous. Total 31.347004 scientific CPU seconds,11 runs including failures/plotting, one planner solve, no training/GPU. Recommend scientific review of action-interface conformance and matched established baselines; no automatic AB2, architecture or further theorem work. Private commit/push only remains after integrity checks.

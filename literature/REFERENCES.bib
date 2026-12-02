@@ -144,5 +144,180 @@
   title = {From Noisy Data to Feedback Controllers: Nonconservative Design via a Matrix S-Lemma},
   journal = {IEEE Transactions on Automatic Control}, year = {2022}, volume = {67}, number = {1}, pages = {162--175},
   doi = {10.1109/TAC.2020.3047577}, url = {https://doi.org/10.1109/TAC.2020.3047577},
-  note = {Identified proof dependency; full independent proof study remains pending}
+  note = {R1 identified dependency; R2A studies arXiv 2006.00870v2 dated 2020-12-09, reconstructing relevant matrix reductions while importing the scalar S-lemma}
+}
+
+@article{VanWaardeQMI2023,
+  author = {van Waarde, Henk J. and Camlibel, M. Kanat and Eising, Jaap and Trentelman, Harry L.},
+  title = {Quadratic Matrix Inequalities with Applications to Data-Based Control},
+  journal = {SIAM Journal on Control and Optimization}, year = {2023}, volume = {61}, number = {4}, pages = {2251--2281},
+  doi = {10.1137/22M1486807}, url = {https://arxiv.org/abs/2203.12959v3},
+  note = {Inspected v3, 2023-02-21; direct dependency of the no-Slater textbook certificate}
+}
+@misc{HuangFrobenius2026,
+  author = {Huang, Huayuan and Camlibel, M. Kanat and van Waarde, Henk J.},
+  title = {A New Noise Model for Data-driven Control: Generalized Frobenius Norm Bounds},
+  year = {2026}, eprint = {2606.28557}, archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2606.28557v1},
+  note = {Preprint v1, 2026-06-26; targeted R2A theoretical comparison only; not implemented}
+}
+
+@inproceedings{vanWaardeMesbahi2020Suboptimal,
+  author = {van Waarde, Henk J. and Mesbahi, Mehran},
+  title = {Data-driven parameterizations of suboptimal {LQR} and {H2} controllers},
+  booktitle = {IFAC World Congress},
+  year = {2020},
+  url = {https://arxiv.org/abs/1912.07671v2},
+  note = {Inspected arXiv v2, 2020-05-07; deduplicated with IFAC 2020 work}
+}
+@article{Ayaka2026InputDelays,
+  author = {Ayaka, Kohei and Namba, Takumi and Takaba, Kiyotsugu},
+  title = {Data-driven sub-optimal {LQ} regulator for linear systems with known input-delays based on informativity},
+  journal = {SICE Journal of Control, Measurement, and System Integration},
+  year = {2026},
+  doi = {10.1080/18824889.2026.2722719},
+  url = {https://arxiv.org/abs/2605.01880v1},
+  note = {Journal online 2026-09-15. Inspected preprint v1 proofs; final journal proof equivalence not fully verified}
+}
+@article{Dean2020SampleComplexity,
+  author = {Dean, Sarah and Mania, Horia and Matni, Nikolai and Recht, Benjamin and Tu, Stephen},
+  title = {On the Sample Complexity of the Linear Quadratic Regulator},
+  journal = {Foundations of Computational Mathematics},
+  year = {2020},
+  volume = {20},
+  number = {4},
+  pages = {633--679},
+  doi = {10.1007/s10208-019-09426-y},
+  url = {https://arxiv.org/abs/1710.01688v3},
+  note = {Inspected v3; distinguish unsquared H2 norm in Eq.3.11 from quadratic cost}
+}
+@article{LiuSeiler2024RobustRegret,
+  author = {Liu, Jietian and Seiler, Peter},
+  title = {Robust Regret Optimal Control},
+  journal = {International Journal of Robust and Nonlinear Control},
+  year = {2024},
+  doi = {10.1002/rnc.7209},
+  url = {https://arxiv.org/abs/2307.14297v5},
+  note = {Journal online 2024-01-11; inspected later arXiv v5, 2025-08-07}
+}
+@article{Martin2024UncertainRegret,
+  author = {Martin, Andrea and Furieri, Luca and Dörfler, Florian and Lygeros, John and Ferrari-Trecate, Giancarlo},
+  title = {Regret optimal control for uncertain stochastic systems},
+  journal = {European Journal of Control},
+  year = {2024},
+  url = {https://arxiv.org/abs/2304.14835v3},
+  note = {Inspected v3, 2024-07-03; publisher record S0947358024001110}
+}
+
+% R3A additions. Reading limits and exact PDF fingerprints: R3A_NOVELTY_AUDIT.md.
+@inproceedings{Fazel2018,
+ author={Fazel, Maryam and Ge, Rong and Kakade, Sham and Mesbahi, Mehran},
+ title={Global Convergence of Policy Gradient Methods for the Linear Quadratic Regulator},
+ booktitle={Proceedings of the 35th International Conference on Machine Learning},
+ series={Proceedings of Machine Learning Research},volume={80},pages={1467--1476},year={2018},
+ url={https://proceedings.mlr.press/v80/fazel18a.html}
+}
+@inproceedings{Mania2019,
+ author={Mania, Horia and Tu, Stephen and Recht, Benjamin},
+ title={Certainty Equivalence is Efficient for Linear Quadratic Control},
+ booktitle={Advances in Neural Information Processing Systems},volume={32},year={2019},
+ url={https://arxiv.org/abs/1902.07826v2},note={R3A reading version v2, 2019-06-24}
+}
+@inproceedings{Ziemann2021,
+ author={Ziemann, Ingvar and Sandberg, Henrik},
+ title={On Uninformative Optimal Policies in Adaptive LQR with Unknown B-Matrix},
+ booktitle={Proceedings of the 3rd Conference on Learning for Dynamics and Control},
+ series={Proceedings of Machine Learning Research},volume={144},pages={213--226},year={2021},
+ url={https://proceedings.mlr.press/v144/ziemann21a.html}
+}
+@misc{Liu2026ControllerIdentifiability,
+ author={Liu, Zhaobo},
+ title={Controller Identifiability: The Boundary between Logarithmic and Square-Root Local Minimax Regret in Structured Adaptive LQR},
+ year={2026},eprint={2609.37063},archivePrefix={arXiv},
+ url={https://arxiv.org/abs/2609.37063v1},note={Preprint v1, 2026-09-29; selected proofs read}
+}
+@inproceedings{Jongeneel2019,
+ author={Jongeneel, Wouter and Summers, Tyler and Mohajerin Esfahani, Peyman},
+ title={Robust Linear Quadratic Regulator: Exact Tractable Reformulation},
+ booktitle={2019 IEEE 58th Conference on Decision and Control},pages={6742--6747},year={2019},
+ doi={10.1109/CDC40024.2019.9028884},note={Published short version; extended proofs not independently checked}
+}
+@inproceedings{Watter2015,
+ author={Watter, Manuel and Springenberg, Jost Tobias and Boedecker, Joschka and Riedmiller, Martin},
+ title={Embed to Control: A Locally Linear Latent Dynamics Model for Control from Raw Images},
+ booktitle={Advances in Neural Information Processing Systems},volume={28},year={2015},
+ url={https://papers.nips.cc/paper_files/paper/2015/file/a1afc58c6ca9540d057299ec3016d726-Paper.pdf}
+}
+@inproceedings{Shu2020,
+ author={Shu, Rui and Nguyen, Tung and Chow, Yinlam and Pham, Tuan and Than, Khoat and Ghavamzadeh, Mohammad and Ermon, Stefano and Bui, Hung},
+ title={Predictive Coding for Locally-Linear Control},
+ booktitle={Proceedings of the 37th International Conference on Machine Learning},
+ series={Proceedings of Machine Learning Research},volume={119},pages={8862--8871},year={2020},
+ url={https://proceedings.mlr.press/v119/shu20a.html}
+}
+@inproceedings{Tian2023,
+ author={Tian, Yi and Zhang, Kaiqing and Tedrake, Russ and Sra, Suvrit},
+ title={Can Direct Latent Model Learning Solve Linear Quadratic Gaussian Control?},
+ booktitle={Proceedings of The 5th Annual Learning for Dynamics and Control Conference},
+ series={Proceedings of Machine Learning Research},volume={211},pages={51--63},year={2023},
+ url={https://proceedings.mlr.press/v211/tian23a.html},note={Published short version; full technical-report proof not reconstructed}
+}
+@misc{Tian2026PartII,
+ author={Tian, Yi and Zhang, Kaiqing and Tedrake, Russ and Sra, Suvrit},
+ title={Cost-Driven Representation Learning for Linear Quadratic Gaussian Control: Part II},
+ year={2026},eprint={2603.07437},archivePrefix={arXiv},
+ url={https://arxiv.org/abs/2603.07437v1},note={R3A abstract/version screen; ApplicationBridge reads Assumption 1, Theorem 1 and selected Section 4.6 proof. v1 2026-03-08; not all concentration lemmas reconstructed}
+}
+
+% ApplicationBridge: primary sources; exact reading depth in TARGETED_LITERATURE_REVIEW.md.
+@misc{Maes2026LeWM,
+ author={Maes, Lucas and Le Lidec, Quentin and Scieur, Damien and LeCun, Yann and Balestriero, Randall},
+ title={LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels},
+ year={2026}, eprint={2603.19312}, archivePrefix={arXiv},
+ url={https://arxiv.org/abs/2603.19312v1}, note={Versioned primary HTML and official source/config inspected; no training reproduction}
+}
+@misc{You2026NGC,
+ author={You, Zunzhi and Tao, Linwei and Xu, Siyu and Wang, Yunke and Xu, Chang},
+ title={Latent World Models Should Plan with Distances Along the Latent Manifold},
+ year={2026}, eprint={2610.25013}, archivePrefix={arXiv},
+ url={https://arxiv.org/abs/2610.25013v1}, note={Official Reacher outcome aggregation and selected cost-source arithmetic audited; not a fresh control reproduction}
+}
+@article{Subramanian2022AIS,
+ author={Subramanian, Jayakumar and Sinha, Amit and Seraj, Raihan and Mahajan, Aditya},
+ title={Approximate Information State for Approximate Planning and Reinforcement Learning in Partially Observed Systems},
+ journal={Journal of Machine Learning Research}, volume={23}, year={2022},
+ url={https://www.jmlr.org/papers/volume23/20-1165/20-1165.pdf}, note={Definition 7 and Theorem 9 with induction proof read}
+}
+@misc{Predictability2026,
+ title={A Control Theory of Predictability in Latent World Models}, year={2026},
+ eprint={2607.10362}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2607.10362v1},
+ note={Appendix F.6.2 Theorem D4(i)-(ii) and proof checked; remaining operator theory not independently validated}
+}
+@book{HeinonenSobolevMetric,
+ author={Heinonen, Juha and Koskela, Pekka and Shanmugalingam, Nageswari and Tyson, Jeremy T.},
+ title={Sobolev Spaces on Metric Measure Spaces: An Approach Based on Upper Gradients},
+ publisher={Cambridge University Press}, year={2015},
+ url={https://homepages.uc.edu/~shanmun/book.pdf}, note={Author-hosted text, Section 4.1 p.104, McShane-Whitney proof}
+}
+@misc{Mostafa2026Vacuity,
+ author={Mostafa, Mohsen}, title={The Vacuity Barrier: Conditional Lower Bounds and Measured Premises for Latent World Model Planning},
+ year={2026}, url={https://www.preprints.org/manuscript/202610.1780},
+ note={Preprint v1 posted 2026-10-20; Theorem 2 and Appendix B equation A18 read; no independent empirical validation}
+}
+@misc{Hu2026Sense,
+ author={Hu, Haidong}, title={The Sense Paradigm for World Models}, year={2026},
+ eprint={2611.19796}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2611.19796v1},
+ note={Method/Proposition 1 and experiment context screened; no source execution}
+}
+@inproceedings{Zhou2025DinoWM,
+ author={Zhou, Gaoyue and Pan, Hengkai and LeCun, Yann and Pinto, Lerrel},
+ title={DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning},
+ booktitle={Proceedings of the 42nd International Conference on Machine Learning},
+ series={Proceedings of Machine Learning Research},volume={267},pages={79115--79135},year={2025},
+ url={https://proceedings.mlr.press/v267/zhou25t.html},note={Method/benchmark screen only in ApplicationBridge}
+}
+@misc{Tao2009RadonNikodym,
+ author={Tao, Terence},title={245B, notes 1: Signed measures and the Radon-Nikodym-Lebesgue theorem},
+ year={2009},url={https://terrytao.wordpress.com/2009/01/04/245b-notes-1-signed-measures-and-the-radon-nikodym-lebesgue-theorem/},
+ note={Corollary 1 and absolute-continuity definition; primary author lecture notes}
 }

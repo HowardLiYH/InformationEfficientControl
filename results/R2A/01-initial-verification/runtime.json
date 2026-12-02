@@ -1,0 +1,25 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "cvxpy": "1.7.5",
+  "installed_solvers": [
+    "CLARABEL",
+    "OSQP",
+    "SCIPY",
+    "SCS"
+  ],
+  "threadpools": [],
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "workers": 1,
+  "sampling": "No compatible-plant sampling used as evidence.",
+  "thread_observation_limit": "threadpoolctl may not expose Apple Accelerate; environment limits are additionally set before imports. Clarabel explicitly max_threads=1."
+}
