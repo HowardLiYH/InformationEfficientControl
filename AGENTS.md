@@ -1,3 +1,9 @@
+# Current phase: DAC2 authorized
+
+The user authorizes actual fitting and native-goal evaluation under governance/DAC2_AUTHORIZATION.md and research/DAC2/EXPERIMENTAL_CONTRACT.md. This supersedes DAC1's stop for this bounded phase only; the failed gate remains historical evidence. No new headroom gate. Additional1,800 scientific CPU seconds, one worker/thread,5-GiB reserve. Preserve DAC1 code/results; import unchanged calibration/runtime components. Fit8 development contexts, calibrate9 reserved contexts, freeze before two reserved evaluation episodes; prioritize complete four-method closed-loop comparisons. Private-main commit/push authorized without pre-push inspection.
+
+## Preserved DAC1 stop
+
 # Current phase: DAC1 complete; scientific execution stopped
 
 Read research/DAC1/SCIENTIFIC_REPORT.md. The frozen8-context proxy gate failed; native-error means improved slightly and the proxy is not a native goal distance.19 retained runs,398.814955/1,800 scientific CPU seconds. Conditional fitting and evaluation remain unexecuted. Only integrity/documentation/private-main commit/push and scientific review remain authorized. Do not launch a revised gate, more contexts, training, architecture changes or another application from unused budget. Preserve all prior evidence. User-authorized direct private-main delivery requires no pre-push inspection.

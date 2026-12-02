@@ -4,7 +4,13 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. The current question is whether learned representations retain information needed for downstream control, and whether the predictor and planner use that information reliably. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Current result — DAC1 PushT calibration gate complete
+## Active investigation — DAC2 actual prototype evaluation
+
+DAC1 is accepted at `a82e981159e5e5e94bcf3ed236f8b135b30b32b0`. The user now authorizes fitting the unchanged inexpensive calibration prototype without another oracle gate. Use the eight existing development contexts, nine reserved calibration contexts and two reserved evaluation episodes. Native full-episode success is primary; normalized goal margin, position and angle supplement it. The workload proxy remains secondary.
+
+[DAC2 authorization](governance/DAC2_AUTHORIZATION.md) · [prospective contract](research/DAC2/EXPERIMENTAL_CONTRACT.md) · [progress](research/DAC2/PROGRESS.md). The additional1,800-CPU-second allowance prioritizes complete four-method closed-loop comparisons. No world-model retraining or novelty claim.
+
+## Accepted result — DAC1 PushT calibration gate complete
 
 **Do not advance the current prototype yet.** On eight prespecified PushT offset-100 contexts, replacing predicted NGC costs with realized costs improved the published physical proxy in only **1/8** cases and worsened its mean from **191.57 to 197.75 px**. No shortlisted plan achieved native success within its 25-step diagnostic replay. The frozen fitting gate failed.
 

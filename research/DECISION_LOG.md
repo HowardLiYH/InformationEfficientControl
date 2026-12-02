@@ -1,3 +1,9 @@
+# DAC2 entry — 2026-12-02
+
+Accept DAC1 at a82e981159e5e5e94bcf3ed236f8b135b30b32b0. Separately authorize fitting unchanged pointwise/centered-relative ridge, nine-context max-score calibration and actual native-goal evaluation on reserved pairs17/18. No new headroom gate or target redesign. Freeze M and all evaluation definitions before new outcomes; freeze fitted artifacts before evaluation. Preserve the failed proxy gate. Prioritize complete four-method comparisons under1,800 additional CPU seconds.
+
+## Preserved decision log
+
 # AB4 decisions
 
 - AB4-01 (2026-12-02): accept AB3. Audit fixed pairs0/5 seed42 independently; no offset 25 enlargement.

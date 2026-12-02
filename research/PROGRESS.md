@@ -1,3 +1,9 @@
+# DAC2 active
+
+See [the DAC2 checklist](DAC2/PROGRESS.md). The new authorization permits actual fitting and two complete four-method native-goal evaluation cells; it does not retrospectively pass DAC1's failed gate.
+
+## Preserved DAC1 progress
+
 # DAC1 complete for scientific review
 
 - [x] Accept AB4 and close TwoRoom; preserve historical evidence.
