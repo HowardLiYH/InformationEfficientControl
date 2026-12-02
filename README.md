@@ -4,11 +4,25 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Active LGP3 — recipe-disjoint case validation
+## Completed LGP3 — validation outside the prior-fitting range
 
-Accept LGP2 at381de8ba48ecc0dcbdc4605c5b9aae962523aff9. Run the unchanged P0/P1/P2 controllers on prospectively fixed original PushT pairs93–95, planner seed42, within a new1800-CPU-second budget. These source episodes are outside the published prior-gradient-fitting range but inside its validation range; checkpoint selection and full-dataset action normalization prevent a certified independence claim. Preserve weights, NGC, CEM, history and native task. Prior diagnostic tensors are copied prospectively without changing deployed semantics.
+**All nine controller episodes are complete. Mean-only guidance retains a selective efficiency benefit, but native-success superiority did not replicate.** P0/P1/P2 succeed2/3,2/3,1/3. Cases are outside the published prior-gradient-fitting range but inside its validation range; they are not certified training holdouts.
 
-[Contract](research/LGP3/EXPERIMENTAL_CONTRACT.md) · [checklist](research/LGP3/PROGRESS.md) · [split/provenance verification](literature/LGP3_TARGETED_VERIFICATION.md). Complete all three cells continuously, then return for review. Stage6 remains conditional and unimplemented; no new scoring model or training is authorized.
+| Controller | Pair93 | Pair94 first hit | Pair95 first hit | Native success |
+|---|---|---:|---:|---:|
+| P0: unguided NGC-best | Fail | 135 | 24 | 2/3 |
+| P1: PRISM mean initialization | Fail | 25 | 47 | 2/3 |
+| P2: PRISM Gaussian fusion | Fail | Fail | 49 | 1/3 |
+
+Fusion improves pair93's terminal margin to2.511 versus4.901/5.379, without reaching success. Mean-only discovers eight successful initial candidates on pair94; on pair95, guidance reduces available hits and mean-only misses an available hit before later succeeding. No settings were tuned.
+
+Scientific CPU **835.784563 /1,800 seconds**, eight successful runs, one worker/thread and storage reserve maintained. All44 CEM recurrences and executed prefixes pass independent checks. Prior diagnostics are prospectively immutable and agree with the original head; LGP2 and all earlier evidence remain unchanged.
+
+**Decision:** retain unguided and mean-guided NGC as principal baselines, preserve fusion as an informative alternative, and review the specific proposal-availability versus ranking tradeoff before selecting a new contribution. No new scoring model, retraining, architecture or stage6 was launched. This validation cycle is complete; unused CPU does not authorize another experiment.
+
+[Scientific report](research/LGP3/SCIENTIFIC_REPORT.md) · [complete results](research/LGP3/RESULTS.md) · [focused contribution assessment](research/LGP3/CONTRIBUTION_ASSESSMENT.md) · [source/split verification](literature/LGP3_TARGETED_VERIFICATION.md) · [checklist](research/LGP3/PROGRESS.md) · [integrity](results/LGP3/FINAL_INTEGRITY.json).
+
+The six-stage roadmap remains stages1–4 complete, stage5 evaluated through LGP2/LGP3, stage6 conditional and unimplemented. The evaluated architecture below is unchanged except immutable ownership of prior diagnostic tensors. All following phase statements are preserved historical records.
 
 ## Completed stage 5 — PRISM-guided candidate generation
 

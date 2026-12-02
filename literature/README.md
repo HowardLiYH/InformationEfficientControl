@@ -1,3 +1,9 @@
+# LGP3 completed verification
+
+[Primary split/model-selection source register and final claim classification](LGP3_TARGETED_VERIFICATION.md) · [scientific report](../research/LGP3/SCIENTIFIC_REPORT.md). Selective efficiency benefit remains; uniform or native-success superiority and certified holdout generalization do not follow. No novel theorem or algorithm claim.
+
+## Preserved prior registers
+
 # LGP3 targeted split verification
 
 [Primary-source fitting, validation and checkpoint-selection audit](LGP3_TARGETED_VERIFICATION.md). No new theorem or algorithm claim.

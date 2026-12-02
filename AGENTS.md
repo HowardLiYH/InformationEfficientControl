@@ -1,3 +1,9 @@
+# LGP3 complete — scientific review boundary
+
+All nine fixed pairs93–95 P0/P1/P2 episodes complete. Successes2/3,2/3,1/3: mean-only improves pair94 first hit135→25 but guided methods are slower on pair95. Eight successful runs use835.784563 /1800 scientific CPU seconds. Independent audit passes44 recurrences, immutable prior-head diagnostics and all execution prefixes; prior evidence is unchanged. Read research/LGP3/SCIENTIFIC_REPORT.md and CONTRIBUTION_ASSESSMENT.md. Recipe-disjoint gradient fitting is not certified training independence: these episodes overlap published validation/checkpoint selection and full-data scaler exposure. Only final administrative integrity, documentation and authorized private-main delivery remain. Return for scientific review; no extra cases/seeds, tuning, new score, retraining, stage6 or new algorithm follows from unused CPU. Preserve both guided configurations and all historical records.
+
+## Preserved LGP3 authorization
+
 # LGP3 authorized — continuous independent-case validation
 
 Read governance/LGP3_AUTHORIZATION.md and research/LGP3/EXPERIMENTAL_CONTRACT.md. The user accepts LGP2 and authorizes three unchanged controllers on fixed pairs93–95/seed42, a separate1800-scientific-CPU-second budget, one worker/thread and5-GiB reserve. Correct diagnostic tensor ownership prospectively, verify semantic regression, then complete all nine episodes continuously. Recipe-disjoint from gradient fitting is not a certified training holdout: cases overlap validation/checkpoint selection and full-data normalization. No scoring-model change, tuning, training, stage6 or extra cases. Preserve all historical evidence and push authorized work directly to private main.

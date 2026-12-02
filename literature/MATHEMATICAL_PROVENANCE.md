@@ -1,3 +1,9 @@
+# LGP3 final classification
+
+Established: source Gaussian product and tensor-copy semantics. Verified implementation specialization: immutable diagnostics preserve old deployment and all44 new searches. Descriptive empirical result: selective mean-guidance efficiency benefit, no higher native-success count (2/3,2/3,1/3). Elementary diagnostic definition: maximum native-hit indicator over an inspected finite candidate set and its difference from selected hit; no novelty or reachable-set guarantee. Unresolved: separate effects of initial mean, width, later refits and scoring error; no original theorem or algorithm is promoted. [Full source/status register](LGP3_TARGETED_VERIFICATION.md) · [focused assessment](../research/LGP3/CONTRIBUTION_ASSESSMENT.md).
+
+## Preserved verification and prior provenance
+
 # LGP3 verification provenance
 
 No new lemma, theorem or optimizer is proposed. Gaussian initialization remains the established LGP2-M1 specialization. LGP3 tests whether its observed controller benefits persist on source episodes outside the published prior-gradient-fitting range. The diagnostic tensor-copy change is an implementation ownership fix; equality of all initial distributions and all9000 old-case P1 samples/scores, final mean, shortlist/selection and RNG is independently verified in [run02](../results/LGP3/02-immutable-prior-regression/audit.json). No novel numerical technique or universal guarantee is inferred from that fixture. [Split and model-selection primary-source audit](LGP3_TARGETED_VERIFICATION.md).

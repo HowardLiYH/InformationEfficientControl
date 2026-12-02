@@ -1,3 +1,9 @@
+# Current decision — LGP3 complete; selective benefit, no success superiority
+
+P0/P1/P2 successes2/3,2/3,1/3. Mean-only improves pair94 efficiency but both guided methods are slower on pair95; fusion improves unsuccessful pair93 margins while failing pair94. Retain P0/P1 as principal baselines and P2 as an informative alternative. Review the precise proposal-availability versus ranking tradeoff before any new contribution; neither a novel algorithm nor stage6 is justified yet. No automatic further campaign. [Report](research/LGP3/SCIENTIFIC_REPORT.md) · [focused assessment](research/LGP3/CONTRIBUTION_ASSESSMENT.md).
+
+## Preserved earlier decisions
+
 # Current decision — execute fixed LGP3 validation
 
 Run P0/P1/P2 unchanged on pairs93–95 after access and provenance checks. Keep recipe-fitting disjointness separate from validation/model-selection independence. No outcome-driven tuning or stage6. [Contract](research/LGP3/EXPERIMENTAL_CONTRACT.md).

@@ -1,3 +1,9 @@
+# Completed progress — LGP3
+
+Nine actual episodes, independent verification and scientific assessment complete; P0/P1/P2 successes2/3,2/3,1/3. Scientific CPU835.784563 /1800 seconds, eight successful runs. [Checklist](LGP3/PROGRESS.md) · [report](LGP3/SCIENTIFIC_REPORT.md). Return for review. No stage6, new scoring model or automatic next experiment.
+
+## Preserved earlier progress
+
 # Active progress — LGP3
 
 [Checklist](LGP3/PROGRESS.md): verify access/alias fix, freeze cases, complete nine actual episodes, audit and report under one new1800-CPU-second cap.

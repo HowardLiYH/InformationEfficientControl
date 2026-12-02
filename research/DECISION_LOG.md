@@ -1,3 +1,15 @@
+# LGP3-05 — final evidence and decision
+
+All three cells complete: P0/P1/P2 successes2/3,2/3,1/3. Mean-only reduces pair94 first hit135→25 and path1954.7→430.1; both guided methods are slower on pair95. Fusion's improved pair93 margin does not reach success, and fusion fails pair94. Thus a selective efficiency benefit persists outside published gradient fitting, while native-success superiority does not replicate. Validation/model-selection and normalization exposure remain explicit.
+
+Independent audit passes all44 CEM recurrences,20,537 native-state checks, immutable prior outputs and executed prefixes. No retrospective correction or failed run occurred. Eight runs used835.784563 /1800 seconds. Preserve12,536 earlier evidence blobs. Retain P0/P1 as principal baselines and P2 as an informative alternative; review the focused availability-versus-ranking question, without promoting a new algorithm or starting stage6. [Report](LGP3/SCIENTIFIC_REPORT.md) · [assessment](LGP3/CONTRIBUTION_ASSESSMENT.md).
+
+## Preserved execution log
+
+# LGP3-04 — second fixed cell complete
+
+Pair94: P0 succeeds at135 actions; P1 at25 with shorter path; P2 fails at200. Evidence of a mean-guidance efficiency benefit outside the recipe-fitting range, alongside a fusion failure. No aggregate conclusion or tuning before pair95; cumulative CPU746.872244 /1800 seconds.
+
 # LGP3-03 — first fixed cell complete
 
 Pair93: all three native failures; fusion improves terminal/minimum margin, mean-only does not. Preserve mixed outcome without changing any settings; proceed continuously to pairs94/95. Cumulative CPU463.353258 /1800 seconds.

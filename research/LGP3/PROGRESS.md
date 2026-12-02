@@ -1,14 +1,15 @@
-# LGP3 progress
+# LGP3 progress — complete for scientific review
 
-- [x] Record user-prespecified pairs93–95/seed42 and unchanged controller contract.
-- [x] Verify source pair identities, graph exclusions and published split/validation influence.
-- [x] Retrieve bounded source observations and verify their hashes.
-- [x] Verify immutable diagnostics and exact old-case controller regression.
-- [x] Freeze deployment contract before new outcomes.
-- [ ] Complete all nine actual controller episodes.
-- [ ] Analyze independent-case outcomes and residual mechanisms.
-- [ ] Complete independent audit, preservation check, report and private-main delivery.
+- [x] Verify user-prespecified original pairs93–95/seed42 and existing graph exclusions.
+- [x] Verify published gradient-fitting split, validation checkpoint selection and full-data normalization caveats.
+- [x] Retrieve only six source input frames with bounded range access and hashes.
+- [x] Preserve immutable diagnostic tensors; reproduce old P1 all9000 samples/scores, final mean, shortlist and RNG exactly.
+- [x] Freeze contract, selected inputs and53 scientific files before new outcomes.
+- [x] Complete all nine actual episodes continuously: P0/P1/P2 successes2/3,2/3,1/3.
+- [x] Analyze candidate availability, selection regret, native outcomes, timing and limitations.
+- [x] Independently verify44 complete CEM recurrences, immutable prior means, native states and execution prefixes.
+- [x] Preserve12,536 earlier evidence blobs and verify268 copied source hashes.
+- [x] Prepare report, figure, focused contribution assessment and direct private-main delivery.
+- [ ] Scientific review by the user.
 
-One1800-CPU-second phase, one worker/thread,5-GiB reserve. No stage6, new scorer or retraining.
-
-Pair93 complete: P0/P1/P2 all miss native success; terminal M4.901/5.379/2.511. Cumulative scientific CPU463.353258 seconds before pair94. All three fixed cells remain in scope; no tuning or case replacement.
+Eight successful resolved runs, scientific CPU835.784563 /1800 seconds; one worker/thread and5-GiB reserve maintained. No model fitting, new scorer or stage6. [Report](SCIENTIFIC_REPORT.md) · [results](RESULTS.md) · [contribution assessment](CONTRIBUTION_ASSESSMENT.md). Scientific execution stops here.

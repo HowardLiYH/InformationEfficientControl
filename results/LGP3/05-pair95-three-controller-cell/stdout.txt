@@ -1,0 +1,13 @@
+CEM solve time: 14.4330 seconds
+REPLAN 95 P0 0 success True steps 24 cpu 14.631
+EPISODE {"pair": 95, "method": "P0", "success": true, "first_hit_time": 24, "steps": 24, "terminal_margin": 0.9674037706669887, "minimum_margin": 0.9674037706669887, "position_error": 19.348075413339775, "angle_error": 0.06531932322918355, "pusher_path_length": 290.94097470500344, "cpu_seconds": 14.641021, "deployed_model_scoring_sequences": 9001, "evaluator_extra_model_scoring_sequences": 1, "prior_head_inferences": 1, "deployed_prior_head_inferences": 0, "deployed_selection_uses_simulator": false}
+CEM solve time: 14.8387 seconds
+REPLAN 95 P1 0 success False steps 25 cpu 14.79
+CEM solve time: 17.8124 seconds
+REPLAN 95 P1 1 success True steps 47 cpu 17.736
+EPISODE {"pair": 95, "method": "P1", "success": true, "first_hit_time": 47, "steps": 47, "terminal_margin": 0.9828966777305727, "minimum_margin": 0.9828966777305727, "position_error": 19.657933554611454, "angle_error": 0.1342082821477142, "pusher_path_length": 476.3510721095632, "cpu_seconds": 32.536183, "deployed_model_scoring_sequences": 18002, "evaluator_extra_model_scoring_sequences": 2, "prior_head_inferences": 2, "deployed_prior_head_inferences": 2, "deployed_selection_uses_simulator": false}
+CEM solve time: 14.8542 seconds
+REPLAN 95 P2 0 success False steps 25 cpu 14.946
+CEM solve time: 20.8114 seconds
+REPLAN 95 P2 1 success True steps 49 cpu 19.07
+EPISODE {"pair": 95, "method": "P2", "success": true, "first_hit_time": 49, "steps": 49, "terminal_margin": 0.8744054300281554, "minimum_margin": 0.8744054300281554, "position_error": 17.48810860056311, "angle_error": 0.22362095785702607, "pusher_path_length": 376.8595252814625, "cpu_seconds": 34.026103, "deployed_model_scoring_sequences": 18002, "evaluator_extra_model_scoring_sequences": 2, "prior_head_inferences": 2, "deployed_prior_head_inferences": 2, "deployed_selection_uses_simulator": false}
