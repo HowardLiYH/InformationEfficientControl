@@ -1,0 +1,11 @@
+QUERY prefix-U 0 action 100 success None cpu 19.304
+QUERY prefix-U 1 action 125 success None cpu 35.704
+QUERY prefix-U 2 action 150 success None cpu 51.364
+QUERY prefix-U 3 action 175 success None cpu 67.166
+QUERY prefix-U 4 action 200 success None cpu 83.534
+QUERY prefix-G 0 action 100 success None cpu 15.887
+QUERY prefix-G 1 action 125 success None cpu 31.73
+QUERY prefix-G 2 action 150 success None cpu 47.427
+QUERY prefix-G 3 action 175 success None cpu 63.052
+QUERY prefix-G 4 action 200 success None cpu 78.814
+JOB_DONE e12529-Q-GW-9000 {"policy": "GW", "seed": 9000, "outcomes": {"U": {"selector": "P", "context": "e12529", "mode": "U", "seed": 9000, "horizon": 25, "prefix": 25, "budget_mode": "query", "objective": "GW", "budget_override": null, "history_sha": "86d2f8134e46fc4afb678b25936ce3bae220bfa7204539411a2114c8f48129a1", "prefix_sha": "abef8554de8348c43f791e9e7dca7ea968f6e2ec05cca2151aaa534f1e47c086", "starting_action": 50, "fixed_prefix_actions": 25, "native_success": false, "first_hit": null, "actions": 200, "queries": 5, "terminal_margin": 4.190726083111283, "minimum_margin": 2.827901086715815, "minimum_margin_from_context": 3.2408030106805428, "minimum_margin_after_prefix": 3.4080001004905762, "sequence_scores": 45005, "future_latent_transitions": 225025, "physics_candidate_actions": 0, "cpu_seconds": 83.58074400000002, "attempt_cpu_seconds": 83.580753, "path": "results/IntegratedStudyCampaign/tasks/e12529-Q-GW-9000/prefix-U", "canonical": "U"}, "G": {"selector": "P", "context": "e12529", "mode": "U", "seed": 9000, "horizon": 25, "prefix": 25, "budget_mode": "query", "objective": "GW", "budget_override": null, "history_sha": "86d2f8134e46fc4afb678b25936ce3bae220bfa7204539411a2114c8f48129a1", "prefix_sha":

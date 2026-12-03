@@ -1,0 +1,17 @@
+QUERY prefix-U 0 action 50 success None cpu 16.079
+QUERY prefix-U 1 action 75 success 75 cpu 31.98
+QUERY prefix-G 0 action 50 success None cpu 16.683
+QUERY prefix-G 1 action 75 success None cpu 32.542
+QUERY prefix-G 2 action 100 success None cpu 48.343
+QUERY prefix-G 3 action 125 success None cpu 64.199
+QUERY prefix-G 4 action 150 success None cpu 79.926
+QUERY prefix-G 5 action 175 success None cpu 95.511
+QUERY prefix-G 6 action 200 success None cpu 111.141
+QUERY prefix-E 0 action 50 success None cpu 15.806
+QUERY prefix-E 1 action 75 success None cpu 31.468
+QUERY prefix-E 2 action 100 success None cpu 47.051
+QUERY prefix-E 3 action 125 success None cpu 62.7
+QUERY prefix-E 4 action 150 success None cpu 78.261
+QUERY prefix-E 5 action 175 success None cpu 94.107
+QUERY prefix-E 6 action 200 success None cpu 109.911
+JOB_DONE e14659-Q-G-9000 {"policy": "G", "seed": 9000, "outcomes": {"U": {"selector": "P", "context": "e14659", "mode": "G", "seed": 9000, "horizon": 25, "prefix": 25, "budget_mode": "query", "objective": "P", "budget_override": null, "history_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "prefix_sha": "dd484cf8945c543904a41ce8159b6e0d11774e11efd4a308575c71e19237086f", "starting_action": 0, "fixed_prefix_actions": 25, "native_success": true, "first_hit": 75, "actions": 75, "queries": 2, "terminal_margin": 0.70212230959254, "minimum_margin": 0.70212230959254, "minimum_margin_from_context": 0.70212230959254, "minimum_margin_after_prefix": 0.70212230959254, "sequence_scores": 18002, "future_latent_transitions": 90010, "physics_candidate_actions": 0, "cpu_seconds": 31.994685000000004, "attempt_cpu_seconds": 31.994689, "path": "results/IntegratedStudyCampaign/tasks/e14659-Q-G-9000/prefix-U", "canonical": "U"}, "G": {"selector": "P", "context": "e14659", "mode": "G", "seed": 9000, "horizon": 25, "prefix": 25, "budget_mode": "query", "objective": "P", "budget_override": null, "history_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "prefix_sha": "af9f553f2b2f6

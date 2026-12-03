@@ -1,0 +1,22 @@
+QUERY prefix-U 0 action 50 success None cpu 15.87
+QUERY prefix-U 1 action 75 success None cpu 31.459
+QUERY prefix-U 2 action 100 success None cpu 47.077
+QUERY prefix-U 3 action 125 success None cpu 62.841
+QUERY prefix-U 4 action 150 success None cpu 78.595
+QUERY prefix-U 5 action 175 success None cpu 94.109
+QUERY prefix-U 6 action 200 success None cpu 109.816
+QUERY prefix-G 0 action 50 success None cpu 15.896
+QUERY prefix-G 1 action 75 success None cpu 31.546
+QUERY prefix-G 2 action 100 success None cpu 47.142
+QUERY prefix-G 3 action 125 success None cpu 62.749
+QUERY prefix-G 4 action 150 success None cpu 78.298
+QUERY prefix-G 5 action 175 success None cpu 94.104
+QUERY prefix-G 6 action 200 success None cpu 109.661
+QUERY prefix-J 0 action 50 success None cpu 15.6
+QUERY prefix-J 1 action 75 success None cpu 31.281
+QUERY prefix-J 2 action 100 success None cpu 47.08
+QUERY prefix-J 3 action 125 success None cpu 62.712
+QUERY prefix-J 4 action 150 success None cpu 78.207
+QUERY prefix-J 5 action 175 success None cpu 94.18
+QUERY prefix-J 6 action 200 success None cpu 109.818
+JOB_DONE e8830-Q-U-9000 {"policy": "U", "seed": 9000, "outcomes": {"U": {"selector": "P", "context": "e8830", "mode": "U", "seed": 9000, "horizon": 25, "prefix": 25, "budget_mode": "query", "objective": "P", "budget_override": null, "history_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "prefix_sha": "38603715883ec1b387f1fcec1428c7aa6d34ab36667f4d4e3d5d2ffa6741a654", "starting_action": 0, "fixed_prefix_actions": 25, "native_success": false, "first_hit": null, "actions": 200, "queries": 7, "terminal_margin": 8.486934131128741, "minimum_margin": 5.399723177857853, "minimum_margin_from_context": 5.399723177857853, "minimum_margin_after_prefix": 5.399723177857853, "sequence_scores": 63007, "future_latent_transitions": 315035, "physics_candidate_actions": 0, "cpu_seconds": 109.86166500000002, "attempt_cpu_seconds": 109.861678, "path": "results/IntegratedStudyCampaign/tasks/e8830-Q-U-9000/prefix-U", "canonical": "U"}, "G": {"selector": "P", "context": "e8830", "mode": "U", "seed": 9000, "horizon": 25, "prefix": 25, "budget_mode": "query", "objective": "P", "budget_override": null, "history_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "prefix_sha": "2491d7
