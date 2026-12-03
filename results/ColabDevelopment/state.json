@@ -1,5 +1,5 @@
 {
-  "billed_dev_cpu_seconds": 500.8913754409999,
+  "billed_dev_cpu_seconds": 504.2278793229999,
   "completed": [
     "fixed-input"
   ],
@@ -86,6 +86,17 @@
       "peak_rss_bytes": 2602700800,
       "peak_vram_bytes": 272299008,
       "wall_seconds": 5.626107346000026
+    },
+    {
+      "cpu_seconds": 3.3365038820000095,
+      "epoch": 1796329601.7322402,
+      "free_bytes": 252343222272,
+      "gpu_stream_seconds": 2.2592250785827606,
+      "job": "U-interrupted",
+      "owner": "a834017a-e9eb-4773-b25d-14099b2fcdfd",
+      "peak_rss_bytes": 2611126272,
+      "peak_vram_bytes": 272299008,
+      "wall_seconds": 5.365065235999964
     }
   ],
   "environments": [
@@ -203,9 +214,9 @@
   ],
   "files": {
     "jobs/U-interrupted/cold-restart.json": "1075e6ae301494a01178acbc441305b176654f5cd24a9358f12c0f49ef60d606",
-    "jobs/U-interrupted/contact-replay.pkl": "a75b8313bf7526c0ee0e87e6eae347a26e8788c651b4de6e5d98b9d878049248",
-    "jobs/U-interrupted/episode-journal.pkl": "6b3c1f00f966a9c01bd63025d42521de9d64c74abc6ef8fe45dd7b46c4ca37ba",
-    "jobs/U-interrupted/global-rng.pkl": "04ab4d083ee5f267801a86e0af02fce69f0cbb5513ac823d776ed9ec1badea86",
+    "jobs/U-interrupted/contact-replay.pkl": "d937693219c50cd3fa028f34f0a5167aeb5ed3006a341f2820f2844b4c211ea3",
+    "jobs/U-interrupted/episode-journal.pkl": "e0cbf2c35e853fcc47a704790ad750276be50992a6195e353aa19abaab0649eb",
+    "jobs/U-interrupted/global-rng.pkl": "687aec72ffa5a611c44af1d6d57fd1eb0e9207558f81c143a6f7681d91e19753",
     "jobs/U-interrupted/q00/COMPLETE.json": "cb4a3149587c4547b0e87e1257e803938d68fd900ffb513ae966ba2ae4fffbf6",
     "jobs/U-interrupted/q00/search.json": "8074d4e98d4c7b2184447f6b9c1ec95d4b7c18713ba264e2ebc8893b3a822791",
     "jobs/U-interrupted/q00/search.npz": "330d316e9864414d1849c6ca3ffbce910b952fe2091858b04c800372256aff9a",
@@ -230,6 +241,10 @@
     "jobs/U-interrupted/q05/search.json": "c07bbe4f7928366695b545c6a73bde97d7c777364f7a8acd4bae051c5d15cbf4",
     "jobs/U-interrupted/q05/search.npz": "50249bb52bde1c8c46ae0308cf45d1abdd481b6b60cf93a2a1e7abd675ed896d",
     "jobs/U-interrupted/q05/shortlist.npz": "ef4e9fbebc1c711cfa2f2eba917d70f6a8652480a06738370c4692176409b2fa",
+    "jobs/U-interrupted/q06/COMPLETE.json": "6746c1a2a477d79bb05a6a96af9f42e146120fed3a708e702d5357438ff93400",
+    "jobs/U-interrupted/q06/search.json": "ca080582fb1772ee9cc490b56db37b0b9bf2ba693789174f423a69a516556816",
+    "jobs/U-interrupted/q06/search.npz": "9e9a3a5a332640a14e900b949902151eb1813c755bd808f5d255ee75cf7534ca",
+    "jobs/U-interrupted/q06/shortlist.npz": "224bb383ee406e371de0e308c37ed6576edd94ba04c29b71ff832b0951382137",
     "jobs/fixed-input/check.json": "e61029c37c2bf306f18c1bf23b1213e086d7a40d5ff02c217b18c371c08d639b",
     "jobs/fixed-input/global-rng.pkl": "5ee284f6d07243ceec5c92bfad1245fbb7913460561a2fd07dc3434ba8078c79"
   },
