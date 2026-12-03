@@ -1,5 +1,5 @@
 {
-  "billed_dev_cpu_seconds": 552.900338061,
+  "billed_dev_cpu_seconds": 556.336482676,
   "completed": [
     "fixed-input",
     "U-interrupted",
@@ -275,6 +275,17 @@
       "peak_rss_bytes": 2653962240,
       "peak_vram_bytes": 272299008,
       "wall_seconds": 5.431787428999996
+    },
+    {
+      "cpu_seconds": 3.4361446150000035,
+      "epoch": 1796329687.709281,
+      "free_bytes": 252338954240,
+      "gpu_stream_seconds": 2.348601135253908,
+      "job": "G",
+      "owner": "a834017a-e9eb-4773-b25d-14099b2fcdfd",
+      "peak_rss_bytes": 2654052352,
+      "peak_vram_bytes": 272299008,
+      "wall_seconds": 5.398511742999972
     }
   ],
   "environments": [
@@ -391,9 +402,9 @@
     }
   ],
   "files": {
-    "jobs/G/contact-replay.pkl": "14a608a2b8f2a138d71201b4476ae8fd602b1b82045e01aa43873a6f6f5525a9",
-    "jobs/G/episode-journal.pkl": "40e734ec08ea9e90cb72ba9457d52924d4790c0a3452d6987f3fb4a4fee59fac",
-    "jobs/G/global-rng.pkl": "38b6b9dc3df4db3bfc5276ed2d518d49dca9793a03a7a41a2f0b0c17ac783d0e",
+    "jobs/G/contact-replay.pkl": "c41e2550f57c72c2559dd66612a850beced5d168973e0b016434eccc115b6450",
+    "jobs/G/episode-journal.pkl": "b566a3b4076563819b99cec7bcf181a20336fa8f23573e4c6f5623ba449be8b9",
+    "jobs/G/global-rng.pkl": "08875d020fad3d150416aaab9c1e78f832d7b0a84256dec6006e11fbd42bcb68",
     "jobs/G/q00/COMPLETE.json": "760d580054780100594e428f32dab5a558c457884db177da88c22cd64ddba73d",
     "jobs/G/q00/prior.npz": "f2e9670f19285331bed2936ecc7573f89f9a93ec8d2de1725821a823d5ba6d14",
     "jobs/G/q00/search.json": "3d884ba808593921792357343e4afdecd34a88b3bb7910577a67089a50401b2a",
@@ -419,6 +430,11 @@
     "jobs/G/q04/search.json": "92c43fb474585cc48d9068cbd0237d1caeb7dc95ee672e93b0f1fea8c63de73e",
     "jobs/G/q04/search.npz": "52381358f7459ef96481df8afbfc71b6e5309cb3c6d30bf868c917ea32ba538b",
     "jobs/G/q04/shortlist.npz": "0663596b39fc23dbad7dfdbd226cfd6f23990b7b3b8bce87a98dc2dbb18dc5b9",
+    "jobs/G/q05/COMPLETE.json": "c34b29a1ddae88c70e6f9b95fa169c327e3eef91cfe7ff5d5aaf5b55bbc1ae2a",
+    "jobs/G/q05/prior.npz": "cdd87a20293b4c501393eaf4a9e139450b4a17c1d418da004f2a95bd6ebedf7e",
+    "jobs/G/q05/search.json": "6e293a9af5d0d05aa491ebda761464b61872273d16976ee1612a0eabb0b97844",
+    "jobs/G/q05/search.npz": "4bf8e47126990d42383e83d7621c03b53fb40bcf6a479fa43a11e63ad92bc1e5",
+    "jobs/G/q05/shortlist.npz": "2421041091deaea00f0bcfc9a7cf5529fd4c79c086a681b89c093aba7f9ca9a5",
     "jobs/U-fresh/EPISODE_COMPLETE.json": "a9a12f42e1102055d3f5845a145cc2de8094ff2529c63d68d46b725ea263b14f",
     "jobs/U-fresh/contact-replay.pkl": "21018b34baba58745686d7557667ea6b36d05f1e82f001206b0eb6711ec84944",
     "jobs/U-fresh/episode-journal.pkl": "80381c85a959b93e5bd8766074340613cd80c2d22132de973f8be9bd31e05d5f",
