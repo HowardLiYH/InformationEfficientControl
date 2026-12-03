@@ -1,0 +1,20 @@
+{
+  "event": "reserved",
+  "run": "04-continuation-U-then-U",
+  "cpu_reserved": 1302,
+  "previous_cpu": 122.008029,
+  "source_freeze": "0cd624d625ee9673cfb1c90d8a63f606ca417feeeb2f05ee855fdfda8ab332fd",
+  "base_git_commit": "6362d082f94859aeb688dfd3f499d72c62dcb8d1",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/integrated/worker.py",
+    "continuations",
+    "--prefix-name",
+    "U",
+    "--mode",
+    "U"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T03:31:06.271559+00:00"
+}

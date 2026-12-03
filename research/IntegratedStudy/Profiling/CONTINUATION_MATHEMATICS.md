@@ -6,6 +6,8 @@ The distinction to resolve is simple: a candidate can look closer to the goal af
 
 Let T = 200 native actions. At time t, x_t denotes the complete physical simulator configuration, including contact/integrator history needed for reproducible restoration. h_t denotes permitted observations, goal image and executed actions; it contains no privileged physical goal coordinates. The continuation policy π includes frozen LeWM/NGC, U or G proposals, CEM recurrence, action transformation, horizon H, executed prefix r, history convention and budget schedule. The augmented evaluator state y_t also records remaining action/computation budgets and controller state. History alone is not assumed Markov; the augmented physical/controller state can be used for analysis.
 
+In this implementation a native command u lies in [-1,1]². An H-action physical plan is an H×2 array; the learned predictor consumes five-action blocks of dimension 10. Latent endpoints are vectors z in R^d for the frozen checkpoint's dimension d. The logged five-coordinate pose observation is not the complete physical state x: velocities and contact history matter for continuation restoration. The reference model receives the established three-frame executed-action history (fewer frames at the episode start); no longer-history value learner is fitted here.
+
 For a fixed candidate prefix a = (u_t,…,u_{t+r−1}), define the native first-hit time τ_G, with ∞ when the task never succeeds. The evaluator quantity is
 
 \[
@@ -89,6 +91,16 @@ This identity explains why an initial-query counterfactual cannot establish an e
 ## C4 — representation relevance without overclaiming
 
 Value equivalence asks for equality of Bellman operators on specified policies/value functions, not exact image prediction. For this study, a relevant question is whether permitted histories compressed into a latent representation preserve the continuation ordering for the relevant π and budget. That is an empirical/theoretical question beyond a scatter plot of latent distances. Exact fibres, hidden-state uncertainty, action dependence and reachability must be specified. Two approximate latent neighbours with different outcomes do not prove irreducible representation ambiguity. P/E/J interventions separate some prediction/readout effects but do not uniquely identify representation loss or causal necessity of a new encoder.
+
+## C5 — expected distance is not deadline success (standard counterexample)
+
+A directed goal-reaching distance can be useful without being the same object as continuation success under a deadline. Let τ denote the remaining hitting time under a specified policy. Then Q with b actions left is P(τ ≤ b). Ordering E[τ] alone does not order this probability.
+
+For example, configuration A has τ = 20 surely. Configuration B has τ = 5 with probability .9 and τ = 200 with probability .1. Their expected hitting times are 20 and .9 × 5 + .1 × 200 = 24.5. The smaller expected time favors A, but with b = 10 the success probabilities are 0 and .9, favoring B. This is a finite probability example, not a PushT outcome or a novel counterexample.
+
+Ordering all deadline probabilities requires the usual stochastic order: τ_A ≤st τ_B means P(τ_A ≤ b) ≥ P(τ_B ≤ b) for every b. Shaked–Shanthikumar (2007), §1.A.1, printed pp3–4, Eqs(1.A.1)–(1.A.7), defines the order and derives its equivalence to ordering expectations of *all* increasing test functions. Taking only the identity test function supplies the mean order, a weaker condition. The publisher's two-page primary preview and the indicator-to-increasing-function argument were inspected: https://page-one.springer.com/pdf/preview/10.1007/978-0-387-34675-5_1.
+
+This is not a claim that SoRB lacks outcome-distribution information. Its §2.2 connects values to hitting distances, while §3.1 already learns categorical distance probabilities with a final overflow bin. Such a distribution can support a deadline CDF within its represented range if calibrated for the relevant policy. Its remaining policy, goal definition, truncation and graph-induced policy changes still need to match our question. This strengthens the existing-reference requirement; it does not establish a new value-learning idea.
 
 ## Provenance and contribution boundary
 

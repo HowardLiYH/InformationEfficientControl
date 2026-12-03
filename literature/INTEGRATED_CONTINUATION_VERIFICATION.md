@@ -29,3 +29,9 @@ Read2026-12-02. This adds to the accepted integrated-plan register; it does not 
 3. A simple episode-separated terminal continuation estimator or supported goal-conditioned reachability reference, only after its own fitting/data/compute authorization. Compare supervision and query distributions, including later replans. Neither method is implemented/trained in this profiling phase.
 
 A potential contribution must survive those references and the incomplete close-source audit. A benchmark-specific continuation ranking diagnosis with repeated-replanning consequences is a candidate empirical contribution; its originality is unresolved. No theorem or algorithm is promoted.
+
+## Targeted graph-value clarification
+
+Re-read SoRB §§2.1–2.3 and3.1–3.2: the primary text connects values to goal-reaching distances and learns categorical distance probabilities with an overflow bin. A calibrated distribution can support a deadline CDF within its range; it would be incorrect to characterize SoRB as having only a mean-distance output. Policy matching and graph-induced policy changes still matter.
+
+For ICP-C5, the [publisher preview of Shaked–Shanthikumar2007](https://page-one.springer.com/pdf/preview/10.1007/978-0-387-34675-5_1), printed pp3–4, §1.A.1 Eqs1.A.1–1.A.7, was read including the indicator-function argument. Usual stochastic order compares every deadline; ordering only the mean is weaker. The independent finite counterexample is standard and does not create an originality claim. No paid access was used.

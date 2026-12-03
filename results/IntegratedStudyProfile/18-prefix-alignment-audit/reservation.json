@@ -1,0 +1,15 @@
+{
+  "event": "reserved",
+  "run": "18-prefix-alignment-audit",
+  "cpu_reserved": 62,
+  "previous_cpu": 5777.498232,
+  "source_freeze": "e4fb22c8135946f400f354edfe2d0d04a7ea86cb19d0e288d7aec830843f21de",
+  "base_git_commit": "facde1629ed28f8af86d16c12e94b92d06bb8405",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/integrated/prefix_alignment_audit.py"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T05:17:19.199297+00:00"
+}

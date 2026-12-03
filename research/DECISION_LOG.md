@@ -1,3 +1,13 @@
+# Integrated profiling conclusion — 2026-12-03
+
+Complete the bounded implementation, mathematical preparation and development profiling. Scientific CPU: **5,818.112951 / 7,200 seconds**, including failed metadata extraction and recovery; one worker/thread, storage reserve preserved. Independent checks cover 353 CEM searches, 10,590 updates, 39 complete trajectories and 344 histories. Historical scientific files and frozen cohort are unchanged.
+
+The evidence does not yet establish a consequential continuation-value ranking gap or a successful correction. Every development trajectory failed native success, but the 32 continuation runs represent only two prefixes at one source, and 0/8 per policy/prefix is imprecise. Preserve the negative evidence and continue the coherent attribution question only through a reviewed whole-study contract, not another allocator or an assumed value-learning architecture.
+
+Recommend [the 180 CPU-hour execution proposal](IntegratedStudy/Profiling/EXECUTION_CONTRACT.md), including 25% reserve, with continuation experiments first, 32 estimation streams, 16 fresh assessment streams and targeted rather than full-cohort UU/UG. The [report](IntegratedStudy/Profiling/SCIENTIFIC_REPORT.md) distinguishes actual results from forecast, evaluator privilege from deployment, and standard mathematics from contribution hypotheses. Optional precision and a smaller published-pair scope are explicitly separate review options. The campaign is not authorized or started. StopTheDream's exact label protocol and the workshop manuscript must be resolved before an originality claim. Commit/push private main and stop for review.
+
+## Preserved profiling decision
+
 # Integrated development profiling — 2026-12-02
 
 The user accepts the integrated direction and authorizes implementation, mathematical preparation and development-only profiling. The full campaign is withheld pending measured costs and prioritization. Freeze a 7,200-scientific-CPU-second contract, with 600 seconds reserved for verification, one worker/thread and unchanged conservative storage reserve. Access only three predetermined development inputs; preserve calibration/evaluation roles. The earlier plan fixed split sizes but not identities, so the metadata-only cohort manifest is materialized before observation access at commit9074478.

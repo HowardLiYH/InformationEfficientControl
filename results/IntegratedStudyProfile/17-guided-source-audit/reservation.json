@@ -1,0 +1,15 @@
+{
+  "event": "reserved",
+  "run": "17-guided-source-audit",
+  "cpu_reserved": 62,
+  "previous_cpu": 5757.752872,
+  "source_freeze": "e4fb22c8135946f400f354edfe2d0d04a7ea86cb19d0e288d7aec830843f21de",
+  "base_git_commit": "facde1629ed28f8af86d16c12e94b92d06bb8405",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/integrated/guided_audit.py"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T05:16:55.807356+00:00"
+}

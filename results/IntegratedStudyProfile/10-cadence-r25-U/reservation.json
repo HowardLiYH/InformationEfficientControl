@@ -1,0 +1,20 @@
+{
+  "event": "reserved",
+  "run": "10-cadence-r25-U",
+  "cpu_reserved": 222,
+  "previous_cpu": 4103.975129,
+  "source_freeze": "a6281fe978744da58b92176874375b63788f7c7be03243495b5e77e7a2111bbb",
+  "base_git_commit": "facde1629ed28f8af86d16c12e94b92d06bb8405",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/integrated/worker.py",
+    "episode",
+    "--context",
+    "D0",
+    "--mode",
+    "U"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T04:42:59.263048+00:00"
+}

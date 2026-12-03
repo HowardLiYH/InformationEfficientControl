@@ -1,0 +1,16 @@
+{
+  "event": "reserved",
+  "run": "03-fixed-prefixes",
+  "cpu_reserved": 102,
+  "previous_cpu": 91.60995299999999,
+  "source_freeze": "0cd624d625ee9673cfb1c90d8a63f606ca417feeeb2f05ee855fdfda8ab332fd",
+  "base_git_commit": "6362d082f94859aeb688dfd3f499d72c62dcb8d1",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/integrated/worker.py",
+    "prefixes"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T03:30:08.863333+00:00"
+}

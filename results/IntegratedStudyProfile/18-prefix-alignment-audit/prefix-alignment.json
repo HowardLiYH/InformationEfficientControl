@@ -1,0 +1,126 @@
+{
+  "checks": [
+    {
+      "label": "r5-q0",
+      "prefix_actions": 5,
+      "max_absolute_latent_difference": 4.291534423828125e-06,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 1,
+      "history_frames": 1
+    },
+    {
+      "label": "r5-q1",
+      "prefix_actions": 5,
+      "max_absolute_latent_difference": 9.5367431640625e-07,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 1,
+      "history_frames": 2
+    },
+    {
+      "label": "r5-q2",
+      "prefix_actions": 5,
+      "max_absolute_latent_difference": 8.344650268554688e-07,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 1,
+      "history_frames": 3
+    },
+    {
+      "label": "initial-H25",
+      "prefix_actions": 5,
+      "max_absolute_latent_difference": 3.814697265625e-06,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 1,
+      "history_frames": 1
+    },
+    {
+      "label": "initial-H25",
+      "prefix_actions": 25,
+      "max_absolute_latent_difference": 1.0065734386444092e-05,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 5,
+      "history_frames": 1
+    },
+    {
+      "label": "initial-H50",
+      "prefix_actions": 5,
+      "max_absolute_latent_difference": 6.198883056640625e-06,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 1,
+      "history_frames": 1
+    },
+    {
+      "label": "initial-H50",
+      "prefix_actions": 25,
+      "max_absolute_latent_difference": 2.86102294921875e-06,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 5,
+      "history_frames": 1
+    },
+    {
+      "label": "initial-H75",
+      "prefix_actions": 5,
+      "max_absolute_latent_difference": 2.86102294921875e-06,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 1,
+      "history_frames": 1
+    },
+    {
+      "label": "initial-H75",
+      "prefix_actions": 25,
+      "max_absolute_latent_difference": 3.2186508178710938e-06,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 5,
+      "history_frames": 1
+    },
+    {
+      "label": "later-H25",
+      "prefix_actions": 5,
+      "max_absolute_latent_difference": 1.9073486328125e-06,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 1,
+      "history_frames": 3
+    },
+    {
+      "label": "later-H25",
+      "prefix_actions": 25,
+      "max_absolute_latent_difference": 3.159046173095703e-06,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 5,
+      "history_frames": 3
+    },
+    {
+      "label": "later-H50",
+      "prefix_actions": 5,
+      "max_absolute_latent_difference": 9.5367431640625e-07,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 1,
+      "history_frames": 3
+    },
+    {
+      "label": "later-H50",
+      "prefix_actions": 25,
+      "max_absolute_latent_difference": 2.384185791015625e-06,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 5,
+      "history_frames": 3
+    },
+    {
+      "label": "later-H75",
+      "prefix_actions": 5,
+      "max_absolute_latent_difference": 8.344650268554688e-07,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 1,
+      "history_frames": 3
+    },
+    {
+      "label": "later-H75",
+      "prefix_actions": 25,
+      "max_absolute_latent_difference": 2.2649765014648438e-06,
+      "model_scoring_sequences": 1,
+      "future_latent_transitions": 5,
+      "history_frames": 3
+    }
+  ],
+  "total_audit_model_scoring_sequences": 15,
+  "comparison": "Direct source rollout truncated to executed prefix versus intermediate latent saved from the longer rollout; batch-size floating-point tolerance2e-4, not a bitwise claim."
+}

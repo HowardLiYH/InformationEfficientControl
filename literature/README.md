@@ -1,3 +1,11 @@
+# Completed continuation preparation — 2026-12-03
+
+[Targeted statement/proof verification](INTEGRATED_CONTINUATION_VERIFICATION.md) and the ICP entries in [mathematical provenance](MATHEMATICAL_PROVENANCE.md) classify terminal continuation, finite-pool uncertainty, repeated-decision telescoping and stochastic-order examples as established or standard consequences. Classical rollout already supplies policy-improvement arguments under its conditions. SoRB already learns distributional goal distances; it is not merely a mean-distance method. These references constrain the [candidate contribution](../research/IntegratedStudy/Profiling/CONTRIBUTION_SPEC.md).
+
+StopTheDream's author discussion was read, but the exact label/continuation protocol remains unverified because official PDF access was blocked. The workshop manuscript remains unlocated. No novel theorem, algorithm or completed originality assessment is asserted. These limitations do not erase the completed development profiling or justify bypassing access restrictions.
+
+## Preserved preparation entry
+
 # Integrated continuation-value preparation — 2026-12-02
 
 [Continuation-specific verification](INTEGRATED_CONTINUATION_VERIFICATION.md) compares classical rollout/terminal-value theory, SoRB directed reachability, value equivalence, execution cadence in Planning Limits and finite-pool uncertainty. [Mathematical definitions and derivations](../research/IntegratedStudy/Profiling/CONTINUATION_MATHEMATICS.md) distinguish fixed-policy recovery from optimal reachability and terminal margin. All new statements are classified in MATHEMATICAL_PROVENANCE.md; no original theorem is claimed. StopTheDream PDF and the workshop manuscript remain explicit access/originality limitations.

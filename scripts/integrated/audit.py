@@ -80,6 +80,8 @@ def first_search(label):
 a=first_search('cadence-r25-U');b=first_search('cadence-r5-full')
 for field in ('scores','mean','mean_score','selected','rng_start','rng_end'):
     assert np.array_equal(a[field],b[field]),('cadence initial mismatch',field)
+assert np.array_equal(command(a['selected']),prefixes['U'])
+assert np.array_equal(command(first_search('cadence-r25-G')['selected']),prefixes['G'])
 a=first_search('privileged-P')
 for label in ('privileged-E','privileged-J'):
     b=first_search(label)
@@ -101,6 +103,16 @@ P0=np.array([[.9,.1],[0,1.]]);P1=np.array([[.4,.6],[0,1.]]);terminal=np.array([0
 V2=terminal;V1=P0@V2;V0=P0@V1;mu=P1@P1@terminal
 tel=(P1@V1-V0)[0]+(P1@(P1@V2-V1))[0]
 assert abs(mu[0]-V0[0]-tel)<1e-14
+mean_A=20.;mean_B=.9*5+.1*200;deadline_Q_A=0.;deadline_Q_B=.9
+assert mean_A<mean_B and deadline_Q_A<deadline_Q_B
+from planning_contract import schedule
+prospective_schedules={}
+for H,r,b,expected_scores,expected_transitions in [(25,25,'per_query',72008,360040),(50,25,'per_query',72008,675075),(75,25,'per_query',72008,945105),(75,25,'transition_cap',31501,360005),(25,5,'per_query',360040,1710190),(25,5,'episode_cap',72008,342040)]:
+    rows=schedule(H,r,b)
+    assert sum(x['sequence_scores'] for x in rows)==expected_scores
+    assert sum(x['future_latent_transitions'] for x in rows)==expected_transitions
+    assert all(x['at_action']+x['horizon']<=200 and x['samples']+x['final_mean_scores']==x['sequence_scores'] for x in rows)
+    prospective_schedules[f'H{H}-r{r}-{b}']=dict(sequence_scores=expected_scores,future_latent_transitions=expected_transitions,queries=len(rows),horizons=[x['horizon'] for x in rows],controller_execution_tested=False)
 lock=json.loads((ROOT/'research/IntegratedStudy/Profiling/COHORT_LOCK.json').read_text());access=json.loads(next(BASE.glob('*/inputs.json')).read_text())
 assert [x['episode_id'] for x in access['pairs']]==[x['episode_id'] for x in lock['access_this_cycle']]
 assert not access['evaluation_accessed'] and not access['calibration_accessed']
@@ -110,6 +122,8 @@ result=dict(searches=searches,exact_recurrences=recurrences,complete_episodes=ep
 result['independent_float64_mean_and_sample_std_max_error']=max_numpy_error
 result['matched_initial_searches_exact']={'cadence':True,'privileged_selectors':True}
 result['fixed_prefix_physics_identical_across_continuation_streams']=True
+result['standard_hitting_time_counterexample']={'means':[mean_A,mean_B],'deadline':10,'success_probabilities':[deadline_Q_A,deadline_Q_B],'originality_claim':False}
+result['prospective_finite_task_budget_arithmetic']=prospective_schedules
 dependencies=['cache/DAC1/pusht-official/weights.pt','cache/DAC1/pusht-official/config.json','cache/DAC1/ngc-graph.npz','references/LGP2/prior_head_pusht.pt','scripts/dac1/pusht_runtime.py','scripts/dac1/pusht_model.py','scripts/lgp2/prior.py','references/DAC1/pusht_replay.py','references/DAC1/runtime/stable_worldmodel/envs/pusht/env.py','references/AB4/ngc/history.py','references/ApplicationBridge/ngc/ngc/cost.py','cache/AB1/swm/stable_worldmodel/wm/lewm/lewm.py','cache/AB1/swm/stable_worldmodel/planning/solver/cem.py']
 result['dependency_sha256']={p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in dependencies}
 assert result['dependency_sha256']['cache/DAC1/pusht-official/weights.pt']==json.loads((ROOT/'results/DAC1/01-source-access/access.json').read_text())['checkpoint_sha256']

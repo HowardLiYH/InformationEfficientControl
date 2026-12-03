@@ -1,0 +1,15 @@
+{
+  "event": "reserved",
+  "run": "20-diagnostics",
+  "cpu_reserved": 102,
+  "previous_cpu": 5801.923084,
+  "source_freeze": "3bbfb523637221091cbd786d752d836960bf3fe20334aa5802ad55f63032a373",
+  "base_git_commit": "facde1629ed28f8af86d16c12e94b92d06bb8405",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/integrated/diagnostics.py"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T05:17:48.817363+00:00"
+}

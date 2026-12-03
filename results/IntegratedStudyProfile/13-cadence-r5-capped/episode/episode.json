@@ -1,0 +1,23 @@
+{
+  "context": "D0",
+  "mode": "U",
+  "seed": 442,
+  "horizon": 25,
+  "execution_prefix": 5,
+  "budget_mode": "episode",
+  "selector": "P",
+  "privileged": false,
+  "starting_action": 0,
+  "fixed_prefix_actions": 0,
+  "native_success": false,
+  "first_hit": null,
+  "actions": 200,
+  "queries": 40,
+  "terminal_margin": 6.102341529551007,
+  "minimum_margin": 5.432913431131085,
+  "terminal_position_error": 122.04683059102013,
+  "terminal_angle_error": 1.9175738887953262,
+  "sequence_scores": 72008,
+  "future_latent_transitions": 360040,
+  "cpu_seconds": 153.830154
+}

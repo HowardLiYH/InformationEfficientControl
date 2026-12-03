@@ -31,7 +31,7 @@ for path in base.glob('*privileged-*/episode/q*/physical/pool.npz'):
     pairs=[(i,j) for i in range(len(P)) for j in range(i+1,len(P))]
     def discordance(x,y):
         signs=[np.sign(x[i]-x[j])*np.sign(y[i]-y[j]) for i,j in pairs]
-        return dict(discordant=sum(v<0 for v in signs),nontied=sum(v!=0 for v in signs),total=len(signs))
+        return dict(discordant=int(sum(v<0 for v in signs)),nontied=int(sum(v!=0 for v in signs)),total=len(signs))
     pool_rows.append(dict(path=str(path.relative_to(ROOT)),candidate_count=len(P),available_native_hits=int(hit.sum()),
         selection={k:dict(index=i,native_hit=bool(hit[i]),terminal_margin=float(J[i]),terminal_margin_regret=float(J[i]-J.min()),realized_ngc_regret=float(E[i]-E.min())) for k,i in indices.items()},
         predicted_vs_realized_ngc=discordance(P,E),predicted_ngc_vs_native_margin=discordance(P,J),realized_ngc_vs_native_margin=discordance(E,J)))

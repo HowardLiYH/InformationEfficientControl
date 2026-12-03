@@ -1,0 +1,20 @@
+{
+  "cpu_seconds": 15.985980999999981,
+  "horizon_actions": 25,
+  "sequence_scores": 9001,
+  "future_latent_transitions": 45005,
+  "history_frames": 3,
+  "world_model_image_encodings": 8,
+  "world_model_encoder_calls": 4,
+  "predictor_forward_batches": 155,
+  "input_sha256": "08957c6d4a241d10537e0d569ce208be4712b596fea38dfc27bd7cbf051c44f8",
+  "best_score": 52.84657287597656,
+  "mean_score": 54.071205139160156,
+  "winner_source_index": 6710,
+  "prior": {
+    "cpu_seconds": 0.017527000000029602,
+    "image_encodings": 1,
+    "head_inferences": 1
+  },
+  "mode": "G"
+}

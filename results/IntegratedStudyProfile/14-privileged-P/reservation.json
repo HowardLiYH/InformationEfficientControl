@@ -1,0 +1,18 @@
+{
+  "event": "reserved",
+  "run": "14-privileged-P",
+  "cpu_reserved": 252,
+  "previous_cpu": 5307.825811000001,
+  "source_freeze": "5fce5eda21384cf35cc441c6c7bc933becc12e7acc14cf2b4ebf51a0948fbec9",
+  "base_git_commit": "facde1629ed28f8af86d16c12e94b92d06bb8405",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/integrated/worker.py",
+    "episode",
+    "--context",
+    "D2"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T05:06:25.085405+00:00"
+}

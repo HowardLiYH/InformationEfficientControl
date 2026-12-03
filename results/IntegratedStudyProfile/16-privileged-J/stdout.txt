@@ -1,0 +1,9 @@
+QUERY episode 0 actions 25 hit None
+QUERY episode 1 actions 50 hit None
+QUERY episode 2 actions 75 hit None
+QUERY episode 3 actions 100 hit None
+QUERY episode 4 actions 125 hit None
+QUERY episode 5 actions 150 hit None
+QUERY episode 6 actions 175 hit None
+QUERY episode 7 actions 200 hit None
+EPISODE {"context": "D2", "mode": "U", "seed": 442, "horizon": 25, "execution_prefix": 25, "budget_mode": "query", "selector": "J", "privileged": true, "starting_action": 0, "fixed_prefix_actions": 0, "native_success": false, "first_hit": null, "actions": 200, "queries": 8, "terminal_margin": 9.090213399157953, "minimum_margin": 8.851379229800695, "terminal_position_error": 181.80426798315906, "terminal_angle_error": 0.480491042137146, "sequence_scores": 72008, "future_latent_transitions": 360040, "cpu_seconds": 145.01064399999998}

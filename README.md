@@ -4,11 +4,15 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Active work — bounded continuation-value profiling
+## Completed preparation — continuation value and repeated replanning
 
-The integrated direction is accepted. Implementation and **development-only profiling** are authorized under a7,200scientific-CPU-second cap, one worker/thread and unchanged storage safeguards. The full campaign is not authorized. The central object is the probability of completing the remaining native task after a fixed action prefix and a specified continuation controller; finite-candidate continuation regret measures loss relative to the best available prefix under that same controller.
+**Development-only implementation, profiling and mathematical preparation are complete.** Scientific CPU: **5,818.112951 / 7,200 seconds**, one worker/thread. Independent internal checks cover 353 searches and 39 actual trajectories. No calibration/evaluation observations or training were used. The central object is the probability of completing the remaining native task after a fixed action prefix and a specified continuation controller; finite-candidate continuation regret measures loss relative to the best available prefix under that same controller.
 
-[Prospective profiling contract](research/IntegratedStudy/Profiling/CONTRACT.md) · [locked cohort](research/IntegratedStudy/Profiling/COHORT_LOCK.json) · [profiling checklist](research/IntegratedStudy/Profiling/PROGRESS.md). Only three frozen development episodes may be accessed. U/G remain principal references; UU/UG are targeted restart/diversity controls. Repeated continuation seeds, controlled execution prefixes, longer-horizon and true-physics timings precede the revised total budget. No training, allocator tuning or locked evaluation execution is authorized.
+[Completed report](research/IntegratedStudy/Profiling/SCIENTIFIC_REPORT.md) · [consolidated execution proposal](research/IntegratedStudy/Profiling/EXECUTION_CONTRACT.md) · [measured budget](results/IntegratedStudyProfile/23-prospective-cost-design/BUDGET.md) · [mathematical definitions](research/IntegratedStudy/Profiling/CONTINUATION_MATHEMATICS.md) · [contribution specification](research/IntegratedStudy/Profiling/CONTRIBUTION_SPEC.md) · [locked cohort](research/IntegratedStudy/Profiling/COHORT_LOCK.json) · [checklist](research/IntegratedStudy/Profiling/PROGRESS.md) · [final integrity](results/IntegratedStudyProfile/FINAL_INTEGRITY.json).
+
+The 32 fixed-prefix continuations and seven controller trajectories all fail native success. They involve only three development sources, and most are repeated seeds at one configuration; they do not establish a population failure rate, physical unreachability or a validated continuation-ranking effect. H25/50/75 queries, shorter execution-prefix controllers and actual privileged E/J replanning were profiled and preserved, including negative outcomes.
+
+Recommend **180 single-worker CPU hours including 25% reserve** for the broader prioritized attribution study, with repeated continuation experiments first, U/G as principal references and UU/UG as targeted controls. Thirty-two estimation streams and sixteen fresh assessment streams target large local effects; their precision limits are explicit. The full campaign remains **unapproved and unstarted**. No learner, allocator tuning or automatic Stage 6 follows from this preparation. StopTheDream's precise label protocol and the workshop manuscript remain originality limitations.
 
 ## Accepted planning snapshot — integrated bottleneck attribution
 
@@ -16,7 +20,7 @@ LGP5 is accepted as a completed negative-result investigation. **Do not tune the
 
 [Integrated research plan](research/IntegratedStudy/RESEARCH_PLAN.md) · [cumulative evidence](research/IntegratedStudy/EVIDENCE_SYNTHESIS.md) · [mathematical questions](research/IntegratedStudy/MATHEMATICAL_QUESTIONS.md) · [primary-source comparison](literature/INTEGRATED_STUDY_PRIMARY_SOURCES.md) · [compute/storage plan](research/IntegratedStudy/COMPUTE_PLAN.md) · [checklist](research/IntegratedStudy/PROGRESS.md).
 
-The review draft proposes200 new source episodes, three planner seeds, unchanged U/G/UU/UG baselines, actual multi-query trajectories, paired prediction/readout/physical/continuation diagnostics, and controlled longer-horizon/intermediate-objective comparisons. The estimated full programme is220–505 single-core CPU hours, subject to development profiling and an approved execution budget. These are proposed experiments, not completed results or a new authorization. No experiment, fitting or model/simulator execution was performed for this planning deliverable.
+The preserved review draft proposed200 source reservations and an unprofiled220–505 single-core CPU-hour programme. The completed profiling above refines this to40 development /40 calibration /120 evaluation reservations, broad U/G references and nested continuation/attribution controls. The original planning deliverable itself performed no experiment or fit. Its historical estimate is retained; the measured execution proposal now governs the next review decision and does not authorize execution.
 
 StopTheDream's official author discussion now supports a substantive method/ablation comparison; its PDF equations/appendices remain blocked. Several close attribution/horizon papers already occupy generic versions of the proposed ideas. No novel method/theorem or completed originality audit is claimed.
 
@@ -34,8 +38,10 @@ flowchart LR
   F --> Q[Q pi: native success under fixed remaining controller]
   S --> B[Compare terminal ranking with continuation value]
   Q --> B
+  Q --> I[Fresh-stream actual suffix assessment]
+  I --> R[Scientific review: measured execution proposal]
   A --> H[Profile horizon, execution prefix and total episode cost]
-  B --> R[Scientific review: prioritized execution contract]
+  B --> R
   H --> R
 ```
 
@@ -44,7 +50,7 @@ flowchart LR
 |1. Literature/contracts | Targeted verification continues; unresolved close-source access is explicit |
 |2–4. Decision fitting, search integration, matched evaluation | Completed negative/mixed evidence; no score-head tuning |
 |5. Proposal guidance and computation | LGP2–LGP5 complete; allocator development closed pending broader evidence |
-|Integrated attribution study | Plan prepared for review; experiment/resource contract not yet authorized |
+|Integrated attribution study | Development profiling complete; 180 CPU-hour execution proposal awaits review; evaluation cohort unopened |
 |6. Value learning or hierarchy | Conditional and unimplemented; horizon diagnostics do not presuppose architecture |
 
 Complete a coherent approved study without intermediate positive-result gates; stop a particular mechanism when evidence no longer supports it. Preserve the distinction between evaluator privilege and deployable information. All phase sections below are historical records, including earlier roadmap decisions.

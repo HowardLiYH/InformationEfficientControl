@@ -1,0 +1,180 @@
+{
+  "measured_inputs": {
+    "U_full_episode_cpu": 150.446028,
+    "G_full_episode_cpu": 149.243711,
+    "U_late_query_cpu": 17.449357111731842,
+    "G_late_query_cpu": 16.78547626890756,
+    "full_suffix_cpu": {
+      "U": 119.1299085,
+      "G": 117.25081831249999
+    },
+    "estimated_later_suffix_cpu": {
+      "U": 89.24678555865921,
+      "G": 85.92738134453779
+    },
+    "horizon_query_cpu": {
+      "25": 14.585884499999995,
+      "50": 27.8640295,
+      "75": 40.4554855
+    },
+    "physics_H25_mean_cpu_per_plan": 0.023522131147540974,
+    "physics_H25_max_cpu_per_plan": 0.04235899999999937,
+    "physics_H25_native_only_extrapolated_max_cpu_per_plan": 0.014861000000006896
+  },
+  "blocks": [
+    {
+      "block": "U/G main",
+      "trajectory_or_query_count": 720,
+      "cpu_hours": 29.9689739,
+      "priority": "core",
+      "qualification": "120 sources; assumes all eligible and full 200 actions; three seeds each"
+    },
+    {
+      "block": "U continuation estimates",
+      "trajectory_or_query_count": 2560,
+      "cpu_hours": 67.71442499337057,
+      "priority": "core",
+      "qualification": "4 initial development + 16 action-50 evaluation contexts; four prefixes and 32 seeds; no early-success savings assumed"
+    },
+    {
+      "block": "G continuation sensitivity",
+      "trajectory_or_query_count": 512,
+      "cpu_hours": 14.448227531167133,
+      "priority": "core",
+      "qualification": "2 initial + 2 later contexts; report separate Q functions"
+    },
+    {
+      "block": "fresh-seed single-decision assessment",
+      "trajectory_or_query_count": 640,
+      "cpu_hours": 16.928606248342643,
+      "priority": "core",
+      "qualification": "20 contexts \u00d7 2 prefixes \u00d7 16 fresh streams; actual suffixes with repeated replanning"
+    },
+    {
+      "block": "cadence controls",
+      "trajectory_or_query_count": 32,
+      "cpu_hours": 3.914537488888889,
+      "priority": "discriminating controls",
+      "qualification": "8 sources \u00d7 2 seeds; full-query and capped-episode r5 arms; reuse r25"
+    },
+    {
+      "block": "horizon controls",
+      "trajectory_or_query_count": 48,
+      "cpu_hours": 3.124320052390525,
+      "priority": "discriminating controls",
+      "qualification": "8 sources \u00d7 2 seeds \u00d7 H50/H75 full and H75 3,000-score control; 15% H75 fixed-overhead allowance for reduced population; eight queries each"
+    },
+    {
+      "block": "UU/UG controls",
+      "trajectory_or_query_count": 64,
+      "cpu_hours": 3.069640285555556,
+      "priority": "discriminating controls",
+      "qualification": "16 sources \u00d7 2 seeds \u00d7 two split configurations; 15% conservative two-start overhead; unchanged LGP4 implementations"
+    },
+    {
+      "block": "repeated E/J selectors",
+      "trajectory_or_query_count": 32,
+      "cpu_hours": 1.2699667244444446,
+      "priority": "discriminating controls",
+      "qualification": "8 sources \u00d7 2 seeds \u00d7 two privileged selectors; replays eight candidates each query; normalized to eight queries if development terminates early"
+    },
+    {
+      "block": "true-physics controllers",
+      "trajectory_or_query_count": 4,
+      "cpu_hours": 1.430658944444601,
+      "priority": "discriminating controls",
+      "qualification": "Two realized-NGC and two native-margin continuations from action 75 after the actual U prefix; five remaining queries. J forecast excludes image rendering/encoding/NGC work but retains measured remaining overhead. Only 61-plan initialization recurrence profiled, not a full-budget controller"
+    },
+    {
+      "block": "128-seed precision subset",
+      "trajectory_or_query_count": 768,
+      "cpu_hours": 19.039314252513964,
+      "priority": "optional precision",
+      "qualification": "Two fixed evaluation contexts \u00d7 four prefixes \u00d7 96 extra streams; no outcome-based selection"
+    }
+  ],
+  "core_hours": 129.06023267288035,
+  "control_hours": 12.809123495724016,
+  "optional_hours": 19.039314252513964,
+  "support_hours": 2.100706117287399,
+  "core_plus_controls_with_25pct_reserve": 179.9625778573647,
+  "all_blocks_with_25pct_reserve": 203.76172067300715,
+  "qualifications": [
+    "Forecasts, not measured whole-campaign runtimes",
+    "Three development sources and one device; later-time physical restoration grows with executed history",
+    "No episode early-stop or duplicate-prefix savings assumed",
+    "CPU hours on one worker; elapsed time additionally depends on host availability",
+    "Source eligibility may reduce task counts; do not replace cases using outcomes"
+  ],
+  "precision": [
+    {
+      "n": 8,
+      "zero_success_one_sided95_upper": 0.31234397806636793,
+      "four_candidate_zero_success_bonferroni_upper": 0.42175251622837906,
+      "paired_80pct_mde_at_discordance_point3": 0.5422176684690383,
+      "hoeffding_four_candidate_regret_bound": 1.0
+    },
+    {
+      "n": 16,
+      "zero_success_one_sided95_upper": 0.17074972298248092,
+      "four_candidate_zero_success_bonferroni_upper": 0.2395741431463414,
+      "paired_80pct_mde_at_discordance_point3": 0.3834057902536162,
+      "hoeffding_four_candidate_regret_bound": 0.7964902553730512
+    },
+    {
+      "n": 32,
+      "zero_success_one_sided95_upper": 0.0893681989862648,
+      "four_candidate_zero_success_bonferroni_upper": 0.12797599984079644,
+      "paired_80pct_mde_at_discordance_point3": 0.27110883423451915,
+      "hoeffding_four_candidate_regret_bound": 0.5632036607232894
+    },
+    {
+      "n": 64,
+      "zero_success_one_sided95_upper": 0.045729702330762456,
+      "four_candidate_zero_success_bonferroni_upper": 0.06617774702077084,
+      "paired_80pct_mde_at_discordance_point3": 0.1917028951268081,
+      "hoeffding_four_candidate_regret_bound": 0.3982451276865256
+    },
+    {
+      "n": 128,
+      "zero_success_one_sided95_upper": 0.023132405251746757,
+      "four_candidate_zero_success_bonferroni_upper": 0.033655210093607835,
+      "paired_80pct_mde_at_discordance_point3": 0.13555441711725957,
+      "hoeffding_four_candidate_regret_bound": 0.2816018303616447
+    }
+  ],
+  "main_design_sensitivity": [
+    {
+      "n": 120,
+      "discordance": 0.1,
+      "approx_80pct_mde": 0.0808290376865476
+    },
+    {
+      "n": 120,
+      "discordance": 0.3,
+      "approx_80pct_mde": 0.13999999999999999
+    },
+    {
+      "n": 120,
+      "discordance": 0.5,
+      "approx_80pct_mde": 0.18073922282301277
+    }
+  ],
+  "observed_wall_to_cpu_ratio": {
+    "minimum": 1.0261139434063336,
+    "median": 1.0848644476140628,
+    "maximum": 2.0018089702847326,
+    "qualification": "Completed compute-heavy development runs only; observed host variability, not a confidence interval or calendar-time guarantee."
+  },
+  "storage_forecast": {
+    "measured_episode_mean_bytes": 651876.7435897436,
+    "measured_episode_max_bytes": 2872003,
+    "planned_nonoptional_trajectories": 4612,
+    "weighted_working_records_bytes": 3052942899.2,
+    "working_records_with_25pct_reserve": 3816178624.0,
+    "git_and_temporary_reserve_multiplier": 3,
+    "conservative_total_incremental_bytes": 11763108672.0,
+    "qualification": "Type-weighted measured footprint; full-suffix size retained for later contexts to avoid optimistic history scaling. A further 3x envelope allows working files, Git objects and temporary packing. Physical-search archives require streaming/compact records, not every rendered image. Preserve the separate 5 GiB raw-free floor; native macOS reclaimable availability is distinct from raw free."
+  },
+  "published_pairs_only_core_with_25pct_reserve": 152.8031952604897
+}

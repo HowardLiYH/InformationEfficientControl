@@ -32,6 +32,8 @@ The possible research contribution is the **experimentally supported choice of t
 
 For a later, separately authorized deployable method study, the first reference is a small terminal continuation estimator with frozen representation and declared remaining policy/budget, or a legitimate goal-conditioned reachability reference. Its input would be permitted observation/action history and the candidate prefix; privileged simulator state would be label-generation information only. It would require episode-separated training/calibration, correction for query-distribution changes, and an evaluation under the policy that actually continues. This document does **not** authorize that fitting or presume it will be necessary.
 
+Conditioning on a base policy does not itself invalidate repeated rollout improvement: classical policy improvement can use exact Q of that base policy while executing a different improved policy. The substantive obstacles here are approximate values, a restricted candidate pool, retention of the base-policy action, and errors at the configurations visited by the changed controller. Therefore a first established rollout reference should preserve the base candidate and keep its generation contract explicit. A good offline estimate on the old policy's queries is not a guarantee for a score optimized inside CEM or used repeatedly on new states. The present one-decision/fixed-continuation assessment deliberately avoids claiming that stronger guarantee.
+
 ## Closest established alternatives
 
 1. **Classical rollout / terminal-value MPC:** already evaluates decisions by a specified continuation. Reuse it and preserve its assumptions instead of claiming generic rollout improvement.

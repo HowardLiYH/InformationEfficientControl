@@ -1,3 +1,11 @@
+# Integrated profiling complete — scientific review
+
+[Completed report](IntegratedStudy/Profiling/SCIENTIFIC_REPORT.md) · [consolidated execution proposal](IntegratedStudy/Profiling/EXECUTION_CONTRACT.md) · [checklist](IntegratedStudy/Profiling/PROGRESS.md). All prescribed development work is complete at **5,818.112951 / 7,200 scientific CPU seconds**, one worker/thread. Thirty-two fixed-prefix continuations plus seven actual controllers, horizon/physics profiling and independent internal audits are preserved. All native outcomes were failures, with source dependence and interval uncertainty explicit; no general impossibility or validated contribution claim.
+
+Recommend a **180 CPU-hour** whole-study contract including reserve, with continuation attribution first, U/G breadth and targeted UU/UG/cadence/horizon/privileged controls. It is unapproved and unstarted. The locked 40/40/120 source roles are unchanged and calibration/evaluation observations remain unopened. No learner, allocator tuning or Stage 6. Return for scientific review.
+
+## Preserved profiling entry
+
 # Integrated development profiling — authorized bounded cycle
 
 Implementation, mathematical preparation and development-only profiling are authorized. The[profiling contract](IntegratedStudy/Profiling/CONTRACT.md) limits this cycle to7,200scientific CPU seconds with600reserved for final verification; only three predetermined development sources may be accessed. Follow the[checklist](IntegratedStudy/Profiling/PROGRESS.md). Continuation value/regret, repeated seeds and cadence/horizon controls take priority. The220–505CPU-hour campaign remains unapproved. No allocator tuning, new score learner or Stage6 training.

@@ -1,0 +1,11 @@
+sysctl: sysctl fmt -1 1024 1: Operation not permitted
+Traceback (most recent call last):
+  File "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/integrated/summarize.py", line 37, in <module>
+    summary=dict(episodes=episodes,continuations=qrows,paired=paired,searches=searches,physical_pools=physics,completed_run_cpu=sum(r['cpu_seconds'] for r in done)+60,current_analysis_cpu_pending=True,peak_rss_bytes=max(r['peak_rss_bytes_macos'] for r in done),minimum_raw_free_bytes=min(r['minimum_raw_free_bytes'] for r in done),results_bytes=size(BASE),transport_cache_bytes=size(ROOT/'cache/IntegratedStudyProfile'),host=platform.platform(),hardware=subprocess.check_output(['sysctl','-n','machdep.cpu.brand_string'],text=True).strip())
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['sysctl', '-n', 'machdep.cpu.brand_string']' returned non-zero exit status 1.

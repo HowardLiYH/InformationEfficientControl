@@ -1,0 +1,18 @@
+{
+  "event": "reserved",
+  "run": "07-horizon-profile",
+  "cpu_reserved": 402,
+  "previous_cpu": 2988.8840440000004,
+  "source_freeze": "698b8a77aab3bc46d5e40cea13ba529e9b823499942a6f75c7f2c409636e20c1",
+  "base_git_commit": "302e0f0554c4fbf1b4545d86f7769e3dbcdcf08d",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/integrated/worker.py",
+    "horizons",
+    "--context",
+    "D1"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T04:22:52.365677+00:00"
+}

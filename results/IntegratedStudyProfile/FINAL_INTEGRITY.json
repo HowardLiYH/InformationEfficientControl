@@ -1,0 +1,58 @@
+{
+  "recorded_utc": "2026-12-03T05:27:47.414984+00:00",
+  "status": "scientific profiling complete; larger campaign unapproved and unstarted",
+  "accepted_plan_commit": "bd1ebddb20346c1027d28f56463e58e0cf26dd42",
+  "final_pre_delivery_implementation_commit": "facde1629ed28f8af86d16c12e94b92d06bb8405",
+  "scientific_cpu_seconds": 5818.112950999999,
+  "scientific_cpu_limit": 7200,
+  "remaining_cpu_does_not_authorize_more_work": true,
+  "resolved_runs": 25,
+  "failed_runs_preserved": [
+    "21-summary"
+  ],
+  "scientific_workers": 1,
+  "numerical_threads": 1,
+  "outstanding_reservations": [],
+  "no_worker_process_observed_in_final_read_only_ps_check": true,
+  "peak_worker_rss_bytes": 1339752448,
+  "minimum_raw_free_bytes": 7040479232,
+  "current_raw_free_bytes": 10158546944,
+  "phase_result_bytes_excluding_this_integrity_file": 33736286,
+  "transport_cache_bytes": 8388608,
+  "source_freezes_verified": 15,
+  "source_role_lock_sha256": "c1f89bd3ff3366ff5e505e4b5fdb194f7fb98228b5b1aca3b014fb1992bad21b",
+  "calibration_observations_accessed": false,
+  "evaluation_observations_accessed": false,
+  "accessed_development_source_episodes": [
+    8830,
+    14659,
+    16452
+  ],
+  "historical_scientific_modifications": [],
+  "modified_existing_living_documents": [
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    "literature/MATHEMATICAL_PROVENANCE.md",
+    "literature/README.md",
+    "research/DECISION_LOG.md",
+    "research/PROGRESS.md"
+  ],
+  "original_provenance_text_preserved": true,
+  "python_sources_parsed": 16,
+  "local_document_links_verified": 19,
+  "internal_audit": "results/IntegratedStudyProfile/19-independent-audit/audit.json",
+  "external_replication": false,
+  "artifact_count": 1746,
+  "artifact_manifest_sha256": "e26745d86c2a793b5c5dba3d7a92fe76f32a7de3099042f8da01cbe57db43f82",
+  "artifact_manifest_excludes": [
+    "itself",
+    "this integrity record",
+    "ignored runtime bytecode"
+  ],
+  "repository_visibility_verified": "private",
+  "default_branch_verified": "main",
+  "proposed_campaign_cpu_hours": 180,
+  "proposed_campaign_authorized": false,
+  "novelty_claim": false
+}

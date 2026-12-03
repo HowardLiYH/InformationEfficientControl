@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-12-03T04:52:17.765840+00:00",
+  "native_raw_free_bytes": 10194128896,
+  "native_important_usage_available_bytes": 232349474816,
+  "native_total_volume_bytes": 494384795648,
+  "method": "Read-only Foundation getResourceValue:forKey:error: through JXA outside sandbox; explicit resource-key strings. Initial dictionary query returned no values and was not treated as a capacity estimate.",
+  "interpretation": "Raw unallocated capacity and macOS availability including reclaimable space are different quantities. Neither the empty query nor the raw figure indicates that total available capacity is nearly exhausted.",
+  "research_files_deleted": false,
+  "source": "https://developer.apple.com/documentation/foundation/checking-volume-storage-capacity"
+}

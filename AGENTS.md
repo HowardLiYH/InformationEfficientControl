@@ -1,3 +1,9 @@
+# Current boundary — integrated profiling complete; scientific review
+
+The authorized development-only cycle is complete. Read research/IntegratedStudy/Profiling/SCIENTIFIC_REPORT.md and EXECUTION_CONTRACT.md. Scientific CPU is 5,818.112951 / 7,200 seconds; 39 actual development trajectories and all prescribed profiles/audits are preserved. No scientific worker is active. The proposed 180 CPU-hour campaign (including reserve) is unapproved and unstarted. Do not use the remaining profiling budget for more cases, training, allocator development or Stage 6. Do not access locked calibration/evaluation observations. Only administrative delivery, integrity verification and already-authorized private-main commit/push remain. Return for scientific review. Preserve the accepted plan, frozen cohort, run failure/recovery and every historical result. StopTheDream label-protocol and workshop-paper access gaps remain originality limitations.
+
+## Preserved profiling authorization
+
 # Current task — bounded integrated development profiling
 
 The latest user authorizes implementation, mathematical preparation and development-only profiling. Read research/IntegratedStudy/Profiling/CONTRACT.md and COHORT_LOCK.json. Maximum7,200 scientific CPU seconds inclusive of failures/audits, one worker/thread,5GiB raw reserve,1GiB new results,300MiB transport cache;600CPU reserved for final verification. Only the first three frozen development inputs may be accessed. No calibration/evaluation outcomes, world-model/value training, new allocator or automatic Stage6. Prioritize repeated policy-conditioned continuations; return a measured, prioritized execution contract for review. The220–505CPU-hour campaign is not authorized. Preserve historical science and commit/push private main directly.

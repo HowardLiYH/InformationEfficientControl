@@ -1,0 +1,15 @@
+{
+  "event": "reserved",
+  "run": "25-report-support",
+  "cpu_reserved": 32,
+  "previous_cpu": 5818.0867849999995,
+  "source_freeze": "aaa0e56e41316ceb9f9570f733a44167d12b8623fd5391a1e798b9c86809aca2",
+  "base_git_commit": "facde1629ed28f8af86d16c12e94b92d06bb8405",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/integrated/report_support.py"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T05:20:07.646372+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "event": "reserved",
+  "run": "08-physics-profile",
+  "cpu_reserved": 252,
+  "previous_cpu": 3158.7144330000006,
+  "source_freeze": "8775801151bc885636925d37281ed3c0a770da6594eb79ed9de553c74e85c415",
+  "base_git_commit": "302e0f0554c4fbf1b4545d86f7769e3dbcdcf08d",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/integrated/worker.py",
+    "physics",
+    "--context",
+    "D1"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T04:25:51.876131+00:00"
+}

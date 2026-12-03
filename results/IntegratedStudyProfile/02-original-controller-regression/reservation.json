@@ -1,0 +1,16 @@
+{
+  "event": "reserved",
+  "run": "02-original-controller-regression",
+  "cpu_reserved": 112,
+  "previous_cpu": 60.859902,
+  "source_freeze": "0cd624d625ee9673cfb1c90d8a63f606ca417feeeb2f05ee855fdfda8ab332fd",
+  "base_git_commit": "6362d082f94859aeb688dfd3f499d72c62dcb8d1",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/integrated/worker.py",
+    "regression"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T03:29:19.781218+00:00"
+}
