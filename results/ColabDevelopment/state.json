@@ -1,5 +1,5 @@
 {
-  "billed_dev_cpu_seconds": 576.1086382569999,
+  "billed_dev_cpu_seconds": 579.7092805569999,
   "completed": [
     "fixed-input",
     "U-interrupted",
@@ -344,6 +344,17 @@
       "peak_rss_bytes": 2654154752,
       "peak_vram_bytes": 272299008,
       "wall_seconds": 9.36541638000017
+    },
+    {
+      "cpu_seconds": 3.60064229999999,
+      "epoch": 1796329723.2341723,
+      "free_bytes": 252337147904,
+      "gpu_stream_seconds": 2.31410023117067,
+      "job": "suffix-U",
+      "owner": "a834017a-e9eb-4773-b25d-14099b2fcdfd",
+      "peak_rss_bytes": 2656919552,
+      "peak_vram_bytes": 272299008,
+      "wall_seconds": 5.662479496999822
     }
   ],
   "environments": [
@@ -597,7 +608,14 @@
     "jobs/U-interrupted/queries.json": "a93e8452bde4c892d3a0b66b0f0619a1d1b02eb4b3302074244fa305a28adf05",
     "jobs/U-interrupted/trajectory.npz": "40c68b3b5d3b0d63d6fea874eb8d22ae47c49f7583ef951c7064cd6437001e62",
     "jobs/fixed-input/check.json": "e61029c37c2bf306f18c1bf23b1213e086d7a40d5ff02c217b18c371c08d639b",
-    "jobs/fixed-input/global-rng.pkl": "5ee284f6d07243ceec5c92bfad1245fbb7913460561a2fd07dc3434ba8078c79"
+    "jobs/fixed-input/global-rng.pkl": "5ee284f6d07243ceec5c92bfad1245fbb7913460561a2fd07dc3434ba8078c79",
+    "jobs/suffix-U/contact-replay.pkl": "ec8f0843426bba5b30a1d4bb86cd2d633003e67296b1d871faa10b13ff8ba1d0",
+    "jobs/suffix-U/episode-journal.pkl": "b8eac08b36aa1f813de2977d381373105232ed25c05c4a93139c3f2678815ac2",
+    "jobs/suffix-U/global-rng.pkl": "66a82d9400f4019cabf1e3b98fb82313125d389ceb327245c70e3ff6a5d12b9e",
+    "jobs/suffix-U/q00/COMPLETE.json": "4de9d152a8418c6803db068896bb374fdf149691bc8e86cec48143a4f9484054",
+    "jobs/suffix-U/q00/search.json": "433cedb5688a751fab36f5beffb608b16c366a5db528c2bf8ed9239ff0ab98a5",
+    "jobs/suffix-U/q00/search.npz": "aa2a98942ea682baca477b1ec50747bccf49a5eb9f1bf0ba52baa271f4cef9f8",
+    "jobs/suffix-U/q00/shortlist.npz": "588462941da8b400323fe2d61d8b0101db4750dd379487f7628a09ff92175bf4"
   },
   "owner": "a834017a-e9eb-4773-b25d-14099b2fcdfd",
   "prior_cpu_seconds": 35959.558318,
