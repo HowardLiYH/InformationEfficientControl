@@ -6,13 +6,12 @@
     "G",
     "H50",
     "H75",
-    "suffix-U"
-  ],
-  "pending": [
+    "suffix-U",
     "FN",
     "FE"
   ],
-  "verified_job_files": 175,
+  "pending": [],
+  "verified_job_files": 183,
   "identical_arrays": 143,
   "matched_candidate_scores": 72008,
   "cold_commit": "ec5f0678d1c878bd59a76d9760ae2dbb0fc0d15e",
@@ -49,8 +48,8 @@
     },
     "vram": 15637086208
   },
-  "billed_dev_cpu_seconds": 1188.2349085780002,
-  "cumulative_cpu_hours": 10.318831451827224,
+  "billed_dev_cpu_seconds": 1523.749950714,
+  "cumulative_cpu_hours": 10.412030074642779,
   "jobs": {
     "fixed-input": {
       "cpu_seconds": 15.632027,
@@ -134,6 +133,26 @@
       "queries": 7,
       "sequence_scores": 63007,
       "future_latent_transitions": 315035
+    },
+    "FN": {
+      "cpu_seconds": 217.771633,
+      "wall_seconds": 228.231154,
+      "gpu_stream_seconds": 0.0,
+      "peak_rss_bytes": 2657079296,
+      "peak_vram_bytes": 272299008,
+      "sequence_scores": 9001,
+      "future_latent_transitions": 0,
+      "physics_candidate_actions": 225025
+    },
+    "FE": {
+      "cpu_seconds": 254.720348,
+      "wall_seconds": 277.799301,
+      "gpu_stream_seconds": 22.968697,
+      "peak_rss_bytes": 1978253312,
+      "peak_vram_bytes": 265900544,
+      "sequence_scores": 9001,
+      "future_latent_transitions": 0,
+      "physics_candidate_actions": 225025
     }
   }
 }

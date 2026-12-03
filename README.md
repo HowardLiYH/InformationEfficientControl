@@ -1,6 +1,6 @@
 # InformationEfficientControl
 
-The integrated campaign is paused for free-GPU development validation. The recovery notebook uses archived D0 inputs and verifies each durable query boundary on private main. [Colab notebook](research/IntegratedStudy/Colab/Resume.ipynb) · [Resource contract and migration status](research/IntegratedStudy/Colab/DEVELOPMENT.md)
+The nine-job Colab development benchmark is complete. A replacement T4 reproduced the interrupted U trajectory exactly. The observed account used Pro compute units. Production is paused for review. [Measured results and forecast](research/IntegratedStudy/Colab/T4_RECOVERY.md) · [Colab notebook](research/IntegratedStudy/Colab/Resume.ipynb) · [Resource contract and migration status](research/IntegratedStudy/Colab/DEVELOPMENT.md)
 
 **Control-relevant latent representations for reliable physical decisions, supported by performance certification and information-efficient control.**
 

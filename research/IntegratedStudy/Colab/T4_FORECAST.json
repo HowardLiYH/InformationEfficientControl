@@ -1,0 +1,49 @@
+{
+  "estimate_hours_full_1704": {
+    "cpu_seconds": 63.163295957664076,
+    "wall_seconds": 75.46173201474386,
+    "gpu_stream_seconds": 11.415543701440006
+  },
+  "prior_cpu_hours": 9.988766199444445,
+  "billed_development_cpu_hours": 0.42326387519833336,
+  "protected_audit_cpu_hours": 10,
+  "calibration": "D0 timed resource per executed query / Mac CPU per executed query",
+  "ratios": {
+    "U-fresh": {
+      "cpu_seconds": 0.18445426519336214,
+      "wall_seconds": 0.3041441055924722,
+      "gpu_stream_seconds": 0.1210088719789813
+    },
+    "G": {
+      "cpu_seconds": 0.18648936071416775,
+      "wall_seconds": 0.3077470116244966,
+      "gpu_stream_seconds": 0.12316046702334127
+    },
+    "suffix-U": {
+      "cpu_seconds": 0.21584200196611109,
+      "wall_seconds": 0.3525907243641719,
+      "gpu_stream_seconds": 0.14072890025296383
+    },
+    "H50": {
+      "cpu_seconds": 0.19180307325191273,
+      "wall_seconds": 0.268765101550807,
+      "gpu_stream_seconds": 0.16031026416238692
+    },
+    "H75": {
+      "cpu_seconds": 0.18821010712643946,
+      "wall_seconds": 0.24095907533872976,
+      "gpu_stream_seconds": 0.16786403086921597
+    },
+    "FN": {
+      "cpu_seconds": 2.964973682158595,
+      "wall_seconds": 3.1073806793704914,
+      "gpu_stream_seconds": 0.0
+    },
+    "FE": {
+      "cpu_seconds": 0.9497808336443766,
+      "wall_seconds": 1.0358357828127143,
+      "gpu_stream_seconds": 0.08564383664708694
+    }
+  },
+  "limitations": "Source workload, residual goals, GPU queues, VM recovery and changing hardware can alter rates. Physical timing uses a D0 history proxy. Controls and unmatched families use documented proxies. GPU stream intervals exclude idle allocation and may include host submission delays."
+}
