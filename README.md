@@ -4,6 +4,8 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
+[Full remote migration decision](research/IntegratedStudy/Campaign/Migration/FULL_REMOTE_DECISION.md) — Linux-only reconstruction and resource forecast for review before either host restarts.
+
 [Scientific compatibility proposal](research/IntegratedStudy/Campaign/Migration/SCIENTIFIC_COMPATIBILITY.md) — development bridge and prospective host assignment for complete matched groups. Both production queues remain paused for review.
 
 **Production paused for platform review.** The Mac completed 99 scheduled jobs. Linux passed interruption recovery but produced different actions during repeated replanning on development source D0. Both execution sites are fenced. [EC2 handoff and regression report](research/IntegratedStudy/Campaign/Migration/REPORT.md).
