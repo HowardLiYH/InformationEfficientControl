@@ -1,0 +1,34 @@
+{
+  "job": {
+    "id": "e8830-pool",
+    "kind": "pool",
+    "episode": 8830,
+    "role": "development",
+    "cpu_reservation": 300
+  },
+  "status": "complete",
+  "result": {
+    "active_context": true,
+    "unique_Q_prefixes": 3
+  },
+  "worker_body_cpu": 5.571967572000002,
+  "inputs_sha256": "8401dd6819c2aa2f109b739adf47e3093c4770606355bbb90a0890d62fa81e81",
+  "calibration_accessed": false,
+  "sha256": {
+    "G-search/COMPLETE.json": "e70338a71dddf381096781f61e27cc46b17b25ada6562280ebf96e45ee9b3b61",
+    "G-search/prior.npz": "f2e9670f19285331bed2936ecc7573f89f9a93ec8d2de1725821a823d5ba6d14",
+    "G-search/search.json": "1ee141612ca711a386e0d0de05f82922d2a4c3c4cc40019466a79ee2cd66e705",
+    "G-search/search.npz": "e64b620ffbb6f8ec18bb8ba53bb122942c77b2a75ef8d93083d0654f01d9151f",
+    "G-search/shortlist.npz": "4608c8ff10cd86d5e474803ca5943f48874f3564ac03924071ec4499104ebe7d",
+    "U-search/COMPLETE.json": "e87d106d26b75278389e0b55904490141accdbc413a486e84f9688195b6be484",
+    "U-search/search.json": "0b1b501601f995cf988d55fdd315ce357d47887f2cb61b425668d1b0498adbe8",
+    "U-search/search.npz": "330d316e9864414d1849c6ca3ffbce910b952fe2091858b04c800372256aff9a",
+    "U-search/shortlist.npz": "d9a286fa50358e8c102a7e7bb754694cc4706718ee7982e19c88b1fec42eeb00",
+    "candidate-pool.npz": "90d7a58e55439392634187d9bd944f71d2e3141681e2629a360986903e3a011f",
+    "physical/COMPLETE.json": "b50c4135f01758addc8568bc24d721dbc5fba1b39c875faf050b845babfbe549",
+    "physical/pool.json": "f869141eef9f6045feda5cbfea5dbd43d66670e1a7d9cdc5067103387a50cec3",
+    "physical/pool.npz": "a7ec8818992a852304bb74aaffeadfd44352677a186491b50068902f1c815f12",
+    "pool.json": "2315c3a48c6916bcd3165aa1269eb498e19f0e74dce63c64cc5c0bc7b8c2b50f",
+    "prefixes.npz": "ac551dc7eed47542011400120b370d160393a859c5828c865147c53fd300d601"
+  }
+}
