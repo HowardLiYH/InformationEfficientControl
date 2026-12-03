@@ -1,5 +1,7 @@
 # InformationEfficientControl
 
+The integrated campaign is paused for free-GPU development validation. The recovery notebook uses archived D0 inputs and verifies each durable query boundary on private main. [Colab notebook](research/IntegratedStudy/Colab/Resume.ipynb) · [Resource contract and migration status](research/IntegratedStudy/Colab/DEVELOPMENT.md)
+
 **Control-relevant latent representations for reliable physical decisions, supported by performance certification and information-efficient control.**
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
