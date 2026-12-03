@@ -76,10 +76,12 @@ def fixed(h,d):
     np.testing.assert_allclose(h.cost.last,ref["predicted"],atol=2e-4,rtol=1e-5)
     t=np.load(REF/"fresh-episode/trajectory.npz")
     other=ReplayPushT(reset_seed=0)
+    max_state_error=0.
     for i,a in enumerate(t["actions"]):
         if i==50:
             other.restore_replay(env.replay_state())
         _,_,hit,_,_=env.step(a)
+        max_state_error=max(max_state_error,float(np.max(np.abs(env._get_obs()-t["states"][i+1]))))
         np.testing.assert_allclose(env._get_obs(),t["states"][i+1],atol=1e-5,rtol=0)
         assert bool(hit)==bool(t["success"][i])==bool(margins([env._get_obs()],goal)[0][0]<1)
         if i>=50:
@@ -91,7 +93,7 @@ def fixed(h,d):
     other.close()
     js(d/"check.json",dict(fixed_max_score_error=float(np.max(np.abs(got-ref["scores"]))),
         fixed_max_latent_error=float(np.max(np.abs(h.cost.last-ref["predicted"]))),
-        candidates=len(got),native_actions=len(t["actions"]),matched_flags=True))
+        native_max_state_error=max_state_error,candidates=len(got),native_actions=len(t["actions"]),matched_flags=True))
 
 
 def identical(directory, original):

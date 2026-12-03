@@ -7,6 +7,19 @@ from pusht_runtime import HistoryCostEvaluator, effective, load_graph, load_mode
 from prior import FrozenPrior
 
 
+def restore_reference_action_precision():
+    """Emulate NumPy 1.x scalar promotion after the source float32 action scaling."""
+    from pymunk.vec2d import Vec2d
+    if int(np.__version__.split(".")[0]) < 2:
+        return
+    source_add = Vec2d.__add__
+    def add(self, other):
+        if isinstance(other, np.ndarray) and other.dtype == np.float32:
+            other = other.astype(np.float64)
+        return source_add(self, other)
+    Vec2d.__add__ = add
+
+
 class GPUCost:
     def __init__(self, model, graph, clock):
         self.graph = graph
@@ -38,6 +51,7 @@ class GPUPrior(FrozenPrior):
 
 class GPUEngine(engine.Engine):
     def __init__(self):
+        restore_reference_action_precision()
         self.gpu_seconds = 0.
         self.model = load_model().cuda()
         self.ngc = load_graph().cuda()

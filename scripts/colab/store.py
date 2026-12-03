@@ -66,7 +66,7 @@ class Store:
             s["billed_dev_cpu_seconds"] += s["reserved"]
         if s["billed_dev_cpu_seconds"] + QUANTUM > DEV_LIMIT:
             raise RuntimeError("Development CPU limit")
-        if s["environments"] and s["environments"][-1]["compatibility"] != self.platform["compatibility"]:
+        if (s["completed"] or s["files"]) and s["environments"][-1]["compatibility"] != self.platform["compatibility"]:
             raise RuntimeError("Changed GPU/runtime signature. Hold the matched group for compatibility review.")
         s.update(owner=self.owner, reserved=QUANTUM)
         s["environments"].append(dict(**self.platform, owner=self.owner))
