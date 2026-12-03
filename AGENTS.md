@@ -1,4 +1,10 @@
-# Current task — integrated research plan, no new experiments
+# Current task — bounded integrated development profiling
+
+The latest user authorizes implementation, mathematical preparation and development-only profiling. Read research/IntegratedStudy/Profiling/CONTRACT.md and COHORT_LOCK.json. Maximum7,200 scientific CPU seconds inclusive of failures/audits, one worker/thread,5GiB raw reserve,1GiB new results,300MiB transport cache;600CPU reserved for final verification. Only the first three frozen development inputs may be accessed. No calibration/evaluation outcomes, world-model/value training, new allocator or automatic Stage6. Prioritize repeated policy-conditioned continuations; return a measured, prioritized execution contract for review. The220–505CPU-hour campaign is not authorized. Preserve historical science and commit/push private main directly.
+
+## Preserved planning boundary
+
+# Integrated research plan, no new experiments
 
 The user accepts LGP5 as completed negative evidence and requests a substantial bottleneck-attribution plan. Read governance/INTEGRATED_STUDY_PLANNING.md and research/IntegratedStudy/RESEARCH_PLAN.md. Do not tune the ridge allocator, launch another allocator, train a score/world model, run a simulator/planner or automatically implement Stage6. The proposed200-episode study and220–505 CPU-hour range are planning estimates, not execution authorization. Preserve historical science; administrative private-main commit/push remains authorized. The StopTheDream author discussion was inspected, but PDF/theorem access remains incomplete and must not be claimed complete.
 
