@@ -1,0 +1,22 @@
+# Principal integrated campaign checklist
+
+The user explicitly authorizes execution up to180scientific CPU hours after readiness checks pass. This campaign includes its implementation checks and final scientific synthesis; it is not a new series of separately gated pilot phases.
+
+- [x] Accept and preserve profiling evidence at f9db9ac23cd74a0775b9660c36d4fb22b56e6b14.
+- [x] Preserve original cohort hash c1f89bd3ff3366ff5e505e4b5fdb194f7fb98228b5b1aca3b014fb1992bad21b.
+- [x] Freeze revised source subsets, stream indices, policy contrasts, ties and resource allocation before evaluation access.
+- [x] Record explicit user launch authorization after readiness.
+- [x] Demonstrate process-level interruption and exact restored CEM/physical trajectory agreement on development data.
+- [x] Verify original U/G score/action agreement and H5/10/15/20 paths in the first implementation audit.
+- [x] Complete full physical-controller, graph-waypoint, final-code recovery, source-role and storage checks; freeze implementation.
+- [ ] Access prospective observations only through the guarded selective source extractor.
+- [ ] Complete source-interleaved continuation estimation, stronger-policy comparisons and independent assessment.
+- [ ] Complete remaining U/G breadth and predeclared cadence/horizon/E/J/UU/UG controls.
+- [ ] Independently audit complete controller trajectories, selection, computation and preserved evidence.
+- [ ] Synthesize source and seed uncertainty, continuation floor, contribution evidence and limitations.
+- [ ] Complete theorem/method-level originality assessment where primary sources are accessible; retain unresolved access qualifications.
+- [ ] Commit/push integrated research package and stop at the scientific endpoint.
+
+No efficacy stop is inserted between these items. Correctness, access and actual resource failures pause execution safely. No automatic allocator, architecture or further method training follows completion.
+
+Readiness passed at2,426.984297scientific CPU seconds; see READINESS_REPORT.md and the hash-locked READINESS_READY.json. The frozen schedule is authorized to start.

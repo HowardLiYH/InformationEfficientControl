@@ -1,3 +1,9 @@
+# Principal integrated campaign — targeted verification
+
+[Campaign verification register](INTEGRATED_CAMPAIGN_VERIFICATION.md) distinguishes fixed-policy continuation, stronger-information physical references, geometric waypoint adaptation and statistical uncertainty across source and seed axes. The exact StopTheDream supervision protocol remains unresolved at its official access challenge; no mirrored discussion is substituted for primary verification. Existing findings and locators remain preserved below. No new theorem or original mechanism is promoted.
+
+## Preserved earlier register
+
 # Completed continuation preparation — 2026-12-03
 
 [Targeted statement/proof verification](INTEGRATED_CONTINUATION_VERIFICATION.md) and the ICP entries in [mathematical provenance](MATHEMATICAL_PROVENANCE.md) classify terminal continuation, finite-pool uncertainty, repeated-decision telescoping and stochastic-order examples as established or standard consequences. Classical rollout already supplies policy-improvement arguments under its conditions. SoRB already learns distributional goal distances; it is not merely a mean-distance method. These references constrain the [candidate contribution](../research/IntegratedStudy/Profiling/CONTRIBUTION_SPEC.md).

@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-12-03T05:49:32.451817+00:00",
+  "user_authorization": "Authorize execution up to 180 CPU hours after readiness checks pass",
+  "max_scientific_cpu_seconds": 648000,
+  "one_worker": true,
+  "numerical_threads": 1,
+  "condition": "Readiness checks pass before evaluation access",
+  "evaluation_access_started": false
+}

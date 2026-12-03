@@ -1,0 +1,16 @@
+{
+  "event": "reserved",
+  "run": "04-complete-physical-continuations",
+  "cpu_reserved": 2402,
+  "previous_cpu": 200.057827,
+  "source_freeze": "b2726b0d257539d6f03da1029821880a68846e9a18e1ed8ac96d54e04d1455bd",
+  "base_git_commit": "ccf3c8ce032c2feb6c8d1c347010d6aeeb925f21",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/continuation_study/readiness.py",
+    "full"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T05:47:14.994384+00:00"
+}

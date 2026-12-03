@@ -1,3 +1,11 @@
+# Principal integrated campaign — authorized, readiness in progress
+
+The user explicitly authorized up to **180 scientific CPU hours after readiness checks pass**. Follow the [frozen campaign contract](IntegratedStudy/Campaign/CONTRACT.md), [checklist](IntegratedStudy/Campaign/PROGRESS.md) and metadata-only job schedule. The original cohort and all historical evidence remain unchanged. Current work completes implementation checks within this campaign; evaluation observations remain unopened until the verified readiness record exists. One worker/thread and the same cumulative ledger cover checks, failures, execution and audit.
+
+The brief pause request was withdrawn by the user before a stop signal was sent; the single existing readiness worker continued, and no duplicate worker was started. Future explicit pauses are supported at saved search/trajectory checkpoints. No new review gate is inserted between readiness and the authorized campaign.
+
+## Preserved earlier progress
+
 # Integrated profiling complete — scientific review
 
 [Completed report](IntegratedStudy/Profiling/SCIENTIFIC_REPORT.md) · [consolidated execution proposal](IntegratedStudy/Profiling/EXECUTION_CONTRACT.md) · [checklist](IntegratedStudy/Profiling/PROGRESS.md). All prescribed development work is complete at **5,818.112951 / 7,200 scientific CPU seconds**, one worker/thread. Thirty-two fixed-prefix continuations plus seven actual controllers, horizon/physics profiling and independent internal audits are preserved. All native outcomes were failures, with source dependence and interval uncertainty explicit; no general impossibility or validated contribution claim.

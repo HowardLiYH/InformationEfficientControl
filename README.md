@@ -4,6 +4,30 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
+## Active principal investigation — continuation value and repeated-replanning reliability
+
+The user authorizes the principal integrated campaign up to **180 scientific CPU hours**, one worker/thread, after campaign-internal readiness checks. The source/seed/control allocation is frozen before evaluation observations:120 main source reservations with two U/G seeds,24 prospective continuation configurations with16 estimation and16 fresh assessment streams, and expanded physical-policy controls. The measured-input forecast is146.28hours plus33.72hours reserve. No allocator, score head, world-model training or automatic Stage6.
+
+[Campaign contract](research/IntegratedStudy/Campaign/CONTRACT.md) · [predeclaration](research/IntegratedStudy/Campaign/PREDECLARATION.json) · [ordered jobs](research/IntegratedStudy/Campaign/JOB_MANIFEST.json) · [checklist](research/IntegratedStudy/Campaign/PROGRESS.md) · [storage readiness](research/IntegratedStudy/Campaign/STORAGE_READINESS.md) · [checkpoint recovery](research/IntegratedStudy/Campaign/RECOVERY.md) · [targeted verification](literature/INTEGRATED_CAMPAIGN_VERIFICATION.md).
+
+The scientific endpoint is a coherent account of policy-conditioned continuation regret and actual repeated-replanning consequences, including negative/structural findings. Stronger-information physics and geometric-waypoint references help distinguish a weak continuation policy from a poor reached configuration; failures under the finite tested set do not prove physical impossibility. A focused intervention will be formulated only if a consequential limitation survives those controls and originality review. Negative intermediate results do not cancel the core comparisons.
+
+```mermaid
+flowchart LR
+ O[Allowed images, goal and executed history] --> C[Frozen U/G CEM and NGC selection]
+ C --> X[Actual native prefix and repeated replanning]
+ X --> O
+ C -. fixed candidates .-> P[Evaluator-only matched prefix pool]
+ P --> Q[Repeated U/G and declared reference continuations]
+ Q --> S[Estimate policy-conditioned Q and finite-pool regret]
+ S --> F[Fresh-stream actual trajectory assessment]
+ H[Exact physics and geometric waypoint references] --> Q
+ F --> R[Integrated attribution and contribution decision]
+ X --> R
+```
+
+[Implementation readiness passed](research/IntegratedStudy/Campaign/READINESS_REPORT.md) at2,426.984297scientific CPU seconds. The original cohort and frozen schedule are unchanged. The accepted profiling and all earlier phase evidence below are historical. Evaluation starts only under the sealed readiness guard.
+
 ## Completed preparation — continuation value and repeated replanning
 
 **Development-only implementation, profiling and mathematical preparation are complete.** Scientific CPU: **5,818.112951 / 7,200 seconds**, one worker/thread. Independent internal checks cover 353 searches and 39 actual trajectories. No calibration/evaluation observations or training were used. The central object is the probability of completing the remaining native task after a fixed action prefix and a specified continuation controller; finite-candidate continuation regret measures loss relative to the best available prefix under that same controller.

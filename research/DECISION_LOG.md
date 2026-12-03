@@ -1,3 +1,11 @@
+# Principal campaign launch authorization — 2026-12-03
+
+The user explicitly approved execution up to180CPU hours after readiness checks. The [revised contract](IntegratedStudy/Campaign/CONTRACT.md) freezes24 evaluation continuation configurations,16 estimation and16 fresh assessment streams, broader exact-physics controls,120-source U/G breadth and nested cadence/horizon/privileged/restart controls. Forecast146.28CPU hours plus33.72reserve. The first implementation checks establish process recovery and U/G equivalence; remaining physical, graph, final-code and storage checks precede evaluation access.
+
+A subsequent user pause request was superseded by “continue now, I am back with network” before any stop signal. Resume does not authorize new cases or changed settings. Preserve that operational history and continue the same campaign. Existing negative development outcomes do not cancel the fixed core investigation. No novel method/theorem, learner or follow-on branch is claimed or authorized.
+
+## Preserved earlier decisions
+
 # Integrated profiling conclusion — 2026-12-03
 
 Complete the bounded implementation, mathematical preparation and development profiling. Scientific CPU: **5,818.112951 / 7,200 seconds**, including failed metadata extraction and recovery; one worker/thread, storage reserve preserved. Independent checks cover 353 CEM searches, 10,590 updates, 39 complete trajectories and 344 histories. Historical scientific files and frozen cohort are unchanged.

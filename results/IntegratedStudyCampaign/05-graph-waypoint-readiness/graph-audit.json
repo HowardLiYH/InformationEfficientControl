@@ -1,0 +1,64 @@
+{
+  "bridges": [
+    [
+      1253,
+      4286
+    ]
+  ],
+  "independent_shortest_path_max_errors": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "target_record": {
+    "target": 4330,
+    "direct": false,
+    "local_radius": 12.03227424621582,
+    "path": [
+      2365,
+      3447,
+      4330,
+      4324,
+      2799,
+      1793,
+      2573,
+      3553,
+      2350
+    ],
+    "route_cost": 77.75911432504654,
+    "first_outside_index": 2,
+    "policy_conditioned_edges": false
+  },
+  "selected_score_reference_max_error": 7.62939453125e-06,
+  "complete_controller": {
+    "selector": "P",
+    "context": "D0",
+    "mode": "U",
+    "seed": 712,
+    "horizon": 25,
+    "prefix": 25,
+    "budget_mode": "query",
+    "objective": "GW",
+    "budget_override": 61,
+    "history_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prefix_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "starting_action": 0,
+    "fixed_prefix_actions": 0,
+    "native_success": false,
+    "first_hit": null,
+    "actions": 200,
+    "queries": 8,
+    "terminal_margin": 9.874141200704615,
+    "minimum_margin": 8.902542180447792,
+    "minimum_margin_from_context": 8.902542180447792,
+    "minimum_margin_after_prefix": 8.902542180447792,
+    "sequence_scores": 488,
+    "future_latent_transitions": 2440,
+    "physics_candidate_actions": 0,
+    "cpu_seconds": 8.807570000000005,
+    "attempt_cpu_seconds": 8.807584000000002
+  },
+  "faithful_SoRB_reproduction": false,
+  "evaluation_accessed": false
+}

@@ -1,0 +1,18 @@
+QUERY resumed-episode 1 action 50 success None cpu 0.692
+QUERY resumed-episode 2 action 75 success None cpu 1.178
+QUERY resumed-episode 3 action 100 success None cpu 1.753
+QUERY resumed-episode 4 action 125 success None cpu 2.381
+QUERY resumed-episode 5 action 150 success None cpu 3.114
+QUERY resumed-episode 6 action 175 success None cpu 3.913
+QUERY resumed-episode 7 action 200 success None cpu 4.8
+QUERY fresh-episode 0 action 25 success None cpu 0.275
+QUERY fresh-episode 1 action 50 success None cpu 0.643
+QUERY fresh-episode 2 action 75 success None cpu 1.095
+QUERY fresh-episode 3 action 100 success None cpu 1.631
+QUERY fresh-episode 4 action 125 success None cpu 2.257
+QUERY fresh-episode 5 action 150 success None cpu 2.964
+QUERY fresh-episode 6 action 175 success None cpu 3.759
+QUERY fresh-episode 7 action 200 success None cpu 4.639
+REGRESSION U exact
+REGRESSION G exact
+READINESS {"resume": true, "regression": true, "boundaries": [5, 10, 15, 20]}

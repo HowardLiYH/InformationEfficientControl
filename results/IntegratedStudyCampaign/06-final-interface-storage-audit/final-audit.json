@@ -1,0 +1,75 @@
+{
+  "portfolios": [
+    {
+      "mode": "UU",
+      "source_equivalence": true,
+      "complete_query_reuse": true,
+      "budget": 9001
+    },
+    {
+      "mode": "UG",
+      "source_equivalence": true,
+      "complete_query_reuse": true,
+      "budget": 9001
+    }
+  ],
+  "physical_pool_reuse": true,
+  "cooperative_pause_resume_exact": true,
+  "terminal_non_grid_bookkeeping": true,
+  "schedules": [
+    {
+      "H": 25,
+      "r": 25,
+      "budget": "per_query",
+      "queries": 8,
+      "scores": 72008,
+      "transitions": 360040
+    },
+    {
+      "H": 50,
+      "r": 25,
+      "budget": "per_query",
+      "queries": 8,
+      "scores": 72008,
+      "transitions": 675075
+    },
+    {
+      "H": 75,
+      "r": 25,
+      "budget": "per_query",
+      "queries": 8,
+      "scores": 72008,
+      "transitions": 945105
+    },
+    {
+      "H": 75,
+      "r": 25,
+      "budget": "transition_cap",
+      "queries": 8,
+      "scores": 31501,
+      "transitions": 360005
+    },
+    {
+      "H": 25,
+      "r": 5,
+      "budget": "per_query",
+      "queries": 40,
+      "scores": 360040,
+      "transitions": 1710190
+    },
+    {
+      "H": 25,
+      "r": 5,
+      "budget": "episode_cap",
+      "queries": 40,
+      "scores": 72008,
+      "transitions": 342040
+    }
+  ],
+  "source_roles_and_graph_exclusions": true,
+  "storage_probe_bytes": 16777216,
+  "storage_probe_sha256": "143e68c86f898ccd93c0d01107f6511966b4bc3748a9e36218d6a13f54ab1120",
+  "raw_free_before": 12639588352,
+  "raw_free_after": 12639539200,
+  "evaluation_accessed": false
+}

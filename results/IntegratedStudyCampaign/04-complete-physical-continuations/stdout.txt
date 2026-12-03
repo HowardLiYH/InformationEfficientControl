@@ -1,0 +1,12 @@
+QUERY FN-full-continuation 0 action 100 success None cpu 73.621
+QUERY FN-full-continuation 1 action 125 success None cpu 159.277
+QUERY FN-full-continuation 2 action 150 success None cpu 257.205
+QUERY FN-full-continuation 3 action 175 success None cpu 372.871
+QUERY FN-full-continuation 4 action 200 success None cpu 494.5
+FULL_PHYSICAL FN {"context": "D0", "mode": "U", "seed": 9000, "horizon": 25, "prefix": 25, "budget_mode": "query", "objective": "FN", "budget_override": null, "history_sha": "c04db29851e04e35d477bc0e8eec9f58e7acaa512eaa7a3f80402bf52a251e1e", "prefix_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "starting_action": 75, "fixed_prefix_actions": 0, "native_success": false, "first_hit": null, "actions": 200, "queries": 5, "terminal_margin": 8.01455854330554, "minimum_margin": 7.568814628180611, "sequence_scores": 45005, "future_latent_transitions": 0, "physics_candidate_actions": 1125125, "cpu_seconds": 494.5587090000001, "attempt_cpu_seconds": 494.55872899999997}
+QUERY FE-full-continuation 0 action 100 success None cpu 268.354
+QUERY FE-full-continuation 1 action 125 success None cpu 584.875
+QUERY FE-full-continuation 2 action 150 success None cpu 874.989
+QUERY FE-full-continuation 3 action 175 success None cpu 1180.276
+QUERY FE-full-continuation 4 action 200 success None cpu 1486.589
+FULL_PHYSICAL FE {"context": "D0", "mode": "U", "seed": 9000, "horizon": 25, "prefix": 25, "budget_mode": "query", "objective": "FE", "budget_override": null, "history_sha": "c04db29851e04e35d477bc0e8eec9f58e7acaa512eaa7a3f80402bf52a251e1e", "prefix_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "starting_action": 75, "fixed_prefix_actions": 0, "native_success": false, "first_hit": null, "actions": 200, "queries": 5, "terminal_margin": 8.625511677939448, "minimum_margin": 7.568814628180611, "sequence_scores": 45005, "future_latent_transitions": 0, "physics_candidate_actions": 1125125, "cpu_seconds": 1486.6362860000004, "attempt_cpu_seconds": 1486.636293}

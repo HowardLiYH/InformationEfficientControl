@@ -1,3 +1,9 @@
+# Current authorization — execute integrated campaign after readiness
+
+The user explicitly answered: “Authorize execution up to 180 CPU hours after readiness checks pass.” This supersedes the earlier launch ambiguity. Preserve the frozen revised contract and original cohort. Execute the principal campaign continuously after a verified READINESS_READY.json, one worker/thread, cumulative648000CPU-second cap and unchanged5GiB raw-space guard. No additional launch approval is required. Read research/IntegratedStudy/Campaign/CONTRACT.md and governance/INTEGRATED_CAMPAIGN_LAUNCH.json. Finish all core comparisons despite negative efficacy; preserve failures/interruptions and stop for the final integrated scientific review, not after implementation checks. No automatic new intervention, allocator or architecture.
+
+## Preserved refinement instructions
+
 # Current work — principal integrated continuation campaign
 
 The latest user supersedes the profiling stop for campaign refinement and implementation requirements. Read governance/INTEGRATED_CAMPAIGN_REFINEMENT.md and research/IntegratedStudy/Campaign/CONTRACT.md. Freeze the revised source/seed/control allocation before evaluation access. Complete readiness within this campaign using only existing D0/D1/D2 development observations; charge the same campaign ledger. The180-hour envelope is explicitly described by the user as “for review”; resolve the long-run launch wording after making the contract and checks concrete. No evaluation outcomes until then. Preserve all history/cohort locks, no allocator/head/world-model training or automatic Stage6. Direct private-main commit/push remains authorized.
