@@ -4,9 +4,11 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Active LGP4 — fixed-budget proposal portfolio
+## LGP4 — fixed-budget proposal portfolio (storage pause)
 
 Accepted LGP3 at `b4a2aca2639c86f5be900d9bc11ed65ba6fc603d`. Execute U, G, UU and UG at9001 deployment scores/query on prospectively fixed pairs96–97. Two-start UU controls for the restart effect. The user amendment requires separate assessment of depth dilution, context-dependent prior competence and scoring reliability; a poor uniform split does not automatically reject adaptive allocation. No ratio tuning or stage6. See [contract](research/LGP4/EXPERIMENTAL_CONTRACT.md). Separate1800-CPU-second budget, one worker/thread. Prior phase statements below remain historical records.
+
+**Checkpoint:** pair96 complete, all four native failures; pair97 and attribution pending. CPU679.557366/1800. A volume-level free-space drop breached the5-GiB reserve during the last query. Scientific execution is paused until space is restored; see [pause record](results/LGP4/STORAGE_PAUSE.json). No final efficacy or adaptive-allocation decision has been made.
 
 ### LGP4 evaluated architecture and roadmap
 

@@ -1,0 +1,89 @@
+{
+  "replan": 7,
+  "start_step": 175,
+  "executed_steps": 25,
+  "deployed_index": 0,
+  "search": {
+    "cpu_seconds": 24.127302999999984,
+    "model_scoring_sequences": 9001,
+    "ngc_or_l2_objective_scores": 9001,
+    "start_scoring_budgets": [
+      4501,
+      4500
+    ],
+    "start_seeds": [
+      42,
+      43
+    ],
+    "start_mean_scores": [
+      48.57865905761719,
+      49.516395568847656
+    ],
+    "winning_start": 0,
+    "winning_proposal": "U",
+    "best_score": 44.64219284057617,
+    "best_index": 0,
+    "optimization_residual": 0.0,
+    "source_indices": [
+      4384,
+      3832,
+      4495,
+      3916,
+      2607,
+      3454,
+      3942,
+      2925,
+      -1,
+      -2,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "history_frames": 3,
+    "input_sha256": "6cc325a5b3c013a460276423bf8a0e7b742052b0738faf68fbb662a3a8edaa38",
+    "independent_distributions": true
+  },
+  "prior": {
+    "cpu_seconds": 0.019861000000105378,
+    "image_encodings": 1,
+    "head_inferences": 1
+  },
+  "prior_deployed": true,
+  "prior_mean_terminal_margin": 6.894231785675385,
+  "prior_mean_minimum_margin": 6.894231785675385,
+  "prior_mean_native_hit": false,
+  "prior_mean_predicted_ngc": 65.4805908203125,
+  "prior_mean_realized_ngc": 70.57670593261719,
+  "prior_mean_prediction_error": 4.073837757110596,
+  "prior_mean_already_shortlisted": false,
+  "success": false,
+  "cpu_seconds": 25.47575400000005,
+  "selected_physical_regret": 1.37722720199268,
+  "selected_terminal_margin": 8.120165795415318,
+  "selected_minimum_margin": 6.599254416908941,
+  "selected_prediction_error": 5.588923931121826,
+  "selected_predicted_ngc": 44.64219284057617,
+  "selected_realized_ngc": 49.52554702758789,
+  "candidate_native_hits": 0,
+  "best_available_terminal_margin": 6.742938593422638,
+  "best_available_trajectory_margin": 6.397653163148959,
+  "initial_margin": 7.027817356385237,
+  "ngc_ranking": {
+    "selected_index": 0,
+    "regret": 1.37722720199268,
+    "sign_accuracy": 0.5333333333333333,
+    "spearman": 0.14705882352941177,
+    "elite_top3_mean_regret": 1.3361659901266894,
+    "elite_top3_best_regret": 1.37722720199268,
+    "rmse": null,
+    "pair_rmse": null
+  },
+  "augmented_best_terminal_margin": 6.742938593422638,
+  "complete_contact_prefix_exact": true,
+  "deployed_model_scoring_sequences": 9001,
+  "evaluator_extra_model_scoring_sequences": 1,
+  "evaluator_forward_physical_steps": 425
+}

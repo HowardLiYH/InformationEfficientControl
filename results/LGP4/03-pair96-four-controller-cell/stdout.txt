@@ -1,0 +1,52 @@
+CEM solve time: 18.7925 seconds
+REPLAN 96 U 0 success False steps 25 cpu 17.628
+CEM solve time: 24.1499 seconds
+REPLAN 96 U 1 success False steps 50 cpu 22.434
+CEM solve time: 23.2140 seconds
+REPLAN 96 U 2 success False steps 75 cpu 21.345
+CEM solve time: 21.1014 seconds
+REPLAN 96 U 3 success False steps 100 cpu 19.575
+CEM solve time: 19.6508 seconds
+REPLAN 96 U 4 success False steps 125 cpu 19.155
+CEM solve time: 24.2669 seconds
+REPLAN 96 U 5 success False steps 150 cpu 19.961
+CEM solve time: 27.6219 seconds
+REPLAN 96 U 6 success False steps 175 cpu 20.94
+CEM solve time: 18.2079 seconds
+REPLAN 96 U 7 success False steps 200 cpu 18.841
+EPISODE {"pair": 96, "method": "U", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 9.335436002443512, "minimum_margin": 4.990640832366586, "position_error": 186.70872004887025, "angle_error": 2.1759424291857457, "pusher_path_length": 2227.9917970930255, "cpu_seconds": 159.898666, "deployed_model_scoring_sequences": 72008, "evaluator_extra_model_scoring_sequences": 8, "prior_head_inferences": 8, "deployed_prior_head_inferences": 0, "deployed_selection_uses_simulator": false}
+CEM solve time: 13.3518 seconds
+REPLAN 96 G 0 success False steps 25 cpu 13.931
+CEM solve time: 30.6991 seconds
+REPLAN 96 G 1 success False steps 50 cpu 20.983
+CEM solve time: 146.0229 seconds
+REPLAN 96 G 2 success False steps 75 cpu 25.08
+CEM solve time: 33.5066 seconds
+REPLAN 96 G 3 success False steps 100 cpu 22.758
+CEM solve time: 20.1370 seconds
+REPLAN 96 G 4 success False steps 125 cpu 19.4
+CEM solve time: 25.0468 seconds
+REPLAN 96 G 5 success False steps 150 cpu 20.589
+CEM solve time: 17.8324 seconds
+REPLAN 96 G 6 success False steps 175 cpu 18.145
+CEM solve time: 16.1095 seconds
+REPLAN 96 G 7 success False steps 200 cpu 16.93
+EPISODE {"pair": 96, "method": "G", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 8.274139942770978, "minimum_margin": 6.614980859347208, "position_error": 148.00279554191303, "angle_error": 2.888219695442575, "pusher_path_length": 2399.8302744671946, "cpu_seconds": 157.84196, "deployed_model_scoring_sequences": 72008, "evaluator_extra_model_scoring_sequences": 8, "prior_head_inferences": 8, "deployed_prior_head_inferences": 8, "deployed_selection_uses_simulator": false}
+REPLAN 96 UU 0 success False steps 25 cpu 14.247
+REPLAN 96 UU 1 success False steps 50 cpu 16.914
+REPLAN 96 UU 2 success False steps 75 cpu 16.888
+REPLAN 96 UU 3 success False steps 100 cpu 16.708
+REPLAN 96 UU 4 success False steps 125 cpu 17.701
+REPLAN 96 UU 5 success False steps 150 cpu 17.046
+REPLAN 96 UU 6 success False steps 175 cpu 17.492
+REPLAN 96 UU 7 success False steps 200 cpu 17.893
+EPISODE {"pair": 96, "method": "UU", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 8.830697214093174, "minimum_margin": 4.788497420965789, "position_error": 176.6139442818635, "angle_error": 2.0019253100729433, "pusher_path_length": 1957.0989399296782, "cpu_seconds": 134.90691499999997, "deployed_model_scoring_sequences": 72008, "evaluator_extra_model_scoring_sequences": 8, "prior_head_inferences": 8, "deployed_prior_head_inferences": 0, "deployed_selection_uses_simulator": false}
+REPLAN 96 UG 0 success False steps 25 cpu 14.329
+REPLAN 96 UG 1 success False steps 50 cpu 19.615
+REPLAN 96 UG 2 success False steps 75 cpu 20.015
+REPLAN 96 UG 3 success False steps 100 cpu 20.402
+REPLAN 96 UG 4 success False steps 125 cpu 18.51
+REPLAN 96 UG 5 success False steps 150 cpu 19.355
+REPLAN 96 UG 6 success False steps 175 cpu 19.917
+REPLAN 96 UG 7 success False steps 200 cpu 25.476
+EPISODE {"pair": 96, "method": "UG", "success": false, "first_hit_time": null, "steps": 200, "terminal_margin": 8.120165795415318, "minimum_margin": 5.116413378615485, "position_error": 116.06650213923318, "angle_error": 2.834472578756431, "pusher_path_length": 2354.454974430005, "cpu_seconds": 157.63960099999997, "deployed_model_scoring_sequences": 72008, "evaluator_extra_model_scoring_sequences": 8, "prior_head_inferences": 8, "deployed_prior_head_inferences": 8, "deployed_selection_uses_simulator": false}

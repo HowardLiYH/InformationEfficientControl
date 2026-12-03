@@ -1,3 +1,7 @@
+# LGP4 storage pause — incomplete, preserve continuity
+
+Read results/LGP4/STORAGE_PAUSE.json and research/LGP4/PROGRESS.md. Pair96 four arms finished; pair97 and final diagnostics remain. Scientific CPU679.557366/1800, remaining1120.442634. No active worker. User is freeing4GiB; verify free space exceeds required5GiB before resuming the unchanged run. No outcome-dependent replacement or controller changes. Storage breach is preserved honestly, not erased.
+
 LGP4 interpretation amendment: read governance/LGP4_ALLOCATION_AMENDMENT.md. Uniform-split failure alone does not reject adaptive allocation; assess depth, competence, ranking and deployable signals. Frozen controllers/cases/budget unchanged.
 
 # LGP4 authorized — fixed-budget proposal portfolio
