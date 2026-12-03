@@ -1,0 +1,20 @@
+{
+  "episode_id": 14659,
+  "source_length": 156,
+  "original_pair_id": 82,
+  "start_step": 30,
+  "goal_offset": 100,
+  "start_rule": "published offset100 pair",
+  "start_seed": 1518327352,
+  "prior_recipe": "gradient fitting",
+  "context": "e14659",
+  "source_rows": [
+    1662583,
+    1662683
+  ],
+  "mirror_split": "train",
+  "sha256": "98efc5140344b73779546dfc06e1c95bb189e52f91317fc61cf5e4404dedb7e1",
+  "native_start_unsolved": true,
+  "role": "development",
+  "reused_verified_input": "results/IntegratedStudyProfile/01-development-source-inputs/D1.npz"
+}

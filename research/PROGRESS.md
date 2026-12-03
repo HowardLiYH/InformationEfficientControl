@@ -1,6 +1,6 @@
-# Principal integrated campaign — authorized, readiness in progress
+# Principal integrated campaign — executing the frozen schedule
 
-The user explicitly authorized up to **180 scientific CPU hours after readiness checks pass**. Follow the [frozen campaign contract](IntegratedStudy/Campaign/CONTRACT.md), [checklist](IntegratedStudy/Campaign/PROGRESS.md) and metadata-only job schedule. The original cohort and all historical evidence remain unchanged. Current work completes implementation checks within this campaign; evaluation observations remain unopened until the verified readiness record exists. One worker/thread and the same cumulative ledger cover checks, failures, execution and audit.
+The user explicitly authorized up to **180 scientific CPU hours after readiness checks pass**. Follow the [frozen campaign contract](IntegratedStudy/Campaign/CONTRACT.md), [checklist](IntegratedStudy/Campaign/PROGRESS.md) and metadata-only job schedule. The original cohort and all historical evidence remain unchanged. Implementation readiness passed and was pushed at6562b1138a5df3031535694f391469f7fed915b4 before prospective observation access. All four development pools are complete and prospective evaluation is now running. One worker/thread and the same cumulative ledger cover checks, failures, execution and audit.
 
 The brief pause request was withdrawn by the user before a stop signal was sent; the single existing readiness worker continued, and no duplicate worker was started. Future explicit pauses are supported at saved search/trajectory checkpoints. No new review gate is inserted between readiness and the authorized campaign.
 

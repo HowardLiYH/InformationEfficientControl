@@ -1,0 +1,142 @@
+{
+  "status": "active",
+  "role": "evaluation",
+  "context_action": 50,
+  "choices": {
+    "U": 0,
+    "G": 8,
+    "E": 1,
+    "J": 0
+  },
+  "canonical": {
+    "U": "U",
+    "G": "G",
+    "E": "E",
+    "J": "U"
+  },
+  "prefix_hashes": {
+    "U": "5874c4f5bd79b6a6236ced6985bb8dc1603ff8b41b5685165ab03c199a93b870",
+    "G": "abdc869987769fe642f39f4a1537f872d91917a995738837c9c135cd1e797db1",
+    "E": "4e903d3e958825e254d6301e99dc02d9aad1bc9bf794fd959894f0992b71aa58",
+    "J": "5874c4f5bd79b6a6236ced6985bb8dc1603ff8b41b5685165ab03c199a93b870"
+  },
+  "pool_origin": [
+    [
+      "U",
+      0
+    ],
+    [
+      "U",
+      1
+    ],
+    [
+      "U",
+      2
+    ],
+    [
+      "U",
+      3
+    ],
+    [
+      "U",
+      4
+    ],
+    [
+      "U",
+      5
+    ],
+    [
+      "U",
+      6
+    ],
+    [
+      "U",
+      7
+    ],
+    [
+      "G",
+      0
+    ],
+    [
+      "G",
+      1
+    ],
+    [
+      "G",
+      2
+    ],
+    [
+      "G",
+      3
+    ],
+    [
+      "G",
+      4
+    ],
+    [
+      "G",
+      5
+    ],
+    [
+      "G",
+      6
+    ],
+    [
+      "G",
+      7
+    ]
+  ],
+  "U_search": {
+    "input_sha256": "c414e4b8553e3c2239b09e2ec557960516b30ea5be630c559ffbbdf0fdf8734d",
+    "horizon": 25,
+    "budget": 9001,
+    "mode": "U",
+    "objective": "P",
+    "iterations": 30,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "target": null,
+    "best_score": 40.065860748291016,
+    "mean_score": 40.087406158447266,
+    "winner_source_index": 8564,
+    "cpu_seconds": 15.920880999999994,
+    "prior": null,
+    "new_cpu_seconds": 0.0864350000000016
+  },
+  "G_search": {
+    "input_sha256": "c414e4b8553e3c2239b09e2ec557960516b30ea5be630c559ffbbdf0fdf8734d",
+    "horizon": 25,
+    "budget": 9001,
+    "mode": "G",
+    "objective": "P",
+    "iterations": 30,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "target": null,
+    "best_score": 54.198707580566406,
+    "mean_score": 54.205684661865234,
+    "winner_source_index": 8753,
+    "cpu_seconds": 15.696323000000001,
+    "prior": {
+      "cpu_seconds": 0.035247999999999724,
+      "image_encodings": 2,
+      "head_inferences": 1
+    },
+    "new_cpu_seconds": 0.08344599999999858
+  },
+  "physical": {
+    "cpu_seconds": 0.4094709999999999,
+    "plans": 16,
+    "physics_actions": 400,
+    "restoration_cpu": 0.07949300000000292,
+    "simulation_cpu": 0.02410000000000423,
+    "render_cpu": 0.018370999999994808,
+    "encoding_cpu": 0.2793770000000002,
+    "ngc_cpu": 0.005869000000000568,
+    "privileged": true,
+    "continues_after_candidate_first_hit": true
+  },
+  "selected_without_continuation_outcomes": true
+}

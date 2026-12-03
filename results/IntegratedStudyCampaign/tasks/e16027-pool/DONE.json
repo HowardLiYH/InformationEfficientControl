@@ -1,0 +1,19 @@
+{
+  "job": {
+    "id": "e16027-pool",
+    "kind": "pool",
+    "episode": 16027,
+    "role": "evaluation",
+    "cpu_reservation": 300
+  },
+  "status": "complete",
+  "result": {
+    "absorbed_before_context": true
+  },
+  "worker_body_cpu": 1.3142139999999998,
+  "inputs_sha256": "0d6148e68ed2845779509ffc71f7c20ca5d2b47a9845c52e4189f95f68df811c",
+  "calibration_accessed": false,
+  "sha256": {
+    "pool.json": "d3c0fa001024689cca1dcab23acd5024776b791b47f7de51c4f5ebea87ad5ab9"
+  }
+}

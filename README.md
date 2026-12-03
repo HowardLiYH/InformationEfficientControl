@@ -26,7 +26,7 @@ flowchart LR
  X --> R
 ```
 
-[Implementation readiness passed](research/IntegratedStudy/Campaign/READINESS_REPORT.md) at2,426.984297scientific CPU seconds. The original cohort and frozen schedule are unchanged. The accepted profiling and all earlier phase evidence below are historical. Evaluation starts only under the sealed readiness guard.
+[Implementation readiness passed](research/IntegratedStudy/Campaign/READINESS_REPORT.md) at2,426.984297scientific CPU seconds. The original cohort and frozen schedule are unchanged. The accepted profiling and all earlier phase evidence below are historical. The serial frozen schedule is now running under the sealed readiness guard; all four development pools and the first prospective episode/pool have completed. Follow the campaign ledger for current counts.
 
 ## Completed preparation — continuation value and repeated replanning
 
