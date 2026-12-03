@@ -1,3 +1,9 @@
+# Current work — principal integrated continuation campaign
+
+The latest user supersedes the profiling stop for campaign refinement and implementation requirements. Read governance/INTEGRATED_CAMPAIGN_REFINEMENT.md and research/IntegratedStudy/Campaign/CONTRACT.md. Freeze the revised source/seed/control allocation before evaluation access. Complete readiness within this campaign using only existing D0/D1/D2 development observations; charge the same campaign ledger. The180-hour envelope is explicitly described by the user as “for review”; resolve the long-run launch wording after making the contract and checks concrete. No evaluation outcomes until then. Preserve all history/cohort locks, no allocator/head/world-model training or automatic Stage6. Direct private-main commit/push remains authorized.
+
+## Preserved completed-profiling boundary
+
 # Current boundary — integrated profiling complete; scientific review
 
 The authorized development-only cycle is complete. Read research/IntegratedStudy/Profiling/SCIENTIFIC_REPORT.md and EXECUTION_CONTRACT.md. Scientific CPU is 5,818.112951 / 7,200 seconds; 39 actual development trajectories and all prescribed profiles/audits are preserved. No scientific worker is active. The proposed 180 CPU-hour campaign (including reserve) is unapproved and unstarted. Do not use the remaining profiling budget for more cases, training, allocator development or Stage 6. Do not access locked calibration/evaluation observations. Only administrative delivery, integrity verification and already-authorized private-main commit/push remain. Return for scientific review. Preserve the accepted plan, frozen cohort, run failure/recovery and every historical result. StopTheDream label-protocol and workshop-paper access gaps remain originality limitations.

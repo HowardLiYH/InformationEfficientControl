@@ -1,0 +1,7 @@
+# Principal integrated campaign authorization and launch boundary
+
+The user accepted completed profiling at f9db9ac23cd74a0775b9660c36d4fb22b56e6b14 and moved the work into the principal integrated investigation. They require continuation/fresh assessment priority, stronger-policy coverage for the continuation floor, separate source and seed replication, prospectively frozen subsets, campaign-internal implementation checks, ongoing prior-art verification and a bounded scientific endpoint. Negative intermediate results do not cancel the core study. No automatic allocator, architecture or follow-on branch.
+
+Their exact resource phrase is: “Retain the proposed 180-CPU-hour contract as the maximum resource envelope for review, with the following refinements before execution.” This clearly authorizes refinement and implementation requirements but leaves whether the many-day evaluation launch is already approved ambiguous. Complete those authorized requirements and the concrete contract before asking one launch clarification. Do not access evaluation outcomes while that question is unresolved. This boundary comes from the latest user wording, not a stale AGENTS.md stop or an invented review requirement.
+
+The readiness allowance is charged to the same principal campaign ledger and180-hour envelope; it is not a separately proposed research phase. Existing scientific evidence and all cohort identities remain immutable. Commit/push private main without asking for pre-push inspection.
