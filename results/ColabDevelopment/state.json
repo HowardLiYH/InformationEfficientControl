@@ -1,5 +1,5 @@
 {
-  "billed_dev_cpu_seconds": 636.4871517890001,
+  "billed_dev_cpu_seconds": 670.7053665380001,
   "completed": [
     "fixed-input",
     "U-interrupted",
@@ -444,6 +444,17 @@
       "peak_rss_bytes": 2657079296,
       "peak_vram_bytes": 272299008,
       "wall_seconds": 37.27618356500011
+    },
+    {
+      "cpu_seconds": 34.218214749,
+      "epoch": 1796329832.247009,
+      "free_bytes": 252335042560,
+      "gpu_stream_seconds": 0.0,
+      "job": "FN",
+      "owner": "a834017a-e9eb-4773-b25d-14099b2fcdfd",
+      "peak_rss_bytes": 2657079296,
+      "peak_vram_bytes": 272299008,
+      "wall_seconds": 36.29010864199995
     }
   ],
   "environments": [
@@ -560,8 +571,8 @@
     }
   ],
   "files": {
-    "jobs/FN/global-rng.pkl": "f57be5ea71e49781be7f4b6105b6d8fe93b3ec9e517993b63e4817f9b325d4a4",
-    "jobs/FN/query/journal.pkl": "09e4feb5d517954dd29a8aa76eb8fc083e47791b8732673586f842c9950ad9f9",
+    "jobs/FN/global-rng.pkl": "b859b2994f1a83cee769f643ea0b46cc286de7db6a447f0c26af95905e1c2795",
+    "jobs/FN/query/journal.pkl": "e4d976acad72640fc9c525ccad46a48baf3e36cb20f905fb33b7b3279e8a843f",
     "jobs/G/EPISODE_COMPLETE.json": "3b713d0f0c13a993022be0b36c040be491bac0d679ab64855eeffb1f1def7794",
     "jobs/G/contact-replay.pkl": "900c228769d429886d7438205b7ea084cd017ba2874332f1e7882ed6c48ff1b4",
     "jobs/G/episode-journal.pkl": "517cc299c466b3705d3d929b0635c48c8b687b409430b80e3a61e4dac0433f96",
