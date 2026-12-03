@@ -1,5 +1,5 @@
 {
-  "billed_dev_cpu_seconds": 586.812668456,
+  "billed_dev_cpu_seconds": 590.246463299,
   "completed": [
     "fixed-input",
     "U-interrupted",
@@ -377,6 +377,17 @@
       "peak_rss_bytes": 2657058816,
       "peak_vram_bytes": 272299008,
       "wall_seconds": 5.597170026000185
+    },
+    {
+      "cpu_seconds": 3.4337948430000154,
+      "epoch": 1796329739.7217667,
+      "free_bytes": 252336410624,
+      "gpu_stream_seconds": 2.342751495361341,
+      "job": "suffix-U",
+      "owner": "a834017a-e9eb-4773-b25d-14099b2fcdfd",
+      "peak_rss_bytes": 2657058816,
+      "peak_vram_bytes": 272299008,
+      "wall_seconds": 5.3294035970000095
     }
   ],
   "environments": [
@@ -631,9 +642,9 @@
     "jobs/U-interrupted/trajectory.npz": "40c68b3b5d3b0d63d6fea874eb8d22ae47c49f7583ef951c7064cd6437001e62",
     "jobs/fixed-input/check.json": "e61029c37c2bf306f18c1bf23b1213e086d7a40d5ff02c217b18c371c08d639b",
     "jobs/fixed-input/global-rng.pkl": "5ee284f6d07243ceec5c92bfad1245fbb7913460561a2fd07dc3434ba8078c79",
-    "jobs/suffix-U/contact-replay.pkl": "50645f3f2c9eda5908c6c97ea1904fe6907f33c1f90e2ffc2fc45d1017029866",
-    "jobs/suffix-U/episode-journal.pkl": "d0cba6876ebb241e97848930f990345b312f586adcfce00e3eb03117481469e2",
-    "jobs/suffix-U/global-rng.pkl": "91012e54d31af2014b02245c4636081421ab8ec5ca7db428229b362bb22cd2ba",
+    "jobs/suffix-U/contact-replay.pkl": "be9d2b45b569018977985d6044abbde51cc179272d0ffc60c3835d42d0c0e86c",
+    "jobs/suffix-U/episode-journal.pkl": "4a9146240141a42b34112c901015a2e90734ccfe02c602a18959e5dac4066ac2",
+    "jobs/suffix-U/global-rng.pkl": "40ec14bf748e1fb6763a387633499526652d95b2ea6e328128d0759832c1c053",
     "jobs/suffix-U/q00/COMPLETE.json": "4de9d152a8418c6803db068896bb374fdf149691bc8e86cec48143a4f9484054",
     "jobs/suffix-U/q00/search.json": "433cedb5688a751fab36f5beffb608b16c366a5db528c2bf8ed9239ff0ab98a5",
     "jobs/suffix-U/q00/search.npz": "aa2a98942ea682baca477b1ec50747bccf49a5eb9f1bf0ba52baa271f4cef9f8",
@@ -645,7 +656,11 @@
     "jobs/suffix-U/q02/COMPLETE.json": "423211096004dbc23d0268fa657b35aa63574a9c8b584ac2d1ead4269b54f1a5",
     "jobs/suffix-U/q02/search.json": "0e74f61cdc3a4d4105784986303a683edd7181eed2395911b10076d55a4051cb",
     "jobs/suffix-U/q02/search.npz": "1252b3590d150e1a61821d0059d26a6d14796d6d23d3a19080de5350611bb642",
-    "jobs/suffix-U/q02/shortlist.npz": "3c1a27d016debfe4dfdd15fe068f8038dd4bb202f7b319ddb0a36736346c4048"
+    "jobs/suffix-U/q02/shortlist.npz": "3c1a27d016debfe4dfdd15fe068f8038dd4bb202f7b319ddb0a36736346c4048",
+    "jobs/suffix-U/q03/COMPLETE.json": "ed02ee05d9f341eb0d2b02e9966e5a03099be5063884fcb0e1dd45e2c844f2b5",
+    "jobs/suffix-U/q03/search.json": "5f3ac4abefd721c9a7493e34601e6806846d5b84c74d2ba509b2e0fa6a7dd1a7",
+    "jobs/suffix-U/q03/search.npz": "75ff19003d704105efde8ec080ff2d6a95ac346bf303b0a792644a16d3db2552",
+    "jobs/suffix-U/q03/shortlist.npz": "dd2bceafa5f3554e52ba6a0cd1c85ecf8e0fbcf043b1b98cc304f0e7aa68fe47"
   },
   "owner": "a834017a-e9eb-4773-b25d-14099b2fcdfd",
   "prior_cpu_seconds": 35959.558318,
