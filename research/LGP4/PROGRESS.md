@@ -1,3 +1,5 @@
+LGP4 interpretation amendment: read governance/LGP4_ALLOCATION_AMENDMENT.md. Uniform-split failure alone does not reject adaptive allocation; assess depth, competence, ranking and deployable signals. Frozen controllers/cases/budget unchanged.
+
 # LGP4 checklist
 
 - [x] Accept and preserve LGP3; select pairs96–97 prospectively.

@@ -6,7 +6,7 @@ Principal research workspace for Yuhao Li's doctoral research on control-oriente
 
 ## Active LGP4 — fixed-budget proposal portfolio
 
-Accepted LGP3 at `b4a2aca2639c86f5be900d9bc11ed65ba6fc603d`. Execute U, G, UU and UG at9001 deployment scores/query on prospectively fixed pairs96–97. Two-start UU controls for the restart effect. No ratio tuning or stage6. See [contract](research/LGP4/EXPERIMENTAL_CONTRACT.md). Separate1800-CPU-second budget, one worker/thread. Prior phase statements below remain historical records.
+Accepted LGP3 at `b4a2aca2639c86f5be900d9bc11ed65ba6fc603d`. Execute U, G, UU and UG at9001 deployment scores/query on prospectively fixed pairs96–97. Two-start UU controls for the restart effect. The user amendment requires separate assessment of depth dilution, context-dependent prior competence and scoring reliability; a poor uniform split does not automatically reject adaptive allocation. No ratio tuning or stage6. See [contract](research/LGP4/EXPERIMENTAL_CONTRACT.md). Separate1800-CPU-second budget, one worker/thread. Prior phase statements below remain historical records.
 
 ### LGP4 evaluated architecture and roadmap
 

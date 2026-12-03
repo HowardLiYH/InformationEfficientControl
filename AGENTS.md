@@ -1,3 +1,5 @@
+LGP4 interpretation amendment: read governance/LGP4_ALLOCATION_AMENDMENT.md. Uniform-split failure alone does not reject adaptive allocation; assess depth, competence, ranking and deployable signals. Frozen controllers/cases/budget unchanged.
+
 # LGP4 authorized — fixed-budget proposal portfolio
 
 The latest user authorization supersedes the LGP3 stop for this phase only. Read governance/LGP4_AUTHORIZATION.md and research/LGP4/EXPERIMENTAL_CONTRACT.md. Complete four fixed controllers on two prospectively selected pairs, with one new1800 scientific CPU-second ledger, one worker/thread and5-GiB reserve. No training, score tuning, ratio tuning, adaptive allocation implementation or stage6. Preserve all prior scientific files; commit/push authorized work directly to private main. Return for review after bounded evaluation.

@@ -1,3 +1,7 @@
+# LGP4 allocation interpretation amendment
+
+The user clarifies that poor uniform allocation does not automatically invalidate adaptive allocation. Assess complementary strengths and a defensible deployable signal independently of the fixed-split success gate. Preserve the prospective four-arm comparison. See governance/LGP4_ALLOCATION_AMENDMENT.md.
+
 # LGP4 entry decision
 
 Accepted LGP3 at `b4a2aca2639c86f5be900d9bc11ed65ba6fc603d`. Execute U, G, UU and UG at9001 deployment scores/query on prospectively fixed pairs96–97. Two-start UU controls for the restart effect. No ratio tuning or stage6. See [contract](LGP4/EXPERIMENTAL_CONTRACT.md). Separate1800-CPU-second budget, one worker/thread. Prior phase statements below remain historical records.
