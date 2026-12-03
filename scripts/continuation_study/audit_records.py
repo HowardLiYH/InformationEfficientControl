@@ -8,13 +8,20 @@ import hashlib,json,os,time
 from pathlib import Path
 import numpy as np
 import torch
-from engine import commands,js
-from pusht_runtime import ROOT
+from engine import js
+from pusht_runtime import ROOT,MEAN,SCALE
 torch.set_num_threads(1)
 BASE=ROOT/'results/IntegratedStudyCampaign';OUT=Path(os.environ['IEC_PROFILE_RUN_DIR'])
 
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def close(a,b):assert np.allclose(a,b,rtol=1e-5,atol=1e-5),(np.max(np.abs(np.asarray(a)-np.asarray(b))))
+def commands(a):
+    # Independent scaler arithmetic, including the two float32 assignment
+    # roundings in sklearn's in-place inverse transform; then native bounds.
+    a=np.asarray(a,dtype=np.float32)
+    out=(a.reshape(-1,2).astype(np.float64)*SCALE).astype(np.float32)
+    out=(out.astype(np.float64)+MEAN).astype(np.float32)
+    return np.clip(out,-1,1).reshape(*a.shape[:-2],a.shape[-2]*5,2)
 
 manifest=json.loads((ROOT/'research/IntegratedStudy/Campaign/JOB_MANIFEST.json').read_text())
 completed=[];pending=[];episodes=0;queries=0;updates=0;hashes=0
@@ -24,6 +31,22 @@ for job in manifest['jobs']:
     row=json.loads(mark.read_text());assert row['job']==job
     for name,digest in row['sha256'].items():assert sha(task/name)==digest;hashes+=1
     completed.append(job['id'])
+    if job['kind']=='pool' and (task/'pool.json').exists():
+        pool=json.loads((task/'pool.json').read_text())
+        if pool['status']=='active':
+            cp=np.load(task/'candidate-pool.npz');pr=np.load(task/'prefixes.npz');physical=np.load(task/'physical/pool.npz')
+            assert pool['choices']['E']==int(np.argmin(cp['realized_ngc']))
+            assert pool['choices']['J']==int(np.argmin(cp['native_terminal_margin']))
+            last=physical['states'][:,-1];goal=physical['goal_state']
+            native=np.maximum(np.sqrt(np.sum((last[:,:4]-goal[:4])**2,axis=1))/20,np.abs((last[:,4]-goal[4]+np.pi)%(2*np.pi)-np.pi)/(np.pi/9))
+            close(native,cp['native_terminal_margin'])
+            for label in ('U','G','E','J'):
+                assert np.array_equal(pr[label],commands(cp['plans'][pool['choices'][label]]))
+                assert hashlib.sha256(pr[label].tobytes()).hexdigest()==pool['prefix_hashes'][label]
+                assert pool['canonical'][label]==next(k for k in ('U','G','E','J') if np.array_equal(pr[k],pr[label]))
+            udir=task/'U-search' if job['role']=='development' else BASE/'tasks'/f"e{job['episode']}-U-442/episode/q02"
+            assert np.array_equal(np.load(udir/'search.npz')['rng_start'],np.load(task/'G-search/search.npz')['rng_start'])
+            for label,directory in [('U',udir),('G',task/'G-search')]:assert np.array_equal(pr[label],commands(np.load(directory/'shortlist.npz')['plans'][0]))
     for episode in sorted(task.rglob('episode.json')):
         d=episode.parent;rec=json.loads(episode.read_text());tr=np.load(d/'trajectory.npz');qs=json.loads((d/'queries.json').read_text())
         actions=tr['actions'];states=tr['states'];hits=tr['success'].astype(bool)

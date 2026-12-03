@@ -22,3 +22,5 @@ No efficacy stop is inserted between these items. Correctness, access and actual
 Readiness passed at2,426.984297scientific CPU seconds; see READINESS_REPORT.md and the hash-locked READINESS_READY.json. The frozen schedule is authorized to start.
 
 All four predeclared development candidate pools are complete. Guarded prospective evaluation began at e13660/U/442 after readiness was committed/pushed at6562b11. Calibration remains unopened.
+
+Interim independent archive audit passed:14actual episodes,94executed queries,3420reconstructed CEM updates and639artifact hashes;5.471529CPU seconds. Dispatcher held only between scientific workers and resumed immediately; no settings or cases changed. Final whole-campaign verification remains pending.

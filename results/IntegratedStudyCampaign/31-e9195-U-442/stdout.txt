@@ -1,0 +1,9 @@
+QUERY episode 0 action 25 success None cpu 13.109
+QUERY episode 1 action 50 success None cpu 28.861
+QUERY episode 2 action 75 success None cpu 44.81
+QUERY episode 3 action 100 success None cpu 60.627
+QUERY episode 4 action 125 success None cpu 76.551
+QUERY episode 5 action 150 success None cpu 92.388
+QUERY episode 6 action 175 success None cpu 108.066
+QUERY episode 7 action 200 success None cpu 123.925
+JOB_DONE e9195-U-442 {"selector": "P", "context": "e9195", "mode": "U", "seed": 442, "horizon": 25, "prefix": 25, "budget_mode": "query", "objective": "P", "budget_override": null, "history_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "prefix_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "starting_action": 0, "fixed_prefix_actions": 0, "native_success": false, "first_hit": null, "actions": 200, "queries": 8, "terminal_margin": 7.04044590045973, "minimum_margin": 6.077269629301487, "minimum_margin_from_context": 6.077269629301487, "minimum_margin_after_prefix": 6.077269629301487, "sequence_scores": 72008, "future_latent_transitions": 360040, "physics_candidate_actions": 0, "cpu_seconds": 123.96928699999998, "attempt_cpu_seconds": 123.969301}

@@ -1,0 +1,25 @@
+{
+  "episode_id": 10154,
+  "source_length": 186,
+  "original_pair_id": 52,
+  "start_step": 20,
+  "goal_offset": 100,
+  "start_rule": "published offset100 pair",
+  "start_seed": 1033286969,
+  "prior_recipe": "gradient fitting",
+  "role": "evaluation",
+  "eligible": true,
+  "goal_step": 120,
+  "goal_is_episode_end": false,
+  "context": "e10154",
+  "source_rows": [
+    1119064,
+    1119164
+  ],
+  "mirror_split": "train",
+  "mirror_revision": "6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a",
+  "graph_excluded": true,
+  "eligibility": null,
+  "sha256": "47420eca20f468e4ca29ed7d6a53c0d2cc75a7c28baa2d3fbe8fdf2afc2698f0",
+  "certified_checkpoint_holdout": false
+}

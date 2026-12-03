@@ -1,0 +1,15 @@
+{
+  "event": "reserved",
+  "run": "40-interim-record-audit",
+  "cpu_reserved": 602,
+  "previous_cpu": 4292.166029000001,
+  "source_freeze": "b948fede76a9259073d6a5b9c6565def7c49ff6dc418f31389cacb0818358db5",
+  "base_git_commit": "b399dad2ea373c1c503035e1299bfcb470758b92",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/continuation_study/audit_records.py"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T07:29:09.779437+00:00"
+}

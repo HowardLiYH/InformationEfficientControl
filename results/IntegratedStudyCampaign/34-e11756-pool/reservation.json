@@ -1,0 +1,16 @@
+{
+  "event": "reserved",
+  "run": "34-e11756-pool",
+  "cpu_reserved": 302,
+  "previous_cpu": 3958.9879620000006,
+  "source_freeze": "fe34bad90f58623b33165a50e86e82c244c8b28718ee96c0fff1a23a1555706b",
+  "base_git_commit": "b399dad2ea373c1c503035e1299bfcb470758b92",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/continuation_study/study.py",
+    "e11756-pool"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T07:22:22.717112+00:00"
+}
