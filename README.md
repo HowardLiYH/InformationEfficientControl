@@ -54,10 +54,10 @@ These prospective cases are outside published prior gradient fitting but overlap
 |2. SPO+ fitting | Complete; negative/mixed results preserved |
 |3. TRM-inspired search scoring | Complete; no further score-head tuning |
 |4. Matched score-controller evaluation | Complete; no validated score improvement |
-|5. PRISM proposals and fixed-budget portfolio | LGP2–LGP4 complete; contextual benefits and depth/scoring tradeoffs characterized |
+|5. PRISM proposals and adaptive computation | LGP2–LGP4 complete; LGP5 active with protected exploration and grouped evaluation |
 |6. Value learning or hierarchy | Conditional, unimplemented; consequential horizon bottleneck not established |
 
-Stages2–4 were executed continuously; LGP4 implementation and matched evaluation are also complete. Return for scientific review now. A focused adaptive-allocation signal investigation is proposed within stage5, not automatically launched. No outcome-tuned ratios, new scoring head or stage6 follows from unused CPU.
+Stages2–4 and LGP4 are complete. The user has now authorized LGP5 as one continuous implementation and evaluation cycle within Stage5. Return for scientific review after its frozen comparisons; no new candidate scoring head or Stage6 follows from unused CPU.
 
 ### Evaluated LGP4 architecture
 

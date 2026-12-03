@@ -114,4 +114,4 @@ LGP4 completed: no new optimizer/theorem claim; fixed portfolio outcomes are mix
 
 ## LGP5 targeted verification in progress
 
-Value of computation, maximum-reward search allocation and learned dynamic portfolios; distinguish predicted-objective progress from native physical utility. No novel theorem or allocator claimed.
+[Targeted audit](LGP5_TARGETED_VERIFICATION.md) covers value of computation, maximum-reward search allocation, learned dynamic portfolios and AdaReP. Distinguish predicted-objective progress from native physical utility. StopTheDream primary access remains blocked, so contemporary originality remains unresolved. No novel theorem or allocator claimed.
