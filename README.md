@@ -4,6 +4,8 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
+**Production paused for platform review.** The Mac completed 99 scheduled jobs. Linux passed interruption recovery but produced different actions during repeated replanning on development source D0. Both execution sites are fenced. [EC2 handoff and regression report](research/IntegratedStudy/Campaign/Migration/REPORT.md).
+
 ## Active principal investigation — continuation value and repeated-replanning reliability
 
 The user authorizes the principal integrated campaign up to **180 scientific CPU hours**, one worker/thread, after campaign-internal readiness checks. The source/seed/control allocation is frozen before evaluation observations:120 main source reservations with two U/G seeds,24 prospective continuation configurations with16 estimation and16 fresh assessment streams, and expanded physical-policy controls. The measured-input forecast is146.28hours plus33.72hours reserve. No allocator, score head, world-model training or automatic Stage6.

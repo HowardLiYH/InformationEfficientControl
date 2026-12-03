@@ -1,0 +1,24 @@
+[Unit]
+Description=InformationEfficientControl serial scientific dispatcher
+Wants=network-online.target
+After=network-online.target
+ConditionPathExists=/etc/iec-campaign/production-approved.json
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/iec-migration/campaign
+ExecStart=/home/ubuntu/iec-migration/runtime/bin/python scripts/ec2/production_dispatch.py
+Environment=GIT_TERMINAL_PROMPT=0
+UMask=0077
+Type=simple
+KillMode=mixed
+TimeoutStopSec=600
+Restart=no
+CPUAccounting=yes
+CPUQuota=100%
+MemoryAccounting=yes
+MemoryMax=6G
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
