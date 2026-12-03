@@ -9,7 +9,7 @@
 - [x] Per-run sources, interrupted/recovered evidence and corrected prior-inference accounting preserved.
 - [x] Scientific report, complete outcomes, contribution decision, README/roadmap and provenance updated.
 - [x] Final administrative integrity:14,030 historical blobs and689 run-source hashes preserved.
-- [ ] Private-main commit/push and remote verification (administrative delivery remaining).
+- [x] Evidence committed/pushed to private main at1832a35c14c60046386c57adf43c409b33e5a24c; remote head verified. This subsequent delivery-note commit changes no scientific evidence.
 
 Sixteen resolved scientific runs:874.196781/1800 CPU seconds. No further scientific work is required or authorized by the remaining budget. The fitted allocator is not validated; the broader research question remains open. Return for scientific review.
 

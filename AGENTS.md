@@ -2,7 +2,7 @@
 
 Twelve source contexts,48 streams,two dependent seeds per episode and the frozen five-controller actual case are complete. U/G/UU/UG/A all succeed at25 actions on pair98; no population advantage is established. The allocator chooses static AU on all eight prospective seed cells and misses every directional preference sign. Ninety of240 dependent depth transitions improve predicted NGC while worsening physical margin. Preserve this negative baseline without rejecting adaptive computation generally. Read research/LGP5/SCIENTIFIC_REPORT.md and CONTRIBUTION_DECISION.md.
 
-Sixteen resolved runs use874.196781/1800 scientific CPU seconds, including interruption/recovery and audits. All scientific execution is complete. Only administrative preservation, documentation and direct private-main delivery remain; no additional cases, tuning, score model, world-model training or Stage6 follows from unused CPU. Earlier raw-space warnings conflated raw free with macOS reclaimable availability; see governance/STORAGE_ACCOUNTING.md. Keep every prior result and source freeze.
+Sixteen resolved runs use874.196781/1800 scientific CPU seconds, including interruption/recovery and audits. All scientific execution is complete. The final evidence is committed/pushed at1832a35c14c60046386c57adf43c409b33e5a24c, remote verified; this delivery-note update contains no additional science. Return for scientific review. No additional cases, tuning, score model, world-model training or Stage6 follows from unused CPU. Earlier raw-space warnings conflated raw free with macOS reclaimable availability; see governance/STORAGE_ACCOUNTING.md. Keep every prior result and source freeze.
 
 ## Preserved LGP5 execution history
 
