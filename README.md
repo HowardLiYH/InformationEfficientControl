@@ -4,6 +4,27 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
+## Active LGP5 — adaptive planning computation
+
+LGP4 is accepted. LGP5 asks whether deployable search statistics predict the marginal physical benefit of more computation. The prospective contract covers twelve new source episodes, two seeds, grouped development/calibration/evaluation and one five-controller closed-loop cell. A protected-exploration allocator keeps NGC selection unchanged; U/G/UU/UG remain matched9001-score references. No new candidate scoring head or stage6. [Contract](research/LGP5/EXPERIMENTAL_CONTRACT.md) · [checklist](research/LGP5/PROGRESS.md).
+
+```mermaid
+flowchart LR
+  O[Images and executed history] --> W[Frozen LeWM and NGC]
+  P[Frozen PRISM mean] --> G[Guided CEM stream]
+  O --> U[Unguided CEM stream]
+  U --> X[Five iterations each: deployable statistics]
+  G --> X
+  X --> A[Allocation only: 25/5 or 5/25 or 15/15]
+  A --> C[Pool candidates and two final means]
+  W --> C
+  C --> N[Unchanged NGC best retention]
+  N --> E[Native PushT execution]
+  E --> O
+```
+
+Stages1–4 remain complete; Stage5 now investigates adaptive computation continuously through the frozen comparisons. Stage6 remains conditional and unauthorized. Evaluator replays supply allocation supervision only in development/calibration; they never select deployed actions.
+
 ## Completed LGP4 — fixed-budget proposal portfolio
 
 **All eight actual controller episodes are complete. Each controller succeeds1/2.** UG offers a small pair97 efficiency and candidate-availability benefit; it does not resolve pair96 or establish general superiority.

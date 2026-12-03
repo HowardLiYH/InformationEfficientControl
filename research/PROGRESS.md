@@ -1,3 +1,7 @@
+# LGP5 authorized and prospectively specified
+
+Twelve new episodes, two seeds, protected exploration and unchanged NGC. See LGP5/EXPERIMENTAL_CONTRACT.md and LGP5/PROGRESS.md. New1800 CPU-second ledger; no intermediate efficacy gates. Earlier entries remain historical.
+
 # LGP4 complete — fixed portfolio and allocation-signal assessment
 
 All eight episodes complete:U/G/UU/UG1/2 each; pair97 first hits25/25/24/23. Guided portfolio offers local coverage/efficiency evidence, not general superiority. Depth diagnostics identify both productive depth and physical deterioration despite better predicted scores. Per user amendment, uniform-split results do not reject adaptive allocation. Recommend a focused deployable-signal investigation for review; no adaptive implementation or stage6 launched. CPU755.376895/1800, one worker/thread, all independent scientific checks pass. The storage reserve was breached during the recorded incident; pause/resumption preserved. Read LGP4/SCIENTIFIC_REPORT.md and CONTRIBUTION_DECISION.md. Preserve all previous evidence and return for scientific review after administrative delivery.

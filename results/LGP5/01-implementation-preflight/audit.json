@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": [
+    "exact_source_U",
+    "exact_branch_U15",
+    "exact_branch_U25",
+    "exact_source_G",
+    "exact_branch_G15",
+    "exact_branch_G25",
+    "U0_budget",
+    "G0_budget",
+    "UU0_budget",
+    "UG0_budget",
+    "A0_budget",
+    "A-1_budget",
+    "A1_budget"
+  ],
+  "independent_numpy_elite_reductions": true
+}

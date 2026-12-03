@@ -1,0 +1,5 @@
+# LGP5 authorization — 2026-12-02
+
+The user accepts LGP4 and authorizes Stage5 adaptive-computation research: broader source episodes/seeds, physical search-depth curves, evaluator-only allocation counterfactuals, deployable allocation signals, protected exploration with unchanged NGC selection, and matched U/G/UU/UG references. Separate development/calibration/prospective evaluation; account for every model call, prior inference, probing and allocation overhead. Continue targeted provenance and independent audits. Negative intermediate results do not halt the planned bounded investigation.
+
+Interpret inherited resource constraints as a fresh LGP5 maximum1800 scientific CPU seconds, one worker/thread, ≥5GiB disk reserve, no GPU/paid resources/full dataset. Only lightweight allocation fitting is authorized; no candidate score head, world-model retraining, new proposal architecture or stage6. Preserve previous evidence and commit/push directly to private main. Return after this bounded phase for review.

@@ -1,3 +1,9 @@
+# LGP5 authorized — adaptive planning computation
+
+The latest user authorization supersedes the LGP4 review stop. Read governance/LGP5_AUTHORIZATION.md and research/LGP5/EXPERIMENTAL_CONTRACT.md. A new bounded1800 scientific CPU-second ledger, one worker/thread,5-GiB reserve; preserve every old scientific artifact. Develop and evaluate a protected-exploration allocator with unchanged NGC selection. No new candidate scoring head, world-model training, new proposal architecture or stage6. Complete the frozen characterization, grouped fitting/calibration and matched evaluation continuously; no intermediate efficacy gates. Direct private-main commit/push authorized.
+
+## Preserved earlier instructions
+
 # LGP4 complete — scientific review boundary
 
 All eight fixed U/G/UU/UG episodes are complete,1/2 native successes each. Pair97 first hits25/25/24/23; all pair96 episodes fail. Ten successful scientific runs use755.376895/1800 CPU seconds.36 search reconstructions and24 fixed depth replays pass independent audits. Read research/LGP4/SCIENTIFIC_REPORT.md and CONTRIBUTION_DECISION.md. The user amendment preserves adaptive allocation as a coherent research question even if uniform allocation is weak; current physical allocation signals remain unvalidated. No automatic adaptive controller, ratio tuning, new head, extra cases, retraining or stage6. Only final administrative preservation/documentation and private-main commit/push remain; return for review. Preserve the storage breach/pause/resumption honestly.
