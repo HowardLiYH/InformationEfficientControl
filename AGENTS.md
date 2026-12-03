@@ -1,3 +1,11 @@
+# LGP5 resumed — storage-accounting correction
+
+Read research/LGP5/STORAGE_RECOVERY.md and results/LGP5/STORAGE_RESUMPTION.json. macOS reports~229.6GB available including reclaimable capacity; earlier warnings conflated that with raw-free blocks. Raw free also now exceeds unchanged5GiB guard. CPU653.123157 before recovery. Resume pair35 from saved search archives, then98/99 separately, full frozen five-controller cell, audits/report. Do not retune or duplicate saved searches. Older pause entries below are historical.
+
+# LGP5 storage pause — no active scientific worker
+
+Read research/LGP5/STORAGE_RECOVERY.md and results/LGP5/STORAGE_TERMINATION.json. All six runs are resolved; CPU653.123157/1800, remaining1146.876843. Nine contexts complete(26–34); pair35 has four preserved completed search archives but no finalized replay results. Allocator already frozen and pushed at7eae84c. Resume only when at least5.25GiB is free: recover_context.py --pairs35, then contexts.py --pairs98 and99 in separate guarded workers, followed by the unchanged five-controller cell, audits and report. No worker is currently running. Preserve every partial artifact and charged CPU; do not repeat the saved pair35 searches.
+
 # LGP5 authorized — adaptive planning computation
 
 The latest user authorization supersedes the LGP4 review stop. Read governance/LGP5_AUTHORIZATION.md and research/LGP5/EXPERIMENTAL_CONTRACT.md. A new bounded1800 scientific CPU-second ledger, one worker/thread,5-GiB reserve; preserve every old scientific artifact. Develop and evaluate a protected-exploration allocator with unchanged NGC selection. No new candidate scoring head, world-model training, new proposal architecture or stage6. Complete the frozen characterization, grouped fitting/calibration and matched evaluation continuously; no intermediate efficacy gates. Direct private-main commit/push authorized.

@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-03T02:10:56.513361+00:00",
+  "raw_free_bytes": 7424155648,
+  "macos_volume_available_capacity_sample": 7426871296,
+  "macos_important_usage_capacity_sample": 229602766912,
+  "macos_opportunistic_capacity_sample": 0,
+  "data_volume_snapshots": 0,
+  "interpretation": "Earlier warnings conflated immediately unallocated capacity with macOS reclaimable availability. User-requested available capacity was about229.6GB at inspection, not only a fewGB. The raw5GiB research guard remains unchanged for this frozen phase.",
+  "source": "https://developer.apple.com/documentation/foundation/checking-volume-storage-capacity",
+  "worker_recovery": "Same saved pair35 search, then separate98/99 processes.",
+  "scientific_cpu_before_resume": 653.123157
+}

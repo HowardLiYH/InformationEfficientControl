@@ -1,0 +1,11 @@
+# Storage interruption and unchanged-case recovery
+
+The guard stopped run06 after free space fell below5GiB. Continued low space and approximately21.7GiB system swap motivated terminating only the owned suspended worker to release memory. Its wrapper recorded125.560670 scientific CPU, bringing the phase total to653.123157. All nine completed contexts, fitted artifact and partial pair35 files remain intact. No other application/process was modified.
+
+All four pair35 search-stream archives were saved before interruption: their actions, predicted NGC scores, distributions, RNG states, endpoint means and299-sample branches are available. `recover_context.py` restores these exact cached candidates/scores instead of repeating the searches. Only missing selected-plan latent diagnostics and physical replays are recomputed; cached predicted scores still choose every plan. Additional diagnostic sequence queries are counted explicitly. The interrupted first physical replay batch may have executed up to400 unrecorded steps; preserve this bound and its charged CPU rather than claim exact physical-call accounting.
+
+Run the remaining contexts35(recovery),98 and99 separately to reduce peak process memory. Cases, seeds, CEM schedules, fitted allocator, task and deployed semantics are unchanged. Original ALLOCATOR_FREEZE remains valid; recovery is an execution amendment, not outcome-based tuning. No recovery worker may start below the guard's5.25GiB entry threshold. Complete the full frozen five-controller cell only after all context outputs are finalized and the resource ledger permits it.
+
+## Storage-accounting correction
+
+Direct Foundation API inspection found7.426871296GB immediately free but229.602766912GB available for important(user-requested) usage. No Data-volume snapshots were present. Earlier user-facing warnings incorrectly equated the raw-free guard with total usable macOS capacity. Reclaimable capacity explains the screenshot discrepancy; SQLite does not. The raw5GiB guard and its observed breaches remain recorded, without claiming the Mac had only those fewGB usable. Raw capacity has now also recovered above the unchanged guard threshold. No system caches, snapshots or PopAgent database were deleted.

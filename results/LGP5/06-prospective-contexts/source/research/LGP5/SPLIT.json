@@ -1,0 +1,123 @@
+{
+  "all_new_sources": [
+    {
+      "pair_id": 26,
+      "episode_id": 5900,
+      "start_step": 34,
+      "group": "development"
+    },
+    {
+      "pair_id": 27,
+      "episode_id": 6064,
+      "start_step": 21,
+      "group": "development"
+    },
+    {
+      "pair_id": 28,
+      "episode_id": 6154,
+      "start_step": 1,
+      "group": "development"
+    },
+    {
+      "pair_id": 29,
+      "episode_id": 6489,
+      "start_step": 5,
+      "group": "development"
+    },
+    {
+      "pair_id": 30,
+      "episode_id": 6862,
+      "start_step": 15,
+      "group": "development"
+    },
+    {
+      "pair_id": 31,
+      "episode_id": 7102,
+      "start_step": 1,
+      "group": "development"
+    },
+    {
+      "pair_id": 32,
+      "episode_id": 7137,
+      "start_step": 3,
+      "group": "calibration"
+    },
+    {
+      "pair_id": 33,
+      "episode_id": 7154,
+      "start_step": 6,
+      "group": "calibration"
+    },
+    {
+      "pair_id": 34,
+      "episode_id": 7209,
+      "start_step": 23,
+      "group": "evaluation"
+    },
+    {
+      "pair_id": 35,
+      "episode_id": 7286,
+      "start_step": 8,
+      "group": "evaluation"
+    },
+    {
+      "pair_id": 98,
+      "episode_id": 17972,
+      "start_step": 29,
+      "group": "evaluation"
+    },
+    {
+      "pair_id": 99,
+      "episode_id": 18600,
+      "start_step": 10,
+      "group": "evaluation"
+    }
+  ],
+  "development": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "calibration": [
+    32,
+    33
+  ],
+  "evaluation": [
+    34,
+    35,
+    98,
+    99
+  ],
+  "stream_seeds": [
+    142,
+    143
+  ],
+  "seed_cells": [
+    {
+      "U": 142,
+      "G": 143,
+      "second_U": 143
+    },
+    {
+      "U": 143,
+      "G": 142,
+      "second_U": 142
+    }
+  ],
+  "closed_loop": {
+    "pair": 98,
+    "seed_cell": 0,
+    "methods": [
+      "U",
+      "G",
+      "UU",
+      "UG",
+      "A"
+    ]
+  },
+  "selected_before_new_local_outcomes": true,
+  "independent_checkpoint_holdouts": false
+}
