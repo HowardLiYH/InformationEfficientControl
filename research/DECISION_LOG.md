@@ -1,3 +1,11 @@
+# Integrated development profiling — 2026-12-02
+
+The user accepts the integrated direction and authorizes implementation, mathematical preparation and development-only profiling. The full campaign is withheld pending measured costs and prioritization. Freeze a 7,200-scientific-CPU-second contract, with 600 seconds reserved for verification, one worker/thread and unchanged conservative storage reserve. Access only three predetermined development inputs; preserve calibration/evaluation roles. The earlier plan fixed split sizes but not identities, so the metadata-only cohort manifest is materialized before observation access at commit9074478.
+
+Policy-conditioned continuation value/regret replace immediate margin as the central scientific objects. Run repeated continuation seeds, distinguish horizon from execution cadence and total episode computation, and use actual repeated replanning for privileged intervention claims. U/G are principal references; UU/UG need not cover every case. Classical rollout, terminal-value and directed-reachability references precede any original mechanism. No efficacy gate at intermediate steps; no training, allocator tuning or automatic Stage6. Return a measured execution contract for scientific review.
+
+## Preserved integrated planning decision
+
 # Integrated-study planning decision — 2026-12-02
 
 Accept LGP5 as a completed negative-result investigation at69f2e1964e75af0202a0002589f1e18dcf8c5323. Preserve all evidence and close current ridge/adaptive-allocator development. The principal proposed problem is continuation-relevant decision reliability across repeated latent planning queries. A broad attribution study must distinguish availability/search, selection, prediction, representation and horizon effects before choosing one intervention. See [plan](IntegratedStudy/RESEARCH_PLAN.md), [resource estimate](IntegratedStudy/COMPUTE_PLAN.md) and [primary-source audit](../literature/INTEGRATED_STUDY_PRIMARY_SOURCES.md).

@@ -43,6 +43,7 @@ class Harness:
             means.append(mean[0].numpy().copy());stds.append(std[0].numpy().copy())
             a=torch.randn(1,n,blocks,10,generator=generator)*std[:,None]+mean[:,None];a[:,0]=mean
             c=self.cost.get_cost(infos[n],a);assert torch.isfinite(c).all()
+            assert infos[n]['predicted_emb'].shape[2]==info['pixels'].shape[1]+blocks
             k=max(2,round(.1*n));idx=torch.topk(c,k=k,dim=1,largest=False).indices
             elite=a[torch.arange(1)[:,None].expand(-1,k),idx]
             actions.append(a[0].numpy().copy());scores.append(c[0].numpy().copy());pred.append(self.cost.last.copy());elite_counts.append(k)
@@ -69,7 +70,8 @@ class Harness:
         assert np.array_equal(commands(plans[0]),commands(winner_plan))
         np.savez_compressed(directory/'search.npz',scores=sc,means=means,stds=stds,populations=populations,elite_counts=elite_counts,mean=final,mean_score=ms,rng_start=start_rng,rng_end=generator.get_state().numpy(),selected=winner_plan)
         np.savez_compressed(directory/'shortlist.npz',plans=plans,predicted=predicted,scores=costs,source_indices=ids,best=0)
-        report=dict(cpu_seconds=time.process_time()-started,horizon_actions=horizon,sequence_scores=budget,future_latent_transitions=budget*blocks,history_frames=int(info['pixels'].shape[1]),input_sha256=input_hash(info),best_score=float(min(ms,sc.min())),mean_score=ms,winner_source_index=winner,prior=prior_info,mode=mode)
+        history=int(info['pixels'].shape[1]);encode_batches=len(infos)+1
+        report=dict(cpu_seconds=time.process_time()-started,horizon_actions=horizon,sequence_scores=budget,future_latent_transitions=budget*blocks,history_frames=history,world_model_image_encodings=encode_batches*(history+1),world_model_encoder_calls=2*encode_batches,predictor_forward_batches=31*blocks,input_sha256=input_hash(info),best_score=float(min(ms,sc.min())),mean_score=ms,winner_source_index=winner,prior=prior_info,mode=mode)
         write(directory/'search.json',report)
         return plans,predicted,costs,report
     @torch.inference_mode()
@@ -90,7 +92,7 @@ class Harness:
         np.savez_compressed(directory/'pool.npz',states=states,success=hits,actual=z,goal_z=gz,E=E,J=J,goal_state=env.goal_state,executed_commands=commands(plans))
         report=dict(cpu_seconds=time.process_time()-began,plans=len(plans),physics_actions=int(len(plans)*plans.shape[-2]*5),restoration_cpu=restoration,simulation_cpu=simulation,render_cpu=rendering,encoding_cpu=encoding,ngc_cpu=ngc_time,privileged=True,continues_after_candidate_first_hit=True)
         write(directory/'pool.json',report);return E,J,report
-    def episode(self,context,mode,seed,directory,horizon=25,prefix=25,budget_mode='query',selector='P',fixed_prefix=None):
+    def episode(self,context,mode,seed,directory,horizon=25,prefix=25,budget_mode='query',selector='P',fixed_prefix=None,history_actions=None):
         directory=Path(directory);directory.mkdir(parents=True,exist_ok=False);began=time.process_time();start,goal,_,goal_image=source(context)
         env=new_env(start,goal);frames=[env.render()];states=[env._get_obs()];actions=[];hits=[];queries=[];self.prior.goal=None
         gen=torch.Generator().manual_seed(seed);first_hit=None
@@ -100,8 +102,12 @@ class Harness:
                 if len(actions)>=200 or first_hit is not None:break
                 _,_,done,_,_=env.step(u);actions.append(u.copy());states.append(env._get_obs());frames.append(env.render());hits.append(bool(done))
                 if done:first_hit=len(actions)
+        if history_actions is not None:
+            assert len(history_actions)%5==0 and len(history_actions)<200
+            execute(np.asarray(history_actions))
+        starting_action=len(actions)
         if fixed_prefix is not None:execute(np.asarray(fixed_prefix))
-        prefix_steps=len(actions)
+        prefix_steps=len(actions)-starting_action
         while len(actions)<200 and first_hit is None:
             t=len(actions);q=len(queries);info=info_for(frames,actions,goal_image)
             budget=9001 if budget_mode=='query' else (1801 if q<8 else 1800)
@@ -119,5 +125,5 @@ class Harness:
             print('QUERY',directory.name,q,'actions',len(actions),'hit',first_hit,flush=True)
         M,pos,ang=margins(states,goal)
         np.savez_compressed(directory/'trajectory.npz',states=states,actions=np.asarray(actions),success=hits,goal_state=goal,frame_indices=np.arange(0,len(frames),5),history_frames=np.asarray(frames)[::5])
-        result=dict(context=context,mode=mode,seed=seed,horizon=horizon,execution_prefix=prefix,budget_mode=budget_mode,selector=selector,privileged=selector!='P',fixed_prefix_actions=prefix_steps,native_success=first_hit is not None,first_hit=first_hit,actions=len(actions),queries=len(queries),terminal_margin=float(M[-1]),minimum_margin=float(M.min()),terminal_position_error=float(pos[-1]),terminal_angle_error=float(ang[-1]),sequence_scores=sum(q['sequence_scores'] for q in queries),future_latent_transitions=sum(q['future_latent_transitions'] for q in queries),cpu_seconds=time.process_time()-began)
+        result=dict(context=context,mode=mode,seed=seed,horizon=horizon,execution_prefix=prefix,budget_mode=budget_mode,selector=selector,privileged=selector!='P',starting_action=starting_action,fixed_prefix_actions=prefix_steps,native_success=first_hit is not None,first_hit=first_hit,actions=len(actions),queries=len(queries),terminal_margin=float(M[-1]),minimum_margin=float(M.min()),terminal_position_error=float(pos[-1]),terminal_angle_error=float(ang[-1]),sequence_scores=sum(q['sequence_scores'] for q in queries),future_latent_transitions=sum(q['future_latent_transitions'] for q in queries),cpu_seconds=time.process_time()-began)
         write(directory/'episode.json',result);env.close();print('EPISODE',json.dumps(result),flush=True);return result

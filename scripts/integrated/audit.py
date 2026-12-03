@@ -12,7 +12,7 @@ def native(states,goal):
     d=np.linalg.norm(np.asarray(states)[...,:4]-goal[:4],axis=-1)
     a=np.abs(np.asarray(states)[...,4]-goal[4])%(2*np.pi);a=np.minimum(a,2*np.pi-a)
     return np.maximum(d/20,a/(np.pi/9))
-searches=0;recurrences=0;episodes=0;queries=0;histories=0
+searches=0;recurrences=0;episodes=0;queries=0;histories=0;max_numpy_error=0.
 for path in BASE.glob('**/search.npz'):
     if 'source_freezes' in path.parts:continue
     z=np.load(path)
@@ -24,6 +24,11 @@ for path in BASE.glob('**/search.npz'):
         costs=torch.from_numpy(z['scores'][offset:offset+n])[None];ix=torch.topk(costs,int(k),dim=1,largest=False).indices
         elite=x[torch.arange(1)[:,None].expand(-1,int(k)),ix]
         nm=elite.mean(1)[0].numpy();ns=elite.std(1)[0].numpy()
+        independent_elite=elite[0].numpy().astype(np.float64)
+        independent_mean=independent_elite.sum(axis=0)/int(k)
+        independent_std=np.sqrt(((independent_elite-independent_mean)**2).sum(axis=0)/(int(k)-1))
+        err=max(float(np.max(np.abs(independent_mean-nm))),float(np.max(np.abs(independent_std-ns))));max_numpy_error=max(max_numpy_error,err)
+        assert np.allclose(independent_mean,nm,rtol=2e-6,atol=2e-6) and np.allclose(independent_std,ns,rtol=2e-6,atol=2e-6)
         assert np.array_equal(nm,z['means'][i+1] if i+1<len(z['means']) else z['mean'])
         if i+1<len(z['means']):assert np.array_equal(ns,z['stds'][i+1])
         flat.append(x[0].numpy());offset+=int(n);recurrences+=1
@@ -86,11 +91,14 @@ assert not access['evaluation_accessed'] and not access['calibration_accessed']
 old_changed=subprocess.check_output(['git','diff','--name-only','--diff-filter=MDR','bd1ebddb20346c1027d28f56463e58e0cf26dd42','--','results','scripts','references','research/IntegratedStudy'],cwd=ROOT,text=True).splitlines()
 assert not old_changed,old_changed
 result=dict(searches=searches,exact_recurrences=recurrences,complete_episodes=episodes,executed_queries=queries,independent_history_hashes=histories,full_physics_reexecution_exact=True,midprefix_restoration_exact=True,bellman_telescoping_error=float(mu[0]-V0[0]-tel),zero_of_eight_one_sided95_upper=1-.05**(1/8),historical_scientific_modifications=old_changed,locked_evaluation_untouched=True,native_threshold_source='references/DAC1/runtime/stable_worldmodel/envs/pusht/env.py',correction='Run02 audit metadata named pusht.py; actual imported/source-inspected module is env.py. Numerical audit unaffected.')
+result['independent_float64_mean_and_sample_std_max_error']=max_numpy_error
 dependencies=['cache/DAC1/pusht-official/weights.pt','cache/DAC1/pusht-official/config.json','cache/DAC1/ngc-graph.npz','references/LGP2/prior_head_pusht.pt','scripts/dac1/pusht_runtime.py','scripts/dac1/pusht_model.py','scripts/lgp2/prior.py','references/DAC1/pusht_replay.py','references/DAC1/runtime/stable_worldmodel/envs/pusht/env.py','references/AB4/ngc/history.py','references/ApplicationBridge/ngc/ngc/cost.py','cache/AB1/swm/stable_worldmodel/wm/lewm/lewm.py','cache/AB1/swm/stable_worldmodel/planning/solver/cem.py']
 result['dependency_sha256']={p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in dependencies}
 assert result['dependency_sha256']['cache/DAC1/pusht-official/weights.pt']==json.loads((ROOT/'results/DAC1/01-source-access/access.json').read_text())['checkpoint_sha256']
+assert result['dependency_sha256']['references/LGP2/prior_head_pusht.pt']=='e4dae35d16ada9768e7371e368508c3927ba1487fe10bd5402ff7869f1972191'
 blobs={}
 for name in ('sample_pairs.py','pairs.py'):
     b=(ROOT/'references/IntegratedStudy'/name).read_bytes();blobs[name]=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
 result['local_source_git_blobs']=blobs
+assert blobs=={'sample_pairs.py':'d4d5ec405e833fd82b33ad5f11a358e8ec8bd4b2','pairs.py':'e89197d99161ad1f714e0b7d816d04b2f0af081c'}
 (OUT/'audit.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result),flush=True)

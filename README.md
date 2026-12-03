@@ -29,9 +29,14 @@ flowchart LR
   A --> O
   C -. recorded candidates .-> D[Evaluator-only paired diagnostics]
   X[Complete physical snapshot] -. privileged restoration .-> D
-  D --> Q[Predicted / realized latent / physical / continuation outcomes]
-  Q --> B[Attribute failures across repeated queries]
-  B --> R[Scientific review: select one consequential contribution]
+  D --> S[Predicted NGC / realized NGC / native terminal margin]
+  D --> F[Freeze executed prefixes and continuation seeds]
+  F --> Q[Q pi: native success under fixed remaining controller]
+  S --> B[Compare terminal ranking with continuation value]
+  Q --> B
+  A --> H[Profile horizon, execution prefix and total episode cost]
+  B --> R[Scientific review: prioritized execution contract]
+  H --> R
 ```
 
 | Roadmap | Current status and next boundary |

@@ -107,4 +107,3 @@ def lewm_pairs(episodes, steps, goal_offset, count, seed):
         {'episode_id': int(episodes[row]), 'start_step': int(steps[row])}
         for row in rows
     ]
-
