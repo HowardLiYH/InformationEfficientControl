@@ -1,0 +1,30 @@
+{
+  "job": {
+    "id": "e11756-pool",
+    "kind": "pool",
+    "episode": 11756,
+    "role": "evaluation",
+    "cpu_reservation": 300
+  },
+  "status": "complete",
+  "result": {
+    "active_context": true,
+    "unique_Q_prefixes": 3
+  },
+  "worker_body_cpu": 3.9640513329999862,
+  "inputs_sha256": "dd19f803f977e59372620ae79d17fcf5d1568fbbb1e5f71a6c5e4ac82d849ee1",
+  "calibration_accessed": false,
+  "sha256": {
+    "G-search/COMPLETE.json": "5c23ff0dd59151edf0919feed4edba8df8a1304fc8df2144c7ba6e2dd26d5e34",
+    "G-search/prior.npz": "d01d67d60d6c29f2763e6c4fe950ce48946235139ae562ecc481c5cffe082dce",
+    "G-search/search.json": "f1b57680241b2beaa0521f8fd872356d6a47414f349de445df6acc52fd5dc20c",
+    "G-search/search.npz": "d494f8d45e9b7194265440825f7e47689853196c9dc3f20c4a67aa1b17f2ba4f",
+    "G-search/shortlist.npz": "53040cc87d52a77ac7282570249883c99514df83e9b709622d36805b65a08d34",
+    "candidate-pool.npz": "9d013d76f5183afda29bd9f0faea7144ed2903e201d985deea0c0cf3db5a0f95",
+    "physical/COMPLETE.json": "e6391f2c72c03648cf7c39cc5611bf61c81b1189f648d39f1f6f4daccdaa1213",
+    "physical/pool.json": "b90b0fee5340818c4699c9a4515e4448f4c064150b5098c91f95ddaac674793f",
+    "physical/pool.npz": "279df00d173d71c7ee2d8d8d3c9784b0a3d5a38a330fc59fc1bcf56d19720afe",
+    "pool.json": "60fbb0bef2bbc9774c079019af6f25a07588f034babdcfb784bd147bc62053f6",
+    "prefixes.npz": "e67e53264a1733b9896095bf35ac15fefdd239efe4e7284eff2b5fd3f4feaefb"
+  }
+}
