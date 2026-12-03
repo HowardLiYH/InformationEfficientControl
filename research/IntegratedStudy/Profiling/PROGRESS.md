@@ -14,7 +14,7 @@
 - [x] Profile repeated-replanningE/J privileged selection and true-physics search.
 - [x] Complete controlledr25/r5 comparisons with query- and episode-matched computation.
 - [x] Final independent audits, resource/storage accounting, statistical design and execution contract.
-- [ ] Commit/push private main and return for scientific review; no full campaign.
+- [x] Commit/push private main and return for scientific review; no full campaign. Scientific evidence commit: `029a0f10d93e92c86bc4f7739a31a234045641df`; see [delivery record](DELIVERY.md).
 
 Implementation checks cover 353 searches, 10,590 CEM updates, 39 actual trajectories and 344 executed-query histories. All trajectories failed native success, with source/seed dependence explicitly retained. Eight streams per prefix/policy do not establish physical unreachability or a nonzero continuation-regret effect. StopTheDream's exact label protocol and the workshop manuscript remain unresolved originality checks; no novel theorem or method is claimed.
 
