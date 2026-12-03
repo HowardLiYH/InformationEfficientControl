@@ -28,7 +28,7 @@ class Harness:
         self.prior=FrozenPrior(self.model)
     @torch.inference_mode()
     def search(self,info,generator,directory,horizon=25,budget=9001,mode='U',current=None,goal=None):
-        assert horizon%5==0 and budget>=61 and mode in ('U','G')
+        assert horizon in (25,50,75) and budget>=61 and mode in ('U','G')
         directory=Path(directory);directory.mkdir(parents=True,exist_ok=False);started=time.process_time()
         blocks=horizon//5;mean=torch.zeros(1,blocks,10);std=torch.ones_like(mean);prior_info=None
         if mode=='G':
@@ -37,18 +37,21 @@ class Harness:
             np.savez_compressed(directory/'prior.npz',mu=mu.numpy().copy(),sigma=sg.numpy().copy())
             prior_info={k:v for k,v in pr.items() if not isinstance(v,np.ndarray)}
         start_rng=generator.get_state().numpy().copy();populations=[(budget-1)//30+(i<(budget-1)%30) for i in range(30)]
-        means=[];stds=[];actions=[];scores=[];pred=[];elite_counts=[];infos={}
+        means=[];stds=[];actions=[];scores=[];pred=[];pred5=[];pred25=[];elite_counts=[];infos={}
         for n in populations:
             if n not in infos:infos[n]=expand(info,n)
             means.append(mean[0].numpy().copy());stds.append(std[0].numpy().copy())
             a=torch.randn(1,n,blocks,10,generator=generator)*std[:,None]+mean[:,None];a[:,0]=mean
             c=self.cost.get_cost(infos[n],a);assert torch.isfinite(c).all()
             assert infos[n]['predicted_emb'].shape[2]==info['pixels'].shape[1]+blocks
+            real_history=int(info['pixels'].shape[1]);rollout=infos[n]['predicted_emb'][0]
+            pred5.append(rollout[:,real_history].numpy().copy());pred25.append(rollout[:,real_history+4].numpy().copy())
             k=max(2,round(.1*n));idx=torch.topk(c,k=k,dim=1,largest=False).indices
             elite=a[torch.arange(1)[:,None].expand(-1,k),idx]
             actions.append(a[0].numpy().copy());scores.append(c[0].numpy().copy());pred.append(self.cost.last.copy());elite_counts.append(k)
             mean=elite.mean(dim=1);std=elite.std(dim=1)
-        ms=float(self.cost.get_cost(expand(info,1),mean[:,None])[0,0]);mp=self.cost.last[0].copy()
+        mean_info=expand(info,1);ms=float(self.cost.get_cost(mean_info,mean[:,None])[0,0]);mp=self.cost.last[0].copy()
+        mp5=mean_info['predicted_emb'][0,0,real_history].numpy().copy();mp25=mean_info['predicted_emb'][0,0,real_history+4].numpy().copy()
         flat=np.concatenate(actions);sc=np.concatenate(scores);z=np.concatenate(pred);final=mean[0].numpy().copy()
         winner=-1 if ms<=sc.min() else int(np.argmin(sc));winner_plan=final if winner==-1 else flat[winner]
         # Fixed pool: retained best, next distinct predicted elites (four total),
@@ -67,9 +70,11 @@ class Harness:
             add(j)
         assert len(ids)==8
         plans=np.asarray([final if j==-1 else flat[j] for j in ids]);predicted=np.asarray([mp if j==-1 else z[j] for j in ids]);costs=np.asarray([ms if j==-1 else sc[j] for j in ids])
+        all5=np.concatenate(pred5);all25=np.concatenate(pred25)
+        prefix5=np.asarray([mp5 if j==-1 else all5[j] for j in ids]);prefix25=np.asarray([mp25 if j==-1 else all25[j] for j in ids])
         assert np.array_equal(commands(plans[0]),commands(winner_plan))
         np.savez_compressed(directory/'search.npz',scores=sc,means=means,stds=stds,populations=populations,elite_counts=elite_counts,mean=final,mean_score=ms,rng_start=start_rng,rng_end=generator.get_state().numpy(),selected=winner_plan)
-        np.savez_compressed(directory/'shortlist.npz',plans=plans,predicted=predicted,scores=costs,source_indices=ids,best=0)
+        np.savez_compressed(directory/'shortlist.npz',plans=plans,predicted=predicted,predicted_prefix5=prefix5,predicted_prefix25=prefix25,scores=costs,source_indices=ids,best=0)
         history=int(info['pixels'].shape[1]);encode_batches=len(infos)+1
         report=dict(cpu_seconds=time.process_time()-started,horizon_actions=horizon,sequence_scores=budget,future_latent_transitions=budget*blocks,history_frames=history,world_model_image_encodings=encode_batches*(history+1),world_model_encoder_calls=2*encode_batches,predictor_forward_batches=31*blocks,input_sha256=input_hash(info),best_score=float(min(ms,sc.min())),mean_score=ms,winner_source_index=winner,prior=prior_info,mode=mode)
         write(directory/'search.json',report)

@@ -40,7 +40,7 @@ for path in BASE.glob('**/search.npz'):
     assert np.array_equal(command(short['plans'][0]),command(plan))
     r=json.loads((path.parent/'search.json').read_text());assert offset+1==r['sequence_scores'];assert r['future_latent_transitions']==(offset+1)*plan.shape[-2]
     searches+=1
-prefix_file=next(BASE.glob('*/prefixes.npz'));prefixes=np.load(prefix_file)
+prefix_file=next(BASE.glob('*/prefixes.npz'));prefixes=np.load(prefix_file);prefix_state_reference={}
 for path in BASE.glob('**/episode.json'):
     if 'source_freezes' in path.parts:continue
     report=json.loads(path.read_text());tr=np.load(path.parent/'trajectory.npz');states=tr['states'];actions=tr['actions'];goal=tr['goal_state']
@@ -50,6 +50,9 @@ for path in BASE.glob('**/episode.json'):
     assert np.isclose(m.min(),report['minimum_margin'],rtol=0,atol=1e-12)
     if report['fixed_prefix_actions']:
         name=path.parent.name.split('-then-')[0];assert np.array_equal(actions[:min(25,len(actions))],prefixes[name][:min(25,len(actions))])
+        fixed_states=states[:min(25,len(actions))+1]
+        if name in prefix_state_reference:assert np.array_equal(fixed_states,prefix_state_reference[name])
+        else:prefix_state_reference[name]=fixed_states.copy()
     qs=json.loads((path.parent/'queries.json').read_text()) if (path.parent/'queries.json').exists() else []
     count=0
     for q in qs:
@@ -69,6 +72,19 @@ for path in BASE.glob('**/episode.json'):
 for path in BASE.glob('**/pool.npz'):
     p=np.load(path);assert np.allclose(native(p['states'][:,-1],p['goal_state']),p['J'],rtol=0,atol=1e-12)
     assert np.array_equal(native(p['states'][:,1:],p['goal_state'])<1,p['success'])
+# Matched first-query equality is checked separately from later, deliberately
+# policy-dependent trajectories. Changing execution cadence or an evaluator
+# selector must not change the initial P search at a fixed seed/information set.
+def first_search(label):
+    return np.load(next(BASE.glob('*'+label+'/episode/q00/search.npz')))
+a=first_search('cadence-r25-U');b=first_search('cadence-r5-full')
+for field in ('scores','mean','mean_score','selected','rng_start','rng_end'):
+    assert np.array_equal(a[field],b[field]),('cadence initial mismatch',field)
+a=first_search('privileged-P')
+for label in ('privileged-E','privileged-J'):
+    b=first_search(label)
+    for field in ('scores','mean','mean_score','selected','rng_start','rng_end'):
+        assert np.array_equal(a[field],b[field]),('selector initial mismatch',label,field)
 # Independent native-physics execution of one complete continuation and a
 # restored mid-trajectory suffix; action/state evidence, not a planner rerun.
 paths=list(BASE.glob('*continuation-U-then-U/U-then-U-7442/trajectory.npz'));assert len(paths)==1
@@ -92,10 +108,13 @@ old_changed=subprocess.check_output(['git','diff','--name-only','--diff-filter=M
 assert not old_changed,old_changed
 result=dict(searches=searches,exact_recurrences=recurrences,complete_episodes=episodes,executed_queries=queries,independent_history_hashes=histories,full_physics_reexecution_exact=True,midprefix_restoration_exact=True,bellman_telescoping_error=float(mu[0]-V0[0]-tel),zero_of_eight_one_sided95_upper=1-.05**(1/8),historical_scientific_modifications=old_changed,locked_evaluation_untouched=True,native_threshold_source='references/DAC1/runtime/stable_worldmodel/envs/pusht/env.py',correction='Run02 audit metadata named pusht.py; actual imported/source-inspected module is env.py. Numerical audit unaffected.')
 result['independent_float64_mean_and_sample_std_max_error']=max_numpy_error
+result['matched_initial_searches_exact']={'cadence':True,'privileged_selectors':True}
+result['fixed_prefix_physics_identical_across_continuation_streams']=True
 dependencies=['cache/DAC1/pusht-official/weights.pt','cache/DAC1/pusht-official/config.json','cache/DAC1/ngc-graph.npz','references/LGP2/prior_head_pusht.pt','scripts/dac1/pusht_runtime.py','scripts/dac1/pusht_model.py','scripts/lgp2/prior.py','references/DAC1/pusht_replay.py','references/DAC1/runtime/stable_worldmodel/envs/pusht/env.py','references/AB4/ngc/history.py','references/ApplicationBridge/ngc/ngc/cost.py','cache/AB1/swm/stable_worldmodel/wm/lewm/lewm.py','cache/AB1/swm/stable_worldmodel/planning/solver/cem.py']
 result['dependency_sha256']={p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in dependencies}
 assert result['dependency_sha256']['cache/DAC1/pusht-official/weights.pt']==json.loads((ROOT/'results/DAC1/01-source-access/access.json').read_text())['checkpoint_sha256']
 assert result['dependency_sha256']['references/LGP2/prior_head_pusht.pt']=='e4dae35d16ada9768e7371e368508c3927ba1487fe10bd5402ff7869f1972191'
+assert result['dependency_sha256']['cache/DAC1/ngc-graph.npz']=='0c5edbbe51e4e0a8c5eb502ae0d7d3f4160cd50bfa4a4366a3074518262c47b2'
 blobs={}
 for name in ('sample_pairs.py','pairs.py'):
     b=(ROOT/'references/IntegratedStudy'/name).read_bytes();blobs[name]=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
