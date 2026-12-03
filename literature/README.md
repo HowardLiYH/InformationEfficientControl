@@ -1,3 +1,9 @@
+# Integrated continuation-value preparation — 2026-12-02
+
+[Continuation-specific verification](INTEGRATED_CONTINUATION_VERIFICATION.md) compares classical rollout/terminal-value theory, SoRB directed reachability, value equivalence, execution cadence in Planning Limits and finite-pool uncertainty. [Mathematical definitions and derivations](../research/IntegratedStudy/Profiling/CONTINUATION_MATHEMATICS.md) distinguish fixed-policy recovery from optimal reachability and terminal margin. All new statements are classified in MATHEMATICAL_PROVENANCE.md; no original theorem is claimed. StopTheDream PDF and the workshop manuscript remain explicit access/originality limitations.
+
+## Preserved integrated-plan audit
+
 # Integrated-study literature audit — 2026-12-02
 
 [Targeted primary-source and originality comparison](INTEGRATED_STUDY_PRIMARY_SOURCES.md) covers StopTheDream's official author discussion, current attribution/horizon/stall work and classical mathematical ingredients. PDF/theorem access for StopTheDream remains incomplete; a close workshop manuscript is a bibliographic lead only. The current plan claims no novel algorithm or theorem. [Research plan](../research/IntegratedStudy/RESEARCH_PLAN.md).

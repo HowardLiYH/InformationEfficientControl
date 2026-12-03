@@ -4,7 +4,13 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Current research plan — integrated bottleneck attribution
+## Active work — bounded continuation-value profiling
+
+The integrated direction is accepted. Implementation and **development-only profiling** are authorized under a7,200scientific-CPU-second cap, one worker/thread and unchanged storage safeguards. The full campaign is not authorized. The central object is the probability of completing the remaining native task after a fixed action prefix and a specified continuation controller; finite-candidate continuation regret measures loss relative to the best available prefix under that same controller.
+
+[Prospective profiling contract](research/IntegratedStudy/Profiling/CONTRACT.md) · [locked cohort](research/IntegratedStudy/Profiling/COHORT_LOCK.json) · [profiling checklist](research/IntegratedStudy/Profiling/PROGRESS.md). Only three frozen development episodes may be accessed. U/G remain principal references; UU/UG are targeted restart/diversity controls. Repeated continuation seeds, controlled execution prefixes, longer-horizon and true-physics timings precede the revised total budget. No training, allocator tuning or locked evaluation execution is authorized.
+
+## Accepted planning snapshot — integrated bottleneck attribution
 
 LGP5 is accepted as a completed negative-result investigation. **Do not tune the ridge allocator or automatically develop another allocator.** The next proposed study asks when short-horizon latent decisions preserve the ability to complete the physical task after repeated replanning. Candidate availability, search capacity, selection reliability, prediction fidelity, representation and horizon limitations are separate hypotheses.
 

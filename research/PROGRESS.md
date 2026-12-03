@@ -1,3 +1,9 @@
+# Integrated development profiling — authorized bounded cycle
+
+Implementation, mathematical preparation and development-only profiling are authorized. The[profiling contract](IntegratedStudy/Profiling/CONTRACT.md) limits this cycle to7,200scientific CPU seconds with600reserved for final verification; only three predetermined development sources may be accessed. Follow the[checklist](IntegratedStudy/Profiling/PROGRESS.md). Continuation value/regret, repeated seeds and cadence/horizon controls take priority. The220–505CPU-hour campaign remains unapproved. No allocator tuning, new score learner or Stage6 training.
+
+## Preserved planning boundary
+
 # Integrated study plan — scientific review
 
 LGP5 is accepted and its allocator development is closed. The current deliverable is the [integrated plan](IntegratedStudy/RESEARCH_PLAN.md), with cumulative evidence, six-bottleneck attribution, native continuation outcomes, broader prospective source episodes/seeds, actual multi-query control, horizon/intermediate-objective contrasts and an explicit compute/storage estimate. No new scientific run or fit was performed. [Checklist](IntegratedStudy/PROGRESS.md) records the StopTheDream PDF and closely related workshop-paper access limits. Return for scientific review before implementation/execution.

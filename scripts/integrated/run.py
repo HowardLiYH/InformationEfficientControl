@@ -35,12 +35,16 @@ def main():
     def limit():resource.setrlimit(resource.RLIMIT_CPU,(a.cpu,a.cpu+1))
     with (d/'stdout.txt').open('w') as stdout,(d/'stderr.txt').open('w') as stderr:
         child=subprocess.Popen(cmd,cwd=ROOT,env=env,stdout=stdout,stderr=stderr,preexec_fn=limit,start_new_session=True)
-        polls=0
+        polls=0;last_progress=''
         while child.poll() is None:
             free=shutil.disk_usage(ROOT).free;minimum=min(minimum,free);polls+=1
             if free<5*1024**3+64*1024**2:reason='raw-storage-reserve'
             if polls%10==0 and bytes_under(OUT)>1024**3:reason='new-results-cap'
             if polls%10==0 and bytes_under(ROOT/'cache/IntegratedStudyProfile')>300*1024**2:reason='transport-cache-cap'
+            if polls%10==0:
+                lines=(d/'stdout.txt').read_text().splitlines()
+                if lines and lines[-1]!=last_progress:
+                    last_progress=lines[-1];print(last_progress[:1600],flush=True)
             if time.monotonic()-wall>max(900,a.cpu*5):reason='wall-time-limit'
             if reason:
                 os.killpg(child.pid,signal.SIGTERM);break

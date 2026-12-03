@@ -1,0 +1,32 @@
+{
+  "access_date": "2026-12-02",
+  "retention_policy": "Downloaded primary-paper PDFs were read from temporary files; no complete literature archive or historical experimental archive is duplicated.",
+  "papers": [
+    {
+      "title": "Dynamic Programming and Suboptimal Control: A Survey from ADP to MPC",
+      "author": "Dimitri P. Bertsekas",
+      "year": 2005,
+      "url": "https://www.mit.edu/~dimitrib/ADP-MPC.pdf",
+      "sha256": "8e8a829d935ebb31fa5e473384a5ae441a77357c24ef37633148ed25a5f3b702",
+      "inspection": "Primary scan rendered; printed pages310,312,314-316 read, including Proposition3.1, Example3.1 and Proposition3.2 proofs."
+    },
+    {
+      "title": "Probability Inequalities for Sums of Bounded Random Variables",
+      "author": "Wassily Hoeffding",
+      "year": 1963,
+      "url": "https://www.cs.rpi.edu/academics/courses/spring06/random/hoefding.pdf",
+      "sha256": "3021bcc097ef23a99a84d0eef8dcce2fd835c71df79a105727d3e03f8f0b8930",
+      "inspection": "Primary scan rendered; Theorem2 at printedp16 and proof Eqs4.11-4.17 atpp22-23 read. Independence enters the exponential-moment product; bounded support gives the quadratic exponent."
+    }
+  ],
+  "official_pair_source": {
+    "repository": "https://github.com/youzunzhi/ngc-latent-manifold",
+    "commit": "1312d35b62d7f643af494ae3954c10725cfab1ca",
+    "files": {
+      "scripts/sample_pairs.py": "d4d5ec405e833fd82b33ad5f11a358e8ec8bd4b2",
+      "evaluation/pairs.py": "e89197d99161ad1f714e0b7d816d04b2f0af081c"
+    },
+    "blob_ids": "GitHub API-reported source blob identities; local content hash verification is in final audit."
+  },
+  "unresolved": ["StopTheDream primary PDF security/access blocker remains; official author discussion was read in the accepted planning snapshot.", "Haoran Li workshop manuscript could not be located/read; no content or originality claim inferred from its title."]
+}

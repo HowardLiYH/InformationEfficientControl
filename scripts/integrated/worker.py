@@ -49,8 +49,13 @@ elif a.task=='horizons':
     e,frames,actions,info=initial();base=None
     for later in (False,True):
         if later:
+            hit=None
             for u in commands(base):
                 _,_,done,_,_=e.step(u);actions.append(u.copy());frames.append(e.render())
+                if done:hit=len(actions);break
+            if hit is not None:
+                write(OUT/'later-history-unavailable.json',dict(native_first_hit=hit,reason='prospective prefix already solves the task; no post-success native replan'))
+                break
             info=info_for(frames,actions,goal_image)
         for H in (25,50,75):
             plans,_,_,r=h.search(info,torch.Generator().manual_seed(442),OUT/f'{"later" if later else "initial"}-H{H}',horizon=H)
