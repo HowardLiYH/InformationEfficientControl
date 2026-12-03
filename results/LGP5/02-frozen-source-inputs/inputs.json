@@ -1,0 +1,188 @@
+{
+  "pairs": [
+    {
+      "pair_id": 26,
+      "episode_id": 5900,
+      "start_step": 34,
+      "group": "development",
+      "mirror_split": "train",
+      "source_rows": [
+        663879,
+        663979
+      ],
+      "source_episode_length": 148,
+      "goal_is_episode_end": false,
+      "graph_excluded": true,
+      "sha256": "aea0479b8ad00590ccb08ae5218782524fb0f69fee764b5c761e3ad18e0a8e10"
+    },
+    {
+      "pair_id": 27,
+      "episode_id": 6064,
+      "start_step": 21,
+      "group": "development",
+      "mirror_split": "train",
+      "source_rows": [
+        681661,
+        681761
+      ],
+      "source_episode_length": 170,
+      "goal_is_episode_end": false,
+      "graph_excluded": true,
+      "sha256": "762aace2ee24a4db47175ad62494daab68409fae283dc6d47f4228d6e7c594fc"
+    },
+    {
+      "pair_id": 28,
+      "episode_id": 6154,
+      "start_step": 1,
+      "group": "development",
+      "mirror_split": "train",
+      "source_rows": [
+        695241,
+        695341
+      ],
+      "source_episode_length": 170,
+      "goal_is_episode_end": false,
+      "graph_excluded": true,
+      "sha256": "4c856b65d1b7765b2c5870c0a24edc31e09a7db3ed17f998e288c293c146a7cc"
+    },
+    {
+      "pair_id": 29,
+      "episode_id": 6489,
+      "start_step": 5,
+      "group": "development",
+      "mirror_split": "train",
+      "source_rows": [
+        729571,
+        729671
+      ],
+      "source_episode_length": 161,
+      "goal_is_episode_end": false,
+      "graph_excluded": true,
+      "sha256": "000d3c93f8d6117f18166b47d22f2246a9b0ec2562277136cc540339db2d32cd"
+    },
+    {
+      "pair_id": 30,
+      "episode_id": 6862,
+      "start_step": 15,
+      "group": "development",
+      "mirror_split": "train",
+      "source_rows": [
+        767489,
+        767589
+      ],
+      "source_episode_length": 121,
+      "goal_is_episode_end": false,
+      "graph_excluded": true,
+      "sha256": "5448646f74a51f8b65f9b6741725b136e6eaa1072fe83b4c7b1a7454941ddb66"
+    },
+    {
+      "pair_id": 31,
+      "episode_id": 7102,
+      "start_step": 1,
+      "group": "development",
+      "mirror_split": "train",
+      "source_rows": [
+        794066,
+        794166
+      ],
+      "source_episode_length": 107,
+      "goal_is_episode_end": false,
+      "graph_excluded": true,
+      "sha256": "87dbe4d376ce56bec7c88888b1afeaa8c6e28eca186cc9288eadaeed47ac1f25"
+    },
+    {
+      "pair_id": 32,
+      "episode_id": 7137,
+      "start_step": 3,
+      "group": "calibration",
+      "mirror_split": "eval",
+      "source_rows": [
+        86779,
+        86879
+      ],
+      "source_episode_length": 107,
+      "goal_is_episode_end": false,
+      "graph_excluded": true,
+      "sha256": "ebc86e58b2f7b9468132a21b34db4a58afce6bd1dea68a2421219ffaaf8edf04"
+    },
+    {
+      "pair_id": 33,
+      "episode_id": 7154,
+      "start_step": 6,
+      "group": "calibration",
+      "mirror_split": "train",
+      "source_rows": [
+        798565,
+        798665
+      ],
+      "source_episode_length": 107,
+      "goal_is_episode_end": true,
+      "graph_excluded": true,
+      "sha256": "e1fde141363e6b28231313736cf524a66eeb2cc80752bf7c803e612a63ff9478"
+    },
+    {
+      "pair_id": 34,
+      "episode_id": 7209,
+      "start_step": 23,
+      "group": "evaluation",
+      "mirror_split": "train",
+      "source_rows": [
+        804437,
+        804537
+      ],
+      "source_episode_length": 125,
+      "goal_is_episode_end": false,
+      "graph_excluded": true,
+      "sha256": "2764023edbee6c714cf38fda0f400b4a978982f16c03a82e01af62d80c09ac40"
+    },
+    {
+      "pair_id": 35,
+      "episode_id": 7286,
+      "start_step": 8,
+      "group": "evaluation",
+      "mirror_split": "train",
+      "source_rows": [
+        813276,
+        813376
+      ],
+      "source_episode_length": 133,
+      "goal_is_episode_end": false,
+      "graph_excluded": true,
+      "sha256": "334bead473ee3fc32f4a4f44c9ed14a9b8a0bbad5430e125412499bab3941cb2"
+    },
+    {
+      "pair_id": 98,
+      "episode_id": 17972,
+      "start_step": 29,
+      "group": "evaluation",
+      "mirror_split": "train",
+      "source_rows": [
+        2039364,
+        2039464
+      ],
+      "source_episode_length": 136,
+      "goal_is_episode_end": false,
+      "graph_excluded": true,
+      "sha256": "ef41d08d2f337a99c14410da9284d8781790e308743b6c05e8d629518c5266d1"
+    },
+    {
+      "pair_id": 99,
+      "episode_id": 18600,
+      "start_step": 10,
+      "group": "evaluation",
+      "mirror_split": "train",
+      "source_rows": [
+        2093294,
+        2093394
+      ],
+      "source_episode_length": 113,
+      "goal_is_episode_end": false,
+      "graph_excluded": true,
+      "sha256": "155d82408135b5bf159aa90fccaacd6b9f0c67cfa6ba7f6fe41287f811108cea"
+    }
+  ],
+  "mirror_revision": "6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a",
+  "original_source_audit": "research/DAC1/SOURCE_AND_PROTOCOL_AUDIT.md",
+  "checkpoint_training_holdout": false,
+  "local_future_outcomes_accessed": false
+}
