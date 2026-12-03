@@ -1,12 +1,25 @@
 {
-  "billed_dev_cpu_seconds": 450.0,
-  "completed": [],
+  "billed_dev_cpu_seconds": 465.632027264,
+  "completed": [
+    "fixed-input"
+  ],
   "costs": [
     {
       "billed_cpu": 450,
       "detail": "Archived native velocity coordinate 6 error 2.38651087e-05, tolerance 1e-5. Fixed-cost and latent assertions had passed. Source NumPy 1.x promoted Python float + np.float32 to double.",
       "event": "fixed-input process exited status 1 before first checkpoint",
       "owner": "bed23583-086b-4583-b3fa-1fdb190bb577"
+    },
+    {
+      "cpu_seconds": 15.632027264,
+      "epoch": 1796329459.355423,
+      "free_bytes": 252341866496,
+      "gpu_stream_seconds": 0.616044189453125,
+      "job": "fixed-input",
+      "owner": "d8ef7f20-85a9-4c8a-950c-1ab14a31e2de",
+      "peak_rss_bytes": 1877487616,
+      "peak_vram_bytes": 216442880,
+      "wall_seconds": 10.146877243999938
     }
   ],
   "environments": [
@@ -85,7 +98,10 @@
       "utc": 1796329449.3900938
     }
   ],
-  "files": {},
+  "files": {
+    "jobs/fixed-input/check.json": "e61029c37c2bf306f18c1bf23b1213e086d7a40d5ff02c217b18c371c08d639b",
+    "jobs/fixed-input/global-rng.pkl": "5ee284f6d07243ceec5c92bfad1245fbb7913460561a2fd07dc3434ba8078c79"
+  },
   "owner": "d8ef7f20-85a9-4c8a-950c-1ab14a31e2de",
   "prior_cpu_seconds": 35959.558318,
   "reserved": 450,
