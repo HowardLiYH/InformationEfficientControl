@@ -1,0 +1,19 @@
+{
+  "job": {
+    "id": "e12160-pool",
+    "kind": "pool",
+    "episode": 12160,
+    "role": "evaluation",
+    "cpu_reservation": 300
+  },
+  "status": "complete",
+  "result": {
+    "absorbed_before_context": true
+  },
+  "worker_body_cpu": 0.023172245000012026,
+  "inputs_sha256": "73a8461b009e2146d18f6e8ece707ee2f2e6dc5c0bbabf6be73ee95250a86a2c",
+  "calibration_accessed": false,
+  "sha256": {
+    "pool.json": "648990594110667fe5255df1839077d06417f0735ad6fb54c747156c880a5411"
+  }
+}
