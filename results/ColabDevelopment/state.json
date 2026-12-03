@@ -596,6 +596,43 @@
       "owner": "a834017a-e9eb-4773-b25d-14099b2fcdfd",
       "runtime": "f273a47ecf7ef874b763bbb9d126d3c581c5a73e53b1bb4106fba69b5d07b2a6",
       "utc": 1796329561.2845163
+    },
+    {
+      "compatibility": {
+        "assets": "9269a5d6eb6f096a898900ed5e20b4850df35b5a8b87d79ce3476c316d517259",
+        "capability": [
+          7,
+          5
+        ],
+        "code": "103cb321a117d39186341e9571046e411bf18b0a",
+        "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+        "cuda": "13.0",
+        "cudnn": 92801,
+        "driver": "580.82.07",
+        "gpu": "Tesla T4",
+        "machine": "x86_64",
+        "python": "3.13.16",
+        "versions": {
+          "einops": "0.8.2",
+          "gymnasium": "1.3.0",
+          "numpy": "2.4.6",
+          "opencv-python-headless": "4.11.0.86",
+          "pillow": "11.3.0",
+          "pygame": "2.6.1",
+          "pymunk": "7.3.0",
+          "scikit-learn": "1.6.1",
+          "scipy": "1.16.3",
+          "shapely": "2.1.2",
+          "torch": "2.14.1+cu130",
+          "torchvision": "0.29.1+cu130",
+          "transformers": "4.57.6"
+        },
+        "vram": 15637086208
+      },
+      "kernel": "6.6.159+",
+      "owner": "9576bc84-f266-4ff6-bad3-64b84be3871a",
+      "runtime": "dcedf3dbe26fd039eaa3b13e42b3472417f142c32691249624508452dc45507d",
+      "utc": 1796330131.57442
     }
   ],
   "files": {
@@ -775,9 +812,9 @@
     "jobs/suffix-U/queries.json": "f3b47ce026e3c84bf74ca15e772f1bbc5ea4d89a0a414f1a3b6c9c4a5d5fe1fb",
     "jobs/suffix-U/trajectory.npz": "876a5160fbd2bf70beb1e948cf6ee38593c0407febc985b4c2178813f5a94060"
   },
-  "owner": null,
+  "owner": "9576bc84-f266-4ff6-bad3-64b84be3871a",
   "prior_cpu_seconds": 35959.558318,
-  "reserved": 0,
+  "reserved": 450,
   "schedule": [
     "fixed-input",
     "U-interrupted",
