@@ -1,5 +1,5 @@
 {
-  "billed_dev_cpu_seconds": 670.7053665380001,
+  "billed_dev_cpu_seconds": 1120.7053665380001,
   "completed": [
     "fixed-input",
     "U-interrupted",
@@ -455,6 +455,12 @@
       "peak_rss_bytes": 2657079296,
       "peak_vram_bytes": 272299008,
       "wall_seconds": 36.29010864199995
+    },
+    {
+      "billed_cpu": 450,
+      "detail": "Full outstanding reservation conservatively charged. Last durable native-physics journal contains 10/30 CEM iterations (3000/9001 scores).",
+      "event": "Stopped after discovering metered Pro allocation; Manage sessions confirmed zero sessions",
+      "owner": "a834017a-e9eb-4773-b25d-14099b2fcdfd"
     }
   ],
   "environments": [
@@ -747,9 +753,9 @@
     "jobs/suffix-U/queries.json": "f3b47ce026e3c84bf74ca15e772f1bbc5ea4d89a0a414f1a3b6c9c4a5d5fe1fb",
     "jobs/suffix-U/trajectory.npz": "876a5160fbd2bf70beb1e948cf6ee38593c0407febc985b4c2178813f5a94060"
   },
-  "owner": "a834017a-e9eb-4773-b25d-14099b2fcdfd",
+  "owner": null,
   "prior_cpu_seconds": 35959.558318,
-  "reserved": 450,
+  "reserved": 0,
   "schedule": [
     "fixed-input",
     "U-interrupted",
