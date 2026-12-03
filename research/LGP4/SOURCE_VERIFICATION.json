@@ -1,0 +1,67 @@
+{
+  "all_passed": true,
+  "frozen_prior_files_verified": 53,
+  "selected": [
+    {
+      "pair_id": 96,
+      "episode_id": 17551,
+      "start_step": 0
+    },
+    {
+      "pair_id": 97,
+      "episode_id": 17793,
+      "start_step": 55
+    }
+  ],
+  "graph_exclusions_verified": true,
+  "pair_contract_exact": true,
+  "source_inputs": {
+    "pairs": [
+      {
+        "pair_id": 96,
+        "episode_id": 17551,
+        "start_step": 0,
+        "mirror_split": "train",
+        "source_rows": [
+          1982399,
+          1982499
+        ],
+        "source_episode_length": 104,
+        "goal_is_episode_end": false,
+        "graph_excluded": true,
+        "sha256": "b4a953436bf24e86d66d449198814ecc45aba4e36b6d6fc64b6e3e5aba7882bc"
+      },
+      {
+        "pair_id": 97,
+        "episode_id": 17793,
+        "start_step": 55,
+        "mirror_split": "train",
+        "source_rows": [
+          2012175,
+          2012275
+        ],
+        "source_episode_length": 193,
+        "goal_is_episode_end": false,
+        "graph_excluded": true,
+        "sha256": "714e6d75f24add466aa9d391b0cfbb014968f5d5defd8d556ef485b1dc1954d8"
+      }
+    ],
+    "mirror_revision": "6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a",
+    "original_source_audit": "research/DAC1/SOURCE_AND_PROTOCOL_AUDIT.md",
+    "checkpoint_training_holdout": false,
+    "local_future_outcomes_accessed": false
+  },
+  "published_prior_fit_halfopen": [
+    0,
+    16817
+  ],
+  "published_validation_halfopen": [
+    16817,
+    18685
+  ],
+  "validation_selects_checkpoint": true,
+  "exact_artifact_membership_manifest": false,
+  "full_data_scaler_exposure": true,
+  "world_model_training_overlap_uncertified": true,
+  "certified_training_holdout": false
+}

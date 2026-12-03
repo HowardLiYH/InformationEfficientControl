@@ -1,0 +1,41 @@
+{
+  "base_commit": "b4a2aca2639c86f5be900d9bc11ed65ba6fc603d",
+  "new_evaluation": [
+    {
+      "pair_id": 96,
+      "episode_id": 17551,
+      "start_step": 0
+    },
+    {
+      "pair_id": 97,
+      "episode_id": 17793,
+      "start_step": 55
+    }
+  ],
+  "methods": [
+    "U",
+    "G",
+    "UU",
+    "UG"
+  ],
+  "planner_seed": 42,
+  "case_rule": "Next two unused source pairs in ascending ID after LGP3:96,97. Fixed before any local or author outcome access. No replacements.",
+  "source_pair_file": "references/DAC1/offset100-seed0.json",
+  "source_pair_file_sha256": "f39e8394a3335f7debb343c330a1756f4450338643a98b785eda6d975394650d",
+  "published_gradient_fit_range_inclusive": [
+    0,
+    16816
+  ],
+  "published_validation_range_inclusive": [
+    16817,
+    18684
+  ],
+  "prior_recipe_fitting_disjoint": true,
+  "validation_overlap": true,
+  "independent_certified_training_holdout": false,
+  "planner_seeds": [
+    42,
+    43
+  ],
+  "budget_per_query": 9001
+}

@@ -1,0 +1,28 @@
+{
+  "all_checks_passed": true,
+  "development_context": "LGP3 pair94 initial context only",
+  "full_U_G_samples_scores_means_shortlists_rng_bitwise_equal": true,
+  "split_first4500_samples_scores_equal_full_U": true,
+  "independent_recurrences_exact": true,
+  "independent_start_rng_states_exact": true,
+  "immutable_prior_exact": true,
+  "all_scores_per_query": 9001,
+  "checks": [
+    {
+      "method": "U",
+      "passed": true
+    },
+    {
+      "method": "G",
+      "passed": true
+    },
+    {
+      "method": "UU",
+      "passed": true
+    },
+    {
+      "method": "UG",
+      "passed": true
+    }
+  ]
+}

@@ -1,3 +1,7 @@
+# LGP4 entry decision
+
+Accepted LGP3 at `b4a2aca2639c86f5be900d9bc11ed65ba6fc603d`. Execute U, G, UU and UG at9001 deployment scores/query on prospectively fixed pairs96–97. Two-start UU controls for the restart effect. No ratio tuning or stage6. See [contract](LGP4/EXPERIMENTAL_CONTRACT.md). Separate1800-CPU-second budget, one worker/thread. Prior phase statements below remain historical records.
+
 # LGP3-05 — final evidence and decision
 
 All three cells complete: P0/P1/P2 successes2/3,2/3,1/3. Mean-only reduces pair94 first hit135→25 and path1954.7→430.1; both guided methods are slower on pair95. Fusion's improved pair93 margin does not reach success, and fusion fails pair94. Thus a selective efficiency benefit persists outside published gradient fitting, while native-success superiority does not replicate. Validation/model-selection and normalization exposure remain explicit.

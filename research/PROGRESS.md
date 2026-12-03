@@ -1,3 +1,7 @@
+# LGP4 active
+
+Accepted LGP3 at `b4a2aca2639c86f5be900d9bc11ed65ba6fc603d`. Execute U, G, UU and UG at9001 deployment scores/query on prospectively fixed pairs96–97. Two-start UU controls for the restart effect. No ratio tuning or stage6. See [contract](LGP4/EXPERIMENTAL_CONTRACT.md). Separate1800-CPU-second budget, one worker/thread. Prior phase statements below remain historical records.
+
 # Completed progress — LGP3
 
 Nine actual episodes, independent verification and scientific assessment complete; P0/P1/P2 successes2/3,2/3,1/3. Scientific CPU835.784563 /1800 seconds, eight successful runs. [Checklist](LGP3/PROGRESS.md) · [report](LGP3/SCIENTIFIC_REPORT.md). Return for review. No stage6, new scoring model or automatic next experiment.

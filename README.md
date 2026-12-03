@@ -4,6 +4,30 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
+## Active LGP4 — fixed-budget proposal portfolio
+
+Accepted LGP3 at `b4a2aca2639c86f5be900d9bc11ed65ba6fc603d`. Execute U, G, UU and UG at9001 deployment scores/query on prospectively fixed pairs96–97. Two-start UU controls for the restart effect. No ratio tuning or stage6. See [contract](research/LGP4/EXPERIMENTAL_CONTRACT.md). Separate1800-CPU-second budget, one worker/thread. Prior phase statements below remain historical records.
+
+### LGP4 evaluated architecture and roadmap
+
+```mermaid
+flowchart LR
+  O[Current and goal images] --> E[Frozen LeWM encoder]
+  E --> P[Frozen PRISM mean]
+  Z[Zero mean / unit standard deviation] --> A[Start A: independent CEM]
+  P --> B[Start B: independent CEM]
+  Z --> B
+  H[Executed observation/action history] --> N[Frozen predictor and common NGC objective]
+  A --> N
+  B --> N
+  N --> R[Retain lowest predicted score across samples and final means]
+  R --> X[Execute selected actions in native PushT]
+  X --> H
+  R --> D[Evaluator-only matched candidate replays]
+```
+
+U/G use one30-iteration start; UU/UG use two15-iteration starts. Both final means are included within9001 deployment scores. No distribution sharing or physical-outcome selection. Roadmap stages1–4 complete; stage5 now tests the fixed portfolio under LGP4; stage6 remains conditional and unauthorized. Complete implementation, verification and all eight episodes continuously, then review.
+
 ## Completed LGP3 — validation outside the prior-fitting range
 
 **All nine controller episodes are complete. Mean-only guidance retains a selective efficiency benefit, but native-success superiority did not replicate.** P0/P1/P2 succeed2/3,2/3,1/3. Cases are outside the published prior-gradient-fitting range but inside its validation range; they are not certified training holdouts.

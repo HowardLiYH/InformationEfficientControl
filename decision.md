@@ -1,3 +1,7 @@
+# LGP4 authorized
+
+Accepted LGP3 at `b4a2aca2639c86f5be900d9bc11ed65ba6fc603d`. Execute U, G, UU and UG at9001 deployment scores/query on prospectively fixed pairs96–97. Two-start UU controls for the restart effect. No ratio tuning or stage6. See [contract](research/LGP4/EXPERIMENTAL_CONTRACT.md). Separate1800-CPU-second budget, one worker/thread. Prior phase statements below remain historical records.
+
 # Current decision — LGP3 complete; selective benefit, no success superiority
 
 P0/P1/P2 successes2/3,2/3,1/3. Mean-only improves pair94 efficiency but both guided methods are slower on pair95; fusion improves unsuccessful pair93 margins while failing pair94. Retain P0/P1 as principal baselines and P2 as an informative alternative. Review the precise proposal-availability versus ranking tradeoff before any new contribution; neither a novel algorithm nor stage6 is justified yet. No automatic further campaign. [Report](research/LGP3/SCIENTIFIC_REPORT.md) · [focused assessment](research/LGP3/CONTRIBUTION_ASSESSMENT.md).

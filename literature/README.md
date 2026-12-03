@@ -105,3 +105,7 @@ Use [R3B novelty assessment](R3B_NOVELTY_ASSESSMENT.md), [source fingerprints](R
 
 
 AB3 entry gate: [targeted best-retention, NGC source and attribution verification](AB3_TARGETED_VERIFICATION.md). No new theorem or algorithm is promoted.
+
+## LGP4 targeted sampling references
+
+[LGP4 verification](LGP4_TARGETED_VERIFICATION.md): TD-MPC2 policy slots/shared elites, POPLIN action/parameter perturbations, multistart retention and mixture CE. Independent-start portfolio is an attributed reference; no novel optimizer. See mathematical provenance LGP4-M1/H1.
