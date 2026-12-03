@@ -1,3 +1,9 @@
+# Current task — integrated research plan, no new experiments
+
+The user accepts LGP5 as completed negative evidence and requests a substantial bottleneck-attribution plan. Read governance/INTEGRATED_STUDY_PLANNING.md and research/IntegratedStudy/RESEARCH_PLAN.md. Do not tune the ridge allocator, launch another allocator, train a score/world model, run a simulator/planner or automatically implement Stage6. The proposed200-episode study and220–505 CPU-hour range are planning estimates, not execution authorization. Preserve historical science; administrative private-main commit/push remains authorized. The StopTheDream author discussion was inspected, but PDF/theorem access remains incomplete and must not be claimed complete.
+
+## Preserved historical instructions
+
 # LGP5 complete — scientific review boundary
 
 Twelve source contexts,48 streams,two dependent seeds per episode and the frozen five-controller actual case are complete. U/G/UU/UG/A all succeed at25 actions on pair98; no population advantage is established. The allocator chooses static AU on all eight prospective seed cells and misses every directional preference sign. Ninety of240 dependent depth transitions improve predicted NGC while worsening physical margin. Preserve this negative baseline without rejecting adaptive computation generally. Read research/LGP5/SCIENTIFIC_REPORT.md and CONTRIBUTION_DECISION.md.

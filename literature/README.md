@@ -1,3 +1,9 @@
+# Integrated-study literature audit — 2026-12-02
+
+[Targeted primary-source and originality comparison](INTEGRATED_STUDY_PRIMARY_SOURCES.md) covers StopTheDream's official author discussion, current attribution/horizon/stall work and classical mathematical ingredients. PDF/theorem access for StopTheDream remains incomplete; a close workshop manuscript is a bibliographic lead only. The current plan claims no novel algorithm or theorem. [Research plan](../research/IntegratedStudy/RESEARCH_PLAN.md).
+
+## Preserved earlier literature records
+
 # LGP3 completed verification
 
 [Primary split/model-selection source register and final claim classification](LGP3_TARGETED_VERIFICATION.md) · [scientific report](../research/LGP3/SCIENTIFIC_REPORT.md). Selective efficiency benefit remains; uniform or native-success superiority and certified holdout generalization do not follow. No novel theorem or algorithm claim.

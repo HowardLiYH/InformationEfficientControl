@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "historical_base": "69f2e1964e75af0202a0002589f1e18dcf8c5323",
+  "inspection_only": true,
+  "new_scientific_execution": false,
+  "source_episodes": 18685,
+  "graph_excluded_union": 297,
+  "known_previously_used_offset100_sources": 43,
+  "unused_excluded_sources": 254,
+  "unused_excluded_length_gt100": 204,
+  "unused_original_offset100_pairs": 57,
+  "eligible_published_prior_validation_range": 8,
+  "eligibility_caveat": "Provisional metadata frame; complete historical-access audit and pinned sampler eligibility verification precede selection. No new pair/split manifest is frozen.",
+  "source_sha256": {
+    "results/DAC1/06-indexed-prospective-inputs/metadata.npz": "4ead0bb312b6de30efe47774b7c2f1fec4592b9ba723b054830192b024729428",
+    "references/DAC1/offset25-seed0.json": "3b2ade2a281bc64e44cc9dc62404af776824bdc0e0115c78c460b244d5a2c96c",
+    "references/DAC1/offset50-seed0.json": "8ae6e2d8fdb6f8c6444e37579a988be117f696d5e445eeba8bdc8a367232db74",
+    "references/DAC1/offset100-seed0.json": "f39e8394a3335f7debb343c330a1756f4450338643a98b785eda6d975394650d",
+    "scripts/dac1/graph.py": "943e3c12158b64c5701371e66505ace027564971582497d2182f3ef215cf5243",
+    "scripts/dac1/pusht_runtime.py": "9714ad784f13fe0878faa82801a5400ee13be23401a760fbcdd2f13cefb2f789",
+    "cache/AB1/swm/stable_worldmodel/wm/lewm/lewm.py": "aa2affc483472aa041e55dd24ea0944db3efa7e7ff719f0156da2e0bbb7f7ee8"
+  },
+  "cpu_estimate_hours": {
+    "baseline": [
+      80,
+      120
+    ],
+    "horizon_waypoint": [
+      72,
+      192
+    ],
+    "common_context": [
+      4.8,
+      9.6
+    ],
+    "continuation": [
+      28.8,
+      86.4
+    ],
+    "physics_and_diagnostics": [
+      5,
+      30
+    ],
+    "overhead_fraction": 0.15,
+    "total": [
+      219.19,
+      503.7
+    ]
+  }
+}

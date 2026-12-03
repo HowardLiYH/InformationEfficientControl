@@ -1,3 +1,11 @@
+# Integrated-study planning decision — 2026-12-02
+
+Accept LGP5 as a completed negative-result investigation at69f2e1964e75af0202a0002589f1e18dcf8c5323. Preserve all evidence and close current ridge/adaptive-allocator development. The principal proposed problem is continuation-relevant decision reliability across repeated latent planning queries. A broad attribution study must distinguish availability/search, selection, prediction, representation and horizon effects before choosing one intervention. See [plan](IntegratedStudy/RESEARCH_PLAN.md), [resource estimate](IntegratedStudy/COMPUTE_PLAN.md) and [primary-source audit](../literature/INTEGRATED_STUDY_PRIMARY_SOURCES.md).
+
+Propose200 new source episodes with three seeds and full native episodes; estimated220–505 single-core CPU hours, subject to profiling and review. No new experiment, training or implementation is authorized by this planning deliverable. No positive-result gate at every step, no indefinite tuning and no automatic Stage6. StopTheDream's author replies were verified; PDF equations/appendices and a close workshop reference remain unresolved. No originality or algorithm superiority claim. Direct private-main administrative delivery is authorized; historical decisions below remain preserved.
+
+## Preserved decisions
+
 # LGP5 complete — marginal computation value remains unvalidated
 
 The full frozen contract is complete:12 source episodes,48 streams,24 dependent seed cells and five actual controllers. A's evaluation mean terminal margin5.164672 is slightly worse than UG5.158566 and worse than G5.017421. All five actual controllers succeed at25 actions on pair98; no later-history or population-success inference. Ninety of240 depth transitions reveal physical deterioration despite better predicted scores. Retain the coherent question and audited diagnostic infrastructure; do not promote this allocator or launch Stage6. Independent evidence and fit audits pass. Scientific CPU874.196781/1800 across16 resolved runs. Preserve storage interruption/recovery and correct raw-versus-reclaimable capacity reporting. Return for review after authorized private-main delivery.

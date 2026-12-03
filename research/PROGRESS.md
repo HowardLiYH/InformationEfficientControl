@@ -1,3 +1,9 @@
+# Integrated study plan — scientific review
+
+LGP5 is accepted and its allocator development is closed. The current deliverable is the [integrated plan](IntegratedStudy/RESEARCH_PLAN.md), with cumulative evidence, six-bottleneck attribution, native continuation outcomes, broader prospective source episodes/seeds, actual multi-query control, horizon/intermediate-objective contrasts and an explicit compute/storage estimate. No new scientific run or fit was performed. [Checklist](IntegratedStudy/PROGRESS.md) records the StopTheDream PDF and closely related workshop-paper access limits. Return for scientific review before implementation/execution.
+
+## Preserved earlier progress
+
 # LGP5 complete — marginal computation value remains unvalidated
 
 The full frozen contract is complete:12 source episodes,48 streams,24 dependent seed cells and five actual controllers. A's evaluation mean terminal margin5.164672 is slightly worse than UG5.158566 and worse than G5.017421. All five actual controllers succeed at25 actions on pair98; no later-history or population-success inference. Ninety of240 depth transitions reveal physical deterioration despite better predicted scores. Retain the coherent question and audited diagnostic infrastructure; do not promote this allocator or launch Stage6. Independent evidence and fit audits pass. Scientific CPU874.196781/1800 across16 resolved runs. Preserve storage interruption/recovery and correct raw-versus-reclaimable capacity reporting. Return for review after authorized private-main delivery.

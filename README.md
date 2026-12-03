@@ -4,6 +4,40 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
+## Current research plan — integrated bottleneck attribution
+
+LGP5 is accepted as a completed negative-result investigation. **Do not tune the ridge allocator or automatically develop another allocator.** The next proposed study asks when short-horizon latent decisions preserve the ability to complete the physical task after repeated replanning. Candidate availability, search capacity, selection reliability, prediction fidelity, representation and horizon limitations are separate hypotheses.
+
+[Integrated research plan](research/IntegratedStudy/RESEARCH_PLAN.md) · [cumulative evidence](research/IntegratedStudy/EVIDENCE_SYNTHESIS.md) · [mathematical questions](research/IntegratedStudy/MATHEMATICAL_QUESTIONS.md) · [primary-source comparison](literature/INTEGRATED_STUDY_PRIMARY_SOURCES.md) · [compute/storage plan](research/IntegratedStudy/COMPUTE_PLAN.md) · [checklist](research/IntegratedStudy/PROGRESS.md).
+
+The review draft proposes200 new source episodes, three planner seeds, unchanged U/G/UU/UG baselines, actual multi-query trajectories, paired prediction/readout/physical/continuation diagnostics, and controlled longer-horizon/intermediate-objective comparisons. The estimated full programme is220–505 single-core CPU hours, subject to development profiling and an approved execution budget. These are proposed experiments, not completed results or a new authorization. No experiment, fitting or model/simulator execution was performed for this planning deliverable.
+
+StopTheDream's official author discussion now supports a substantive method/ablation comparison; its PDF equations/appendices remain blocked. Several close attribution/horizon papers already occupy generic versions of the proposed ideas. No novel method/theorem or completed originality audit is claimed.
+
+```mermaid
+flowchart LR
+  O[Permitted images, goal and executed history] --> W[Frozen LeWM and full NGC]
+  P[Frozen PRISM or unguided proposal] --> C[Audited CEM and best retention]
+  W --> C
+  C --> A[Execute prefix in native PushT]
+  A --> O
+  C -. recorded candidates .-> D[Evaluator-only paired diagnostics]
+  X[Complete physical snapshot] -. privileged restoration .-> D
+  D --> Q[Predicted / realized latent / physical / continuation outcomes]
+  Q --> B[Attribute failures across repeated queries]
+  B --> R[Scientific review: select one consequential contribution]
+```
+
+| Roadmap | Current status and next boundary |
+|---|---|
+|1. Literature/contracts | Targeted verification continues; unresolved close-source access is explicit |
+|2–4. Decision fitting, search integration, matched evaluation | Completed negative/mixed evidence; no score-head tuning |
+|5. Proposal guidance and computation | LGP2–LGP5 complete; allocator development closed pending broader evidence |
+|Integrated attribution study | Plan prepared for review; experiment/resource contract not yet authorized |
+|6. Value learning or hierarchy | Conditional and unimplemented; horizon diagnostics do not presuppose architecture |
+
+Complete a coherent approved study without intermediate positive-result gates; stop a particular mechanism when evidence no longer supports it. Preserve the distinction between evaluator privilege and deployable information. All phase sections below are historical records, including earlier roadmap decisions.
+
 ## Completed LGP5 — adaptive planning computation
 
 **The bounded investigation is complete; the fitted allocator is not validated as an improvement.** Twelve new source episodes, two seeds, grouped development/calibration/evaluation and one actual five-controller cell expand the evidence beyond LGP4. Every deployed query uses9,001 sequence scores and unchanged NGC selection.
