@@ -1,3 +1,11 @@
+# LGP5 complete — marginal computation value remains unvalidated
+
+The full frozen contract is complete:12 source episodes,48 streams,24 dependent seed cells and five actual controllers. A's evaluation mean terminal margin5.164672 is slightly worse than UG5.158566 and worse than G5.017421. All five actual controllers succeed at25 actions on pair98; no later-history or population-success inference. Ninety of240 depth transitions reveal physical deterioration despite better predicted scores. Retain the coherent question and audited diagnostic infrastructure; do not promote this allocator or launch Stage6. Independent evidence and fit audits pass. Scientific CPU874.196781/1800 across16 resolved runs. Preserve storage interruption/recovery and correct raw-versus-reclaimable capacity reporting. Return for review after authorized private-main delivery.
+
+[Report](research/LGP5/SCIENTIFIC_REPORT.md) · [outcomes](research/LGP5/RESULTS.md) · [decision](research/LGP5/CONTRIBUTION_DECISION.md).
+
+## Preserved earlier phase records
+
 # LGP5 active — physical value of planning computation
 
 LGP4 accepted. Execute the frozen twelve-source-episode characterization, grouped allocation fitting/calibration and one actual five-controller cell. Uniform portfolio efficacy is not an entry gate. The allocator changes computation only; NGC selection, world model and prior remain frozen. See research/LGP5/EXPERIMENTAL_CONTRACT.md. Preserve all earlier decisions below.

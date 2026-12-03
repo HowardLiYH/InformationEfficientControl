@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-12-03T02:24:44.994052+00:00",
+  "native_raw_free_bytes": 9494020096,
+  "native_important_usage_available_bytes": 231669542912,
+  "total_volume_bytes": 494384795648,
+  "sandboxed_important_usage_result": 0,
+  "verification": "Read-only Foundation query outside sandbox, corroborated raw capacity with diskutil. Values are a point-in-time sample.",
+  "source": "https://developer.apple.com/documentation/foundation/checking-volume-storage-capacity",
+  "interpretation": "Raw unallocated blocks differ from available capacity including reclaimable storage. Earlier almost-full wording was misleading.",
+  "research_files_deleted": false
+}

@@ -1,0 +1,54 @@
+{
+  "pair": 98,
+  "method": "U",
+  "success": true,
+  "steps": 25,
+  "first_hit_time": 25,
+  "minimum_margin": 0.8283828888319915,
+  "terminal_margin": 0.8283828888319915,
+  "position_error": 16.56765777663983,
+  "angle_error": 0.06440471558091065,
+  "pusher_path_length": 328.9557860146845,
+  "cpu_seconds": 13.246773000000001,
+  "solves": [
+    {
+      "replan": 0,
+      "start_step": 0,
+      "executed_steps": 25,
+      "search": {
+        "method": "U",
+        "allocation": "U",
+        "features": null,
+        "preference_prediction": null,
+        "allocation_cpu": 0.0,
+        "model_scoring_sequences": 9001,
+        "cpu_seconds": 12.766282,
+        "optimization_residual": 0.0,
+        "best_score": 2.4455549716949463,
+        "stream_iterations": [
+          30
+        ],
+        "stream_calls": [
+          9001
+        ]
+      },
+      "prior": null,
+      "selected_terminal_margin": 0.8283828888319915,
+      "selected_minimum_margin": 0.8283828888319915,
+      "selected_hit": true,
+      "candidate_hits": 7,
+      "best_available_margin": 0.8283612942910515,
+      "selection_regret": 2.159454093997315e-05,
+      "selected_prediction_error": 2.8050785064697266,
+      "observable_full_block_residual": 2.8050785064697266,
+      "predicted_ngc": 2.4455549716949463,
+      "realized_ngc": 1.7925012111663818,
+      "success": true,
+      "cpu_seconds": 13.239065
+    }
+  ],
+  "deployed_model_scoring_sequences": 9001,
+  "prior_head_inferences": 0,
+  "evaluator_candidates": 16,
+  "evaluator_steps": 400
+}

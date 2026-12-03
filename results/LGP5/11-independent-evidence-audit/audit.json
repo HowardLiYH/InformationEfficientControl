@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "counts": {
+    "streams": 56,
+    "branches": 96,
+    "iterations": 1590,
+    "native_states": 45812,
+    "contexts": 12,
+    "closed_loop_queries": 5
+  },
+  "all_search_samples_reconstructed": true,
+  "numpy_elite_std_checked": true,
+  "counterfactual_endpoints_verified": true,
+  "exact9001_scores": true,
+  "initial_closed_loop_actions_match_frozen_counterfactuals": true,
+  "native_source_flags_and_trigonometric_margin_verified": true,
+  "all_execution_prefixes_exact": true,
+  "independent_external_replication": false
+}

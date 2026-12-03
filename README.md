@@ -4,9 +4,17 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## Active LGP5 — adaptive planning computation
+## Completed LGP5 — adaptive planning computation
 
-LGP4 is accepted. LGP5 asks whether deployable search statistics predict the marginal physical benefit of more computation. The prospective contract covers twelve new source episodes, two seeds, grouped development/calibration/evaluation and one five-controller closed-loop cell. A protected-exploration allocator keeps NGC selection unchanged; U/G/UU/UG remain matched9001-score references. No new candidate scoring head or stage6. [Contract](research/LGP5/EXPERIMENTAL_CONTRACT.md) · [checklist](research/LGP5/PROGRESS.md).
+**The bounded investigation is complete; the fitted allocator is not validated as an improvement.** Twelve new source episodes, two seeds, grouped development/calibration/evaluation and one actual five-controller cell expand the evidence beyond LGP4. Every deployed query uses9,001 sequence scores and unchanged NGC selection.
+
+On four prospective source episodes (eight dependent seed cells), mean terminal margin is U5.1570, G5.0174, UU5.2288, UG5.1586 and adaptive A5.1647; smaller is better. A always chooses the development static preference and misses the directional preference sign in all eight cells. All five actual controllers succeed at action25 on the preselected pair98 case, so it provides no success-rate advantage or later-replanning evidence.
+
+More predicted progress is not necessarily useful computation:90/240 dependent depth transitions improve predicted NGC while worsening native margin. Counterfactual allocation headroom and candidate-ranking limitations coexist. This does not reject adaptive allocation generally, establish a necessary representation change, or authorize Stage6. No novel algorithm or theorem is claimed.
+
+Sixteen resolved runs use **874.196781/1,800 scientific CPU seconds**, one worker/thread. Independent recurrence, physical-execution and fitting checks pass. The recorded raw-space pause and exact search recovery remain preserved. macOS available capacity includes reclaimable space: earlier warnings based only on raw free blocks were misleading; see the [storage correction](governance/STORAGE_ACCOUNTING.md).
+
+[Scientific report](research/LGP5/SCIENTIFIC_REPORT.md) · [complete outcomes](research/LGP5/RESULTS.md) · [contribution decision](research/LGP5/CONTRIBUTION_DECISION.md) · [contract](research/LGP5/EXPERIMENTAL_CONTRACT.md) · [checklist](research/LGP5/PROGRESS.md) · [targeted prior art](literature/LGP5_TARGETED_VERIFICATION.md) · [integrity](results/LGP5/FINAL_INTEGRITY.json).
 
 ```mermaid
 flowchart LR
@@ -23,7 +31,7 @@ flowchart LR
   E --> O
 ```
 
-Stages1–4 remain complete; Stage5 now investigates adaptive computation continuously through the frozen comparisons. Stage6 remains conditional and unauthorized. Evaluator replays supply allocation supervision only in development/calibration; they never select deployed actions.
+Stages1–4 and the bounded LGP5 Stage5 investigation are complete. Return for scientific review; Stage6 remains conditional and unauthorized. Evaluator replays supply allocation supervision only in development/calibration; they never select deployed actions. The architecture above is the evaluated reference, not a validated contribution. Prior fitting/validation exposure and the small number of source episodes limit inference.
 
 ## Completed LGP4 — fixed-budget proposal portfolio
 
@@ -54,10 +62,10 @@ These prospective cases are outside published prior gradient fitting but overlap
 |2. SPO+ fitting | Complete; negative/mixed results preserved |
 |3. TRM-inspired search scoring | Complete; no further score-head tuning |
 |4. Matched score-controller evaluation | Complete; no validated score improvement |
-|5. PRISM proposals and adaptive computation | LGP2–LGP4 complete; LGP5 active with protected exploration and grouped evaluation |
+|5. PRISM proposals and adaptive computation | LGP2–LGP5 complete; contextual allocation benefit remains unvalidated; review evidence before further work |
 |6. Value learning or hierarchy | Conditional, unimplemented; consequential horizon bottleneck not established |
 
-Stages2–4 and LGP4 are complete. The user has now authorized LGP5 as one continuous implementation and evaluation cycle within Stage5. Return for scientific review after its frozen comparisons; no new candidate scoring head or Stage6 follows from unused CPU.
+The authorized LGP5 implementation and evaluation cycle is complete. Return for scientific review; no new candidate scoring head, extra cases or Stage6 follow from unused CPU. The broader adaptive-computation question remains open; a negative baseline is not an automatic rejection of the direction.
 
 ### Evaluated LGP4 architecture
 

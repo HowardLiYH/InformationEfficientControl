@@ -1,0 +1,189 @@
+{
+  "all_checks_passed": true,
+  "accepted_base": "8719cbb0151cd0f2786acbc0ea4c1c50b8988871",
+  "unchanged_historical_tracked_blobs": 14030,
+  "source_snapshot_hash_checks": 689,
+  "scientific_runs": 16,
+  "scientific_cpu_seconds": 874.1967809999999,
+  "remaining_authorized_cpu": 925.8032190000001,
+  "failed_runs": [
+    {
+      "cpu_seconds": 125.56067,
+      "cumulative_cpu_seconds": 653.123157,
+      "event": "finished",
+      "exit_code": -15,
+      "free_bytes": 4388544512,
+      "peak_rss_bytes_macos": 981532672,
+      "run": "06-prospective-contexts",
+      "wall_seconds": 564.1124440419953
+    }
+  ],
+  "contexts": 12,
+  "actual_episodes": 5,
+  "all_prior_scientific_evidence_unchanged": true,
+  "original_checkpoint_graph_prior_unchanged": true,
+  "allocation_only_fitting": true,
+  "new_candidate_score_head": false,
+  "new_world_model_training": false,
+  "stage6_executed": false,
+  "minimum_recorded_free_bytes": 4268228608,
+  "recorded_storage_breaches": [
+    {
+      "cpu_seconds": 125.56067,
+      "cumulative_cpu_seconds": 653.123157,
+      "event": "finished",
+      "exit_code": -15,
+      "free_bytes": 4388544512,
+      "peak_rss_bytes_macos": 981532672,
+      "run": "06-prospective-contexts",
+      "wall_seconds": 564.1124440419953
+    },
+    {
+      "event": "pause",
+      "utc": "2026-12-03T01:55:43.608284+00:00",
+      "free_bytes": 5362405376,
+      "owned_process_group": 20825,
+      "scientific_settings_changed": false
+    },
+    {
+      "event": "guard_finished",
+      "exit_code": 241,
+      "free_bytes": 4387037184,
+      "minimum_observed_free_bytes": 4268228608,
+      "poll_seconds": 1
+    }
+  ],
+  "storage_guard_events": [
+    {
+      "event": "guard_finished",
+      "exit_code": 0,
+      "free_bytes": 5993902080,
+      "minimum_observed_free_bytes": 5978066944,
+      "poll_seconds": 1
+    },
+    {
+      "event": "pause",
+      "utc": "2026-12-03T01:55:43.608284+00:00",
+      "free_bytes": 5362405376,
+      "owned_process_group": 20825,
+      "scientific_settings_changed": false
+    },
+    {
+      "event": "guard_finished",
+      "exit_code": 241,
+      "free_bytes": 4387037184,
+      "minimum_observed_free_bytes": 4268228608,
+      "poll_seconds": 1
+    },
+    {
+      "event": "guard_finished",
+      "exit_code": 0,
+      "free_bytes": 7422767104,
+      "minimum_observed_free_bytes": 7422894080,
+      "poll_seconds": 1
+    },
+    {
+      "event": "guard_finished",
+      "exit_code": 0,
+      "free_bytes": 8458330112,
+      "minimum_observed_free_bytes": 6389170176,
+      "poll_seconds": 1
+    },
+    {
+      "event": "guard_finished",
+      "exit_code": 0,
+      "free_bytes": 8433381376,
+      "minimum_observed_free_bytes": 8417738752,
+      "poll_seconds": 1
+    },
+    {
+      "event": "guard_finished",
+      "exit_code": 0,
+      "free_bytes": 8398491648,
+      "minimum_observed_free_bytes": 8398684160,
+      "poll_seconds": 1
+    },
+    {
+      "event": "guard_finished",
+      "exit_code": 0,
+      "free_bytes": 8401457152,
+      "minimum_observed_free_bytes": 8398127104,
+      "poll_seconds": 1
+    },
+    {
+      "event": "guard_finished",
+      "exit_code": 0,
+      "free_bytes": 8396345344,
+      "minimum_observed_free_bytes": 8396677120,
+      "poll_seconds": 1
+    },
+    {
+      "event": "guard_finished",
+      "exit_code": 0,
+      "free_bytes": 8395759616,
+      "minimum_observed_free_bytes": 8395956224,
+      "poll_seconds": 1
+    },
+    {
+      "event": "guard_finished",
+      "exit_code": 0,
+      "free_bytes": 8395370496,
+      "minimum_observed_free_bytes": 8395354112,
+      "poll_seconds": 1
+    },
+    {
+      "event": "guard_finished",
+      "exit_code": 0,
+      "free_bytes": 8394551296,
+      "minimum_observed_free_bytes": 8394670080,
+      "poll_seconds": 1
+    },
+    {
+      "event": "guard_finished",
+      "exit_code": 0,
+      "free_bytes": 9479081984,
+      "minimum_observed_free_bytes": 9479553024,
+      "poll_seconds": 1
+    }
+  ],
+  "current_free_bytes": 8389300224,
+  "storage_claim": "No continuous-time guarantee; boundary checks and one-second guard observations reported.",
+  "scientific_work_complete": true,
+  "independent_fit_audit_passed": true,
+  "corrected_resource_accounting": {
+    "contexts": 12,
+    "streams": 48,
+    "initial_counterfactual_seed_cells": 24,
+    "context_sequence_scores": 461088,
+    "recovery_diagnostic_sequence_scores": 151,
+    "interrupted_unrecorded_physical_steps_upper_bound": 400,
+    "context_replay_candidates": 1682,
+    "context_replay_steps": 42050,
+    "context_scoring_batches": 1920,
+    "closed_loop_sequences": 45005,
+    "closed_loop_prior_inferences": 3,
+    "closed_loop_replay_candidates": 80,
+    "closed_loop_replay_steps": 2000,
+    "closed_loop_executed_steps": 125,
+    "closed_loop_scoring_batches": 158,
+    "allocation_overhead_cpu": 0.0007689999999982433,
+    "logical_context_prior_inferences": 12,
+    "actual_context_prior_inferences": 13,
+    "total_actual_prior_inferences": 16,
+    "total_scored_model_sequences": 506244,
+    "additional_saved_outcome_ngc_scores": 1682,
+    "accounting_correction": "Run13 context_prior_inferences=12 counts logical contexts; actual context executions=13, including pair35 recovery. Earlier artifact is preserved. All CPU was already charged."
+  },
+  "macos_capacity_verification": {
+    "recorded_utc": "2026-12-03T02:24:44.994052+00:00",
+    "native_raw_free_bytes": 9494020096,
+    "native_important_usage_available_bytes": 231669542912,
+    "total_volume_bytes": 494384795648,
+    "sandboxed_important_usage_result": 0,
+    "verification": "Read-only Foundation query outside sandbox, corroborated raw capacity with diskutil. Values are a point-in-time sample.",
+    "source": "https://developer.apple.com/documentation/foundation/checking-volume-storage-capacity",
+    "interpretation": "Raw unallocated blocks differ from available capacity including reclaimable storage. Earlier almost-full wording was misleading.",
+    "research_files_deleted": false
+  },
+  "storage_interpretation": "Raw-free reserve breaches are not equivalent to exhausted macOS reclaimable capacity; earlier global low-space wording corrected."
+}

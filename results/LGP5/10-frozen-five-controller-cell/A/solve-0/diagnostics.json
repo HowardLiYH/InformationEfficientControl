@@ -1,0 +1,47 @@
+{
+  "replan": 0,
+  "start_step": 0,
+  "executed_steps": 25,
+  "search": {
+    "method": "A",
+    "allocation": "AU",
+    "features": [
+      -1.4086253643035889,
+      -2.7719948291778564,
+      -0.1293817162513733,
+      -0.021192699670791626,
+      0.023271754384040833
+    ],
+    "preference_prediction": -0.2819412059577138,
+    "allocation_cpu": 0.0007689999999982433,
+    "model_scoring_sequences": 9001,
+    "cpu_seconds": 13.061850999999997,
+    "optimization_residual": 0.0,
+    "best_score": 2.4635226726531982,
+    "stream_iterations": [
+      25,
+      5
+    ],
+    "stream_calls": [
+      7500,
+      1501
+    ]
+  },
+  "prior": {
+    "cpu_seconds": 0.03458700000000192,
+    "image_encodings": 2,
+    "head_inferences": 1
+  },
+  "selected_terminal_margin": 0.9408258537845194,
+  "selected_minimum_margin": 0.9408258537845194,
+  "selected_hit": true,
+  "candidate_hits": 10,
+  "best_available_margin": 0.3419492861488227,
+  "selection_regret": 0.5988765676356967,
+  "selected_prediction_error": 2.789038896560669,
+  "observable_full_block_residual": 2.789038896560669,
+  "predicted_ngc": 2.4635226726531982,
+  "realized_ngc": 1.8332213163375854,
+  "success": true,
+  "cpu_seconds": 13.521224999999994
+}

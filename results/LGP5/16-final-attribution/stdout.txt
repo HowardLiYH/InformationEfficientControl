@@ -1,0 +1,140 @@
+{
+  "groups": {
+    "development": {
+      "episodes": 6,
+      "seed_cells": 12,
+      "marginal_preference_seed_flip_pairs": [
+        26,
+        30
+      ],
+      "full_budget_U_G_preference_seed_flip_pairs": [
+        26,
+        29,
+        30
+      ],
+      "mean_target": -0.28635178472714057,
+      "mean_protection_gap": 0.894664080728321,
+      "physical_deteriorations_with_predicted_improvement": 40,
+      "depth_transitions": 120,
+      "mean_gain_from_probe": {
+        "AU": 0.20367269319263362,
+        "AG": -0.08267909153450696,
+        "UG": 0.035207942013924985
+      },
+      "adaptive_choices": {
+        "AU": 12,
+        "AG": 0,
+        "UG": 0
+      },
+      "realized_readout": {
+        "rows": 72,
+        "improved": 37,
+        "worsened": 28,
+        "unchanged": 7,
+        "predicted_selected_hits": 0,
+        "realized_ngc_selected_hits": 1,
+        "available_hit_pools": 1,
+        "mean_predicted_selected_margin": 7.580268534041692,
+        "mean_realized_ngc_selected_margin": 7.076932927699068,
+        "mean_physical_best_margin": 6.073827699605643
+      }
+    },
+    "calibration": {
+      "episodes": 2,
+      "seed_cells": 4,
+      "marginal_preference_seed_flip_pairs": [
+        33
+      ],
+      "full_budget_U_G_preference_seed_flip_pairs": [],
+      "mean_target": -0.4313409813479985,
+      "mean_protection_gap": 1.1550833255212543,
+      "physical_deteriorations_with_predicted_improvement": 15,
+      "depth_transitions": 40,
+      "mean_gain_from_probe": {
+        "AU": 0.0,
+        "AG": -0.4313409813479985,
+        "UG": -1.1407617549937688
+      },
+      "adaptive_choices": {
+        "AU": 4,
+        "AG": 0,
+        "UG": 0
+      },
+      "realized_readout": {
+        "rows": 24,
+        "improved": 19,
+        "worsened": 3,
+        "unchanged": 2,
+        "predicted_selected_hits": 0,
+        "realized_ngc_selected_hits": 0,
+        "available_hit_pools": 0,
+        "mean_predicted_selected_margin": 10.537252175216988,
+        "mean_realized_ngc_selected_margin": 7.768413973604354,
+        "mean_physical_best_margin": 7.510489066024354
+      }
+    },
+    "evaluation": {
+      "episodes": 4,
+      "seed_cells": 8,
+      "marginal_preference_seed_flip_pairs": [],
+      "full_budget_U_G_preference_seed_flip_pairs": [
+        35,
+        98
+      ],
+      "mean_target": 0.10991258913219921,
+      "mean_protection_gap": 0.07694931614257335,
+      "physical_deteriorations_with_predicted_improvement": 35,
+      "depth_transitions": 80,
+      "mean_gain_from_probe": {
+        "AU": 0.934442383650167,
+        "AG": 1.0443549727823662,
+        "UG": 0.9405481153475271
+      },
+      "adaptive_choices": {
+        "AU": 8,
+        "AG": 0,
+        "UG": 0
+      },
+      "realized_readout": {
+        "rows": 48,
+        "improved": 26,
+        "worsened": 20,
+        "unchanged": 2,
+        "predicted_selected_hits": 12,
+        "realized_ngc_selected_hits": 12,
+        "available_hit_pools": 12,
+        "mean_predicted_selected_margin": 5.13020137717452,
+        "mean_realized_ngc_selected_margin": 5.327243837049511,
+        "mean_physical_best_margin": 4.9463390071540925
+      }
+    }
+  },
+  "resources": {
+    "contexts": 12,
+    "streams": 48,
+    "initial_counterfactual_seed_cells": 24,
+    "context_sequence_scores": 461088,
+    "recovery_diagnostic_sequence_scores": 151,
+    "interrupted_unrecorded_physical_steps_upper_bound": 400,
+    "context_replay_candidates": 1682,
+    "context_replay_steps": 42050,
+    "context_scoring_batches": 1920,
+    "closed_loop_sequences": 45005,
+    "closed_loop_prior_inferences": 3,
+    "closed_loop_replay_candidates": 80,
+    "closed_loop_replay_steps": 2000,
+    "closed_loop_executed_steps": 125,
+    "closed_loop_scoring_batches": 158,
+    "allocation_overhead_cpu": 0.0007689999999982433,
+    "logical_context_prior_inferences": 12,
+    "actual_context_prior_inferences": 13,
+    "total_actual_prior_inferences": 16,
+    "total_scored_model_sequences": 506244,
+    "additional_saved_outcome_ngc_scores": 1682,
+    "accounting_correction": "Run13 context_prior_inferences=12 counts logical contexts; actual context executions=13, including pair35 recovery. Earlier artifact is preserved. All CPU was already charged."
+  },
+  "new_fits": 0,
+  "new_model_sequences": 0,
+  "new_simulator_actions": 0,
+  "inference": "Descriptive, clustered source episodes; no independence or population-significance claim."
+}

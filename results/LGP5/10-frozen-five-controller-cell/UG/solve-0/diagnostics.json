@@ -1,0 +1,41 @@
+{
+  "replan": 0,
+  "start_step": 0,
+  "executed_steps": 25,
+  "search": {
+    "method": "UG",
+    "allocation": "UG",
+    "features": null,
+    "preference_prediction": null,
+    "allocation_cpu": 0.0,
+    "model_scoring_sequences": 9001,
+    "cpu_seconds": 13.096383999999993,
+    "optimization_residual": 0.0,
+    "best_score": 2.519346237182617,
+    "stream_iterations": [
+      15,
+      15
+    ],
+    "stream_calls": [
+      4501,
+      4500
+    ]
+  },
+  "prior": {
+    "cpu_seconds": 0.03398700000000332,
+    "image_encodings": 2,
+    "head_inferences": 1
+  },
+  "selected_terminal_margin": 0.7068487038176179,
+  "selected_minimum_margin": 0.7068487038176179,
+  "selected_hit": true,
+  "candidate_hits": 8,
+  "best_available_margin": 0.6329749858069448,
+  "selection_regret": 0.0738737180106731,
+  "selected_prediction_error": 3.1712963581085205,
+  "observable_full_block_residual": 3.1712963581085205,
+  "predicted_ngc": 2.519346237182617,
+  "realized_ngc": 1.857719898223877,
+  "success": true,
+  "cpu_seconds": 13.564105000000005
+}

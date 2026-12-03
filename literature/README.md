@@ -112,6 +112,8 @@ AB3 entry gate: [targeted best-retention, NGC source and attribution verificatio
 
 LGP4 completed: no new optimizer/theorem claim; fixed portfolio outcomes are mixed. Adaptive CE and non-stochastic best-arm identification were checked for the user's allocation amendment. See provenance LGP4-M2/E1 and research/LGP4/CONTRIBUTION_DECISION.md. Uniform-split efficacy and deployable adaptive-allocation signals are distinct questions.
 
-## LGP5 targeted verification in progress
+## LGP5 completed targeted verification
 
 [Targeted audit](LGP5_TARGETED_VERIFICATION.md) covers value of computation, maximum-reward search allocation, learned dynamic portfolios and AdaReP. Distinguish predicted-objective progress from native physical utility. StopTheDream primary access remains blocked, so contemporary originality remains unresolved. No novel theorem or allocator claimed.
+
+LGP5 implementation and evaluation are complete. See the scientific report and provenance LGP5-E1. Standard metareasoning/portfolio principles are reused, no new guarantee is claimed, and primary-access limits still prevent a completed contemporary originality assessment. Negative allocation results do not reject the broader question.

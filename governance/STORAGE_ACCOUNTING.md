@@ -6,6 +6,8 @@ During LGP5, a direct platform query reported7,426,871,296 bytes immediately fre
 
 For the already frozen LGP5 phase, the conservative5-GiB raw-free guard remains unchanged; raw capacity recovered above it. Record both meanings explicitly. Before future phases, specify which capacity the reserve refers to and use platform-aware capacity reporting. Do not silently change a scientific resource contract or promise reclaimable space has already been released.
 
+Final native verification reported9,494,020,096 bytes raw free and231,669,542,912 bytes available for important usage. The sandboxed Foundation query returned0 for important-usage capacity, while the same read-only query outside the sandbox succeeded. Treat an unavailable/restricted or zero result as needing verification, not proof that the user's disk is full. Record raw free and macOS available capacity separately, with the query context. No further deletion is needed for the completed LGP5 run; the raw guard itself was not changed retrospectively. See results/LGP5/CAPACITY_VERIFICATION.json.
+
 The separate PopAgent `pilots/hyperliquid/state/observations.sqlite` stores market observations and chained events under that project's5GB local retention cap. It is not a container for LGP5 files and is not changed by this investigation. Its local-only evidence is not equivalent to uploaded summary results.
 
 Completed TwoRoom range-download caches were untracked and unused by PushT. Remove only these verified disposable blocks; preserve file hashes in results/LGP5/REMOVED_DOWNLOAD_CACHE.jsonl.gz and accounting in CACHE_CLEANUP.json. Do not delete scientific results, checkpoints, graphs, other projects' databases or system-managed data as a generic cleanup.

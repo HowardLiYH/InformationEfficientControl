@@ -1,3 +1,20 @@
+# LGP5 completion checklist
+
+- [x] Prospective source split, methods and computational contract frozen.
+- [x] Six development and two calibration episodes completed; grouped fitting and threshold frozen before evaluation.
+- [x] Four prospective evaluation episodes, two dependent seed cells each, complete.
+- [x] All five actual controllers complete on the preselected pair98 case.
+- [x] Search-depth, seed sensitivity, protected/all-bank allocation headroom and readout attribution complete.
+- [x] Independent search/native-execution audit and augmented-least-squares fit audit pass.
+- [x] Per-run sources, interrupted/recovered evidence and corrected prior-inference accounting preserved.
+- [x] Scientific report, complete outcomes, contribution decision, README/roadmap and provenance updated.
+- [x] Final administrative integrity:14,030 historical blobs and689 run-source hashes preserved.
+- [ ] Private-main commit/push and remote verification (administrative delivery remaining).
+
+Sixteen resolved scientific runs:874.196781/1800 CPU seconds. No further scientific work is required or authorized by the remaining budget. The fitted allocator is not validated; the broader research question remains open. Return for scientific review.
+
+## Preserved execution record
+
 # LGP5 progress
 
 - [x] Authorization and inherited1800CPU/one-thread/storage contract recorded.

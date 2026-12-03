@@ -1,3 +1,11 @@
+# LGP5 complete — scientific review boundary
+
+Twelve source contexts,48 streams,two dependent seeds per episode and the frozen five-controller actual case are complete. U/G/UU/UG/A all succeed at25 actions on pair98; no population advantage is established. The allocator chooses static AU on all eight prospective seed cells and misses every directional preference sign. Ninety of240 dependent depth transitions improve predicted NGC while worsening physical margin. Preserve this negative baseline without rejecting adaptive computation generally. Read research/LGP5/SCIENTIFIC_REPORT.md and CONTRIBUTION_DECISION.md.
+
+Sixteen resolved runs use874.196781/1800 scientific CPU seconds, including interruption/recovery and audits. All scientific execution is complete. Only administrative preservation, documentation and direct private-main delivery remain; no additional cases, tuning, score model, world-model training or Stage6 follows from unused CPU. Earlier raw-space warnings conflated raw free with macOS reclaimable availability; see governance/STORAGE_ACCOUNTING.md. Keep every prior result and source freeze.
+
+## Preserved LGP5 execution history
+
 # LGP5 resumed — storage-accounting correction
 
 Read research/LGP5/STORAGE_RECOVERY.md and results/LGP5/STORAGE_RESUMPTION.json. macOS reports~229.6GB available including reclaimable capacity; earlier warnings conflated that with raw-free blocks. Raw free also now exceeds unchanged5GiB guard. CPU653.123157 before recovery. Resume pair35 from saved search archives, then98/99 separately, full frozen five-controller cell, audits/report. Do not retune or duplicate saved searches. Older pause entries below are historical.

@@ -1,0 +1,58 @@
+{
+  "pair": 98,
+  "method": "G",
+  "success": true,
+  "steps": 25,
+  "first_hit_time": 25,
+  "minimum_margin": 0.8272863243498977,
+  "terminal_margin": 0.8272863243498977,
+  "position_error": 16.545726486997953,
+  "angle_error": 0.025181088434605314,
+  "pusher_path_length": 341.1808510918617,
+  "cpu_seconds": 13.273661999999998,
+  "solves": [
+    {
+      "replan": 0,
+      "start_step": 0,
+      "executed_steps": 25,
+      "search": {
+        "method": "G",
+        "allocation": "G",
+        "features": null,
+        "preference_prediction": null,
+        "allocation_cpu": 0.0,
+        "model_scoring_sequences": 9001,
+        "cpu_seconds": 12.790371999999998,
+        "optimization_residual": 0.0,
+        "best_score": 2.406550168991089,
+        "stream_iterations": [
+          30
+        ],
+        "stream_calls": [
+          9001
+        ]
+      },
+      "prior": {
+        "cpu_seconds": 0.03500700000000023,
+        "image_encodings": 2,
+        "head_inferences": 1
+      },
+      "selected_terminal_margin": 0.8272863243498977,
+      "selected_minimum_margin": 0.8272863243498977,
+      "selected_hit": true,
+      "candidate_hits": 9,
+      "best_available_margin": 0.7169193243599948,
+      "selection_regret": 0.11036699998990285,
+      "selected_prediction_error": 2.9994518756866455,
+      "observable_full_block_residual": 2.9994518756866455,
+      "predicted_ngc": 2.406550168991089,
+      "realized_ngc": 1.8262877464294434,
+      "success": true,
+      "cpu_seconds": 13.266607
+    }
+  ],
+  "deployed_model_scoring_sequences": 9001,
+  "prior_head_inferences": 1,
+  "evaluator_candidates": 16,
+  "evaluator_steps": 400
+}
