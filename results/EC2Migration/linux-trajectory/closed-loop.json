@@ -1,0 +1,76 @@
+{
+  "development": "D0",
+  "mac_success": false,
+  "linux_success": false,
+  "mac_terminal_margin": 8.515774085976698,
+  "linux_terminal_margin": 8.708391320839656,
+  "native_boundary_cases_passed": 4,
+  "query_comparisons": [
+    {
+      "query": 0,
+      "mac_winner": 8727,
+      "linux_winner": 8727,
+      "same_input": true,
+      "max_action_diff": 2.2351741790771484e-07,
+      "max_state_diff": 8.563590860433123e-05
+    },
+    {
+      "query": 1,
+      "mac_winner": 8857,
+      "linux_winner": 8857,
+      "same_input": false,
+      "max_action_diff": 2.086162567138672e-07,
+      "max_state_diff": 0.00013819361984701573
+    },
+    {
+      "query": 2,
+      "mac_winner": 8472,
+      "linux_winner": 8472,
+      "same_input": false,
+      "max_action_diff": 1.7881393432617188e-07,
+      "max_state_diff": 0.00019350694918784939
+    },
+    {
+      "query": 3,
+      "mac_winner": 8848,
+      "linux_winner": 8004,
+      "same_input": false,
+      "max_action_diff": 0.280018150806427,
+      "max_state_diff": 104.48283441221258
+    },
+    {
+      "query": 4,
+      "mac_winner": 8521,
+      "linux_winner": 8547,
+      "same_input": false,
+      "max_action_diff": 0.4510626792907715,
+      "max_state_diff": 168.11940482195095
+    },
+    {
+      "query": 5,
+      "mac_winner": 8524,
+      "linux_winner": 8904,
+      "same_input": false,
+      "max_action_diff": 0.2964279353618622,
+      "max_state_diff": 110.94701518142793
+    },
+    {
+      "query": 6,
+      "mac_winner": 8704,
+      "linux_winner": 8885,
+      "same_input": false,
+      "max_action_diff": 0.5002116560935974,
+      "max_state_diff": 187.62719092288765
+    },
+    {
+      "query": 7,
+      "mac_winner": 8731,
+      "linux_winner": -1,
+      "same_input": false,
+      "max_action_diff": 0.40951183438301086,
+      "max_state_diff": 153.49080599120856
+    }
+  ],
+  "mac_actions": 200,
+  "linux_actions": 200
+}
