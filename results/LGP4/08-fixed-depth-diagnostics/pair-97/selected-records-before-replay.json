@@ -1,0 +1,96 @@
+{
+  "labels": [
+    "U-depth15",
+    "U-depth30",
+    "G-depth15",
+    "G-depth30",
+    "UU-start0",
+    "UU-start1",
+    "UG-start0",
+    "UG-start1"
+  ],
+  "predicted": [
+    4.731203556060791,
+    2.326040029525757,
+    3.7840993404388428,
+    2.8214972019195557,
+    4.731203556060791,
+    5.616233825683594,
+    4.731203556060791,
+    3.827173948287964
+  ],
+  "deployable_features": [
+    {
+      "prior_command_rms": 0.27426064014434814,
+      "predicted_ngc": 4.731203556060791,
+      "previous5_best_ngc": 6.17556619644165,
+      "predicted_gain_last5": 1.4443626403808594,
+      "depth": 15,
+      "proposal": "U",
+      "seed": 42,
+      "source": "results/LGP4/04-pair97-four-controller-cell/U/solve-0"
+    },
+    {
+      "prior_command_rms": 0.29460573196411133,
+      "predicted_ngc": 2.326040029525757,
+      "previous5_best_ngc": 2.6651389598846436,
+      "predicted_gain_last5": 0.3390989303588867,
+      "depth": 30,
+      "proposal": "U",
+      "seed": 42,
+      "source": "results/LGP4/04-pair97-four-controller-cell/U/solve-0"
+    },
+    {
+      "prior_command_rms": 0.24955403804779053,
+      "predicted_ngc": 3.7840993404388428,
+      "previous5_best_ngc": 5.1502790451049805,
+      "predicted_gain_last5": 1.3661797046661377,
+      "depth": 15,
+      "proposal": "G",
+      "seed": 42,
+      "source": "results/LGP4/04-pair97-four-controller-cell/G/solve-0"
+    },
+    {
+      "prior_command_rms": 0.2452542930841446,
+      "predicted_ngc": 2.8214972019195557,
+      "previous5_best_ngc": 3.109614610671997,
+      "predicted_gain_last5": 0.2881174087524414,
+      "depth": 30,
+      "proposal": "G",
+      "seed": 42,
+      "source": "results/LGP4/04-pair97-four-controller-cell/G/solve-0"
+    },
+    {
+      "prior_command_rms": 0.27426064014434814,
+      "predicted_ngc": 4.731203556060791,
+      "depth": 15,
+      "proposal": "U",
+      "seed": 42,
+      "source": "results/LGP4/04-pair97-four-controller-cell/UU/solve-0"
+    },
+    {
+      "prior_command_rms": 0.23010402917861938,
+      "predicted_ngc": 5.616233825683594,
+      "depth": 15,
+      "proposal": "U",
+      "seed": 43,
+      "source": "results/LGP4/04-pair97-four-controller-cell/UU/solve-0"
+    },
+    {
+      "prior_command_rms": 0.27426064014434814,
+      "predicted_ngc": 4.731203556060791,
+      "depth": 15,
+      "proposal": "U",
+      "seed": 42,
+      "source": "results/LGP4/04-pair97-four-controller-cell/UG/solve-0"
+    },
+    {
+      "prior_command_rms": 0.21358317136764526,
+      "predicted_ngc": 3.827173948287964,
+      "depth": 15,
+      "proposal": "G",
+      "seed": 43,
+      "source": "results/LGP4/04-pair97-four-controller-cell/UG/solve-0"
+    }
+  ]
+}

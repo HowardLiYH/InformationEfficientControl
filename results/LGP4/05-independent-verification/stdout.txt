@@ -1,0 +1,55 @@
+{
+  "immutable_prior_mean_verified_from_original_head": true,
+  "matched_initial_contexts_exact": true,
+  "all_checks_passed": true,
+  "episodes": [
+    {
+      "pair": 96,
+      "method": "U",
+      "success": false
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "success": false
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "success": false
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "success": false
+    },
+    {
+      "pair": 97,
+      "method": "U",
+      "success": true
+    },
+    {
+      "pair": 97,
+      "method": "G",
+      "success": true
+    },
+    {
+      "pair": 97,
+      "method": "UU",
+      "success": true
+    },
+    {
+      "pair": 97,
+      "method": "UG",
+      "success": true
+    }
+  ],
+  "solves": 36,
+  "source_native_state_checks": 16817,
+  "all_search_candidates_reconstructed_exactly": true,
+  "all_execution_prefixes_exact": true,
+  "max_independent_head_error": 0.0,
+  "max_independent_initialization_error": 0.0,
+  "all_frozen_files_unchanged": true,
+  "claim": "Independent arithmetic/source-conformance audit, not external replication;prior batch-size differences retained."
+}

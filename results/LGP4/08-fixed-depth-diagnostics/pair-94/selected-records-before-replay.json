@@ -1,0 +1,56 @@
+{
+  "labels": [
+    "U-depth15",
+    "U-depth30",
+    "G-depth15",
+    "G-depth30"
+  ],
+  "predicted": [
+    4.422852039337158,
+    3.6012039184570312,
+    4.455845355987549,
+    3.4285104274749756
+  ],
+  "deployable_features": [
+    {
+      "prior_command_rms": 0.34048396348953247,
+      "predicted_ngc": 4.422852039337158,
+      "previous5_best_ngc": 6.25972318649292,
+      "predicted_gain_last5": 1.8368711471557617,
+      "depth": 15,
+      "proposal": "U",
+      "seed": 42,
+      "source": "results/LGP3/04-pair94-three-controller-cell/P0/solve-0"
+    },
+    {
+      "prior_command_rms": 0.3470707833766937,
+      "predicted_ngc": 3.6012039184570312,
+      "previous5_best_ngc": 3.8032944202423096,
+      "predicted_gain_last5": 0.20209050178527832,
+      "depth": 30,
+      "proposal": "U",
+      "seed": 42,
+      "source": "results/LGP3/04-pair94-three-controller-cell/P0/solve-0"
+    },
+    {
+      "prior_command_rms": 0.32259368896484375,
+      "predicted_ngc": 4.455845355987549,
+      "previous5_best_ngc": 6.100492000579834,
+      "predicted_gain_last5": 1.6446466445922852,
+      "depth": 15,
+      "proposal": "G",
+      "seed": 42,
+      "source": "results/LGP3/04-pair94-three-controller-cell/P1/solve-0"
+    },
+    {
+      "prior_command_rms": 0.37380582094192505,
+      "predicted_ngc": 3.4285104274749756,
+      "previous5_best_ngc": 3.875124454498291,
+      "predicted_gain_last5": 0.44661402702331543,
+      "depth": 30,
+      "proposal": "G",
+      "seed": 42,
+      "source": "results/LGP3/04-pair94-three-controller-cell/P1/solve-0"
+    }
+  ]
+}

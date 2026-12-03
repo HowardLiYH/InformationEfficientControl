@@ -1,3 +1,9 @@
+# LGP4 complete — fixed portfolio and allocation-signal assessment
+
+All eight episodes complete:U/G/UU/UG1/2 each; pair97 first hits25/25/24/23. Guided portfolio offers local coverage/efficiency evidence, not general superiority. Depth diagnostics identify both productive depth and physical deterioration despite better predicted scores. Per user amendment, uniform-split results do not reject adaptive allocation. Recommend a focused deployable-signal investigation for review; no adaptive implementation or stage6 launched. CPU755.376895/1800, one worker/thread, all independent scientific checks pass. The storage reserve was breached during the recorded incident; pause/resumption preserved. Read research/LGP4/SCIENTIFIC_REPORT.md and CONTRIBUTION_DECISION.md. Preserve all previous evidence and return for scientific review after administrative delivery.
+
+## Preserved earlier entries
+
 # LGP4 authorized
 
 Accepted LGP3 at `b4a2aca2639c86f5be900d9bc11ed65ba6fc603d`. Execute U, G, UU and UG at9001 deployment scores/query on prospectively fixed pairs96–97. Two-start UU controls for the restart effect. No ratio tuning or stage6. See [contract](research/LGP4/EXPERIMENTAL_CONTRACT.md). Separate1800-CPU-second budget, one worker/thread. Prior phase statements below remain historical records.

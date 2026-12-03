@@ -109,3 +109,5 @@ AB3 entry gate: [targeted best-retention, NGC source and attribution verificatio
 ## LGP4 targeted sampling references
 
 [LGP4 verification](LGP4_TARGETED_VERIFICATION.md): TD-MPC2 policy slots/shared elites, POPLIN action/parameter perturbations, multistart retention and mixture CE. Independent-start portfolio is an attributed reference; no novel optimizer. See mathematical provenance LGP4-M1/H1.
+
+LGP4 completed: no new optimizer/theorem claim; fixed portfolio outcomes are mixed. Adaptive CE and non-stochastic best-arm identification were checked for the user's allocation amendment. See provenance LGP4-M2/E1 and research/LGP4/CONTRIBUTION_DECISION.md. Uniform-split efficacy and deployable adaptive-allocation signals are distinct questions.

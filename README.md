@@ -4,13 +4,41 @@
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
 
-## LGP4 — fixed-budget proposal portfolio (storage pause)
+## Completed LGP4 — fixed-budget proposal portfolio
 
-Accepted LGP3 at `b4a2aca2639c86f5be900d9bc11ed65ba6fc603d`. Execute U, G, UU and UG at9001 deployment scores/query on prospectively fixed pairs96–97. Two-start UU controls for the restart effect. The user amendment requires separate assessment of depth dilution, context-dependent prior competence and scoring reliability; a poor uniform split does not automatically reject adaptive allocation. No ratio tuning or stage6. See [contract](research/LGP4/EXPERIMENTAL_CONTRACT.md). Separate1800-CPU-second budget, one worker/thread. Prior phase statements below remain historical records.
+**All eight actual controller episodes are complete. Each controller succeeds1/2.** UG offers a small pair97 efficiency and candidate-availability benefit; it does not resolve pair96 or establish general superiority.
 
-**Checkpoint:** pair96 complete, all four native failures; pair97 and attribution pending. CPU679.557366/1800. A volume-level free-space drop breached the5-GiB reserve during the last query. Scientific execution is paused until space is restored; see [pause record](results/LGP4/STORAGE_PAUSE.json). No final efficacy or adaptive-allocation decision has been made.
+| Controller | Pair96 | Pair97 first hit | Native success |
+|---|---|---:|---:|
+| U: full unguided NGC-best | Fail | 25 | 1/2 |
+| G: full PRISM mean-guided NGC-best | Fail | 25 | 1/2 |
+| UU: two unguided half-budget starts | Fail | 24 | 1/2 |
+| UG: unguided/guided half-budget starts | Fail | 23 | 1/2 |
 
-### LGP4 evaluated architecture and roadmap
+Every query uses9001 deployment sequence scores, including both final means in split search. At pair97's matched initial state, UG has7 native-hit candidates among16 inspected, versus5 for UU. Retain U/G as principal baselines and UU/UG as fixed-budget references; no new optimizer claim.
+
+The fixed depth diagnostics sharpen the research question: guided search at development94 needs additional depth to obtain a successful retained candidate, while deeper guided search at development95 improves predicted cost but replaces a successful retained candidate with a failing one. **Uniform-allocation performance does not automatically decide whether adaptive allocation is worthwhile.** Recommend focused validation of deployable signals for the physical value of additional computation. Such a signal and an effective adaptive controller are not yet established; none was trained or implemented.
+
+Ten successful scientific runs use **755.376895/1800 CPU seconds**, one worker/thread. Independent audits verify36 search recurrences, all execution prefixes, prior tensors and24 depth diagnostic replays. A volume-level storage drop breached the5-GiB reserve during pair96's final query; execution stopped between cells and resumed after the user freed space, with an additional process-level guard. The incident remains documented; uninterrupted reserve compliance is not claimed.
+
+These prospective cases are outside published prior gradient fitting but overlap validation/checkpoint selection and full-data normalization. They are not certified training holdouts. Two source episodes and fixed seeds support descriptive findings only.
+
+[Scientific report](research/LGP4/SCIENTIFIC_REPORT.md) · [complete results](research/LGP4/RESULTS.md) · [allocation research decision](research/LGP4/CONTRIBUTION_DECISION.md) · [contract](research/LGP4/EXPERIMENTAL_CONTRACT.md) · [targeted literature](literature/LGP4_TARGETED_VERIFICATION.md) · [checklist](research/LGP4/PROGRESS.md) · [integrity](results/LGP4/FINAL_INTEGRITY.json).
+
+### Current six-stage roadmap and execution policy
+
+| Stage | Status |
+|---|---|
+|1. Literature/contracts | Complete; targeted mathematical and source verification continues |
+|2. SPO+ fitting | Complete; negative/mixed results preserved |
+|3. TRM-inspired search scoring | Complete; no further score-head tuning |
+|4. Matched score-controller evaluation | Complete; no validated score improvement |
+|5. PRISM proposals and fixed-budget portfolio | LGP2–LGP4 complete; contextual benefits and depth/scoring tradeoffs characterized |
+|6. Value learning or hierarchy | Conditional, unimplemented; consequential horizon bottleneck not established |
+
+Stages2–4 were executed continuously; LGP4 implementation and matched evaluation are also complete. Return for scientific review now. A focused adaptive-allocation signal investigation is proposed within stage5, not automatically launched. No outcome-tuned ratios, new scoring head or stage6 follows from unused CPU.
+
+### Evaluated LGP4 architecture
 
 ```mermaid
 flowchart LR
@@ -19,16 +47,16 @@ flowchart LR
   Z[Zero mean / unit standard deviation] --> A[Start A: independent CEM]
   P --> B[Start B: independent CEM]
   Z --> B
-  H[Executed observation/action history] --> N[Frozen predictor and common NGC objective]
+  H[Images and executed action history] --> N[Frozen prediction and common NGC scores]
   A --> N
   B --> N
-  N --> R[Retain lowest predicted score across samples and final means]
-  R --> X[Execute selected actions in native PushT]
+  N --> R[Lowest predicted score: all samples and final means]
+  R --> X[Execute in native PushT]
   X --> H
-  R --> D[Evaluator-only matched candidate replays]
+  R --> D[Evaluator-only physical candidate replays]
 ```
 
-U/G use one30-iteration start; UU/UG use two15-iteration starts. Both final means are included within9001 deployment scores. No distribution sharing or physical-outcome selection. Roadmap stages1–4 complete; stage5 now tests the fixed portfolio under LGP4; stage6 remains conditional and unauthorized. Complete implementation, verification and all eight episodes continuously, then review.
+U/G use one30-iteration start; UU/UG use two15-iteration starts. Starts share only the final selection pool, not elites/distribution updates. Physical replay outcomes never select deployed actions. All following phase sections are preserved historical records.
 
 ## Completed LGP3 — validation outside the prior-fitting range
 

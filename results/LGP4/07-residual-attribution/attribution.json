@@ -1,0 +1,1379 @@
+{
+  "queries": [
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 0,
+      "selected_terminal": 7.023320932417077,
+      "best_terminal": 7.023320932417077,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 8,
+      "realized_ngc_choice_terminal": 7.108129238492782,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.0,
+      "realized_ngc_regret": 0.084808306075705,
+      "selected_predicted_ngc": 60.32356262207031,
+      "selected_realized_ngc": 60.522010803222656,
+      "physical_best_predicted_ngc": 60.32356262207031,
+      "physical_best_realized_ngc": 60.522010803222656,
+      "realized_ngc_native_spearman": 0.6529411764705881
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 1,
+      "start_step": 25,
+      "selected_index": 0,
+      "physical_best_index": 10,
+      "selected_terminal": 6.119201755248578,
+      "best_terminal": 5.432294923143188,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 11,
+      "realized_ngc_choice_terminal": 5.9757565991413335,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.6869068321053895,
+      "realized_ngc_regret": 0.5434616759981452,
+      "selected_predicted_ngc": 39.38071823120117,
+      "selected_realized_ngc": 74.23817443847656,
+      "physical_best_predicted_ngc": 64.17098999023438,
+      "physical_best_realized_ngc": 65.37322235107422,
+      "realized_ngc_native_spearman": -0.2823529411764706
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 2,
+      "start_step": 50,
+      "selected_index": 0,
+      "physical_best_index": 1,
+      "selected_terminal": 6.9752044435819585,
+      "best_terminal": 4.874515072022235,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 9,
+      "realized_ngc_choice_terminal": 6.357306180988717,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 2.1006893715597235,
+      "realized_ngc_regret": 1.4827911089664818,
+      "selected_predicted_ngc": 61.24995040893555,
+      "selected_realized_ngc": 66.20579528808594,
+      "physical_best_predicted_ngc": 61.29852294921875,
+      "physical_best_realized_ngc": 69.77096557617188,
+      "realized_ngc_native_spearman": 0.39999999999999997
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 3,
+      "start_step": 75,
+      "selected_index": 0,
+      "physical_best_index": 13,
+      "selected_terminal": 10.245813718899294,
+      "best_terminal": 6.717467630960198,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 15,
+      "realized_ngc_choice_terminal": 7.083117418267303,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 3.528346087939096,
+      "realized_ngc_regret": 0.3656497873071052,
+      "selected_predicted_ngc": 66.21693420410156,
+      "selected_realized_ngc": 73.90361022949219,
+      "physical_best_predicted_ngc": 79.18551635742188,
+      "physical_best_realized_ngc": 78.47154235839844,
+      "realized_ngc_native_spearman": 0.0
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 4,
+      "start_step": 100,
+      "selected_index": 0,
+      "physical_best_index": 6,
+      "selected_terminal": 8.874171756800507,
+      "best_terminal": 8.755260299314966,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 3,
+      "realized_ngc_choice_terminal": 9.106072756066308,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.11891145748554166,
+      "realized_ngc_regret": 0.350812456751342,
+      "selected_predicted_ngc": 69.40530395507812,
+      "selected_realized_ngc": 70.58200073242188,
+      "physical_best_predicted_ngc": 69.42622375488281,
+      "physical_best_realized_ngc": 70.90347290039062,
+      "realized_ngc_native_spearman": 0.5558823529411765
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 5,
+      "start_step": 125,
+      "selected_index": 0,
+      "physical_best_index": 14,
+      "selected_terminal": 9.589039394781976,
+      "best_terminal": 8.32199281381463,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 7,
+      "realized_ngc_choice_terminal": 9.466671903990052,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 1.267046580967346,
+      "realized_ngc_regret": 1.1446790901754227,
+      "selected_predicted_ngc": 69.18115234375,
+      "selected_realized_ngc": 69.84408569335938,
+      "physical_best_predicted_ngc": 71.63320922851562,
+      "physical_best_realized_ngc": 71.73208618164062,
+      "realized_ngc_native_spearman": 0.047058823529411764
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 6,
+      "start_step": 150,
+      "selected_index": 0,
+      "physical_best_index": 7,
+      "selected_terminal": 9.318707192927015,
+      "best_terminal": 9.244107090569601,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 0,
+      "realized_ngc_choice_terminal": 9.318707192927015,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.07460010235741343,
+      "realized_ngc_regret": 0.07460010235741343,
+      "selected_predicted_ngc": 69.17929077148438,
+      "selected_realized_ngc": 69.91776275634766,
+      "physical_best_predicted_ngc": 69.2013931274414,
+      "physical_best_realized_ngc": 70.15597534179688,
+      "realized_ngc_native_spearman": 0.6617647058823529
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 7,
+      "start_step": 175,
+      "selected_index": 0,
+      "physical_best_index": 13,
+      "selected_terminal": 9.335436002443512,
+      "best_terminal": 8.574191190943122,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 9,
+      "realized_ngc_choice_terminal": 9.67195244749586,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.76124481150039,
+      "realized_ngc_regret": 1.0977612565527384,
+      "selected_predicted_ngc": 68.90121459960938,
+      "selected_realized_ngc": 70.12744140625,
+      "physical_best_predicted_ngc": 71.56611633300781,
+      "physical_best_realized_ngc": 71.6412353515625,
+      "realized_ngc_native_spearman": -0.3235294117647059
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 1,
+      "selected_terminal": 6.915683151990323,
+      "best_terminal": 6.656329105321546,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 0,
+      "realized_ngc_choice_terminal": 6.915683151990323,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.25935404666877737,
+      "realized_ngc_regret": 0.25935404666877737,
+      "selected_predicted_ngc": 53.75889205932617,
+      "selected_realized_ngc": 59.016517639160156,
+      "physical_best_predicted_ngc": 57.118751525878906,
+      "physical_best_realized_ngc": 66.91130828857422,
+      "realized_ngc_native_spearman": 0.6926144634707773
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 1,
+      "start_step": 25,
+      "selected_index": 0,
+      "physical_best_index": 4,
+      "selected_terminal": 7.526318979830453,
+      "best_terminal": 6.55870926216746,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 4,
+      "realized_ngc_choice_terminal": 6.55870926216746,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.9676097176629934,
+      "realized_ngc_regret": 0.0,
+      "selected_predicted_ngc": 52.47146987915039,
+      "selected_realized_ngc": 77.75678253173828,
+      "physical_best_predicted_ngc": 52.50123977661133,
+      "physical_best_realized_ngc": 64.07362365722656,
+      "realized_ngc_native_spearman": 0.3294117647058824
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 2,
+      "start_step": 50,
+      "selected_index": 0,
+      "physical_best_index": 4,
+      "selected_terminal": 8.59784351453454,
+      "best_terminal": 8.43187820543715,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 8,
+      "realized_ngc_choice_terminal": 8.571406900957408,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.16596530909739116,
+      "realized_ngc_regret": 0.1395286955202586,
+      "selected_predicted_ngc": 50.22501754760742,
+      "selected_realized_ngc": 50.984256744384766,
+      "physical_best_predicted_ngc": 50.31331253051758,
+      "physical_best_realized_ngc": 50.76064682006836,
+      "realized_ngc_native_spearman": 0.9264705882352942
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 3,
+      "start_step": 75,
+      "selected_index": 0,
+      "physical_best_index": 1,
+      "selected_terminal": 8.473274944930457,
+      "best_terminal": 8.226358675783294,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 2,
+      "realized_ngc_choice_terminal": 8.256889963462623,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.2469162691471638,
+      "realized_ngc_regret": 0.03053128767932911,
+      "selected_predicted_ngc": 45.8464241027832,
+      "selected_realized_ngc": 52.996856689453125,
+      "physical_best_predicted_ngc": 45.84839630126953,
+      "physical_best_realized_ngc": 53.29581832885742,
+      "realized_ngc_native_spearman": 0.7647058823529411
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 4,
+      "start_step": 100,
+      "selected_index": 0,
+      "physical_best_index": 0,
+      "selected_terminal": 7.0532700767810566,
+      "best_terminal": 7.0532700767810566,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 5,
+      "realized_ngc_choice_terminal": 8.152418901192965,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.0,
+      "realized_ngc_regret": 1.099148824411908,
+      "selected_predicted_ngc": 46.07738494873047,
+      "selected_realized_ngc": 55.34696578979492,
+      "physical_best_predicted_ngc": 46.07738494873047,
+      "physical_best_realized_ngc": 55.34696578979492,
+      "realized_ngc_native_spearman": 0.6294117647058822
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 5,
+      "start_step": 125,
+      "selected_index": 0,
+      "physical_best_index": 1,
+      "selected_terminal": 8.089168441588019,
+      "best_terminal": 7.950431146929103,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 2,
+      "realized_ngc_choice_terminal": 8.404534556405775,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.13873729465891582,
+      "realized_ngc_regret": 0.45410340947667205,
+      "selected_predicted_ngc": 58.713069915771484,
+      "selected_realized_ngc": 62.41842269897461,
+      "physical_best_predicted_ngc": 58.71614456176758,
+      "physical_best_realized_ngc": 62.145751953125,
+      "realized_ngc_native_spearman": 0.7411764705882353
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 6,
+      "start_step": 150,
+      "selected_index": 0,
+      "physical_best_index": 12,
+      "selected_terminal": 8.168503636039308,
+      "best_terminal": 7.544074579750112,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 2,
+      "realized_ngc_choice_terminal": 8.112436335040961,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.6244290562891956,
+      "realized_ngc_regret": 0.5683617552908489,
+      "selected_predicted_ngc": 48.98392105102539,
+      "selected_realized_ngc": 50.589786529541016,
+      "physical_best_predicted_ngc": 71.21098327636719,
+      "physical_best_realized_ngc": 70.70915222167969,
+      "realized_ngc_native_spearman": 0.7529411764705882
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 7,
+      "start_step": 175,
+      "selected_index": 0,
+      "physical_best_index": 1,
+      "selected_terminal": 8.274139942770978,
+      "best_terminal": 7.089415299995082,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 0,
+      "realized_ngc_choice_terminal": 8.274139942770978,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 1.1847246427758957,
+      "realized_ngc_regret": 1.1847246427758957,
+      "selected_predicted_ngc": 44.84605026245117,
+      "selected_realized_ngc": 52.691951751708984,
+      "physical_best_predicted_ngc": 44.86475372314453,
+      "physical_best_realized_ngc": 76.75814819335938,
+      "realized_ngc_native_spearman": 0.8205882352941177
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 3,
+      "selected_terminal": 6.9524984274762405,
+      "best_terminal": 6.8786912068103,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 8,
+      "realized_ngc_choice_terminal": 7.369056652201546,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.07380722066594014,
+      "realized_ngc_regret": 0.4903654453912454,
+      "selected_predicted_ngc": 60.30559539794922,
+      "selected_realized_ngc": 61.66224670410156,
+      "physical_best_predicted_ngc": 60.37049865722656,
+      "physical_best_realized_ngc": 61.964927673339844,
+      "realized_ngc_native_spearman": 0.6,
+      "winning_start": 1,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        60.378883361816406,
+        60.30559539794922
+      ],
+      "shortlist_origin_counts": [
+        9,
+        7
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        60.49726104736328,
+        60.33294677734375
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 1,
+      "start_step": 25,
+      "selected_index": 0,
+      "physical_best_index": 3,
+      "selected_terminal": 5.10816566965809,
+      "best_terminal": 4.581739300824262,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 8,
+      "realized_ngc_choice_terminal": 4.974586012939906,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.5264263688338282,
+      "realized_ngc_regret": 0.39284671211564426,
+      "selected_predicted_ngc": 41.30782699584961,
+      "selected_realized_ngc": 72.66024780273438,
+      "physical_best_predicted_ngc": 42.40448760986328,
+      "physical_best_realized_ngc": 74.63594055175781,
+      "realized_ngc_native_spearman": -0.5676470588235295,
+      "winning_start": 1,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        43.71371078491211,
+        41.30782699584961
+      ],
+      "shortlist_origin_counts": [
+        8,
+        8
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        44.653656005859375,
+        45.25435256958008
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 2,
+      "start_step": 50,
+      "selected_index": 0,
+      "physical_best_index": 15,
+      "selected_terminal": 7.952453773310123,
+      "best_terminal": 5.105952328622046,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 9,
+      "realized_ngc_choice_terminal": 6.9714728697633435,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 2.8465014446880765,
+      "realized_ngc_regret": 1.8655205411412972,
+      "selected_predicted_ngc": 60.33485412597656,
+      "selected_realized_ngc": 76.14591979980469,
+      "physical_best_predicted_ngc": 77.54783630371094,
+      "physical_best_realized_ngc": 80.53092956542969,
+      "realized_ngc_native_spearman": 0.12941176470588234,
+      "winning_start": 0,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        60.33485412597656,
+        60.42115020751953
+      ],
+      "shortlist_origin_counts": [
+        11,
+        5
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        64.10368347167969,
+        64.08709716796875
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 3,
+      "start_step": 75,
+      "selected_index": 0,
+      "physical_best_index": 15,
+      "selected_terminal": 8.714190024867703,
+      "best_terminal": 7.219689045605854,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 4,
+      "realized_ngc_choice_terminal": 8.980227267281517,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 1.4945009792618489,
+      "realized_ngc_regret": 1.760538221675663,
+      "selected_predicted_ngc": 69.24147033691406,
+      "selected_realized_ngc": 79.62882995605469,
+      "physical_best_predicted_ngc": 79.73249816894531,
+      "physical_best_realized_ngc": 80.79515075683594,
+      "realized_ngc_native_spearman": 0.3764705882352941,
+      "winning_start": 0,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        69.24147033691406,
+        69.26537322998047
+      ],
+      "shortlist_origin_counts": [
+        12,
+        4
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        69.31941223144531,
+        69.3365478515625
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 4,
+      "start_step": 100,
+      "selected_index": 0,
+      "physical_best_index": 13,
+      "selected_terminal": 8.914789215269684,
+      "best_terminal": 8.168457284121065,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 9,
+      "realized_ngc_choice_terminal": 8.854537915289427,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.7463319311486192,
+      "realized_ngc_regret": 0.6860806311683625,
+      "selected_predicted_ngc": 69.60040283203125,
+      "selected_realized_ngc": 79.4466552734375,
+      "physical_best_predicted_ngc": 71.88262939453125,
+      "physical_best_realized_ngc": 84.34031677246094,
+      "realized_ngc_native_spearman": 0.049999999999999996,
+      "winning_start": 1,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        69.7171401977539,
+        69.60040283203125
+      ],
+      "shortlist_origin_counts": [
+        7,
+        9
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        69.75489807128906,
+        69.62188720703125
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 5,
+      "start_step": 125,
+      "selected_index": 0,
+      "physical_best_index": 6,
+      "selected_terminal": 8.740395253027257,
+      "best_terminal": 8.589560398334546,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 0,
+      "realized_ngc_choice_terminal": 8.740395253027257,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.15083485469271096,
+      "realized_ngc_regret": 0.15083485469271096,
+      "selected_predicted_ngc": 69.37586975097656,
+      "selected_realized_ngc": 70.25715637207031,
+      "physical_best_predicted_ngc": 69.46125793457031,
+      "physical_best_realized_ngc": 80.21998596191406,
+      "realized_ngc_native_spearman": -0.15294117647058825,
+      "winning_start": 1,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        69.72828674316406,
+        69.37586975097656
+      ],
+      "shortlist_origin_counts": [
+        7,
+        9
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        69.77459716796875,
+        69.41035461425781
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 6,
+      "start_step": 150,
+      "selected_index": 0,
+      "physical_best_index": 12,
+      "selected_terminal": 8.65116131210406,
+      "best_terminal": 8.3792015798979,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 8,
+      "realized_ngc_choice_terminal": 9.047733311338076,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.27195973220615954,
+      "realized_ngc_regret": 0.6685317314401757,
+      "selected_predicted_ngc": 69.58279418945312,
+      "selected_realized_ngc": 70.4981689453125,
+      "physical_best_predicted_ngc": 71.32728576660156,
+      "physical_best_realized_ngc": 70.86820983886719,
+      "realized_ngc_native_spearman": 0.22058823529411767,
+      "winning_start": 1,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        69.80471801757812,
+        69.58279418945312
+      ],
+      "shortlist_origin_counts": [
+        7,
+        9
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        69.9556884765625,
+        69.61109924316406
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 7,
+      "start_step": 175,
+      "selected_index": 0,
+      "physical_best_index": 11,
+      "selected_terminal": 8.830697214093174,
+      "best_terminal": 8.043926206022878,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 10,
+      "realized_ngc_choice_terminal": 8.937388983133534,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.7867710080702963,
+      "realized_ngc_regret": 0.8934627771106562,
+      "selected_predicted_ngc": 69.81512451171875,
+      "selected_realized_ngc": 70.14068603515625,
+      "physical_best_predicted_ngc": 72.56051635742188,
+      "physical_best_realized_ngc": 72.20478820800781,
+      "realized_ngc_native_spearman": -0.10294117647058824,
+      "winning_start": 1,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        69.86195373535156,
+        69.81512451171875
+      ],
+      "shortlist_origin_counts": [
+        8,
+        8
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        69.95587921142578,
+        69.85577392578125
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 0,
+      "selected_terminal": 7.072442865695403,
+      "best_terminal": 7.072442865695403,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 9,
+      "realized_ngc_choice_terminal": 7.500796372331962,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.0,
+      "realized_ngc_regret": 0.4283535066365589,
+      "selected_predicted_ngc": 58.52749252319336,
+      "selected_realized_ngc": 65.22900390625,
+      "physical_best_predicted_ngc": 58.52749252319336,
+      "physical_best_realized_ngc": 65.22900390625,
+      "realized_ngc_native_spearman": 0.6735294117647058,
+      "winning_start": 1,
+      "winning_proposal": "G",
+      "start_min_predicted_ngc": [
+        60.378883361816406,
+        58.52749252319336
+      ],
+      "shortlist_origin_counts": [
+        9,
+        7
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        60.49726104736328,
+        60.439544677734375
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 1,
+      "start_step": 25,
+      "selected_index": 8,
+      "physical_best_index": 0,
+      "selected_terminal": 7.286669070333076,
+      "best_terminal": 7.08331388867055,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 9,
+      "realized_ngc_choice_terminal": 7.088710912022871,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.20335518166252609,
+      "realized_ngc_regret": 0.005397023352321284,
+      "selected_predicted_ngc": 57.139427185058594,
+      "selected_realized_ngc": 67.19445037841797,
+      "physical_best_predicted_ngc": 57.14241027832031,
+      "physical_best_realized_ngc": 60.81221008300781,
+      "realized_ngc_native_spearman": 0.6852941176470588,
+      "winning_start": 0,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        57.139427185058594,
+        57.33082580566406
+      ],
+      "shortlist_origin_counts": [
+        15,
+        1
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        57.139427185058594,
+        57.33082580566406
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 2,
+      "start_step": 50,
+      "selected_index": 0,
+      "physical_best_index": 3,
+      "selected_terminal": 5.2363876742325495,
+      "best_terminal": 5.214238093108457,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 10,
+      "realized_ngc_choice_terminal": 7.069136585148015,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.0221495811240926,
+      "realized_ngc_regret": 1.854898492039558,
+      "selected_predicted_ngc": 53.48179244995117,
+      "selected_realized_ngc": 63.609886169433594,
+      "physical_best_predicted_ngc": 54.95581817626953,
+      "physical_best_realized_ngc": 64.64295959472656,
+      "realized_ngc_native_spearman": 0.5147058823529412,
+      "winning_start": 1,
+      "winning_proposal": "G",
+      "start_min_predicted_ngc": [
+        56.4857292175293,
+        53.48179244995117
+      ],
+      "shortlist_origin_counts": [
+        7,
+        9
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        56.48906326293945,
+        56.192203521728516
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 3,
+      "start_step": 75,
+      "selected_index": 0,
+      "physical_best_index": 15,
+      "selected_terminal": 8.13271400323102,
+      "best_terminal": 4.39469853774429,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 14,
+      "realized_ngc_choice_terminal": 5.4404788805288335,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 3.738015465486731,
+      "realized_ngc_regret": 1.0457803427845436,
+      "selected_predicted_ngc": 42.48958969116211,
+      "selected_realized_ngc": 68.98197937011719,
+      "physical_best_predicted_ngc": 84.44229125976562,
+      "physical_best_realized_ngc": 85.19020080566406,
+      "realized_ngc_native_spearman": 0.26176470588235295,
+      "winning_start": 1,
+      "winning_proposal": "G",
+      "start_min_predicted_ngc": [
+        51.91640090942383,
+        42.48958969116211
+      ],
+      "shortlist_origin_counts": [
+        7,
+        9
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        52.32120895385742,
+        50.84037780761719
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 4,
+      "start_step": 100,
+      "selected_index": 0,
+      "physical_best_index": 11,
+      "selected_terminal": 8.16589439820825,
+      "best_terminal": 6.55169275756333,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 13,
+      "realized_ngc_choice_terminal": 8.204852075278868,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 1.6142016406449198,
+      "realized_ngc_regret": 1.653159317715538,
+      "selected_predicted_ngc": 52.04677200317383,
+      "selected_realized_ngc": 71.39694213867188,
+      "physical_best_predicted_ngc": 86.37088012695312,
+      "physical_best_realized_ngc": 86.0853271484375,
+      "realized_ngc_native_spearman": -0.6911764705882353,
+      "winning_start": 0,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        52.04677200317383,
+        61.284881591796875
+      ],
+      "shortlist_origin_counts": [
+        15,
+        1
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        52.58095169067383,
+        65.73594665527344
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 5,
+      "start_step": 125,
+      "selected_index": 9,
+      "physical_best_index": 6,
+      "selected_terminal": 5.837186035862304,
+      "best_terminal": 5.438669360191995,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 14,
+      "realized_ngc_choice_terminal": 8.16589439820825,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.3985166756703089,
+      "realized_ngc_regret": 2.727225038016255,
+      "selected_predicted_ngc": 41.27791976928711,
+      "selected_realized_ngc": 76.97220611572266,
+      "physical_best_predicted_ngc": 41.46989822387695,
+      "physical_best_realized_ngc": 84.2208023071289,
+      "realized_ngc_native_spearman": -0.36283343703164056,
+      "winning_start": 1,
+      "winning_proposal": "G",
+      "start_min_predicted_ngc": [
+        42.55289077758789,
+        41.27791976928711
+      ],
+      "shortlist_origin_counts": [
+        7,
+        9
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        43.031368255615234,
+        41.27791976928711
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 6,
+      "start_step": 150,
+      "selected_index": 0,
+      "physical_best_index": 8,
+      "selected_terminal": 7.027817356385237,
+      "best_terminal": 5.571939373216999,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 6,
+      "realized_ngc_choice_terminal": 7.626908350185151,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 1.4558779831682376,
+      "realized_ngc_regret": 2.0549689769681523,
+      "selected_predicted_ngc": 61.28874969482422,
+      "selected_realized_ngc": 62.767250061035156,
+      "physical_best_predicted_ngc": 66.19813537597656,
+      "physical_best_realized_ngc": 69.52091979980469,
+      "realized_ngc_native_spearman": 0.10294117647058824,
+      "winning_start": 1,
+      "winning_proposal": "G",
+      "start_min_predicted_ngc": [
+        66.07245635986328,
+        61.28874969482422
+      ],
+      "shortlist_origin_counts": [
+        7,
+        9
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        66.19813537597656,
+        61.328304290771484
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 7,
+      "start_step": 175,
+      "selected_index": 0,
+      "physical_best_index": 14,
+      "selected_terminal": 8.120165795415318,
+      "best_terminal": 6.742938593422638,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 8,
+      "realized_ngc_choice_terminal": 7.979590859519465,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 1.37722720199268,
+      "realized_ngc_regret": 1.2366522660968275,
+      "selected_predicted_ngc": 44.64219284057617,
+      "selected_realized_ngc": 49.52554702758789,
+      "physical_best_predicted_ngc": 71.12142944335938,
+      "physical_best_realized_ngc": 71.12903594970703,
+      "realized_ngc_native_spearman": 0.2676470588235294,
+      "winning_start": 0,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        44.64219284057617,
+        49.10503005981445
+      ],
+      "shortlist_origin_counts": [
+        15,
+        1
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        48.57865905761719,
+        49.516395568847656
+      ]
+    },
+    {
+      "pair": 97,
+      "method": "U",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 8,
+      "physical_best_index": 5,
+      "selected_terminal": 0.9274442393331198,
+      "best_terminal": 0.8226459743653216,
+      "available_hits": 5,
+      "selected_hits": true,
+      "realized_ngc_choice_index": 0,
+      "realized_ngc_choice_terminal": 1.2863555364784722,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.1047982649677982,
+      "realized_ngc_regret": 0.4637095621131506,
+      "selected_predicted_ngc": 2.326040029525757,
+      "selected_realized_ngc": 18.27951431274414,
+      "physical_best_predicted_ngc": 2.4518659114837646,
+      "physical_best_realized_ngc": 18.350040435791016,
+      "realized_ngc_native_spearman": 0.7176470588235294
+    },
+    {
+      "pair": 97,
+      "method": "G",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 0,
+      "selected_terminal": 0.8757131447153019,
+      "best_terminal": 0.8757131447153019,
+      "available_hits": 4,
+      "selected_hits": true,
+      "realized_ngc_choice_index": 8,
+      "realized_ngc_choice_terminal": 1.0670599440831663,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.0,
+      "realized_ngc_regret": 0.19134679936786436,
+      "selected_predicted_ngc": 2.8214972019195557,
+      "selected_realized_ngc": 24.57283592224121,
+      "physical_best_predicted_ngc": 2.8214972019195557,
+      "physical_best_realized_ngc": 24.57283592224121,
+      "realized_ngc_native_spearman": 0.7088235294117646
+    },
+    {
+      "pair": 97,
+      "method": "UU",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 7,
+      "selected_terminal": 0.8694578347902739,
+      "best_terminal": 0.6788305311209897,
+      "available_hits": 5,
+      "selected_hits": true,
+      "realized_ngc_choice_index": 2,
+      "realized_ngc_choice_terminal": 1.4171568367609875,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.19062730366928426,
+      "realized_ngc_regret": 0.7383263056399978,
+      "selected_predicted_ngc": 4.731203556060791,
+      "selected_realized_ngc": 19.300647735595703,
+      "physical_best_predicted_ngc": 5.718430042266846,
+      "physical_best_realized_ngc": 9.500018119812012,
+      "realized_ngc_native_spearman": 0.9147058823529413,
+      "winning_start": 0,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        4.731203556060791,
+        5.616233825683594
+      ],
+      "shortlist_origin_counts": [
+        14,
+        2
+      ],
+      "shortlist_hit_origin_counts": [
+        4,
+        1
+      ],
+      "final_mean_predicted_ngc": [
+        5.9267802238464355,
+        6.117461681365967
+      ]
+    },
+    {
+      "pair": 97,
+      "method": "UG",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 1,
+      "selected_terminal": 0.7581648162453902,
+      "best_terminal": 0.6323290584276134,
+      "available_hits": 7,
+      "selected_hits": true,
+      "realized_ngc_choice_index": 4,
+      "realized_ngc_choice_terminal": 0.77497753244951,
+      "realized_ngc_choice_hit": true,
+      "selected_regret": 0.12583575781777678,
+      "realized_ngc_regret": 0.1426484740218965,
+      "selected_predicted_ngc": 3.827173948287964,
+      "selected_realized_ngc": 7.928065776824951,
+      "physical_best_predicted_ngc": 4.013460636138916,
+      "physical_best_realized_ngc": 8.778145790100098,
+      "realized_ngc_native_spearman": 0.8647058823529412,
+      "winning_start": 1,
+      "winning_proposal": "G",
+      "start_min_predicted_ngc": [
+        4.731203556060791,
+        3.827173948287964
+      ],
+      "shortlist_origin_counts": [
+        8,
+        8
+      ],
+      "shortlist_hit_origin_counts": [
+        2,
+        5
+      ],
+      "final_mean_predicted_ngc": [
+        5.9267802238464355,
+        5.49935245513916
+      ]
+    }
+  ],
+  "matched_initial": [
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 0,
+      "selected_terminal": 7.023320932417077,
+      "best_terminal": 7.023320932417077,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 8,
+      "realized_ngc_choice_terminal": 7.108129238492782,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.0,
+      "realized_ngc_regret": 0.084808306075705,
+      "selected_predicted_ngc": 60.32356262207031,
+      "selected_realized_ngc": 60.522010803222656,
+      "physical_best_predicted_ngc": 60.32356262207031,
+      "physical_best_realized_ngc": 60.522010803222656,
+      "realized_ngc_native_spearman": 0.6529411764705881
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 1,
+      "selected_terminal": 6.915683151990323,
+      "best_terminal": 6.656329105321546,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 0,
+      "realized_ngc_choice_terminal": 6.915683151990323,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.25935404666877737,
+      "realized_ngc_regret": 0.25935404666877737,
+      "selected_predicted_ngc": 53.75889205932617,
+      "selected_realized_ngc": 59.016517639160156,
+      "physical_best_predicted_ngc": 57.118751525878906,
+      "physical_best_realized_ngc": 66.91130828857422,
+      "realized_ngc_native_spearman": 0.6926144634707773
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 3,
+      "selected_terminal": 6.9524984274762405,
+      "best_terminal": 6.8786912068103,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 8,
+      "realized_ngc_choice_terminal": 7.369056652201546,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.07380722066594014,
+      "realized_ngc_regret": 0.4903654453912454,
+      "selected_predicted_ngc": 60.30559539794922,
+      "selected_realized_ngc": 61.66224670410156,
+      "physical_best_predicted_ngc": 60.37049865722656,
+      "physical_best_realized_ngc": 61.964927673339844,
+      "realized_ngc_native_spearman": 0.6,
+      "winning_start": 1,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        60.378883361816406,
+        60.30559539794922
+      ],
+      "shortlist_origin_counts": [
+        9,
+        7
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        60.49726104736328,
+        60.33294677734375
+      ]
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 0,
+      "selected_terminal": 7.072442865695403,
+      "best_terminal": 7.072442865695403,
+      "available_hits": 0,
+      "selected_hits": false,
+      "realized_ngc_choice_index": 9,
+      "realized_ngc_choice_terminal": 7.500796372331962,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.0,
+      "realized_ngc_regret": 0.4283535066365589,
+      "selected_predicted_ngc": 58.52749252319336,
+      "selected_realized_ngc": 65.22900390625,
+      "physical_best_predicted_ngc": 58.52749252319336,
+      "physical_best_realized_ngc": 65.22900390625,
+      "realized_ngc_native_spearman": 0.6735294117647058,
+      "winning_start": 1,
+      "winning_proposal": "G",
+      "start_min_predicted_ngc": [
+        60.378883361816406,
+        58.52749252319336
+      ],
+      "shortlist_origin_counts": [
+        9,
+        7
+      ],
+      "shortlist_hit_origin_counts": [
+        0,
+        0
+      ],
+      "final_mean_predicted_ngc": [
+        60.49726104736328,
+        60.439544677734375
+      ]
+    },
+    {
+      "pair": 97,
+      "method": "U",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 8,
+      "physical_best_index": 5,
+      "selected_terminal": 0.9274442393331198,
+      "best_terminal": 0.8226459743653216,
+      "available_hits": 5,
+      "selected_hits": true,
+      "realized_ngc_choice_index": 0,
+      "realized_ngc_choice_terminal": 1.2863555364784722,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.1047982649677982,
+      "realized_ngc_regret": 0.4637095621131506,
+      "selected_predicted_ngc": 2.326040029525757,
+      "selected_realized_ngc": 18.27951431274414,
+      "physical_best_predicted_ngc": 2.4518659114837646,
+      "physical_best_realized_ngc": 18.350040435791016,
+      "realized_ngc_native_spearman": 0.7176470588235294
+    },
+    {
+      "pair": 97,
+      "method": "G",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 0,
+      "selected_terminal": 0.8757131447153019,
+      "best_terminal": 0.8757131447153019,
+      "available_hits": 4,
+      "selected_hits": true,
+      "realized_ngc_choice_index": 8,
+      "realized_ngc_choice_terminal": 1.0670599440831663,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.0,
+      "realized_ngc_regret": 0.19134679936786436,
+      "selected_predicted_ngc": 2.8214972019195557,
+      "selected_realized_ngc": 24.57283592224121,
+      "physical_best_predicted_ngc": 2.8214972019195557,
+      "physical_best_realized_ngc": 24.57283592224121,
+      "realized_ngc_native_spearman": 0.7088235294117646
+    },
+    {
+      "pair": 97,
+      "method": "UU",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 7,
+      "selected_terminal": 0.8694578347902739,
+      "best_terminal": 0.6788305311209897,
+      "available_hits": 5,
+      "selected_hits": true,
+      "realized_ngc_choice_index": 2,
+      "realized_ngc_choice_terminal": 1.4171568367609875,
+      "realized_ngc_choice_hit": false,
+      "selected_regret": 0.19062730366928426,
+      "realized_ngc_regret": 0.7383263056399978,
+      "selected_predicted_ngc": 4.731203556060791,
+      "selected_realized_ngc": 19.300647735595703,
+      "physical_best_predicted_ngc": 5.718430042266846,
+      "physical_best_realized_ngc": 9.500018119812012,
+      "realized_ngc_native_spearman": 0.9147058823529413,
+      "winning_start": 0,
+      "winning_proposal": "U",
+      "start_min_predicted_ngc": [
+        4.731203556060791,
+        5.616233825683594
+      ],
+      "shortlist_origin_counts": [
+        14,
+        2
+      ],
+      "shortlist_hit_origin_counts": [
+        4,
+        1
+      ],
+      "final_mean_predicted_ngc": [
+        5.9267802238464355,
+        6.117461681365967
+      ]
+    },
+    {
+      "pair": 97,
+      "method": "UG",
+      "replan": 0,
+      "start_step": 0,
+      "selected_index": 0,
+      "physical_best_index": 1,
+      "selected_terminal": 0.7581648162453902,
+      "best_terminal": 0.6323290584276134,
+      "available_hits": 7,
+      "selected_hits": true,
+      "realized_ngc_choice_index": 4,
+      "realized_ngc_choice_terminal": 0.77497753244951,
+      "realized_ngc_choice_hit": true,
+      "selected_regret": 0.12583575781777678,
+      "realized_ngc_regret": 0.1426484740218965,
+      "selected_predicted_ngc": 3.827173948287964,
+      "selected_realized_ngc": 7.928065776824951,
+      "physical_best_predicted_ngc": 4.013460636138916,
+      "physical_best_realized_ngc": 8.778145790100098,
+      "realized_ngc_native_spearman": 0.8647058823529412,
+      "winning_start": 1,
+      "winning_proposal": "G",
+      "start_min_predicted_ngc": [
+        4.731203556060791,
+        3.827173948287964
+      ],
+      "shortlist_origin_counts": [
+        8,
+        8
+      ],
+      "shortlist_hit_origin_counts": [
+        2,
+        5
+      ],
+      "final_mean_predicted_ngc": [
+        5.9267802238464355,
+        5.49935245513916
+      ]
+    }
+  ],
+  "UG_winning_starts": {
+    "0": 3,
+    "1": 6
+  },
+  "UU_winning_starts": {
+    "0": 3,
+    "1": 6
+  },
+  "claim": "Readout and proposal diagnostics conditional on16 inspected plans; realized NGC oracle is not a physical oracle or actual controller. Winning starts at later visits are policy-dependent; no allocation tuning."
+}

@@ -1,3 +1,13 @@
+# LGP4 complete — scientific review boundary
+
+All eight fixed U/G/UU/UG episodes are complete,1/2 native successes each. Pair97 first hits25/25/24/23; all pair96 episodes fail. Ten successful scientific runs use755.376895/1800 CPU seconds.36 search reconstructions and24 fixed depth replays pass independent audits. Read research/LGP4/SCIENTIFIC_REPORT.md and CONTRIBUTION_DECISION.md. The user amendment preserves adaptive allocation as a coherent research question even if uniform allocation is weak; current physical allocation signals remain unvalidated. No automatic adaptive controller, ratio tuning, new head, extra cases, retraining or stage6. Only final administrative preservation/documentation and private-main commit/push remain; return for review. Preserve the storage breach/pause/resumption honestly.
+
+## Preserved LGP4 execution history
+
+# LGP4 resumed after storage restoration
+
+The unchanged pair97 four-controller cell is running under a storage process-group supervisor. CPU before resumption679.557366/1800. See results/LGP4/STORAGE_RESUMPTION.json. The earlier reserve breach and pause records remain preserved; do not claim uninterrupted reserve compliance. Complete the bounded comparison and frozen attribution diagnostics, then review.
+
 # LGP4 storage pause — incomplete, preserve continuity
 
 Read results/LGP4/STORAGE_PAUSE.json and research/LGP4/PROGRESS.md. Pair96 four arms finished; pair97 and final diagnostics remain. Scientific CPU679.557366/1800, remaining1120.442634. No active worker. User is freeing4GiB; verify free space exceeds required5GiB before resuming the unchanged run. No outcome-dependent replacement or controller changes. Storage breach is preserved honestly, not erased.

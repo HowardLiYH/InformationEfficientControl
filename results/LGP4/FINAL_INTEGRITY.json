@@ -1,0 +1,30 @@
+{
+  "all_checks_passed": true,
+  "administrative_only": true,
+  "accepted_base": "b4a2aca2639c86f5be900d9bc11ed65ba6fc603d",
+  "unchanged_prior_tracked_blobs": 13237,
+  "mismatches": [],
+  "scientific_runs": 10,
+  "scientific_cpu_seconds": 755.3768949999999,
+  "failed_scientific_runs": [],
+  "source_snapshot_hash_checks": 388,
+  "actual_episodes": 8,
+  "frozen_prior_sources_checkpoint_graph_unchanged": true,
+  "depth_supplement_verified": true,
+  "adaptive_controller_implemented": false,
+  "old_scientific_evidence_unchanged": true,
+  "new_world_model_training": false,
+  "new_prior_training": false,
+  "new_value_execution": false,
+  "original_released_prior_executed": true,
+  "reserve_maintained_throughout": false,
+  "recorded_reserve_breaches": [
+    {
+      "run": "03-pair96-four-controller-cell",
+      "event": "finished",
+      "free_bytes": 3547979776
+    }
+  ],
+  "minimum_recorded_free_bytes": 3547979776,
+  "current_free_bytes": 7311302656
+}

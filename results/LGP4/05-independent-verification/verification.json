@@ -1,0 +1,284 @@
+{
+  "immutable_prior_mean_verified_from_original_head": true,
+  "matched_initial_contexts_exact": true,
+  "all_checks_passed": true,
+  "episodes": [
+    {
+      "pair": 96,
+      "method": "U",
+      "success": false
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "success": false
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "success": false
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "success": false
+    },
+    {
+      "pair": 97,
+      "method": "U",
+      "success": true
+    },
+    {
+      "pair": 97,
+      "method": "G",
+      "success": true
+    },
+    {
+      "pair": 97,
+      "method": "UU",
+      "success": true
+    },
+    {
+      "pair": 97,
+      "method": "UG",
+      "success": true
+    }
+  ],
+  "solves": 36,
+  "source_native_state_checks": 16817,
+  "all_search_candidates_reconstructed_exactly": true,
+  "all_execution_prefixes_exact": true,
+  "max_independent_head_error": 0.0,
+  "max_independent_initialization_error": 0.0,
+  "prior_single_vs_batch_NGC_score_differences": [
+    0.0,
+    -7.62939453125e-06,
+    0.0,
+    -7.62939453125e-06,
+    -1.52587890625e-05,
+    -1.52587890625e-05,
+    0.0,
+    7.62939453125e-06,
+    1.52587890625e-05
+  ],
+  "all_frozen_files_unchanged": true,
+  "checks": [
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 0,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 1,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 2,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 3,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 4,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 5,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 6,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "U",
+      "replan": 7,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 0,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 1,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 2,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 3,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 4,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 5,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 6,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "G",
+      "replan": 7,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 0,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 1,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 2,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 3,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 4,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 5,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 6,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UU",
+      "replan": 7,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 0,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 1,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 2,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 3,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 4,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 5,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 6,
+      "passed": true
+    },
+    {
+      "pair": 96,
+      "method": "UG",
+      "replan": 7,
+      "passed": true
+    },
+    {
+      "pair": 97,
+      "method": "U",
+      "replan": 0,
+      "passed": true
+    },
+    {
+      "pair": 97,
+      "method": "G",
+      "replan": 0,
+      "passed": true
+    },
+    {
+      "pair": 97,
+      "method": "UU",
+      "replan": 0,
+      "passed": true
+    },
+    {
+      "pair": 97,
+      "method": "UG",
+      "replan": 0,
+      "passed": true
+    }
+  ],
+  "claim": "Independent arithmetic/source-conformance audit, not external replication;prior batch-size differences retained."
+}

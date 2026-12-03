@@ -1,20 +1,20 @@
-# Storage pause checkpoint
+# LGP4 complete — return for scientific review
 
-Pair96 complete: all four native failures. Scientific CPU679.557366/1800, remaining1120.442634. A volume-level free-space drop crossed5GiB during the last query; the worker completed before the exact-PID suspension attempt. No worker remains active. Do not claim the reserve was continuously maintained. Resume pair97 only when storage permits; use the same ledger and frozen settings. See results/LGP4/STORAGE_PAUSE.json.
+- [x] Preserve accepted LGP3 and all historical evidence.
+- [x] Inspect TD-MPC2, POPLIN, multistart, mixture CE and targeted adaptive-allocation references.
+- [x] Freeze four controllers and exact9001-score accounting including both split means.
+- [x] Prospectively select pairs96–97; verify source access, exclusions and exposure limitations.
+- [x] Pass full U/G bitwise regression and independent split recurrence checks.
+- [x] Complete all eight closed-loop episodes: each method succeeds1/2.
+- [x] Preserve storage breach/pause and resume unchanged under a process-level guard.
+- [x] Adopt user amendment: uniform-split failure does not reject adaptive allocation.
+- [x] Execute24 prespecified depth/proposal diagnostic replays without new searches.
+- [x] Independently verify36 search traces,16,817 native states and624 supplement states.
+- [x] Record outcomes, failure attribution, prior-art status and one focused next research question.
+- [x] Update README, architecture, six-stage roadmap, decision log and provenance.
+- [x] Complete final administrative preservation audit (13,237 prior blobs unchanged;388 source hashes checked).
+- [x] Commit final deliverables for authorized direct private-main delivery.
 
-LGP4 interpretation amendment: read governance/LGP4_ALLOCATION_AMENDMENT.md. Uniform-split failure alone does not reject adaptive allocation; assess depth, competence, ranking and deployable signals. Frozen controllers/cases/budget unchanged.
+Ten successful scientific runs:755.376895/1800 CPU seconds; one worker/thread. Scientific execution is complete. No automatic extra cases, tuning, adaptive controller, scoring model, retraining or stage6. Final scientific review may authorize a bounded allocation-signal investigation without requiring prior success of the uniform portfolio.
 
-# LGP4 checklist
-
-- [x] Accept and preserve LGP3; select pairs96–97 prospectively.
-- [x] Fix four arms and9001 scoring calls including all final means.
-- [x] Implement independent distributions and immutable prior diagnostics.
-- [x] Complete targeted prior-art/source verification.
-- [x] Verify pinned input access and graph exclusions.
-- [x] Pass development regression and commit deployment freeze.
-- [x] Execute all four controllers on pair96.
-- [ ] Execute all four controllers on pair97.
-- [ ] Independently verify evidence and analyze restart/diversity effects.
-- [ ] Record contribution decision, preservation audit, private-main commit/push.
-
-No adaptive allocation implementation, stage6, scoring model, retraining or ratio tuning authorized.
+Primary report: SCIENTIFIC_REPORT.md. Proposal/decision: CONTRIBUTION_DECISION.md. Results: RESULTS.md. Source traces and resource incident remain in results/LGP4; reserve was not continuously maintained during the recorded external/volume-level storage drop. Do not conceal that event.

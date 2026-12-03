@@ -1,3 +1,9 @@
+# LGP4 complete — fixed portfolio and allocation-signal assessment
+
+All eight episodes complete:U/G/UU/UG1/2 each; pair97 first hits25/25/24/23. Guided portfolio offers local coverage/efficiency evidence, not general superiority. Depth diagnostics identify both productive depth and physical deterioration despite better predicted scores. Per user amendment, uniform-split results do not reject adaptive allocation. Recommend a focused deployable-signal investigation for review; no adaptive implementation or stage6 launched. CPU755.376895/1800, one worker/thread, all independent scientific checks pass. The storage reserve was breached during the recorded incident; pause/resumption preserved. Read LGP4/SCIENTIFIC_REPORT.md and CONTRIBUTION_DECISION.md. Preserve all previous evidence and return for scientific review after administrative delivery.
+
+## Preserved earlier entries
+
 # LGP4 allocation interpretation amendment
 
 The user clarifies that poor uniform allocation does not automatically invalidate adaptive allocation. Assess complementary strengths and a defensible deployable signal independently of the fixed-split success gate. Preserve the prospective four-arm comparison. See governance/LGP4_ALLOCATION_AMENDMENT.md.
