@@ -1,5 +1,5 @@
 {
-  "billed_dev_cpu_seconds": 1481.089999719,
+  "billed_dev_cpu_seconds": 1523.308901626,
   "completed": [
     "fixed-input",
     "U-interrupted",
@@ -572,6 +572,17 @@
       "peak_rss_bytes": 1965408256,
       "peak_vram_bytes": 265900544,
       "wall_seconds": 44.76976869700002
+    },
+    {
+      "cpu_seconds": 42.21890190700003,
+      "epoch": 1796330488.840651,
+      "free_bytes": 252337446912,
+      "gpu_stream_seconds": 3.683815296888355,
+      "job": "FE",
+      "owner": "9576bc84-f266-4ff6-bad3-64b84be3871a",
+      "peak_rss_bytes": 1978253312,
+      "peak_vram_bytes": 265900544,
+      "wall_seconds": 44.325516253000046
     }
   ],
   "environments": [
@@ -725,8 +736,8 @@
     }
   ],
   "files": {
-    "jobs/FE/global-rng.pkl": "6ecb5e1b05b0fd3e7169c93af798df0e5c7bad5524dc5c437df025ce152c27c9",
-    "jobs/FE/query/journal.pkl": "d95b18ed740e4cfa10cccd533d542f02d6a44ced521ace2bb49094200b44a312",
+    "jobs/FE/global-rng.pkl": "eb5e810c8470ec9930dac1ec4dab966620ca90482f4929f9f5b2fd636ffc2b6c",
+    "jobs/FE/query/journal.pkl": "ebed9b84ac7f68c1a7285730845d6fb2c0c6d2dc7b0a91f4d6a0653d3f80174a",
     "jobs/FN/global-rng.pkl": "2d0a7ef23c9cad1e692fcc7990d4651592a815476df7df2e79bb23a4977bfb7c",
     "jobs/FN/query/COMPLETE.json": "e34a261149e0011de9c1c671a71e464a1e70bf9ed80e6e27ee5b9692c4ac55f4",
     "jobs/FN/query/search.json": "93c5a8cf327da36f3dccee1312fd987ed35c27eb7f9be87753c3be16046d4c84",
