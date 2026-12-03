@@ -1,0 +1,62 @@
+{
+  "pairs": [
+    {
+      "episode_id": 8830,
+      "source_length": 167,
+      "original_pair_id": 43,
+      "start_step": 15,
+      "goal_offset": 100,
+      "start_rule": "published offset100 pair",
+      "start_seed": 601291289,
+      "prior_recipe": "gradient fitting",
+      "context": "D0",
+      "source_rows": [
+        980514,
+        980614
+      ],
+      "mirror_split": "train",
+      "sha256": "8401dd6819c2aa2f109b739adf47e3093c4770606355bbb90a0890d62fa81e81",
+      "native_start_unsolved": true
+    },
+    {
+      "episode_id": 14659,
+      "source_length": 156,
+      "original_pair_id": 82,
+      "start_step": 30,
+      "goal_offset": 100,
+      "start_rule": "published offset100 pair",
+      "start_seed": 1518327352,
+      "prior_recipe": "gradient fitting",
+      "context": "D1",
+      "source_rows": [
+        1662583,
+        1662683
+      ],
+      "mirror_split": "train",
+      "sha256": "98efc5140344b73779546dfc06e1c95bb189e52f91317fc61cf5e4404dedb7e1",
+      "native_start_unsolved": true
+    },
+    {
+      "episode_id": 16452,
+      "source_length": 101,
+      "original_pair_id": 92,
+      "start_step": 0,
+      "goal_offset": 100,
+      "start_rule": "published offset100 pair",
+      "start_seed": 1402779008,
+      "prior_recipe": "gradient fitting",
+      "context": "D2",
+      "source_rows": [
+        209445,
+        209545
+      ],
+      "mirror_split": "eval",
+      "sha256": "fa6490cb0dc563da9998dde3dc5e47f313f6cc021f62f571b85446863714942f",
+      "native_start_unsolved": true
+    }
+  ],
+  "mirror_revision": "6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a",
+  "evaluation_accessed": false,
+  "calibration_accessed": false,
+  "certified_checkpoint_holdout": false
+}

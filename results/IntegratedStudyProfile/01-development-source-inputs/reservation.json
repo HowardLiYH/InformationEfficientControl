@@ -1,0 +1,15 @@
+{
+  "event": "reserved",
+  "run": "01-development-source-inputs",
+  "cpu_reserved": 102,
+  "previous_cpu": 60,
+  "source_freeze": "d9e3150816bab91aeb4582e0cc57787f1ac79751dca71d964ae5adb74f6d36e4",
+  "base_git_commit": "9074478a5d0ba56c9f6f1037da60c085c43c7aff",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/integrated/inputs.py"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T03:27:49.927689+00:00"
+}
