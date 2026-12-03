@@ -1,6 +1,6 @@
 # InformationEfficientControl
 
-The nine-job Colab development benchmark is complete. A replacement T4 reproduced the interrupted U trajectory exactly. The observed account used Pro compute units. Production is paused for review. [Measured results and forecast](research/IntegratedStudy/Colab/T4_RECOVERY.md) · [Colab notebook](research/IntegratedStudy/Colab/Resume.ipynb) · [Resource contract and migration status](research/IntegratedStudy/Colab/DEVELOPMENT.md)
+The complete 1,704-job integrated campaign is authorized on the validated Tesla T4. Private-main receipts track readiness, completed jobs, resource use and recovery. The 99 Mac jobs remain a separate historical series. [Production contract and resume instructions](research/IntegratedStudy/T4Production/EXECUTION.md) · [T4 benchmark and cold-recovery evidence](research/IntegratedStudy/Colab/T4_RECOVERY.md)
 
 **Control-relevant latent representations for reliable physical decisions, supported by performance certification and information-efficient control.**
 

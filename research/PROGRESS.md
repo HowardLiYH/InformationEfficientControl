@@ -1,5 +1,7 @@
 # Principal integrated campaign — executing the frozen schedule
 
+The integrated T4 dispatcher covers the frozen 1,704-job schedule, historical CPU charges, exclusive ownership, query and physical-search checkpoints, and final independent archive verification. A private-main session receipt records each live admission. [Execution contract](IntegratedStudy/T4Production/EXECUTION.md)
+
 The user explicitly authorized up to **180 scientific CPU hours after readiness checks pass**. Follow the [frozen campaign contract](IntegratedStudy/Campaign/CONTRACT.md), [checklist](IntegratedStudy/Campaign/PROGRESS.md) and metadata-only job schedule. The original cohort and all historical evidence remain unchanged. Implementation readiness passed and was pushed at6562b1138a5df3031535694f391469f7fed915b4 before prospective observation access. All four development pools are complete and prospective evaluation is now running. One worker/thread and the same cumulative ledger cover checks, failures, execution and audit.
 
 The brief pause request was withdrawn by the user before a stop signal was sent; the single existing readiness worker continued, and no duplicate worker was started. Future explicit pauses are supported at saved search/trajectory checkpoints. No new review gate is inserted between readiness and the authorized campaign.
