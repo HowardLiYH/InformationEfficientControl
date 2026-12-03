@@ -2,6 +2,8 @@
 
 [Campaign verification register](INTEGRATED_CAMPAIGN_VERIFICATION.md) distinguishes fixed-policy continuation, stronger-information physical references, geometric waypoint adaptation and statistical uncertainty across source and seed axes. The exact StopTheDream supervision protocol remains unresolved at its official access challenge; no mirrored discussion is substituted for primary verification. Existing findings and locators remain preserved below. No new theorem or original mechanism is promoted.
 
+ICP-S1/S2 in [mathematical provenance](MATHEMATICAL_PROVENANCE.md) record binomial-tail inversion, simultaneous finite-cohort effects and exact-duplicate regret bounds as standard consequences. Installed and versioned official SciPy implementations were inspected; an independent serial arithmetic audit passed. These calculations do not supply generalization guarantees beyond their stated source/stream assumptions.
+
 ## Preserved earlier register
 
 # Completed continuation preparation — 2026-12-03

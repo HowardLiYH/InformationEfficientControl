@@ -1,0 +1,19 @@
+{
+  "job": {
+    "id": "e14536-pool",
+    "kind": "pool",
+    "episode": 14536,
+    "role": "evaluation",
+    "cpu_reservation": 300
+  },
+  "status": "complete",
+  "result": {
+    "absorbed_before_context": true
+  },
+  "worker_body_cpu": 1.2734240000000001,
+  "inputs_sha256": "aa2e0e1581c753949dec5d70bb6604471ae37425baaafd0cdbbf7a8bf4b680ee",
+  "calibration_accessed": false,
+  "sha256": {
+    "pool.json": "648990594110667fe5255df1839077d06417f0735ad6fb54c747156c880a5411"
+  }
+}

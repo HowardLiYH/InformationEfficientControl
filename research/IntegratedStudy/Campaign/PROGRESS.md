@@ -24,3 +24,5 @@ Readiness passed at2,426.984297scientific CPU seconds; see READINESS_REPORT.md a
 All four predeclared development candidate pools are complete. Guarded prospective evaluation began at e13660/U/442 after readiness was committed/pushed at6562b11. Calibration remains unopened.
 
 Interim independent archive audit passed:14actual episodes,94executed queries,3420reconstructed CEM updates and639artifact hashes;5.471529CPU seconds. Dispatcher held only between scientific workers and resumed immediately; no settings or cases changed. Final whole-campaign verification remains pending.
+
+Statistical implementation verification passed in run55-statistics-verification:108Clopper–Pearson intervals checked against independent finite sums/bisection (maximum difference1.455e-12),8regret rectangle-corner checks, dependent-source coverage examples and exact-duplicate/invalid-input checks. Cost0.592153CPU seconds; no model, simulator or experimental outcomes accessed. [Seed and source uncertainty](SEED_AND_SOURCE_UNCERTAINTY.md) implements the existing statistical contract. The dispatcher resumed the unchanged manifest immediately afterward.

@@ -4,6 +4,8 @@ The user explicitly approved execution up to180CPU hours after readiness checks.
 
 A subsequent user pause request was superseded by “continue now, I am back with network” before any stop signal. Resume does not authorize new cases or changed settings. Preserve that operational history and continue the same campaign. Existing negative development outcomes do not cancel the fixed core investigation. No novel method/theorem, learner or follow-on branch is claimed or authorized.
 
+Readiness was sealed and pushed before prospective observation access. During execution, retain the fixed schedule after both the archive audit and the statistical implementation audit pass. The latter checks established binomial/interval calculations and makes finite-cohort seed uncertainty separate from conditional source-bootstrap variation. Neither check changes experimental settings or provides comparative scientific conclusions. Both dispatcher-only audit holds preserve completed jobs and resume automatically after successful verification; no user pause is active.
+
 ## Preserved earlier decisions
 
 # Integrated profiling conclusion — 2026-12-03

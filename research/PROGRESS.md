@@ -4,6 +4,8 @@ The user explicitly authorized up to **180 scientific CPU hours after readiness 
 
 The brief pause request was withdrawn by the user before a stop signal was sent; the single existing readiness worker continued, and no duplicate worker was started. Future explicit pauses are supported at saved search/trajectory checkpoints. No new review gate is inserted between readiness and the authorized campaign.
 
+During execution, independent archive verification passed on14actual episodes/94queries/3,420CEM updates, and a separate0.592153CPU-second statistical audit verified108confidence intervals and8regret corner cases. Brief dispatcher-only holds kept those audits serial; the unchanged campaign resumed. [Uncertainty definitions](IntegratedStudy/Campaign/SEED_AND_SOURCE_UNCERTAINTY.md) distinguish finite-cohort fresh-stream effects from conditional source-bootstrap variation. Final comparative analysis remains pending.
+
 ## Preserved earlier progress
 
 # Integrated profiling complete — scientific review

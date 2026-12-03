@@ -1,0 +1,15 @@
+{
+  "event": "reserved",
+  "run": "55-statistics-verification",
+  "cpu_reserved": 62,
+  "previous_cpu": 5188.357759000001,
+  "source_freeze": "1493e29d037ea4dd3a1914c4542983519aeb2cf3bee16695086928de9e500e3c",
+  "base_git_commit": "cc83cbd54536424ea0a5ba7d3548d11668675774",
+  "command": [
+    "/opt/anaconda3/bin/python3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/InformationEfficientControl-ApplicationBridge/scripts/continuation_study/audit_statistics.py"
+  ],
+  "workers": 1,
+  "numerical_threads": 1,
+  "utc": "2026-12-03T07:46:16.877319+00:00"
+}
