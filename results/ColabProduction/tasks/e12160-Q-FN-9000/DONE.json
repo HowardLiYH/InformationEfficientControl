@@ -1,0 +1,23 @@
+{
+  "job": {
+    "id": "e12160-Q-FN-9000",
+    "kind": "continuation",
+    "episode": 12160,
+    "policy": "FN",
+    "seed": 9000,
+    "labels": [
+      "U",
+      "G"
+    ],
+    "cpu_reservation": 2400
+  },
+  "status": "complete",
+  "result": {
+    "absorbed_before_context": true,
+    "context_action": 50
+  },
+  "worker_body_cpu": 0.0002673999988473952,
+  "inputs_sha256": "73a8461b009e2146d18f6e8ece707ee2f2e6dc5c0bbabf6be73ee95250a86a2c",
+  "calibration_accessed": false,
+  "sha256": {}
+}
