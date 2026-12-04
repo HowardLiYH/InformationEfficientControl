@@ -47,6 +47,18 @@ def aggregate_cpu():
     r = resource.getrusage(resource.RUSAGE_CHILDREN)
     return time.process_time()+r.ru_utime+r.ru_stime
 
+def live_worker_cpu(workers):
+    # Sample at quiescent map/checkpoint boundaries. These children have not
+    # been waited for, so their utime+stime is absent from RUSAGE_CHILDREN.
+    ticks = os.sysconf("SC_CLK_TCK")
+    readings = {}
+    for proc in workers:
+        fields = Path(f"/proc/{proc.pid}/stat").read_text().rsplit(")",1)[1].split()
+        if int(fields[1]) != os.getpid() or fields[0] == "Z":
+            raise RuntimeError("Development pool no longer has its original workers")
+        readings[f"{proc.pid}:{fields[19]}"] = (int(fields[11])+int(fields[12]))/ticks
+    return readings
+
 def git(*args):
     return subprocess.check_output(["git",*args], text=True, timeout=40).strip()
 
@@ -122,6 +134,17 @@ def run():
         evaluation=[];checkpoints=[];digests=[]
         if workers==2:
             pool=mp.get_context("spawn").Pool(2,initializer=initialize,initargs=(cores,))
+        workers_at_start = tuple(pool._pool) if pool else ()
+        worker_ids = set(live_worker_cpu(workers_at_start))
+        cpu_samples = []
+        def meter(boundary_name):
+            live = live_worker_cpu(workers_at_start)
+            if set(live) != worker_ids:
+                raise RuntimeError("Worker identity changed during the timed comparison")
+            accounted = aggregate_cpu()-elapsed_cpu+sum(live.values())
+            if cpu_samples and accounted < cpu_samples[-1]["aggregate_seconds"]:
+                raise RuntimeError("Aggregate CPU regressed")
+            cpu_samples.append(dict(boundary=boundary_name,aggregate_seconds=accounted,live_child_seconds=live))
         def scored(env,plans,goal_image,objective):
             if pool is None:
                 values,details=original(env,plans,goal_image,objective)
@@ -142,9 +165,15 @@ def run():
         h.physical_values=scored
         def boundary(path):
             state=engine.restore(path)
+            meter(state["next_iteration"])
+            reference = ROOT/"timing-oracle"/obj/"search.npz"
+            with np.load(reference) as oracle:
+                for key, values in (("scores", np.concatenate(state["scores"])), ("means",state["means"]), ("stds",state["stds"])):
+                    actual = np.asarray(values)
+                    np.testing.assert_array_equal(actual, oracle[key][:len(actual)])
             if state["next_iteration"]==5:
                 t0=time.monotonic()
-                engine.dump(d/"recovery.pkl",dict(journal=state,contact=sim.replay_state(),rng=generator.get_state().numpy(),torch=torch.get_rng_state().numpy(),cuda=[x.numpy() for x in torch.cuda.get_rng_state_all()]))
+                engine.dump(d/"recovery.pkl",dict(cpu_samples=list(cpu_samples),journal=state,contact=sim.replay_state(),rng=generator.get_state().numpy(),torch=torch.get_rng_state().numpy(),cuda=[x.numpy() for x in torch.cuda.get_rng_state_all()]))
                 sha=publish(d/"recovery.pkl",ref)
                 checkpoints.append((sha,time.monotonic()-t0))
             digests.append(content_hash(state))
@@ -167,7 +196,10 @@ def run():
         finally:
             if pool:
                 pool.close();pool.join()
-        times=dict(wall_seconds=time.monotonic()-t,cpu_seconds=aggregate_cpu()-elapsed_cpu,checkpoint=checkpoints,iterations=6,scientific_signatures=evaluation,journal_signatures=digests)
+        reaped_total = aggregate_cpu()-elapsed_cpu
+        if reaped_total + 1/os.sysconf("SC_CLK_TCK") < cpu_samples[-1]["aggregate_seconds"]:
+            raise RuntimeError("Final child CPU reconciliation failed")
+        times=dict(wall_seconds=time.monotonic()-t,cpu_seconds=reaped_total,live_cpu_samples=cpu_samples,checkpoint=checkpoints,iterations=6,scientific_signatures=evaluation,journal_signatures=digests)
         sig=(evaluation,digests,content_hash([torch.get_rng_state().numpy(),*[x.numpy() for x in torch.cuda.get_rng_state_all()]]))
         if obj in ref_signatures: assert ref_signatures[obj]==sig, obj+" scientific difference"
         ref_signatures[obj]=sig
