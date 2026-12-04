@@ -117,6 +117,7 @@ class Ledger:
             raise ValueError("Ledger provenance mismatch")
         self.start_cpu, self.start_wall = cpu(), time.monotonic()
         self.hit_limit = False
+        self.next_deadline = None
 
     def verify(self):
         s = self.s
@@ -147,6 +148,13 @@ class Ledger:
             self.root, "rev-parse", "HEAD"
         ):
             raise RuntimeError("Remote receipt unconfirmed; reload private main")
+        # The old lease guards publication. Extend only after the new generation
+        # is acknowledged, counting Git time inside the newly committed slice.
+        if self.next_deadline is not None and self.s["owner"] == self.owner:
+            delay = self.next_deadline - time.monotonic()
+            if delay <= 0:
+                raise RuntimeError("Checkpoint publication exceeded its watchdog")
+            signal.setitimer(signal.ITIMER_REAL, delay)
 
     def acquire(self, vm, retired, session_start, setup_cpu):
         s = self.s
@@ -209,15 +217,24 @@ class Ledger:
             MAX_SLICE,
         )
         if job:
-            remaining = min(remaining, job["cpu_reservation"] - s["job_cpu"])
+            # The frozen estimate still limits the size of an individual grant.
+            # Actual job CPU is cumulative and may span many verified grants.
+            remaining = min(remaining, job["cpu_reservation"])
+        s["reservation_policy"] = "renewable-checkpoint-v2"
         s["reserved_job"] = job["id"] if job else None
         if remaining < 5:
+            self.next_deadline = None
             self.hit_limit = True
             s["reserved_cpu"] = 0.0
             signal.setitimer(signal.ITIMER_REAL, RELEASE_SECONDS)
             return
         s["reserved_cpu"] = remaining
-        signal.setitimer(signal.ITIMER_REAL, remaining - 1)
+        self.next_deadline = self.start_wall + remaining - 1
+        delay = self.next_deadline - time.monotonic()
+        if delay <= 0:
+            raise RuntimeError("Checkpoint preparation exceeded the segment watchdog")
+        old_timer = signal.getitimer(signal.ITIMER_REAL)[0]
+        signal.setitimer(signal.ITIMER_REAL, min(delay, old_timer) if old_timer else delay)
 
     def checkpoint(self, job, event, paths, active, metrics, done=False):
         s = self.s

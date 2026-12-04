@@ -6,6 +6,8 @@ import sys
 import tempfile
 import time
 import unittest
+from unittest.mock import patch
+from types import SimpleNamespace
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -48,6 +50,10 @@ class Contract(unittest.TestCase):
 
 class Transport(unittest.TestCase):
     def setUp(self):
+        # Synthetic transport fixture; the actual Colab worker checks its own disk.
+        disk = patch.object(ledger.shutil, "disk_usage", return_value=SimpleNamespace(free=12*1024**3))
+        disk.start()
+        self.addCleanup(disk.stop)
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.addCleanup(signal.setitimer, signal.ITIMER_REAL, 0)
@@ -138,6 +144,34 @@ class Transport(unittest.TestCase):
         (final.base / "tasks/first/result").write_text("tampered")
         with self.assertRaises(ValueError):
             final.verify()
+
+    def test_checkpoint_renewal_after_lifetime_forecast(self):
+        store=self.claim(self.first,"replacement")
+        job=self.jobs[0]
+        store.s["ready"]="fixture"
+        store.s["job_cpu"]=2400.
+        store.checkpoint(None,"admit next job",[],[],{})
+        self.assertEqual(store.s["reserved_cpu"],job["cpu_reservation"])
+        self.assertEqual(store.s["job_cpu"],2400.)
+        for _ in range(2):
+            store.checkpoint(job,"physical iteration",[],[],{})
+        self.assertGreater(store.s["job_cpu"],2400.)
+        self.assertEqual(store.s["reservation_policy"],"renewable-checkpoint-v2")
+        self.assertGreater(signal.getitimer(signal.ITIMER_REAL)[0],90)
+        self.assertLessEqual(signal.getitimer(signal.ITIMER_REAL)[0],job["cpu_reservation"])
+        # An unverified generation cannot extend the previous watchdog.
+        signal.setitimer(signal.ITIMER_REAL,11)
+        store.arm(job)
+        self.assertLessEqual(signal.getitimer(signal.ITIMER_REAL)[0],11)
+        store.s["units"]=ledger.UNIT_LIMIT
+        store.arm(job)
+        self.assertTrue(store.hit_limit)
+
+    def test_production_storage_floor(self):
+        store=self.claim(self.first,"A")
+        with patch.object(ledger.shutil,"disk_usage",return_value=SimpleNamespace(free=5*1024**3)):
+            with self.assertRaisesRegex(RuntimeError,"storage reserve"):
+                store.checkpoint(None,"fixture",[],[],{})
 
     def test_budget_stops_before_claim(self):
         for key, value in (("cpu", ledger.CPU_LIMIT - 1), ("units", ledger.UNIT_LIMIT)):

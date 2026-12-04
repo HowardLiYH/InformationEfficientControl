@@ -358,7 +358,7 @@ def worker(ledger):
             inputs.OUT.glob(f"e{job['episode']}-*.json")
         )
 
-        def sync(event, done=False):
+        def sync(event, done=False, cursor=None):
             fs = [
                 p
                 for p in folder.rglob("*")
@@ -384,23 +384,27 @@ def worker(ledger):
             paths = [folder, *src]
             if active.exists() or active.name in ledger.s["active_files"]:
                 paths.append(active)
+            measured = metrics()
+            if cursor:
+                measured["physical_cursor"] = cursor
             ledger.checkpoint(
                 job,
                 event,
                 paths,
                 fs + src + ([active] if active.exists() else []),
-                metrics(),
+                measured,
                 done,
             )
 
         def boundary(path):
             path = Path(path)
             if path.name == "journal.pkl":
-                if (
-                    job.get("policy") in ("FN", "FE")
-                    and engine.restore(path)["next_iteration"] % 5 == 0
-                ):
-                    sync("physical iteration")
+                if job.get("policy") in ("FN", "FE"):
+                    iteration = engine.restore(path)["next_iteration"]
+                    if iteration % 5 == 0:
+                        sync("physical iteration", cursor=dict(
+                            query=str(path.parent.relative_to(folder)), next_iteration=iteration
+                        ))
             elif path.name == "episode-journal.pkl":
                 sync("query")
 

@@ -8,6 +8,8 @@ Use the single code cell in [Production.ipynb](Production.ipynb) on a dedicated 
 
 The foreground worker claims private main before dependency installation. It verifies the frozen job and input hashes, archived numerical environment, cohort roles, source exclusions, and native development replay. Development-only checks exercise split search, graph waypoints and physical candidate evaluation before opening the first job. A replacement runtime checks the signature and durable hashes. If the prior worker still owns the schedule, confirm its VM ended in Manage sessions before entering its displayed owner ID in the same cell. An ordinary SSH or browser disconnect is insufficient evidence of termination.
 
+[Renewable checkpoint reservations and the first runtime reconciliation](RESERVATION_AMENDMENT.md)
+
 ## Persistence and accounting
 
 Each ordinary query, five completed physical CEM iterations, and job completion create a private Git generation. The worker compares the remote main hash to the local commit before advancing. Runtime restoration replays simulator inputs including contact history, verifies state and render, and restores observation-history inputs and RNGs from the episode, search and global journals. Interrupted generations retain their previous verified cursor. A non-fast-forward or unverifiable remote receipt stops publication. At the endpoint the frozen independent arithmetic and statistical checks run on the T4 archive in restartable batches.
