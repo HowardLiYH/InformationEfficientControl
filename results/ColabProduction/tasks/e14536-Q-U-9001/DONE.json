@@ -1,0 +1,25 @@
+{
+  "job": {
+    "id": "e14536-Q-U-9001",
+    "kind": "continuation",
+    "episode": 14536,
+    "policy": "U",
+    "seed": 9001,
+    "labels": [
+      "U",
+      "G",
+      "E",
+      "J"
+    ],
+    "cpu_reservation": 900
+  },
+  "status": "complete",
+  "result": {
+    "absorbed_before_context": true,
+    "context_action": 50
+  },
+  "worker_body_cpu": 0.00016906499877222814,
+  "inputs_sha256": "aa2e0e1581c753949dec5d70bb6604471ae37425baaafd0cdbbf7a8bf4b680ee",
+  "calibration_accessed": false,
+  "sha256": {}
+}
