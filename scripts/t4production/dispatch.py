@@ -438,7 +438,7 @@ def worker(ledger):
         finally:
             h.search = old_search
         sync("complete", True)
-        print("Durable T4 jobs", ledger.s["completed"], "/", len(jobs), flush=True)
+        print("Durable primary T4 jobs", ledger.s["primary_completed"], "/ 1656", flush=True)
     from final_audit import run as audit_archives
 
     audit_archives(ledger)

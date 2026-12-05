@@ -59,6 +59,8 @@ def run():
         raise RuntimeError("Requires the dedicated one-core Colab notebook")
     jobs = schedule(ROOT)
     ledger = Ledger(ROOT, jobs)
+    if not ledger.s.get("focused"):
+        raise RuntimeError("Focused schedule must be reconciled before admission")
     start = float(os.environ["IEC_ALLOCATION_START"])
     # Before this process, clone/setup used at most one logical CPU. Overcount
     # the whole observed startup wall interval, including pre-cell allocation.
