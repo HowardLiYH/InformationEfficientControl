@@ -1,0 +1,35 @@
+{
+  "job": {
+    "id": "e16027-selection",
+    "kind": "selection",
+    "episode": 16027,
+    "estimation_seeds": [
+      9000,
+      9001,
+      9002,
+      9003,
+      9004,
+      9005,
+      9006,
+      9007,
+      9008,
+      9009,
+      9010,
+      9011,
+      9012,
+      9013,
+      9014,
+      9015
+    ],
+    "cpu_reservation": 30
+  },
+  "status": "complete",
+  "result": {
+    "absorbed_before_context": true,
+    "context_action": 50
+  },
+  "worker_body_cpu": 0.00015272699988599925,
+  "inputs_sha256": "0d6148e68ed2845779509ffc71f7c20ca5d2b47a9845c52e4189f95f68df811c",
+  "calibration_accessed": false,
+  "sha256": {}
+}
