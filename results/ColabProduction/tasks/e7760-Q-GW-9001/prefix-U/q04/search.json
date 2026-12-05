@@ -1,0 +1,32 @@
+{
+  "input_sha256": "40a12bbcff8ded11713388f286bae564cc6021317ddf6a2effa5dcbf56dda3b9",
+  "horizon": 25,
+  "budget": 9001,
+  "mode": "U",
+  "objective": "GW",
+  "iterations": 30,
+  "sequence_scores": 9001,
+  "future_latent_transitions": 45005,
+  "physics_candidate_actions": 0,
+  "target": {
+    "target": 4403,
+    "direct": false,
+    "local_radius": 11.678980827331543,
+    "path": [
+      813,
+      4403,
+      4008,
+      2151,
+      918
+    ],
+    "route_cost": 53.722721576690674,
+    "first_outside_index": 1,
+    "policy_conditioned_edges": false
+  },
+  "best_score": 20.447681427001953,
+  "mean_score": 20.46480369567871,
+  "winner_source_index": 8942,
+  "cpu_seconds": 2.9141983490044367,
+  "prior": null,
+  "new_cpu_seconds": 0.04728294999949867
+}
