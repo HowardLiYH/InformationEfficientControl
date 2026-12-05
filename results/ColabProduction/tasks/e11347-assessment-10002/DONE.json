@@ -1,0 +1,71 @@
+{
+  "job": {
+    "id": "e11347-assessment-10002",
+    "kind": "assessment",
+    "episode": 11347,
+    "policy": "U",
+    "seed": 10002,
+    "cpu_reservation": 900
+  },
+  "status": "complete",
+  "result": {
+    "policy": "U",
+    "seed": 10002,
+    "outcomes": {
+      "U": {
+        "selector": "P",
+        "context": "e11347",
+        "mode": "U",
+        "seed": 10002,
+        "horizon": 25,
+        "prefix": 25,
+        "budget_mode": "query",
+        "objective": "P",
+        "budget_override": null,
+        "history_sha": "6a4e598f8eb27639b177af4b48ed8f916e76af2f2059193cc2aee8d1780dea26",
+        "prefix_sha": "b5380ff6377aba07df65277b77ce7277517653e934b5e44c4ca3b5bd669c8f75",
+        "starting_action": 50,
+        "fixed_prefix_actions": 25,
+        "native_success": true,
+        "first_hit": 126,
+        "actions": 126,
+        "queries": 3,
+        "terminal_margin": 0.8223295478487289,
+        "minimum_margin": 0.8223295478487289,
+        "minimum_margin_from_context": 0.8223295478487289,
+        "minimum_margin_after_prefix": 0.8223295478487289,
+        "sequence_scores": 27003,
+        "future_latent_transitions": 135015,
+        "physics_candidate_actions": 0,
+        "cpu_seconds": 10.174387020999802,
+        "attempt_cpu_seconds": 10.174395142999856,
+        "path": "results/ColabProduction/tasks/e11347-assessment-10002/prefix-U",
+        "canonical": "U"
+      }
+    },
+    "source_replications": 1,
+    "unique_executed_prefixes": 1
+  },
+  "worker_body_cpu": 10.179308880999997,
+  "inputs_sha256": "cd1c95c33177f7eb93e91670ed42f5ae23fa26889578952770b01757af2c943c",
+  "calibration_accessed": false,
+  "sha256": {
+    "prefix-U/EPISODE_COMPLETE.json": "078281ca07a8810986cfcf5b4293578275fe1257c858dac530827544d4614944",
+    "prefix-U/episode-journal.pkl": "1f16ea156568990172ba276006c21a4476d8d1b4c7cbb9770f5d559abeaa4958",
+    "prefix-U/episode.json": "9b2584a70219b3cc791f4a2d6d45b9edaf8b0576fe48901591a5ce42bbdae6d4",
+    "prefix-U/q00/COMPLETE.json": "9c9003abec8f9cb70c6b06489246279dc059ce5693a2be97b7c37f4b5dafbf0f",
+    "prefix-U/q00/search.json": "6f071acf21243a2f58d4629d64c79a5ee48d645b6a4fd0824a6796aaa681dc8c",
+    "prefix-U/q00/search.npz": "68d0574bf0a166d16367b05e65b4ea8eb9697f758a7268b5ba69087d5a7daeea",
+    "prefix-U/q00/shortlist.npz": "6ebf71db5095c449b049b88ec136ad3d3f452a343692faf515339213bdf1f1e1",
+    "prefix-U/q01/COMPLETE.json": "54ddea632ce3f97673a1dc7519b4b16d63a7139a8b8414aa2c9529ab936fa342",
+    "prefix-U/q01/search.json": "d31eb6f90f761b925d672885b267fda19be3451be14bfae757bd3b729f735b9d",
+    "prefix-U/q01/search.npz": "573c5ce14b7c72d44b2dcb3bc23392157f9c4d2517bdec591beafa5a34d903cb",
+    "prefix-U/q01/shortlist.npz": "1488ec6f367e40ed66331dc2afe8f35d9e612e1815845600b3e0669cbf583271",
+    "prefix-U/q02/COMPLETE.json": "c9fc7321dfd7adac16bb47713bbd00d19e06ff32cdd1ef86d92736c7b67e1098",
+    "prefix-U/q02/search.json": "76a920301b95dd155fa9f940a0c7d8f2e6990082d58cb8a3de7e338d5c8ac930",
+    "prefix-U/q02/search.npz": "f1de44910bf630270ab913773c7bb7ef0e22084c3896f0646e4b52f357fac21a",
+    "prefix-U/q02/shortlist.npz": "083177b6cf30b71e3acce2461d2343055217adc71a6773ec4245db25339572a7",
+    "prefix-U/queries.json": "563ba9ac2541e59c62dfc04becc2ed52aa03bf8fb25b4bb8410f1e601b98e26d",
+    "prefix-U/trajectory.npz": "2d002eaa33e54c3999e7002811dc85eca9910f840899e0e09a4a55a9ff579ad0"
+  }
+}
