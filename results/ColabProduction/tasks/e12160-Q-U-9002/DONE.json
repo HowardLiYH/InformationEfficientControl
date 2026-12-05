@@ -1,0 +1,25 @@
+{
+  "job": {
+    "id": "e12160-Q-U-9002",
+    "kind": "continuation",
+    "episode": 12160,
+    "policy": "U",
+    "seed": 9002,
+    "labels": [
+      "U",
+      "G",
+      "E",
+      "J"
+    ],
+    "cpu_reservation": 900
+  },
+  "status": "complete",
+  "result": {
+    "absorbed_before_context": true,
+    "context_action": 50
+  },
+  "worker_body_cpu": 0.00014053900304134004,
+  "inputs_sha256": "73a8461b009e2146d18f6e8ece707ee2f2e6dc5c0bbabf6be73ee95250a86a2c",
+  "calibration_accessed": false,
+  "sha256": {}
+}
