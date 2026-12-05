@@ -1,0 +1,19 @@
+{
+  "prior_checkpoint": "049574de3fc4c2752eb07474f65b3c5ee25973cc",
+  "interrupted_job": "e13091-Q-U-9015",
+  "status": "waiting for compatible T4 capacity",
+  "previous_worker_exit_code": 1,
+  "underlying_exit_cause": "not exposed in retained Colab cell output",
+  "termination_evidence": "Colab Resources showed 0 active sessions and Manage sessions showed No active sessions",
+  "resume_cell_pin": "6bb8a447d375ce39f683d60dae329fd7cd250ff9",
+  "single_recovery_request": "Colab reported No backend with GPU available and offered CPU-only fallback; fallback declined",
+  "after_attempt_active_sessions": 0,
+  "additional_worker_claimed": false,
+  "provider_resources_panel": {
+    "available_account_units": 815.97,
+    "displayed_usage_rate_per_hour": 0,
+    "campaign_billing_unverified": true
+  },
+  "verified": "all 566 completed T4 job markers and their listed artifacts, archived supplemental partial files, and 16 active files; previous reservation settled once",
+  "next_action": "Use the supported single-cell procedure when a compatible T4 is available. Verify zero sessions and private main first. Do not retry in a loop."
+}
