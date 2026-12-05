@@ -122,6 +122,7 @@ def run(token, pin, startup_guard):
             "scripts/t4production",
             "research/IntegratedStudy/Campaign/JOB_MANIFEST.json",
             "results/ColabProduction/state.json",
+            "results/ColabProduction/focused-amendment.json",
         ]
         git(
             "sparse-checkout",
@@ -152,6 +153,8 @@ def run(token, pin, startup_guard):
         )
         state = work / "results/ColabProduction/state.json"
         ledger = json.loads(state.read_text()) if state.exists() else {}
+        if not ledger.get("focused"):
+            raise RuntimeError("Focused schedule has not been reconciled")
         if ledger.get("stop") == "resource limit at verified boundary":
             raise RuntimeError("Prior worker reached a recorded resource limit")
         if ledger.get("owner"):
@@ -163,7 +166,7 @@ def run(token, pin, startup_guard):
                 raise RuntimeError("Old VM termination unverified")
             secure["IEC_RETIRED"] = retired
         if ledger.get("audit_complete") and not ledger.get("owner"):
-            print("All 1,704 jobs already have receipts.")
+            print("All 1,656 primary jobs have audited receipts.")
             return
         rate = 1.5
         previous = ledger["last_meter"] if ledger.get("owner") else start

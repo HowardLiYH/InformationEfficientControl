@@ -10,6 +10,8 @@ import subprocess
 import time
 import uuid
 
+from focused import primary, primary_digest
+
 ROOT = Path(__file__).resolve().parents[2]
 AREA = Path("results/ColabProduction")
 MANIFEST = Path("research/IntegratedStudy/Campaign/JOB_MANIFEST.json")
@@ -68,7 +70,21 @@ def schedule(root):
     jobs = read(root / MANIFEST)["jobs"]
     if len({j["id"] for j in jobs}) != len(jobs) or len(jobs) != 1704:
         raise ValueError("Invalid frozen schedule")
-    return jobs
+    state = root / AREA / "state.json"
+    anchor = read(state).get("focused") if state.is_file() else None
+    if not anchor:
+        return jobs
+    path = root / AREA / "focused-amendment.json"
+    if digest(path) != anchor:
+        raise ValueError("Amendment record changed")
+    record = read(path)
+    excluded = [j["id"] for j in jobs if not primary(j)]
+    if (record["primary_sha256"] != primary_digest(jobs) or record["excluded"] != excluded
+            or record["original_manifest"] != MANIFEST_HASH
+            or set(record["supplemental"]) != set(excluded).intersection(
+                j["id"] for j in jobs[:record["completed_at_amendment"]])):
+        raise ValueError("Amended design or supplemental provenance mismatch")
+    return [j for j in jobs if primary(j) or j["id"] in record["supplemental"]]
 
 
 def verify_complete(folder, job):
@@ -132,6 +148,16 @@ class Ledger:
                 != s["receipts"][job["id"]]
             ):
                 raise ValueError("Unexpected historical receipt")
+        if s.get("focused"):
+            record = read(self.base / "focused-amendment.json")
+            supplements = record["supplemental"]
+            if (s["primary_completed"] != s["completed"] - len(supplements)
+                    or any(s["receipts"].get(k) != v for k, v in supplements.items())):
+                raise ValueError("Incorrect primary or supplemental receipt count")
+            for partial in record["partial"].values():
+                for name, sha in partial["files"].items():
+                    if digest(self.base / name) != sha:
+                        raise ValueError("Archived partial recovery evidence changed")
         for name, sha in s["active_files"].items():
             if digest(self.base / name) != sha:
                 raise ValueError("Active recovery checkpoint is corrupt")
@@ -310,7 +336,10 @@ class Ledger:
             )
         if done:
             s["receipts"][label] = verify_complete(self.base / "tasks" / label, job)
+            if not primary(job) or not s.get("focused"):
+                raise ValueError("Only focused primary jobs may be admitted")
             s["completed"] += 1
+            s["primary_completed"] += 1
             s["retained_bytes"] += size
             already.update(new_inputs)
             s.update(active_files={}, active_bytes=0, job_cpu=0.0)

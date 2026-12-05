@@ -38,6 +38,10 @@ def archive_program():
 def run(ledger):
     if ledger.s["completed"] != len(ledger.jobs):
         raise RuntimeError("Incomplete T4 cohort")
+    ledger.verify()
+    if ledger.s["primary_completed"] != 1656:
+        raise RuntimeError("Incomplete focused primary cohort")
+    amendment = read(ledger.base / "focused-amendment.json")
     archive = archive_program()
     completed = ledger.s.setdefault("audited_batches", {})
     audit = ledger.base / "final-audit"
@@ -68,7 +72,10 @@ def run(ledger):
         dict(__name__="__main__", __file__=str(path)),
     )
     evidence = dict(
-        jobs=len(ledger.jobs),
+        jobs=len(ledger.jobs), primary_jobs=1656, original_jobs=1704,
+        supplemental_jobs=len(amendment["supplemental"]),
+        partial=list(amendment["partial"]), omitted_unstarted=amendment["unstarted"],
+        amendment_sha256=ledger.s["focused"],
         batches=len(completed),
         statistics_sha256=digest(audit / "audit-statistics.json"),
         original_archive_auditor=RECORD_HASH,

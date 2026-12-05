@@ -1,5 +1,7 @@
 # Integrated T4 production campaign
 
+Current execution follows [the approved 1,656-job focused amendment](FOCUSED_AMENDMENT.md). The original launch contract below documents the historical schedule.
+
 The authorized T4 run reconstructs the entire frozen 1,704-job manifest. Its scientific dependencies resolve exclusively within `results/ColabProduction/tasks`. The 99 earlier Mac jobs and their recovery files remain platform-labelled historical evidence. Previously inspected source episodes retain that designation.
 
 ## Admission and spending
