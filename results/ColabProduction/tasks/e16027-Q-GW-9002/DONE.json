@@ -1,0 +1,23 @@
+{
+  "job": {
+    "id": "e16027-Q-GW-9002",
+    "kind": "continuation",
+    "episode": 16027,
+    "policy": "GW",
+    "seed": 9002,
+    "labels": [
+      "U",
+      "G"
+    ],
+    "cpu_reservation": 900
+  },
+  "status": "complete",
+  "result": {
+    "absorbed_before_context": true,
+    "context_action": 50
+  },
+  "worker_body_cpu": 0.00018655299936654046,
+  "inputs_sha256": "0d6148e68ed2845779509ffc71f7c20ca5d2b47a9845c52e4189f95f68df811c",
+  "calibration_accessed": false,
+  "sha256": {}
+}
