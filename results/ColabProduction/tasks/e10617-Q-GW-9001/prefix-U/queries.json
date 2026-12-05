@@ -1,0 +1,172 @@
+[
+  {
+    "input_sha256": "cc3bd910aa077acdf328290636383ea2f112a1af08ca02e243da80011dd581bc",
+    "horizon": 25,
+    "budget": 9001,
+    "mode": "U",
+    "objective": "GW",
+    "iterations": 30,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "target": {
+      "target": 1414,
+      "direct": false,
+      "local_radius": 12.88202953338623,
+      "path": [
+        1527,
+        1414,
+        1413
+      ],
+      "route_cost": 35.873658657073975,
+      "first_outside_index": 1,
+      "policy_conditioned_edges": false
+    },
+    "best_score": 16.867145538330078,
+    "mean_score": 16.868038177490234,
+    "winner_source_index": 8796,
+    "cpu_seconds": 3.0876993870115257,
+    "prior": null,
+    "new_cpu_seconds": 0.045385655997961294,
+    "chosen_shortlist_index": 0,
+    "query": 0,
+    "at_action": 75,
+    "executed": 25
+  },
+  {
+    "input_sha256": "fd44b8df05320318db3438b7530e8e96d24295902d96ae58bd284d75ecb95bb7",
+    "horizon": 25,
+    "budget": 9001,
+    "mode": "U",
+    "objective": "GW",
+    "iterations": 30,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "target": {
+      "target": 1413,
+      "direct": false,
+      "local_radius": 13.141572952270508,
+      "path": [
+        1527,
+        1414,
+        1413
+      ],
+      "route_cost": 35.21886587142944,
+      "first_outside_index": 2,
+      "policy_conditioned_edges": false
+    },
+    "best_score": 27.55622100830078,
+    "mean_score": 27.56664276123047,
+    "winner_source_index": 8932,
+    "cpu_seconds": 3.0559418690136226,
+    "prior": null,
+    "new_cpu_seconds": 0.04556963399954839,
+    "chosen_shortlist_index": 0,
+    "query": 1,
+    "at_action": 100,
+    "executed": 25
+  },
+  {
+    "input_sha256": "06904f8d07dd141382ab2fe43b3345f24a2bb4750f5bd40141776d86963eec81",
+    "horizon": 25,
+    "budget": 9001,
+    "mode": "U",
+    "objective": "GW",
+    "iterations": 30,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "target": {
+      "target": 1413,
+      "direct": false,
+      "local_radius": 13.463156700134277,
+      "path": [
+        1527,
+        1414,
+        1413
+      ],
+      "route_cost": 35.40790796279907,
+      "first_outside_index": 2,
+      "policy_conditioned_edges": false
+    },
+    "best_score": 27.526885986328125,
+    "mean_score": 27.52843475341797,
+    "winner_source_index": 8939,
+    "cpu_seconds": 2.9772243659899686,
+    "prior": null,
+    "new_cpu_seconds": 0.04418631700173137,
+    "chosen_shortlist_index": 0,
+    "query": 2,
+    "at_action": 125,
+    "executed": 25
+  },
+  {
+    "input_sha256": "ff5196311ec43bbc3447ea93460cb8120a7bbea1c88e567f195742e57ee25d8d",
+    "horizon": 25,
+    "budget": 9001,
+    "mode": "U",
+    "objective": "GW",
+    "iterations": 30,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "target": {
+      "target": 1413,
+      "direct": false,
+      "local_radius": 13.531394004821777,
+      "path": [
+        1527,
+        1414,
+        1413
+      ],
+      "route_cost": 35.41951894760132,
+      "first_outside_index": 2,
+      "policy_conditioned_edges": false
+    },
+    "best_score": 27.576623916625977,
+    "mean_score": 27.576623916625977,
+    "winner_source_index": -1,
+    "cpu_seconds": 3.078413459006697,
+    "prior": null,
+    "new_cpu_seconds": 0.04692173899820773,
+    "chosen_shortlist_index": 0,
+    "query": 3,
+    "at_action": 150,
+    "executed": 25
+  },
+  {
+    "input_sha256": "c29863fef0115c53fbf84f8b00b391742e3d64a340d9038b144c39fa91556878",
+    "horizon": 25,
+    "budget": 9001,
+    "mode": "U",
+    "objective": "GW",
+    "iterations": 30,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "target": {
+      "target": 1413,
+      "direct": false,
+      "local_radius": 13.383711814880371,
+      "path": [
+        1527,
+        1414,
+        1413
+      ],
+      "route_cost": 35.30140447616577,
+      "first_outside_index": 2,
+      "policy_conditioned_edges": false
+    },
+    "best_score": 27.737314224243164,
+    "mean_score": 27.74506378173828,
+    "winner_source_index": 8979,
+    "cpu_seconds": 3.014117470003839,
+    "prior": null,
+    "new_cpu_seconds": 0.045124156000383664,
+    "chosen_shortlist_index": 0,
+    "query": 4,
+    "at_action": 175,
+    "executed": 25
+  }
+]
