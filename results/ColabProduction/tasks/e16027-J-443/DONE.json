@@ -1,0 +1,59 @@
+{
+  "job": {
+    "id": "e16027-J-443",
+    "kind": "episode",
+    "episode": 16027,
+    "mode": "U",
+    "seed": 443,
+    "params": {
+      "selector": "J"
+    },
+    "cpu_reservation": 900
+  },
+  "status": "complete",
+  "result": {
+    "selector": "J",
+    "context": "e16027",
+    "mode": "U",
+    "seed": 443,
+    "horizon": 25,
+    "prefix": 25,
+    "budget_mode": "query",
+    "objective": "P",
+    "budget_override": null,
+    "history_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "prefix_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "starting_action": 0,
+    "fixed_prefix_actions": 0,
+    "native_success": true,
+    "first_hit": 25,
+    "actions": 25,
+    "queries": 1,
+    "terminal_margin": 0.8560990174725418,
+    "minimum_margin": 0.8560990174725418,
+    "minimum_margin_from_context": 0.8560990174725418,
+    "minimum_margin_after_prefix": 0.8560990174725418,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "cpu_seconds": 2.9483646330008924,
+    "attempt_cpu_seconds": 2.9483699000011256
+  },
+  "worker_body_cpu": 2.9520560079999996,
+  "inputs_sha256": "0d6148e68ed2845779509ffc71f7c20ca5d2b47a9845c52e4189f95f68df811c",
+  "calibration_accessed": false,
+  "sha256": {
+    "episode/EPISODE_COMPLETE.json": "126fa359ae38bfe5e880ef34a80e746702f76e6b85a329dc4d2b72e1be739bd2",
+    "episode/episode-journal.pkl": "68cc6ae2dd85b24e63fe41b3b8f61790482d3ee179170414efc738ff4e602003",
+    "episode/episode.json": "dcd228659c2bd1b349c3555ca8d650d1e117ffe10b1107c56f0c43ec7b2716ba",
+    "episode/q00/COMPLETE.json": "4a3fa3f1b2dc80a33c490d606b22e8014cb14226e63ccb29087d18c08f0d3d42",
+    "episode/q00/physical/COMPLETE.json": "f4c50031e0c5d08f39480d1ff0b60b3a7beb22fac386dc986c1c8eceeb944471",
+    "episode/q00/physical/pool.json": "2cccf0ae8e6321bac07c7be6b7ceff0f96ba97aeed994224584950af7d9cb0a7",
+    "episode/q00/physical/pool.npz": "81c61c97a7473328878117ec7b37b32c0527b328747ec929297279d21a48a3d9",
+    "episode/q00/search.json": "247d6dd60193d91f9cefb890013d528e6f75558a26e94e6e7ca58be7709bc1ea",
+    "episode/q00/search.npz": "9c11e3fdec4188c78106b25fc89a0212f4543e3736f8cc59ba2da514ec3bae59",
+    "episode/q00/shortlist.npz": "63cff8d5099bf10856c1a540341bf1a3f82aeb3575206fda3f3241071f601828",
+    "episode/queries.json": "f25344273f6d194d52dd15883579f05236ee7037b170cffb3cab10aec2b9d317",
+    "episode/trajectory.npz": "915e9fd865fa10852016be622b8d7e0fcf9a373369c61a03675b63f60806fea0"
+  }
+}
