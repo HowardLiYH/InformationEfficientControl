@@ -1,0 +1,63 @@
+{
+  "job": {
+    "id": "e8647-selection",
+    "kind": "selection",
+    "episode": 8647,
+    "estimation_seeds": [
+      9000,
+      9001,
+      9002,
+      9003,
+      9004,
+      9005,
+      9006,
+      9007,
+      9008,
+      9009,
+      9010,
+      9011,
+      9012,
+      9013,
+      9014,
+      9015
+    ],
+    "cpu_reservation": 30
+  },
+  "status": "complete",
+  "result": {
+    "selected": "U",
+    "canonical_selected": "U",
+    "estimation_means": {
+      "U": 1.0,
+      "G": 1.0,
+      "E": 1.0,
+      "J": 1.0
+    },
+    "seeds": [
+      9000,
+      9001,
+      9002,
+      9003,
+      9004,
+      9005,
+      9006,
+      9007,
+      9008,
+      9009,
+      9010,
+      9011,
+      9012,
+      9013,
+      9014,
+      9015
+    ],
+    "tie_rule": "U,G,E,J",
+    "assessment_outcomes_accessed": false
+  },
+  "worker_body_cpu": 0.007654427999966629,
+  "inputs_sha256": "c59a606ea6450980ad5a26a52230ea8cf9e3d48c56cca4cdfb9aca50e6ad4772",
+  "calibration_accessed": false,
+  "sha256": {
+    "selection.json": "904077029eea15f05a2fb794213ab272c10610d0a89d54218251e45e52ef6e27"
+  }
+}
