@@ -1,0 +1,295 @@
+1
+00:00:00,500 --> 00:00:04,436
+Across the twenty active contexts, the four labels
+
+2
+00:00:04,436 --> 00:00:08,450
+reduced to sixty-nine distinct executable prefixes.
+
+3
+00:00:08,650 --> 00:00:15,475
+Eleven contexts had zero observed estimation hits for every nominated candidate.
+
+4
+00:00:15,675 --> 00:00:21,275
+Thirteen tied on the largest count across physically distinct prefixes.
+
+5
+00:00:21,475 --> 00:00:27,450
+These are observed finite-sample properties, not proofs of equal true values.
+
+6
+00:00:28,250 --> 00:00:31,913
+The stable tie rule and unique maxima together
+
+7
+00:00:31,913 --> 00:00:35,975
+returned the original U prefix in sixteen contexts.
+
+8
+00:00:36,175 --> 00:00:38,850
+Only four decisions changed.
+
+9
+00:00:39,050 --> 00:00:42,487
+Those sixteen unchanged choices belong in the
+
+10
+00:00:42,487 --> 00:00:46,000
+overall effect of applying the selection rule.
+
+11
+00:00:46,200 --> 00:00:49,637
+Reporting only the four changes would answer a
+
+12
+00:00:49,637 --> 00:00:53,000
+different, retrospectively selected question.
+
+13
+00:00:55,333 --> 00:01:01,056
+At source ten thousand four hundred twenty-two, the selected E prefix succeeded
+
+14
+00:01:01,056 --> 00:01:06,633
+on eleven of sixteen fresh streams, compared with one success for U’s prefix.
+
+15
+00:01:06,833 --> 00:01:10,862
+The difference is ten sixteenths, or sixty-two point five
+
+16
+00:01:10,862 --> 00:01:14,608
+percentage points for this particular source context.
+
+17
+00:01:15,408 --> 00:01:19,431
+The other changed sources contributed seven additional
+
+18
+00:01:19,431 --> 00:01:22,858
+hits, one fewer hit, and five additional hits.
+
+19
+00:01:23,058 --> 00:01:29,258
+The negative source matters: an estimation-bank improvement did not transfer there.
+
+20
+00:01:29,458 --> 00:01:32,943
+These source effects are heterogeneous, and none
+
+21
+00:01:32,943 --> 00:01:36,283
+by itself describes an average over new tasks.
+
+22
+00:01:37,083 --> 00:01:41,258
+Add the four net hit differences to obtain twenty-one.
+
+23
+00:01:41,458 --> 00:01:45,071
+Divide by sixteen seeds and then by all twenty
+
+24
+00:01:45,071 --> 00:01:48,683
+active contexts, including the unchanged ones.
+
+25
+00:01:48,883 --> 00:01:52,893
+The result is zero point zero six five six two five,
+
+26
+00:01:52,893 --> 00:01:57,133
+or six point five six percentage points after rounding.
+
+27
+00:01:59,433 --> 00:02:03,222
+Across the assessment bank, the selected-prefix arm
+
+28
+00:02:03,222 --> 00:02:07,233
+had fifty-five hits and the reference arm thirty-four.
+
+29
+00:02:07,433 --> 00:02:11,008
+Their difference gives the same twenty-one net hits.
+
+30
+00:02:11,208 --> 00:02:14,483
+This is a positive observed point estimate.
+
+31
+00:02:14,683 --> 00:02:19,558
+It is not yet a guarantee that the expected effect is positive.
+
+32
+00:02:20,358 --> 00:02:25,124
+The conservative finite-cohort interval extends from negative six
+
+33
+00:02:25,124 --> 00:02:30,183
+point two six to positive fourteen point three six percentage points.
+
+34
+00:02:30,383 --> 00:02:34,496
+Since it includes zero and negative effects, the data
+
+35
+00:02:34,496 --> 00:02:38,608
+do not establish a reliably positive average benefit.
+
+36
+00:02:38,808 --> 00:02:43,327
+Inconclusive means the estimate remains insufficiently precise
+
+37
+00:02:43,327 --> 00:02:47,408
+for that claim, not that the true effect is proven zero.
+
+38
+00:02:48,208 --> 00:02:53,292
+If the question concerns scheduling the intervention for all twenty-four
+
+39
+00:02:53,292 --> 00:02:58,658
+reserved sources, add the four already-successful contexts with zero effect.
+
+40
+00:02:58,858 --> 00:03:03,433
+The point estimate becomes five point four seven percentage points.
+
+41
+00:03:03,633 --> 00:03:07,489
+Changing the denominator changes the estimand; neither
+
+42
+00:03:07,489 --> 00:03:11,558
+denominator should be silently substituted for the other.
+
+43
+00:03:13,867 --> 00:03:18,867
+In the chosen arm, thirty-two of the fifty-five successes happened during
+
+44
+00:03:18,867 --> 00:03:23,867
+the fixed prefix, while twenty-three occurred after a new planning query.
+
+45
+00:03:24,067 --> 00:03:27,196
+In the reference arm, sixteen of thirty-four
+
+46
+00:03:27,196 --> 00:03:30,467
+were prefix hits and eighteen were later hits.
+
+47
+00:03:30,667 --> 00:03:34,192
+These counts distinguish pathways to completion.
+
+48
+00:03:34,992 --> 00:03:39,412
+At source thirteen thousand six hundred sixty, the chosen
+
+49
+00:03:39,412 --> 00:03:43,367
+G prefix itself hit the goal on every fresh stream.
+
+50
+00:03:43,567 --> 00:03:47,169
+Its gain is real, but it is not evidence that the
+
+51
+00:03:47,169 --> 00:03:50,992
+suffix controller rescued those chosen trajectories.
+
+52
+00:03:51,192 --> 00:03:56,282
+The large positive effects at sources ten thousand four hundred twenty-two
+
+53
+00:03:56,282 --> 00:04:01,442
+and twelve thousand two hundred twenty-four required subsequent replanning.
+
+54
+00:04:02,242 --> 00:04:07,942
+It is tempting to remove prefix successes and compare only survivors.
+
+55
+00:04:08,142 --> 00:04:11,992
+That would select different subsets under the two actions.
+
+56
+00:04:12,192 --> 00:04:18,042
+The paper therefore keeps the full first-hit event and reports timing descriptively.
+
+57
+00:04:18,242 --> 00:04:25,317
+It does not relabel every extra success as a pure improvement in long-horizon recovery.
+
+58
+00:04:27,633 --> 00:04:31,161
+The broader controller reference uses one hundred
+
+59
+00:04:31,161 --> 00:04:34,833
+twenty source episodes and two fixed planner seeds.
+
+60
+00:04:35,033 --> 00:04:38,685
+U succeeded forty-eight times out of two hundred
+
+61
+00:04:38,685 --> 00:04:42,108
+forty, while G succeeded seventy-seven times.
+
+62
+00:04:42,308 --> 00:04:46,033
+This is a different cohort and a different comparison
+
+63
+00:04:46,033 --> 00:04:49,758
+from the twenty-context single-decision intervention.
+
+64
+00:04:50,558 --> 00:04:56,583
+The observed guided-planning advantage is twelve point zero eight percentage points.
+
+65
+00:04:56,783 --> 00:05:02,758
+The stratum-preserving source bootstrap interval is positive in this evaluation.
+
+66
+00:05:02,958 --> 00:05:09,308
+That supports the existing prior-guided baseline on the stated source and seed contract.
+
+67
+00:05:09,508 --> 00:05:13,183
+It does not establish novelty for this project or
+
+68
+00:05:13,183 --> 00:05:16,783
+certify unseen-checkpoint training independence.
+
+69
+00:05:17,583 --> 00:05:21,284
+The broad result cannot be added to the continuation
+
+70
+00:05:21,284 --> 00:05:24,558
+denominator to make its interval more precise.
+
+71
+00:05:24,758 --> 00:05:29,251
+Also, first-hit time among successes and actions until
+
+72
+00:05:29,251 --> 00:05:34,408
+success or deadline across all runs use different populations.
+
+73
+00:05:34,608 --> 00:05:38,063
+A controller can look slower among its successes
+
+74
+00:05:38,063 --> 00:05:41,158
+while succeeding on more difficult sources.

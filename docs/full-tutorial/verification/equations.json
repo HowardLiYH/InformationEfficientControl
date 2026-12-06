@@ -1,0 +1,1466 @@
+[
+  {
+    "scene": "01-01",
+    "step": 0,
+    "equation": "\\text{predict}\\ \\longrightarrow\\ \\text{act}\\ \\longrightarrow\\ \\text{observe again}",
+    "bounds": [
+      0.32857769999999986,
+      0.08188045,
+      6.271422299999999,
+      0.41811955
+    ],
+    "svg": "099bfb4bd677dc1f.svg"
+  },
+  {
+    "scene": "01-01",
+    "step": 1,
+    "equation": "\\text{terminal similarity}\\quad\\text{versus}\\quad\\text{remaining-task success}",
+    "bounds": [
+      1.4649386437500005,
+      -0.47851805000000003,
+      5.135061356249999,
+      0.97851805
+    ],
+    "svg": "a808e322bfb68e1c.svg"
+  },
+  {
+    "scene": "01-02",
+    "step": 0,
+    "equation": "\\text{frozen model}+\\text{existing planners}+\\text{paired assessment}",
+    "bounds": [
+      0.19999999999999973,
+      0.12784229231327315,
+      6.4,
+      0.37215770768672685
+    ],
+    "svg": "b0ac49e54d5ffa24.svg"
+  },
+  {
+    "scene": "01-02",
+    "step": 1,
+    "equation": "\\text{observed gains}\\ \\not\\Rightarrow\\ \\text{reliable average benefit}",
+    "bounds": [
+      0.19999999999999973,
+      0.09421182948547141,
+      6.4,
+      0.4057881705145286
+    ],
+    "svg": "bc5d8c699e309cc3.svg"
+  },
+  {
+    "scene": "01-03",
+    "step": 0,
+    "equation": "\\text{LeWM}\\to\\text{NGC}\\to\\text{PRISM}\\to\\text{continuation study}",
+    "bounds": [
+      0.19999999999999973,
+      0.1177742672763962,
+      6.4,
+      0.38222573272360383
+    ],
+    "svg": "ba042f5b1f4ddd7e.svg"
+  },
+  {
+    "scene": "01-03",
+    "step": 1,
+    "equation": "\\text{MPC}\\quad\\text{rollout}\\quad\\text{reachability}\\quad\\text{value equivalence}",
+    "bounds": [
+      1.9028602124999996,
+      -0.7585304937499999,
+      4.6971397875,
+      1.25853049375
+    ],
+    "svg": "b620bc7b89a00a56.svg"
+  },
+  {
+    "scene": "02-01",
+    "step": 0,
+    "equation": "x_t\\xrightarrow{\\mathrm{render}}o_t,\\qquad u_t\\in[-1,1]^2",
+    "bounds": [
+      0.8965923937500002,
+      0.006661300000000009,
+      5.70340760625,
+      0.4933387
+    ],
+    "svg": "43cae307f94316a3.svg"
+  },
+  {
+    "scene": "02-01",
+    "step": 1,
+    "equation": "s_t=(p_x,p_y,b_x,b_y,\\theta)\\in\\mathbb R^5",
+    "bounds": [
+      1.1918291062499997,
+      0.031352931249999993,
+      5.40817089375,
+      0.46864706875
+    ],
+    "svg": "91077a36e462113d.svg"
+  },
+  {
+    "scene": "02-02",
+    "step": 0,
+    "equation": "\\text{source episode}:\\quad o_j\\longrightarrow o_{j+100}",
+    "bounds": [
+      0.7286377312500005,
+      0.06566653749999998,
+      5.87136226875,
+      0.43433346250000004
+    ],
+    "svg": "ee2ba0b75a1be2ff.svg"
+  },
+  {
+    "scene": "02-02",
+    "step": 1,
+    "equation": "\\text{start}=j,\\quad\\text{goal}=j+100,\\quad T=200",
+    "bounds": [
+      0.22050476249999962,
+      0.08188045,
+      6.3794952375000005,
+      0.41811955
+    ],
+    "svg": "e21fad291fcb97ba.svg"
+  },
+  {
+    "scene": "02-02",
+    "step": 2,
+    "equation": "\\text{goal image is allowed; future demonstration commands are not}",
+    "bounds": [
+      0.19999999999999973,
+      0.14697731335067685,
+      6.4,
+      0.3530226866493231
+    ],
+    "svg": "172de628db24eeb0.svg"
+  },
+  {
+    "scene": "02-03",
+    "step": 0,
+    "equation": "p=(p_x,p_y,b_x,b_y),\\qquad d_p=\\|p-p_g\\|_2",
+    "bounds": [
+      -3.10463356875,
+      -0.0447942375,
+      3.10463356875,
+      0.3447942375
+    ],
+    "svg": "b4e7bc820b49e96b.svg"
+  },
+  {
+    "scene": "02-03",
+    "step": 1,
+    "equation": "p-p_g=(3,4,0,0)\\quad\\Rightarrow\\quad d_p=\\sqrt{9+16}=5",
+    "bounds": [
+      -3.6201024562500006,
+      -0.06802743750000001,
+      3.6201024562500006,
+      0.3680274375
+    ],
+    "svg": "faeb507df3766d3b.svg"
+  },
+  {
+    "scene": "02-04",
+    "step": 0,
+    "equation": "d_\\theta=|((\\theta-\\theta_g+\\pi)\\bmod 2\\pi)-\\pi|",
+    "bounds": [
+      0.6573352125,
+      0.055205762500000005,
+      5.9426647875,
+      0.4447942375
+    ],
+    "svg": "df0361625b5f2152.svg"
+  },
+  {
+    "scene": "02-04",
+    "step": 1,
+    "equation": "m=\\max\\left(\\frac{d_p}{20},\\frac{d_\\theta}{\\pi/9}\\right),\\qquad\\text{hit iff }m<1",
+    "bounds": [
+      1.5100200937499997,
+      -0.43742616874999996,
+      5.08997990625,
+      0.93742616875
+    ],
+    "svg": "0f372d3cc96b6e5c.svg"
+  },
+  {
+    "scene": "02-04",
+    "step": 2,
+    "equation": "d_p=5,\\quad d_\\theta=10^\\circ:\\quad m=\\max(0.25,0.5)=0.5",
+    "bounds": [
+      0.19999999999999973,
+      0.09510580588792425,
+      6.4,
+      0.4048941941120757
+    ],
+    "svg": "c4db0be13dd20636.svg"
+  },
+  {
+    "scene": "02-05",
+    "step": 0,
+    "equation": "\\underbrace{100}_{\\text{data offset}}\\quad\\underbrace{25}_{\\text{lookahead}}\\quad\\underbrace{50}_{\\text{intervention}}\\quad\\underbrace{200}_{\\text{deadline}}",
+    "bounds": [
+      2.6326678409194004,
+      -1.4,
+      3.967332159080599,
+      1.9
+    ],
+    "svg": "82a91cea821e4eaf.svg"
+  },
+  {
+    "scene": "02-05",
+    "step": 1,
+    "equation": "t=50:\\quad 200-50=150\\text{ actions remain}",
+    "bounds": [
+      0.19999999999999973,
+      0.12945637931750575,
+      6.4,
+      0.37054362068249425
+    ],
+    "svg": "6c6892a3821a6837.svg"
+  },
+  {
+    "scene": "03-01",
+    "step": 0,
+    "equation": "z_t=e_\\theta(o_t)\\in\\mathbb R^{192},\\qquad z_g=e_\\theta(o_g)",
+    "bounds": [
+      0.48225142499999984,
+      0.031352931249999993,
+      6.117748575,
+      0.46864706875
+    ],
+    "svg": "a3465e49a7912a8a.svg"
+  },
+  {
+    "scene": "03-01",
+    "step": 1,
+    "equation": "\\widehat z_{t+H}=F_\\phi(h_t,a)",
+    "bounds": [
+      1.9553081812500002,
+      0.055205762500000005,
+      4.644691818749999,
+      0.4447942375
+    ],
+    "svg": "26bf3947fd414abf.svg"
+  },
+  {
+    "scene": "03-01",
+    "step": 2,
+    "equation": "\\widehat z_{t+H}\\quad\\text{and}\\quad e_\\theta(o_{t+H})",
+    "bounds": [
+      1.5294319124999998,
+      0.06320049999999999,
+      5.0705680875,
+      0.4367995
+    ],
+    "svg": "affc6b08f6d356c9.svg"
+  },
+  {
+    "scene": "03-02",
+    "step": 0,
+    "equation": "\\widehat z=(1,2),\\quad z_g=(4,6)",
+    "bounds": [
+      -1.8432776812499996,
+      -0.0447942375,
+      1.8432776812499996,
+      0.3447942375
+    ],
+    "svg": "2342b31df48d3672.svg"
+  },
+  {
+    "scene": "03-02",
+    "step": 1,
+    "equation": "\\|\\widehat z-z_g\\|_2=\\sqrt{3^2+4^2}=5,\\qquad\\|\\widehat z-z_g\\|_2^2=25",
+    "bounds": [
+      -2.14207605,
+      -0.39899683124999996,
+      2.14207605,
+      0.69899683125
+    ],
+    "svg": "1e4dd6ba83c92b99.svg"
+  },
+  {
+    "scene": "03-03",
+    "step": 0,
+    "equation": "v_i=e_\\theta(o_i),\\qquad w_{ij}=\\|v_i-v_j\\|_2",
+    "bounds": [
+      0.6599848312499996,
+      0.055205762500000005,
+      5.94001516875,
+      0.4447942375
+    ],
+    "svg": "c97f1200be8b074e.svg"
+  },
+  {
+    "scene": "03-03",
+    "step": 1,
+    "equation": "D_{ij}=\\min_{\\text{graph paths }i\\rightsquigarrow j}\\sum w_{kl}",
+    "bounds": [
+      1.0852759124999998,
+      -0.07620454999999998,
+      5.514724087499999,
+      0.5762045499999999
+    ],
+    "svg": "50b1d49f3a588e18.svg"
+  },
+  {
+    "scene": "03-04",
+    "step": 0,
+    "equation": "C(q,g)=\\min_{i\\in\\mathcal N_4(q),\\ j\\in\\mathcal N_4(g)}\\{\\|q-v_i\\|_2+D_{ij}+\\|v_j-g\\|_2\\}",
+    "bounds": [
+      0.19999999999999973,
+      0.03864004439916863,
+      6.4,
+      0.4613599556008314
+    ],
+    "svg": "d74f6a20fde83ce7.svg"
+  },
+  {
+    "scene": "03-04",
+    "step": 1,
+    "equation": "1+6+2=9;\\qquad 2+4+1=7\\quad\\Rightarrow\\quad C=7",
+    "bounds": [
+      0.19999999999999973,
+      0.11130292820324636,
+      6.4,
+      0.3886970717967536
+    ],
+    "svg": "2a5a529d7ee61ce3.svg"
+  },
+  {
+    "scene": "03-04",
+    "step": 2,
+    "equation": "\\|q-g\\|_2\\le\\min(\\rho_q,\\rho_g)\\quad\\Rightarrow\\quad C(q,g)=\\|q-g\\|_2",
+    "bounds": [
+      1.507246875,
+      -0.49719800000000003,
+      5.092753125,
+      0.997198
+    ],
+    "svg": "d8fa4ff4332bf4bd.svg"
+  },
+  {
+    "scene": "03-05",
+    "step": 0,
+    "equation": "P(a)=C(\\widehat z_{t+H}(a),z_g)",
+    "bounds": [
+      1.4945190187500001,
+      0.055205762500000005,
+      5.1054809812499995,
+      0.4447942375
+    ],
+    "svg": "1ff9a1410b8afa73.svg"
+  },
+  {
+    "scene": "03-05",
+    "step": 1,
+    "equation": "E(a)=C(e_\\theta(o^{\\mathrm{actual}}_{t+H}(a)),z_g)",
+    "bounds": [
+      1.0758394125000001,
+      0.020515131250000013,
+      5.524160587499999,
+      0.47948486874999996
+    ],
+    "svg": "a1d71eb74ab88681.svg"
+  },
+  {
+    "scene": "03-05",
+    "step": 2,
+    "equation": "J(a)=m(x^{\\mathrm{actual}}_{t+H}(a),g)",
+    "bounds": [
+      1.4705188312499997,
+      0.020515131250000013,
+      5.12948116875,
+      0.47948486874999996
+    ],
+    "svg": "2221ed421ec31786.svg"
+  },
+  {
+    "scene": "04-01",
+    "step": 0,
+    "equation": "a\\in\\mathbb R^{5\\times10}\\quad\\longleftrightarrow\\quad25\\times2\\text{ native commands}",
+    "bounds": [
+      1.32220485,
+      -0.4784605437499999,
+      5.277795149999999,
+      0.9784605437499999
+    ],
+    "svg": "7a60835c8afb836d.svg"
+  },
+  {
+    "scene": "04-01",
+    "step": 1,
+    "equation": "u=\\operatorname{clip}(a\\odot s+\\mu,-1,1)",
+    "bounds": [
+      1.2786025125,
+      0.06320049999999999,
+      5.3213974875,
+      0.4367995
+    ],
+    "svg": "064407e3f50218ff.svg"
+  },
+  {
+    "scene": "04-02",
+    "step": 0,
+    "equation": "a^{(j)}=\\mu+\\sigma\\odot\\epsilon^{(j)},\\qquad\\epsilon^{(j)}\\sim\\mathcal N(0,I)",
+    "bounds": [
+      1.7723901374999995,
+      -0.28906375625,
+      4.8276098625,
+      0.78906375625
+    ],
+    "svg": "fcc3320f1f01eba1.svg"
+  },
+  {
+    "scene": "04-02",
+    "step": 1,
+    "equation": "\\mu^{\\mathrm{new}}=\\frac1K\\sum_{j\\in\\mathcal E}a^{(j)}",
+    "bounds": [
+      1.8585151312500001,
+      -0.25068119375,
+      4.74148486875,
+      0.75068119375
+    ],
+    "svg": "7a091d7c30852022.svg"
+  },
+  {
+    "scene": "04-02",
+    "step": 2,
+    "equation": "\\sigma^{\\mathrm{new}}_r=\\sqrt{\\frac{\\sum_{j\\in\\mathcal E}(a^{(j)}_r-\\mu^{\\mathrm{new}}_r)^2}{K-1}}",
+    "bounds": [
+      0.8468568937500001,
+      -0.31039851875,
+      5.75314310625,
+      0.81039851875
+    ],
+    "svg": "411c22e628f96029.svg"
+  },
+  {
+    "scene": "04-03",
+    "step": 0,
+    "equation": "\\mathcal E=\\{-1,0,2\\}\\quad\\Rightarrow\\quad\\mu^{\\mathrm{new}}=(-1+0+2)/3=1/3",
+    "bounds": [
+      -2.3583476812499997,
+      -0.597198,
+      2.3583476812499997,
+      0.897198
+    ],
+    "svg": "dd56675cf7738ea8.svg"
+  },
+  {
+    "scene": "04-03",
+    "step": 1,
+    "equation": "\\sum(a_j-1/3)^2=16/9+1/9+25/9=14/3",
+    "bounds": [
+      -3.5221246125,
+      -0.11151930000000002,
+      3.5221246125,
+      0.41151930000000003
+    ],
+    "svg": "889cd764071debca.svg"
+  },
+  {
+    "scene": "04-03",
+    "step": 2,
+    "equation": "(\\sigma^{\\mathrm{new}})^2=(14/3)/(3-1)=7/3,\\qquad\\sigma^{\\mathrm{new}}\\approx1.5275",
+    "bounds": [
+      -2.57987835,
+      -0.29826129375,
+      2.57987835,
+      0.5982612937499999
+    ],
+    "svg": "ee7af117fa97ebfa.svg"
+  },
+  {
+    "scene": "04-04",
+    "step": 0,
+    "equation": "30\\times300+1=9001\\text{ sequence scores}",
+    "bounds": [
+      0.3581762249999998,
+      0.08935243750000002,
+      6.241823775,
+      0.4106475625
+    ],
+    "svg": "087c6c7e44c46d4f.svg"
+  },
+  {
+    "scene": "04-04",
+    "step": 1,
+    "equation": "\\mathcal A_{\\mathrm{seen}}=\\{\\text{all evaluated candidates}\\},\\quad a_{\\mathrm{return}}\\in\\arg\\min_{a\\in\\mathcal A_{\\mathrm{seen}}}P(a)",
+    "bounds": [
+      0.4409983875000001,
+      -0.31049185624999986,
+      6.159001612499999,
+      0.8104918562499999
+    ],
+    "svg": "99c7408343fefd3d.svg"
+  },
+  {
+    "scene": "04-04",
+    "step": 2,
+    "equation": "9001\\times5=45005\\text{ future latent transitions}",
+    "bounds": [
+      0.19999999999999973,
+      0.1266689808442922,
+      6.4,
+      0.37333101915570777
+    ],
+    "svg": "e59c5f2d883ee3b7.svg"
+  },
+  {
+    "scene": "04-05",
+    "step": 0,
+    "equation": "\\mu_0^{U}=0,\\qquad\\mu_0^{G}=\\mu_{\\mathrm{prior}}(o_t,o_g),\\qquad\\sigma_0=1",
+    "bounds": [
+      1.7804435812500001,
+      -0.53571989375,
+      4.8195564187499995,
+      1.03571989375
+    ],
+    "svg": "38bdda21f101a2cb.svg"
+  },
+  {
+    "scene": "04-05",
+    "step": 1,
+    "equation": "\\text{plan 25}\\to\\text{execute up to 25}\\to\\text{observe}\\to\\text{replan}",
+    "bounds": [
+      0.19999999999999973,
+      0.11920011649971216,
+      6.4,
+      0.3807998835002878
+    ],
+    "svg": "8d6d2da72fc5c542.svg"
+  },
+  {
+    "scene": "04-05",
+    "step": 2,
+    "equation": "\\text{same query budget}\\ \\not\\Rightarrow\\ \\text{same episode cost}",
+    "bounds": [
+      0.19999999999999973,
+      0.09112299279433178,
+      6.4,
+      0.4088770072056682
+    ],
+    "svg": "f518eff59653a630.svg"
+  },
+  {
+    "scene": "05-01",
+    "step": 0,
+    "equation": "y_t=(x_t,h_t,g,t)",
+    "bounds": [
+      2.01412475625,
+      0.06320049999999999,
+      4.585875243749999,
+      0.4367995
+    ],
+    "svg": "053f8c4334102400.svg"
+  },
+  {
+    "scene": "05-01",
+    "step": 1,
+    "equation": "y_{50}\\neq y_{190}\\quad\\text{even at the same pose}",
+    "bounds": [
+      0.4982816812499995,
+      0.07590287500000001,
+      6.101718318750001,
+      0.42409712499999996
+    ],
+    "svg": "203f04245ddb76ca.svg"
+  },
+  {
+    "scene": "05-02",
+    "step": 0,
+    "equation": "X_\\xi=\\mathbf1\\{\\tau\\le200\\}",
+    "bounds": [
+      1.9068056625000005,
+      0.055205762500000005,
+      4.6931943375,
+      0.4447942375
+    ],
+    "svg": "d63c883bcf4e16be.svg"
+  },
+  {
+    "scene": "05-02",
+    "step": 1,
+    "equation": "\\mathbb E[X]=1\\Pr(X=1)+0\\Pr(X=0)=\\Pr(X=1)",
+    "bounds": [
+      0.19999999999999973,
+      0.10243918946004313,
+      6.4,
+      0.39756081053995684
+    ],
+    "svg": "86e608173869653c.svg"
+  },
+  {
+    "scene": "05-02",
+    "step": 2,
+    "equation": "Q_t^\\pi(y,a)=\\Pr_\\xi(\\tau\\le200\\mid y,\\ a\\text{ then }\\pi)",
+    "bounds": [
+      0.3277857187499995,
+      -0.038712743750000056,
+      6.27221428125,
+      0.5387127437500001
+    ],
+    "svg": "5dd61abc7e5158b7.svg"
+  },
+  {
+    "scene": "05-03",
+    "step": 0,
+    "equation": "S=\\{\\text{hit during prefix}\\}\\cup\\{\\text{no prefix hit, later hit}\\}",
+    "bounds": [
+      0.19999999999999973,
+      0.10766228190235594,
+      6.4,
+      0.39233771809764406
+    ],
+    "svg": "7c2940f4010a288f.svg"
+  },
+  {
+    "scene": "05-03",
+    "step": 1,
+    "equation": "Q_t^\\pi(y,a)=\\mathbb E[I+(1-I)V_{t+|a|}^\\pi(Y^{\\prime})\\mid y,a]",
+    "bounds": [
+      0.19999999999999973,
+      0.027172079848766018,
+      6.4,
+      0.472827920151234
+    ],
+    "svg": "9e6e44986a437cbd.svg"
+  },
+  {
+    "scene": "05-03",
+    "step": 2,
+    "equation": "I=1\\Rightarrow Q=1;\\qquad I=0\\Rightarrow Q=V^\\pi(Y^{\\prime})",
+    "bounds": [
+      0.19999999999999973,
+      0.06926381155964112,
+      6.4,
+      0.4307361884403589
+    ],
+    "svg": "e393a44ed52586d3.svg"
+  },
+  {
+    "scene": "05-04",
+    "step": 0,
+    "equation": "P(a)=2<P(b)=3,\\qquad Q^U(a)=0.2<Q^U(b)=0.8",
+    "bounds": [
+      0.19999999999999973,
+      0.09901158290471254,
+      6.4,
+      0.40098841709528743
+    ],
+    "svg": "262fa6cfa58770e2.svg"
+  },
+  {
+    "scene": "05-04",
+    "step": 1,
+    "equation": "R_y^U(a)=\\max_{c\\in C_y}Q^U(y,c)-Q^U(y,a)=0.8-0.2=0.6",
+    "bounds": [
+      0.19999999999999973,
+      0.009249584428780266,
+      6.4,
+      0.49075041557121973
+    ],
+    "svg": "ed34f22dcbea3a17.svg"
+  },
+  {
+    "scene": "05-04",
+    "step": 2,
+    "equation": "Q^U(y,a),\\quad Q^G(y,a),\\quad\\sup_\\pi Q^\\pi(y,a)\\quad\\text{distinct questions; values may coincide}",
+    "bounds": [
+      0.19999999999999973,
+      -0.9242338646424031,
+      6.4,
+      1.424233864642403
+    ],
+    "svg": "af47585d33b7f128.svg"
+  },
+  {
+    "scene": "05-05",
+    "step": 0,
+    "equation": "a\\sim b\\quad\\Longleftrightarrow\\quad\\text{effective native commands agree}",
+    "bounds": [
+      0.6784068374999994,
+      -0.47851805000000003,
+      5.921593162500001,
+      0.97851805
+    ],
+    "svg": "394694d991cecdee.svg"
+  },
+  {
+    "scene": "05-05",
+    "step": 1,
+    "equation": "X_{i,\\xi}(a)-X_{i,\\xi}(a)=0",
+    "bounds": [
+      1.5861883687499998,
+      0.055205762500000005,
+      5.01381163125,
+      0.4447942375
+    ],
+    "svg": "2cb9c32645bdcd39.svg"
+  },
+  {
+    "scene": "06-01",
+    "step": 0,
+    "equation": "24\\text{ scheduled sources}-4\\text{ already successful}=20\\text{ active contexts}",
+    "bounds": [
+      0.19999999999999973,
+      0.14880436719734236,
+      6.4,
+      0.35119563280265764
+    ],
+    "svg": "f27ddd138211e3ac.svg"
+  },
+  {
+    "scene": "06-01",
+    "step": 1,
+    "equation": "\\text{context distribution: U, seed 442, action 50}",
+    "bounds": [
+      0.19999999999999973,
+      0.10503262953205136,
+      6.4,
+      0.3949673704679486
+    ],
+    "svg": "9f28517ce2240ba1.svg"
+  },
+  {
+    "scene": "06-02",
+    "step": 0,
+    "equation": "8\\text{ U plans}+8\\text{ G plans}\\longrightarrow\\{U,G,E,J\\}",
+    "bounds": [
+      0.19999999999999973,
+      0.06716745568132435,
+      6.4,
+      0.4328325443186757
+    ],
+    "svg": "58443905a646b91c.svg"
+  },
+  {
+    "scene": "06-02",
+    "step": 1,
+    "equation": "P:\\text{model access};\\qquad E,J:\\text{privileged replay}",
+    "bounds": [
+      0.19999999999999973,
+      0.10745821390712793,
+      6.4,
+      0.39254178609287205
+    ],
+    "svg": "7ece175a51de6309.svg"
+  },
+  {
+    "scene": "06-03",
+    "step": 0,
+    "equation": "\\widehat Q_i(a)=\\frac1{16}\\sum_{s=9000}^{9015}X_{i,s}(a)",
+    "bounds": [
+      1.2720868312500002,
+      -0.29108103124999996,
+      5.327913168749999,
+      0.79108103125
+    ],
+    "svg": "b0ace919938d097a.svg"
+  },
+  {
+    "scene": "06-03",
+    "step": 1,
+    "equation": "b_i=\\arg\\max_a\\widehat Q_i(a),\\qquad\\text{ties: U, G, E, J}",
+    "bounds": [
+      0.19999999999999973,
+      -0.03797932612236321,
+      6.4,
+      0.5379793261223632
+    ],
+    "svg": "355416a5507bc8fe.svg"
+  },
+  {
+    "scene": "06-03",
+    "step": 2,
+    "equation": "\\widehat\\Delta_i=\\frac1{16}\\sum_{s=10000}^{10015}[X_{i,s}(b_i)-X_{i,s}(u_i)]",
+    "bounds": [
+      0.44601258749999984,
+      -0.29108103124999996,
+      6.153987412499999,
+      0.79108103125
+    ],
+    "svg": "2044a618f545aac2.svg"
+  },
+  {
+    "scene": "06-04",
+    "step": 0,
+    "equation": "\\widehat\\Delta=\\frac1{20}\\sum_{i=1}^{20}\\widehat\\Delta_i",
+    "bounds": [
+      2.1388973999999994,
+      -0.2920303249999999,
+      4.4611026,
+      0.7920303249999999
+    ],
+    "svg": "1058967ac7a9bca2.svg"
+  },
+  {
+    "scene": "06-04",
+    "step": 1,
+    "equation": "20\\times16=320\\text{ comparisons}\\quad\\neq\\quad320\\text{ independent sources}",
+    "bounds": [
+      1.12347256875,
+      -0.47160646249999993,
+      5.47652743125,
+      0.9716064624999999
+    ],
+    "svg": "ad6a97d7771f8dee.svg"
+  },
+  {
+    "scene": "07-01",
+    "step": 0,
+    "equation": "p_a=p_b=1/2,\\qquad\\widehat Q_a=X_a,\\quad\\widehat Q_b=X_b",
+    "bounds": [
+      0.19999999999999973,
+      0.03018264350381597,
+      6.4,
+      0.46981735649618406
+    ],
+    "svg": "68be865f3a2d884a.svg"
+  },
+  {
+    "scene": "07-01",
+    "step": 1,
+    "equation": "\\Pr(\\max(X_a,X_b)=0)=\\Pr(X_a=0,X_b=0)=1/4",
+    "bounds": [
+      0.19999999999999973,
+      0.10854547896520506,
+      6.4,
+      0.39145452103479494
+    ],
+    "svg": "64224ff3cf970e99.svg"
+  },
+  {
+    "scene": "07-01",
+    "step": 2,
+    "equation": "\\mathbb E[\\max(X_a,X_b)]=3/4>1/2=\\max(p_a,p_b)",
+    "bounds": [
+      0.19999999999999973,
+      0.08430484086918749,
+      6.4,
+      0.4156951591308125
+    ],
+    "svg": "1af0c2ccabe00ec6.svg"
+  },
+  {
+    "scene": "07-02",
+    "step": 0,
+    "equation": "\\max_j\\widehat Q_j\\ge\\widehat Q_a\\qquad\\text{for every fixed }a",
+    "bounds": [
+      -2.78373045,
+      -0.18052966875,
+      2.78373045,
+      0.48052966875
+    ],
+    "svg": "f6ecaa43716f9029.svg"
+  },
+  {
+    "scene": "07-02",
+    "step": 1,
+    "equation": "\\mathbb E[\\max_j\\widehat Q_j]\\ge\\mathbb E[\\widehat Q_a]",
+    "bounds": [
+      -1.5240984,
+      -0.18052966875,
+      1.5240984,
+      0.48052966875
+    ],
+    "svg": "24ca6ba11c2575b4.svg"
+  },
+  {
+    "scene": "07-02",
+    "step": 2,
+    "equation": "\\mathbb E[\\max_j\\widehat Q_j]\\ge\\max_a\\mathbb E[\\widehat Q_a]=\\max_a Q_a",
+    "bounds": [
+      -2.7752658562500003,
+      -0.18052966875,
+      2.7752658562500003,
+      0.48052966875
+    ],
+    "svg": "b2beb33b7d1aad20.svg"
+  },
+  {
+    "scene": "07-03",
+    "step": 0,
+    "equation": "K\\sim\\operatorname{Binomial}(n,p),\\qquad\\Pr(K=0)=(1-p)^n",
+    "bounds": [
+      0.19999999999999973,
+      0.09742563339511875,
+      6.4,
+      0.4025743666048812
+    ],
+    "svg": "a302cda50af33a67.svg"
+  },
+  {
+    "scene": "07-03",
+    "step": 1,
+    "equation": "(1-p_U)^{16}=0.025\\quad\\Rightarrow\\quad p_U=1-0.025^{1/16}",
+    "bounds": [
+      0.19999999999999973,
+      0.06270055335284064,
+      6.4,
+      0.43729944664715936
+    ],
+    "svg": "5934e079a2718e79.svg"
+  },
+  {
+    "scene": "07-03",
+    "step": 2,
+    "equation": "0/16:\\quad[0,0.2059]\\text{ approximately}",
+    "bounds": [
+      0.565540987499999,
+      0.06320049999999999,
+      6.034459012500001,
+      0.4367995
+    ],
+    "svg": "a09f4ea72d35ab40.svg"
+  },
+  {
+    "scene": "07-04",
+    "step": 0,
+    "equation": "L_a\\le Q_a\\le U_a,\\qquad L_u\\le Q_u\\le U_u",
+    "bounds": [
+      -2.798820525,
+      -0.017932743750000035,
+      2.798820525,
+      0.31793274375
+    ],
+    "svg": "5423e88b8dfe2456.svg"
+  },
+  {
+    "scene": "07-04",
+    "step": 1,
+    "equation": "L_a-U_u\\le Q_a-Q_u\\le U_a-L_u",
+    "bounds": [
+      -2.5289985562500004,
+      -0.017932743750000035,
+      2.5289985562500004,
+      0.31793274375
+    ],
+    "svg": "ae7907e870692584.svg"
+  },
+  {
+    "scene": "07-04",
+    "step": 2,
+    "equation": "[L_a,U_a]=[0.4,0.8],\\ [L_u,U_u]=[0.2,0.5]\\Rightarrow Q_a-Q_u\\in[-0.1,0.6]",
+    "bounds": [
+      -5.22656945625,
+      -0.03679950000000001,
+      5.22656945625,
+      0.33679950000000003
+    ],
+    "svg": "488f08fc2f2f7f57.svg"
+  },
+  {
+    "scene": "07-05",
+    "step": 0,
+    "equation": "R(u)\\in\\left[\\max\\{0,\\max_{a\\ne u}(L_a-U_u)\\},\\ \\max\\{0,\\max_{a\\ne u}(U_a-L_u)\\}\\right]",
+    "bounds": [
+      -4.66142889375,
+      -0.2981320125000001,
+      4.66142889375,
+      0.5981320125
+    ],
+    "svg": "4f436d8642e14c12.svg"
+  },
+  {
+    "scene": "07-05",
+    "step": 1,
+    "equation": "\\eta=\\frac{0.05}{2\\times20}=0.00125",
+    "bounds": [
+      -1.74826779375,
+      -0.2330244,
+      1.74826779375,
+      0.5330244
+    ],
+    "svg": "c67ad0b57e590e92.svg"
+  },
+  {
+    "scene": "07-05",
+    "step": 2,
+    "equation": "\\Delta\\in\\left[\\frac1N\\sum_i\\ell_i,\\ \\frac1N\\sum_i u_i\\right]",
+    "bounds": [
+      -2.0906935687499995,
+      -0.4102117125,
+      2.0906935687499995,
+      0.7102117125
+    ],
+    "svg": "6c766f5582435a60.svg"
+  },
+  {
+    "scene": "07-06",
+    "step": 0,
+    "equation": "|q(a)-Q(a)|\\le\\epsilon\\ \\forall a,\\quad a^*\\in\\arg\\max Q,\\quad b\\in\\arg\\max q",
+    "bounds": [
+      -1.6632751875,
+      -0.588978825,
+      1.6632751875,
+      0.888978825
+    ],
+    "svg": "cef11557771f0274.svg"
+  },
+  {
+    "scene": "07-06",
+    "step": 1,
+    "equation": "Q(a^*)-Q(b)=[Q(a^*)-q(a^*)]+[q(a^*)-q(b)]+[q(b)-Q(b)]",
+    "bounds": [
+      -5.071429443750001,
+      -0.03679950000000001,
+      5.071429443750001,
+      0.33679950000000003
+    ],
+    "svg": "7cbfd60f69117491.svg"
+  },
+  {
+    "scene": "07-06",
+    "step": 2,
+    "equation": "Q(a^*)-Q(b)\\le\\epsilon+0+\\epsilon=2\\epsilon",
+    "bounds": [
+      -2.4332969812500003,
+      -0.03679950000000001,
+      2.4332969812500003,
+      0.33679950000000003
+    ],
+    "svg": "e47943c09401ec9f.svg"
+  },
+  {
+    "scene": "08-01",
+    "step": 0,
+    "equation": "20\\text{ active contexts},\\quad69\\text{ distinct nominated prefixes}",
+    "bounds": [
+      0.19999999999999973,
+      0.1256252041985152,
+      6.4,
+      0.3743747958014848
+    ],
+    "svg": "a31ff4df391fcf1f.svg"
+  },
+  {
+    "scene": "08-01",
+    "step": 1,
+    "equation": "16\\text{ unchanged choices}+4\\text{ changed choices}",
+    "bounds": [
+      0.19999999999999973,
+      0.09641190631838542,
+      6.4,
+      0.4035880936816146
+    ],
+    "svg": "804d5ba77bc63e38.svg"
+  },
+  {
+    "scene": "08-02",
+    "step": 0,
+    "equation": "10422:\\quad11/16-1/16=10/16=0.625",
+    "bounds": [
+      0.19999999999999973,
+      0.07142859269795893,
+      6.4,
+      0.4285714073020411
+    ],
+    "svg": "7215fd8b1ebc4407.svg"
+  },
+  {
+    "scene": "08-02",
+    "step": 1,
+    "equation": "12224:+7/16,\\qquad12529:-1/16,\\qquad13660:+5/16",
+    "bounds": [
+      0.19999999999999973,
+      0.1157441519665598,
+      6.4,
+      0.3842558480334402
+    ],
+    "svg": "ecf8f1fb97e80bde.svg"
+  },
+  {
+    "scene": "08-02",
+    "step": 2,
+    "equation": "\\widehat\\Delta=\\frac{10+7-1+5}{16\\times20}=\\frac{21}{320}=0.065625",
+    "bounds": [
+      0.19999999999999973,
+      -0.13340427973963548,
+      6.4,
+      0.6334042797396355
+    ],
+    "svg": "c48728340db1c03d.svg"
+  },
+  {
+    "scene": "08-03",
+    "step": 0,
+    "equation": "100(55-34)/320\\approx6.56\\text{ percentage points}",
+    "bounds": [
+      0.19999999999999973,
+      0.08239649170675548,
+      6.4,
+      0.41760350829324455
+    ],
+    "svg": "09cfbab9c1d8b32b.svg"
+  },
+  {
+    "scene": "08-03",
+    "step": 1,
+    "equation": "\\text{conservative }95\\%\\text{ interval}=[-6.26,+14.36]\\text{ points}",
+    "bounds": [
+      0.19999999999999973,
+      0.10893727178270232,
+      6.4,
+      0.3910627282172977
+    ],
+    "svg": "353f997d1ec437f7.svg"
+  },
+  {
+    "scene": "08-03",
+    "step": 2,
+    "equation": "100\\times21/(16\\times24)\\approx5.47\\text{ percentage points}",
+    "bounds": [
+      0.19999999999999973,
+      0.0886949498480809,
+      6.4,
+      0.4113050501519191
+    ],
+    "svg": "397a450784f14d70.svg"
+  },
+  {
+    "scene": "08-04",
+    "step": 0,
+    "equation": "55=32\\text{ prefix hits}+23\\text{ later hits}",
+    "bounds": [
+      0.58849940625,
+      0.08206725624999997,
+      6.01150059375,
+      0.41793274375
+    ],
+    "svg": "af57f2236445f54d.svg"
+  },
+  {
+    "scene": "08-04",
+    "step": 1,
+    "equation": "13660:\\text{ chosen prefix already succeeds};\\quad10422,12224:\\text{suffix needed}",
+    "bounds": [
+      0.19999999999999973,
+      -0.18755650763492215,
+      6.4,
+      0.6875565076349222
+    ],
+    "svg": "2cc9f2f49920f54d.svg"
+  },
+  {
+    "scene": "08-04",
+    "step": 2,
+    "equation": "\\text{conditioning on no prefix hit changes the compared groups}",
+    "bounds": [
+      0.1999999999999993,
+      0.13999852725321077,
+      6.4,
+      0.36000147274678923
+    ],
+    "svg": "7f50ceeaf3ffe704.svg"
+  },
+  {
+    "scene": "08-05",
+    "step": 0,
+    "equation": "U:48/240=20.0\\%,\\qquad G:77/240\\approx32.1\\%",
+    "bounds": [
+      0.19999999999999973,
+      0.09064736534427859,
+      6.4,
+      0.4093526346557214
+    ],
+    "svg": "c37b4055d5346137.svg"
+  },
+  {
+    "scene": "08-05",
+    "step": 1,
+    "equation": "100(77-48)/240\\approx12.08\\text{ points};\\quad95\\%\\text{ source interval }[5.83,18.33]",
+    "bounds": [
+      0.6432092812499999,
+      -0.21699875000000002,
+      5.95679071875,
+      0.71699875
+    ],
+    "svg": "050a54949979ac80.svg"
+  },
+  {
+    "scene": "08-05",
+    "step": 2,
+    "equation": "120\\text{ source pairs}\\quad\\text{do not enlarge the }20\\text{-context cohort}",
+    "bounds": [
+      0.3271413000000001,
+      -0.19364881249999988,
+      6.2728587,
+      0.6936488124999999
+    ],
+    "svg": "810f2b17c4e52101.svg"
+  },
+  {
+    "scene": "09-01",
+    "step": 0,
+    "equation": "E\\text{ repeated}:3/16,\\quad J\\text{ repeated}:4/16,\\quad U\\text{ matched}:4/16",
+    "bounds": [
+      1.82796795,
+      -0.49719800000000003,
+      4.77203205,
+      0.997198
+    ],
+    "svg": "ae90c595c282b04a.svg"
+  },
+  {
+    "scene": "09-01",
+    "step": 1,
+    "equation": "\\text{prediction error}\\quad\\text{readout error}\\quad\\text{search limitation}\\quad\\text{suffix limitation}",
+    "bounds": [
+      1.9437696749999995,
+      -0.7222913937499998,
+      4.656230325,
+      1.22229139375
+    ],
+    "svg": "967b5c44df6bbc52.svg"
+  },
+  {
+    "scene": "09-02",
+    "step": 0,
+    "equation": "H25,\\ K5:\\quad9/16\\text{ full-budget hits},\\quad5/16\\text{ capped hits}",
+    "bounds": [
+      1.5824989312500002,
+      -0.4846824312500001,
+      5.01750106875,
+      0.9846824312500001
+    ],
+    "svg": "11bd29b78166858d.svg"
+  },
+  {
+    "scene": "09-02",
+    "step": 1,
+    "equation": "H50:8/16;\\quad H75:4/16;\\quad H75\\text{ transition-budgeted}:9/16",
+    "bounds": [
+      0.19999999999999973,
+      0.13050088896957773,
+      6.4,
+      0.36949911103042227
+    ],
+    "svg": "01a2d0caf33419d1.svg"
+  },
+  {
+    "scene": "09-02",
+    "step": 2,
+    "equation": "\\text{sequences}\\times\\text{model steps}\\quad\\text{versus}\\quad\\text{physics actions and CPU}",
+    "bounds": [
+      1.2666409500000002,
+      -0.4783312437499999,
+      5.333359049999999,
+      0.9783312437499999
+    ],
+    "svg": "b4e601c50590e34a.svg"
+  },
+  {
+    "scene": "09-03",
+    "step": 0,
+    "equation": "\\exists\\text{ successful privileged rollout}\\Rightarrow\\text{simulator recovery is possible}",
+    "bounds": [
+      0.19999999999999973,
+      0.14613691559264172,
+      6.4,
+      0.35386308440735825
+    ],
+    "svg": "e13db336c875ae80.svg"
+  },
+  {
+    "scene": "09-03",
+    "step": 1,
+    "equation": "\\text{finite failures}\\ \\not\\Rightarrow\\ \\text{physical impossibility}",
+    "bounds": [
+      0.19999999999999973,
+      0.08256864209405482,
+      6.4,
+      0.4174313579059452
+    ],
+    "svg": "f79fa139d600732e.svg"
+  },
+  {
+    "scene": "09-03",
+    "step": 2,
+    "equation": "\\text{new robot transfer, unseen tasks, deployable value estimation: untested}",
+    "bounds": [
+      0.1999999999999993,
+      0.159753926222414,
+      6.4,
+      0.340246073777586
+    ],
+    "svg": "72ce73f4b2286e10.svg"
+  },
+  {
+    "scene": "09-04",
+    "step": 0,
+    "equation": "1656\\text{ primary job receipts}\\quad\\neq\\quad1656\\text{ independent sources}",
+    "bounds": [
+      1.2345309000000002,
+      -0.47627644999999996,
+      5.365469099999999,
+      0.97627645
+    ],
+    "svg": "8729598f1b874474.svg"
+  },
+  {
+    "scene": "09-04",
+    "step": 1,
+    "equation": "80\\to32\\text{ primary FN/FE repetitions}",
+    "bounds": [
+      0.3410480250000001,
+      0.06320049999999999,
+      6.258951975,
+      0.4367995
+    ],
+    "svg": "173ba44a70cb118c.svg"
+  },
+  {
+    "scene": "09-04",
+    "step": 2,
+    "equation": "\\text{historical Mac series}\\quad\\vert\\quad\\text{T4 production series}",
+    "bounds": [
+      1.6340343187500002,
+      -0.47627644999999996,
+      4.965965681249999,
+      0.97627645
+    ],
+    "svg": "dfd39db109818a5b.svg"
+  },
+  {
+    "scene": "10-01",
+    "step": 0,
+    "equation": "z=Lx,\\qquad x^+=Ax+Bu",
+    "bounds": [
+      1.06586829375,
+      0.05587941250000003,
+      5.534131706249999,
+      0.44412058749999994
+    ],
+    "svg": "a724f60713dd7c06.svg"
+  },
+  {
+    "scene": "10-01",
+    "step": 1,
+    "equation": "z^+=Lx^+=LAx+LBu",
+    "bounds": [
+      1.2509803687499996,
+      0.07642736874999997,
+      5.34901963125,
+      0.42357263125
+    ],
+    "svg": "bca87135b6c78541.svg"
+  },
+  {
+    "scene": "10-01",
+    "step": 2,
+    "equation": "LA=A_zL\\quad\\Rightarrow\\quad z^+=A_z z+(LB)u",
+    "bounds": [
+      0.23087758124999969,
+      0.045231850000000046,
+      6.36912241875,
+      0.4547681499999999
+    ],
+    "svg": "d93345676dd36b0b.svg"
+  },
+  {
+    "scene": "10-02",
+    "step": 0,
+    "equation": "L=\\begin{bmatrix}1&0\\end{bmatrix},\\quad A=\\begin{bmatrix}1&1\\\\0&1\\end{bmatrix}",
+    "bounds": [
+      -0.9672259312499996,
+      -0.59888075625,
+      0.9672259312499996,
+      0.8988807562500001
+    ],
+    "svg": "ccd04f1a451e51f5.svg"
+  },
+  {
+    "scene": "10-02",
+    "step": 1,
+    "equation": "x=\\begin{bmatrix}0\\\\1\\end{bmatrix},\\quad\\widetilde x=\\begin{bmatrix}0\\\\-1\\end{bmatrix}:\\quad Lx=L\\widetilde x=0",
+    "bounds": [
+      -1.0445482687500003,
+      -1.0571066437500003,
+      1.0445482687500003,
+      1.3571066437500001
+    ],
+    "svg": "b768462af09c3906.svg"
+  },
+  {
+    "scene": "10-02",
+    "step": 2,
+    "equation": "LAx=1,\\qquad LA\\widetilde x=-1",
+    "bounds": [
+      -2.0123995499999996,
+      -0.020921549999999983,
+      2.0123995499999996,
+      0.32092155
+    ],
+    "svg": "59fea10377f6dbf4.svg"
+  },
+  {
+    "scene": "10-03",
+    "step": 0,
+    "equation": "\\text{dynamics closure}+\\text{objective}+\\text{constraints}+\\text{information access}",
+    "bounds": [
+      0.19999999999999973,
+      0.1483461171618776,
+      6.4,
+      0.3516538828381224
+    ],
+    "svg": "d1010cf133816dc8.svg"
+  },
+  {
+    "scene": "10-03",
+    "step": 1,
+    "equation": "x^+=Ax+bu,\\ u\\ne0\\quad\\Rightarrow\\quad b=(x^+-Ax)/u",
+    "bounds": [
+      0.19999999999999973,
+      0.08166126071675814,
+      6.4,
+      0.41833873928324183
+    ],
+    "svg": "4a16382c18ed1066.svg"
+  },
+  {
+    "scene": "10-03",
+    "step": 2,
+    "equation": "\\text{robust deployment regret}\\quad\\neq\\quad\\text{demonstrated acquisition difficulty}",
+    "bounds": [
+      0.47950655625000005,
+      -0.4783312437499999,
+      6.12049344375,
+      0.9783312437499999
+    ],
+    "svg": "c3e7f018d9956efe.svg"
+  },
+  {
+    "scene": "10-04",
+    "step": 0,
+    "equation": "\\text{state}\\to\\text{representation}\\to\\text{prediction}\\to\\text{score}\\to\\text{action}\\to\\text{continuation}",
+    "bounds": [
+      0.19999999999999973,
+      0.1604029244216283,
+      6.4,
+      0.3395970755783717
+    ],
+    "svg": "0aeb967c27abf6e4.svg"
+  },
+  {
+    "scene": "10-04",
+    "step": 1,
+    "equation": "\\text{useful local alternatives};\\qquad\\text{uncertain average selector benefit}",
+    "bounds": [
+      0.5846540062500005,
+      -0.2003735937499999,
+      6.01534599375,
+      0.70037359375
+    ],
+    "svg": "78b5ee84c1b0112b.svg"
+  },
+  {
+    "scene": "10-04",
+    "step": 2,
+    "equation": "\\boxed{\\text{Evaluate what remains possible after the action.}}",
+    "bounds": [
+      0.19999999999999973,
+      0.027463195005125035,
+      6.4,
+      0.47253680499487494
+    ],
+    "svg": "78f46b9982810afb.svg"
+  }
+]

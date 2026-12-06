@@ -1,0 +1,12 @@
+{
+  "source_commit": "f15020048f5c7cea8de3d09df001a6875c7d7e4f",
+  "source_files": 614,
+  "source_bytes": 3795892,
+  "downloaded_blobs": 40,
+  "local_historical_text_blobs": 1641,
+  "high_confidence_findings": [],
+  "limits": [
+    "Remote results/ numeric/binary archive; screened source files and local historical objects separately.",
+    "Pattern screening is not a guarantee that no sensitive information exists. GitHub Actions logs and binaries were not content-scanned."
+  ]
+}

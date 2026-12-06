@@ -1,0 +1,275 @@
+1
+00:00:00,500 --> 00:00:05,225
+To compare two actions fairly, freeze the decision context.
+
+2
+00:00:05,425 --> 00:00:10,271
+It includes the simulator state x, the executed observation
+
+3
+00:00:10,271 --> 00:00:14,625
+and action history h, the goal g, and elapsed time t.
+
+4
+00:00:14,825 --> 00:00:19,075
+The deployed controller sees only its permitted inputs.
+
+5
+00:00:19,275 --> 00:00:22,724
+The evaluator uses the full state and replay
+
+6
+00:00:22,724 --> 00:00:26,800
+history to restore the same physical counterfactual.
+
+7
+00:00:27,600 --> 00:00:31,629
+A pose with one hundred fifty actions left and the same
+
+8
+00:00:31,629 --> 00:00:35,950
+pose with ten actions left are different decision problems.
+
+9
+00:00:36,150 --> 00:00:40,227
+Similarly, two histories that look identical in the final
+
+10
+00:00:40,227 --> 00:00:44,375
+image may give a history-dependent model different inputs.
+
+11
+00:00:44,575 --> 00:00:48,030
+A faithful comparison must not reset only the
+
+12
+00:00:48,030 --> 00:00:52,100
+visible pose and silently discard those distinctions.
+
+13
+00:00:54,400 --> 00:01:01,575
+For a fixed context and fixed executable prefix, the restored simulator is deterministic.
+
+14
+00:01:01,775 --> 00:01:05,478
+The remaining source of randomness is the planner’s
+
+15
+00:01:05,478 --> 00:01:08,600
+subsequent search draws, represented by xi.
+
+16
+00:01:08,800 --> 00:01:12,559
+Let X equal one if the task first reaches native
+
+17
+00:01:12,559 --> 00:01:16,475
+success by action two hundred, and zero otherwise.
+
+18
+00:01:17,275 --> 00:01:20,550
+An indicator takes only zero or one.
+
+19
+00:01:20,750 --> 00:01:24,558
+Its expectation is one times the probability
+
+20
+00:01:24,558 --> 00:01:28,625
+of one plus zero times the probability of zero.
+
+21
+00:01:28,825 --> 00:01:33,275
+Therefore its mean is exactly a success probability.
+
+22
+00:01:33,475 --> 00:01:37,649
+This elementary identity is why counting successful
+
+23
+00:01:37,649 --> 00:01:42,150
+continuation runs estimates the quantity we care about.
+
+24
+00:01:42,950 --> 00:01:47,962
+Q is the chance of success after executing prefix a from context
+
+25
+00:01:47,962 --> 00:01:52,425
+y and then following the particular replanning policy pi.
+
+26
+00:01:52,625 --> 00:01:55,200
+The superscript pi matters.
+
+27
+00:01:55,400 --> 00:02:01,350
+A more capable continuation controller could change the value of the same prefix.
+
+28
+00:02:01,550 --> 00:02:07,500
+This is not a universal measure of whether a state is physically recoverable.
+
+29
+00:02:09,800 --> 00:02:13,375
+There are two disjoint ways to complete the task.
+
+30
+00:02:13,575 --> 00:02:16,782
+The fixed prefix can already hit the goal, or
+
+31
+00:02:16,782 --> 00:02:20,275
+the task can remain active and be finished later.
+
+32
+00:02:20,475 --> 00:02:26,450
+Because those events cannot both be the first-hit category, their probabilities add.
+
+33
+00:02:26,650 --> 00:02:30,275
+Let I be the indicator of a prefix hit.
+
+34
+00:02:31,075 --> 00:02:35,825
+On a prefix hit, I is one and the expression equals one.
+
+35
+00:02:36,025 --> 00:02:40,721
+Without a prefix hit, I is zero and the expression equals the
+
+36
+00:02:40,721 --> 00:02:45,725
+remaining success value at the reached augmented context Y prime.
+
+37
+00:02:45,925 --> 00:02:50,075
+Conditional expectation averages these two cases.
+
+38
+00:02:50,275 --> 00:02:56,325
+The context must retain everything needed by the future controller and deadline.
+
+39
+00:02:57,125 --> 00:03:00,427
+For the fixed deterministic prefix used here,
+
+40
+00:03:00,427 --> 00:03:03,875
+the immediate hit is fixed across suffix seeds.
+
+41
+00:03:04,075 --> 00:03:09,500
+If that prefix succeeds, all suffix trials are already successes.
+
+42
+00:03:09,700 --> 00:03:15,875
+Otherwise they estimate how the continuation controller performs from the reached context.
+
+43
+00:03:16,075 --> 00:03:20,515
+A broader stochastic model would retain the full expectation,
+
+44
+00:03:20,515 --> 00:03:24,300
+but this experiment does not assume random friction.
+
+45
+00:03:26,600 --> 00:03:29,900
+Imagine two illustrative prefixes.
+
+46
+00:03:30,100 --> 00:03:34,625
+The terminal score prefers a because two is smaller than three.
+
+47
+00:03:34,825 --> 00:03:37,987
+Yet U completes only twenty percent of its
+
+48
+00:03:37,987 --> 00:03:41,675
+continuations after a and eighty percent after b.
+
+49
+00:03:41,875 --> 00:03:45,875
+These invented numbers show a ranking reversal.
+
+50
+00:03:46,075 --> 00:03:49,750
+They are not an extra result from the simulator.
+
+51
+00:03:50,550 --> 00:03:55,034
+Finite-pool regret is the best continuation value among
+
+52
+00:03:55,034 --> 00:03:59,600
+the eligible prefixes minus the baseline prefix’s value.
+
+53
+00:03:59,800 --> 00:04:03,525
+In this example it is sixty percentage points.
+
+54
+00:04:03,725 --> 00:04:08,525
+It is nonnegative because the baseline itself belongs to the set.
+
+55
+00:04:08,725 --> 00:04:14,225
+It says nothing about unsearched actions or a different suffix controller.
+
+56
+00:04:15,025 --> 00:04:19,100
+Changing the subsequent policy changes the question.
+
+57
+00:04:19,300 --> 00:04:24,173
+U’s continuation probability, G’s continuation probability, and
+
+58
+00:04:24,173 --> 00:04:29,200
+the best value achievable by any controller are separate objects.
+
+59
+00:04:29,400 --> 00:04:34,725
+One successful privileged rollout establishes a recovery witness.
+
+60
+00:04:34,925 --> 00:04:40,150
+A few failed policies cannot prove that recovery is impossible.
+
+61
+00:04:42,467 --> 00:04:47,317
+U, G, E and J are labels for ways of selecting a plan.
+
+62
+00:04:47,517 --> 00:04:53,492
+Two labels may identify exactly the same executable command sequence.
+
+63
+00:04:53,692 --> 00:04:59,117
+The study deduplicates these sequences after the action transformation.
+
+64
+00:04:59,317 --> 00:05:04,992
+Similar predictions alone do not make two physical prefixes identical.
+
+65
+00:05:05,792 --> 00:05:10,543
+At the same restored context, identical commands followed by the
+
+66
+00:05:10,543 --> 00:05:15,592
+same controller and the same random stream give the same trajectory.
+
+67
+00:05:15,792 --> 00:05:19,092
+Their paired difference is exactly zero.
+
+68
+00:05:19,292 --> 00:05:24,917
+This does not mean the individual success probability is known exactly.
+
+69
+00:05:25,117 --> 00:05:30,217
+It means the intervention did not change anything in that comparison.

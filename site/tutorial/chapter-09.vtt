@@ -1,0 +1,172 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.564
+In the matched small control cohort, repeatedly selecting by actual
+
+00:00:05.564 --> 00:00:10.250
+encoded terminal cost produced three successes out of sixteen.
+
+00:00:10.450 --> 00:00:14.200
+Selecting by terminal physical margin produced four,
+
+00:00:14.200 --> 00:00:17.950
+the same aggregate count as the matched U reference.
+
+00:00:18.150 --> 00:00:24.775
+Exact information at an endpoint did not automatically improve these complete episodes.
+
+00:00:25.575 --> 00:00:32.300
+These observations help separate possible failure sources, but the interventions overlap.
+
+00:00:32.500 --> 00:00:36.475
+They do not uniquely identify a damaged encoder.
+
+00:00:36.675 --> 00:00:41.984
+An adequate representation with an unsuitable objective, insufficient
+
+00:00:41.984 --> 00:00:46.600
+search, or weak subsequent control can also produce failure.
+
+00:00:46.800 --> 00:00:49.986
+The control counts are descriptive, not a
+
+00:00:49.986 --> 00:00:53.950
+multiplicity-adjusted family of superiority claims.
+
+00:00:56.267 --> 00:01:01.019
+Replanning every five executed actions achieved nine hits out of
+
+00:01:01.019 --> 00:01:06.217
+sixteen under its full query budget, compared with four for matched U.
+
+00:01:06.417 --> 00:01:11.292
+But it averaged about three hundred thirty-five thousand sequence scores.
+
+00:01:11.492 --> 00:01:14.967
+Capping its budget reduced the count to five.
+
+00:01:15.167 --> 00:01:19.592
+More feedback changed both decisions and computation.
+
+00:01:20.392 --> 00:01:25.817
+The longer-horizon controls also did not improve monotonically.
+
+00:01:26.017 --> 00:01:31.174
+Fifty-action lookahead had eight hits, full-budget seventy-five had four,
+
+00:01:31.174 --> 00:01:35.767
+and the transition-budgeted seventy-five-action variant had nine.
+
+00:01:35.967 --> 00:01:40.192
+Different search coverage and query distributions matter.
+
+00:01:40.392 --> 00:01:46.067
+These small counts do not establish one generally optimal horizon.
+
+00:01:46.867 --> 00:01:51.542
+A longer imagined sequence costs more model transitions.
+
+00:01:51.742 --> 00:01:57.267
+A physical search costs simulator actions instead of only neural scoring.
+
+00:01:57.467 --> 00:02:02.717
+We must report actual work, memory and runtime alongside success.
+
+00:02:02.917 --> 00:02:08.242
+Calling a variant cheaper from one count alone would hide these distinctions.
+
+00:02:10.567 --> 00:02:14.666
+A successful exact-physics rollout gives a constructive
+
+00:02:14.666 --> 00:02:18.617
+witness that recovery was possible under its actions.
+
+00:02:18.817 --> 00:02:23.717
+FN optimizes minimum native margin through physical search.
+
+00:02:23.917 --> 00:02:29.267
+FE physically simulates candidates but scores their encoded endpoints.
+
+00:02:29.467 --> 00:02:35.792
+They use information and computation unavailable to the ordinary latent planner.
+
+00:02:36.592 --> 00:02:39.932
+A finite collection of failed continuations
+
+00:02:39.932 --> 00:02:43.817
+cannot rule out another action sequence or policy.
+
+00:02:44.017 --> 00:02:48.705
+In the reported cohorts, privileged physical search was orders
+
+00:02:48.705 --> 00:02:53.092
+of magnitude more expensive than an ordinary continuation.
+
+00:02:53.292 --> 00:02:56.675
+Sparse and uneven coverage also prevents a
+
+00:02:56.675 --> 00:03:00.542
+clean general ranking of all suffix controllers.
+
+00:03:01.342 --> 00:03:07.221
+The study is simulator-based, uses a frozen model and a narrow contact-task
+
+00:03:07.221 --> 00:03:12.317
+distribution, and has uncertified historical checkpoint exposure.
+
+00:03:12.517 --> 00:03:19.942
+No hardware transfer or broadly deployable continuation-value estimator was established.
+
+00:03:20.142 --> 00:03:24.842
+Those boundaries are part of an accurate research conclusion.
+
+00:03:27.167 --> 00:03:30.375
+The completed production record contains one
+
+00:03:30.375 --> 00:03:34.167
+thousand six hundred fifty-six primary job receipts.
+
+00:03:34.367 --> 00:03:39.817
+Some record absorption or ineligibility rather than a new trajectory.
+
+00:03:40.017 --> 00:03:43.641
+The scientific units remain the source contexts,
+
+00:03:43.641 --> 00:03:47.492
+prefixes and paired search streams defined earlier.
+
+00:03:47.692 --> 00:03:53.217
+A large job count is an accounting fact, not an effective sample size.
+
+00:03:54.017 --> 00:03:59.681
+A resource-driven amendment reduced the primary exact-physics repetitions after
+
+00:03:59.681 --> 00:04:05.417
+launch, preserving the selected sources and a predetermined seed-retention rule.
+
+00:04:05.617 --> 00:04:10.249
+Five completed excluded repetitions remain supplemental, one
+
+00:04:10.249 --> 00:04:15.267
+partial is archived, and forty-two exclusions were never started.
+
+00:04:15.467 --> 00:04:20.617
+The change reduces precision and remains visible in the evidence.
+
+00:04:21.417 --> 00:04:25.422
+Historical Mac runs and T4 production outcomes were
+
+00:04:25.422 --> 00:04:29.742
+kept separate after platform differences were observed.
+
+00:04:29.942 --> 00:04:33.617
+No pooled result erases that distinction.
+
+00:04:33.817 --> 00:04:39.142
+The original paper reports the scientific resource ledger and audit.
+
+00:04:39.342 --> 00:04:43.868
+Producing this tutorial only reads saved evidence and performs
+
+00:04:43.868 --> 00:04:48.467
+illustrative arithmetic; it does not restart those experiments.

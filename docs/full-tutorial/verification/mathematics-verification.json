@@ -1,0 +1,254 @@
+{
+  "source_commit": "f15020048f5c7cea8de3d09df001a6875c7d7e4f",
+  "checks": [
+    {
+      "name": "four-coordinate position discrepancy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wrapped 179 versus minus 179 degrees",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native example margin",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native boundary remains strict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task clocks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "latent norm versus square",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "graph attachment example",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native action dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "elite mean",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "elite squared deviations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sample standard deviation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM query scores and latent transitions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Bernoulli expectation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "prefix absorption decomposition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "illustrative finite-pool regret",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "identical paired differences",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "maximum selection optimism toy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "zero-hit exact interval formula",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "zero-hit endpoint rounding",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "difference interval",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "family error budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two-epsilon illustration",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "evaluation denominators",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "prefix and choice counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fresh total hits",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four source net differences",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "active-cohort effect",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scheduled-cohort effect",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "assessment effect agrees with locked summary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite-cohort interval independently inverted",
+      "passed": true,
+      "detail": [
+        -0.06262345028642055,
+        0.1436236561416024
+      ]
+    },
+    {
+      "name": "interval crosses zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "prefix versus suffix hits",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "broad reference counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "broad point effect",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "linear projection counterexample",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "code: unbiased elite standard deviation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "code: guided mean and unit spread",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "code: returned candidate retention",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "code: matching action transformations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "code: native joint strict threshold",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "code: NGC local radii and four attachments",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "files": [
+    {
+      "path": "production/source/iec.py",
+      "sha256": "9169e2d1c477ccf0431ff7381107f6a8359123dc696957669762548b404713b6"
+    },
+    {
+      "path": "source-materials/research/FinalStudy/methods.tex",
+      "sha256": "657c8e8a0f614882a7328a65423438666c127455d4fcb0a5c87ccdf2ab532c36"
+    },
+    {
+      "path": "source-materials/research/FinalStudy/paper.tex",
+      "sha256": "05d4e961942dc55451145f8ec389e1f8164080c651d687b31e0dbeecce12bf00"
+    },
+    {
+      "path": "source-materials/research/FinalStudy/contexts.csv",
+      "sha256": "15d98b1a2b32e0d2782fdd930fe46a768f812a7db9cb6481a7c8c50f35b670fb"
+    },
+    {
+      "path": "source-materials/research/FinalStudy/summary.json",
+      "sha256": "abbc19caf8fb217ca0acb092743a68dbe522c5f687a3dd07852439f53809a41e"
+    },
+    {
+      "path": "source-materials/research/FinalStudy/fresh_hit_timing.csv",
+      "sha256": "7732790edabf9a9a10035121937def0650f646208521cfd28ce68963b7b3c31f"
+    },
+    {
+      "path": "source-materials/scripts/continuation_study/engine.py",
+      "sha256": "fe63b7847d1c56c390d3de301f15605be1520423d3da214f9dbc79c738ae6582"
+    },
+    {
+      "path": "source-materials/scripts/dac1/pusht_runtime.py",
+      "sha256": "9714ad784f13fe0878faa82801a5400ee13be23401a760fbcdd2f13cefb2f789"
+    }
+  ],
+  "new_experiments": false,
+  "scope": "Tutorial arithmetic, locked table values and source contract checks; not a new experimental replication or novelty review."
+}

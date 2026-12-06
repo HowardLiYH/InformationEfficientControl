@@ -1,0 +1,119 @@
+{
+  "videos": [
+    {
+      "file": "full-tutorial.mp4",
+      "duration": 3044.887656,
+      "bytes": 122596095,
+      "sha256": "62ccc15cc2a5f1b7da56455916b7ed37acfb6fece389f37c117d7e4f66754c10",
+      "chapters": 10,
+      "captions": 617,
+      "decode": "all video and audio frames decoded without error"
+    },
+    {
+      "file": "chapter-01.mp4",
+      "duration": 177.254333,
+      "bytes": 7229131,
+      "sha256": "7ac075b685b6449aaf8d8219482df981c25a41a78bf84e55aabbd32c0d828f47",
+      "chapters": 1,
+      "captions": 35,
+      "decode": "all video and audio frames decoded without error"
+    },
+    {
+      "file": "chapter-02.mp4",
+      "duration": 314.721,
+      "bytes": 12424149,
+      "sha256": "03c1b4adb946b9d08fbfcbd235c07090b8d132895cebe5e6b4e7883a19e77d96",
+      "chapters": 1,
+      "captions": 63,
+      "decode": "all video and audio frames decoded without error"
+    },
+    {
+      "file": "chapter-03.mp4",
+      "duration": 307.321,
+      "bytes": 12313602,
+      "sha256": "37550498ed55e6da25554e7daf5966757cd8ad3baf290b3e99a7667dbb51e3fb",
+      "chapters": 1,
+      "captions": 63,
+      "decode": "all video and audio frames decoded without error"
+    },
+    {
+      "file": "chapter-04.mp4",
+      "duration": 329.554333,
+      "bytes": 13136539,
+      "sha256": "18b297af4971b350ef761d1f7bf82542d92748533212ccae3c11be51131408ce",
+      "chapters": 1,
+      "captions": 67,
+      "decode": "all video and audio frames decoded without error"
+    },
+    {
+      "file": "chapter-05.mp4",
+      "duration": 332.054333,
+      "bytes": 13444532,
+      "sha256": "3ae222dea338c7ca1f01958f3a0def84fa7b3afa51d1f5b2514ec27aba50a8b2",
+      "chapters": 1,
+      "captions": 69,
+      "decode": "all video and audio frames decoded without error"
+    },
+    {
+      "file": "chapter-06.mp4",
+      "duration": 219.954333,
+      "bytes": 9152416,
+      "sha256": "804cef2e240a45543240ac1f411e7d1b8ad04ba32c5b7abe26fc65f5b8220bdd",
+      "chapters": 1,
+      "captions": 44,
+      "decode": "all video and audio frames decoded without error"
+    },
+    {
+      "file": "chapter-07.mp4",
+      "duration": 417.587667,
+      "bytes": 15065331,
+      "sha256": "6465acea30ef170b0429cd716b861431d82cd50866a50e092b43a4e9b0a98546",
+      "chapters": 1,
+      "captions": 85,
+      "decode": "all video and audio frames decoded without error"
+    },
+    {
+      "file": "chapter-08.mp4",
+      "duration": 342.987667,
+      "bytes": 14267060,
+      "sha256": "baa1d2c6920c1b6890f35f601e6233665f7dc2f601861f0295edcd19098a9022",
+      "chapters": 1,
+      "captions": 74,
+      "decode": "all video and audio frames decoded without error"
+    },
+    {
+      "file": "chapter-09.mp4",
+      "duration": 290.321,
+      "bytes": 13046737,
+      "sha256": "ff0c73345827f8f4a50625929afef03cfdd8e38a370761039fd99417e2839514",
+      "chapters": 1,
+      "captions": 57,
+      "decode": "all video and audio frames decoded without error"
+    },
+    {
+      "file": "chapter-10.mp4",
+      "duration": 313.321,
+      "bytes": 12575965,
+      "sha256": "476ca4fc6ffe4bc45ab55224ba9e95e542fcf8b2b372e3626efd84e940993504",
+      "chapters": 1,
+      "captions": 60,
+      "decode": "all video and audio frames decoded without error"
+    }
+  ],
+  "complete_decode": true,
+  "actual_frames_exported": 101,
+  "manual_visual_review": "passed",
+  "scientific_experiments_run": false,
+  "visual_review_scope": "101 extracted final-video frames across all 46 scenes, including selected animation states; all 122 equation layouts and 617 caption bounds checked separately. No overlap found in reviewed frames. This is frame sampling, not manual inspection of every encoded frame.",
+  "refinement_verification": {
+    "changed_frames": [
+      "08-03-first.jpg",
+      "08-03-last.jpg",
+      "08-03-motion.jpg"
+    ],
+    "unchanged_reviewed_frames": 98,
+    "unchanged_frame_comparison": "byte-identical JPEG hashes",
+    "changed_frames_reviewed_at_full_size": true,
+    "unchanged_chapter_videos": 9
+  }
+}

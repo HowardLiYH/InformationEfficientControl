@@ -1,0 +1,139 @@
+1
+00:00:00,500 --> 00:00:03,827
+Welcome to Information Efficient Control, a
+
+2
+00:00:03,827 --> 00:00:07,850
+ground-up walkthrough of Yuhao Li’s completed study.
+
+3
+00:00:08,050 --> 00:00:11,750
+Imagine pushing a T-shaped block toward a target.
+
+4
+00:00:11,950 --> 00:00:17,475
+One push brings the block closer but leaves the pusher on an awkward side.
+
+5
+00:00:17,675 --> 00:00:23,075
+Another makes less immediate progress but allows a useful next contact.
+
+6
+00:00:23,275 --> 00:00:28,325
+Which action is better depends on what the controller can do afterward.
+
+7
+00:00:29,125 --> 00:00:33,830
+The main question is whether a planner’s score at the end of a short
+
+8
+00:00:33,830 --> 00:00:38,950
+imagined sequence agrees with the chance of completing the remaining task.
+
+9
+00:00:39,150 --> 00:00:44,075
+We will build every object carefully: the simulated task, the latent
+
+10
+00:00:44,075 --> 00:00:49,000
+model, the search, the continuation experiment, and the uncertainty.
+
+11
+00:00:49,200 --> 00:00:52,575
+The diagrams are explanatory schematics.
+
+12
+00:00:52,775 --> 00:00:57,350
+They are not newly generated robot or simulator trials.
+
+13
+00:00:59,667 --> 00:01:04,883
+The final research contribution is an empirical diagnosis using an
+
+14
+00:01:04,883 --> 00:01:09,942
+existing frozen world model and established planning components.
+
+15
+00:01:10,142 --> 00:01:15,917
+It is not a newly trained world model or a validated superior controller.
+
+16
+00:01:16,117 --> 00:01:21,295
+Keeping these components fixed makes a more focused question possible: what
+
+17
+00:01:21,295 --> 00:01:26,542
+consequence follows from changing one decision at the same physical context?
+
+18
+00:01:27,342 --> 00:01:32,842
+The completed study found useful alternative actions in several contexts.
+
+19
+00:01:33,042 --> 00:01:39,517
+Its average continuation-selector improvement remained statistically inconclusive.
+
+20
+00:01:39,717 --> 00:01:42,867
+That is part of the story, not a footnote.
+
+21
+00:01:43,067 --> 00:01:47,338
+We will reconstruct the positive point estimate and its interval
+
+22
+00:01:47,338 --> 00:01:51,342
+so that you can see why those two statements are consistent.
+
+23
+00:01:53,667 --> 00:01:59,167
+LeWorldModel supplies the visual encoder and predictive dynamics.
+
+24
+00:01:59,367 --> 00:02:05,317
+Neighborhood Graph Cost supplies a geometric way to score terminal embeddings.
+
+25
+00:02:05,517 --> 00:02:11,167
+PRISM supplies the released action prior used to initialize guided search.
+
+26
+00:02:11,367 --> 00:02:15,125
+The present project adapts those published components
+
+27
+00:02:15,125 --> 00:02:19,167
+and asks a separate question about later task completion.
+
+28
+00:02:19,367 --> 00:02:23,417
+It does not claim to have invented any of these components.
+
+29
+00:02:24,217 --> 00:02:29,618
+Model predictive control, rollout methods, probabilistic reachability,
+
+30
+00:02:29,618 --> 00:02:34,017
+and value equivalence provide the conceptual foundations.
+
+31
+00:02:34,217 --> 00:02:39,792
+They explain why the continuation policy and decision objective matter.
+
+32
+00:02:39,992 --> 00:02:43,829
+Their general theory does not automatically certify
+
+33
+00:02:43,829 --> 00:02:47,517
+this particular learned model or this experiment.
+
+34
+00:02:47,717 --> 00:02:51,688
+The transcript links the exact research snapshot,
+
+35
+00:02:51,688 --> 00:02:55,417
+code, papers, and existing mathematical audit.

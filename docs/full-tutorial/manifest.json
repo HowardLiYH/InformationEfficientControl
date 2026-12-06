@@ -1,0 +1,95 @@
+{
+  "title": "InformationEfficientControl",
+  "duration": 3044.8666666666672,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "The question: can the controller still finish?",
+      "source": "Final paper: scientific question and discussion",
+      "start": 0,
+      "end": 177.23333333333332,
+      "file": "chapter-01.mp4"
+    },
+    {
+      "number": 2,
+      "title": "Construct the task and define success",
+      "source": "Final methods; continuation_study/inputs.py; pusht_runtime.py",
+      "start": 177.23333333333332,
+      "end": 491.9333333333333,
+      "file": "chapter-02.mp4"
+    },
+    {
+      "number": 3,
+      "title": "From pixels to a latent planning score",
+      "source": "Frozen LeWM; NGC; scripts/dac1/verify.py",
+      "start": 491.9333333333333,
+      "end": 799.2333333333333,
+      "file": "chapter-03.mp4"
+    },
+    {
+      "number": 4,
+      "title": "Search, guidance and repeated replanning",
+      "source": "continuation_study/engine.py; runtime.py; PRISM CEM adaptation",
+      "start": 799.2333333333333,
+      "end": 1128.7666666666667,
+      "file": "chapter-04.mp4"
+    },
+    {
+      "number": 5,
+      "title": "Define policy-conditioned continuation value",
+      "source": "Final methods: continuation estimand and mathematical audit",
+      "start": 1128.7666666666664,
+      "end": 1460.7999999999997,
+      "file": "chapter-05.mp4"
+    },
+    {
+      "number": 6,
+      "title": "Design the two-bank comparison",
+      "source": "Final methods: sampling units and two separate selection steps",
+      "start": 1460.7999999999997,
+      "end": 1680.7333333333331,
+      "file": "chapter-06.mp4"
+    },
+    {
+      "number": 7,
+      "title": "Selection bias and uncertainty, step by step",
+      "source": "Final mathematical audit; analyse.py and independent review.py",
+      "start": 1680.733333333333,
+      "end": 2098.2999999999997,
+      "file": "chapter-07.mp4"
+    },
+    {
+      "number": 8,
+      "title": "Reconstruct the measured results",
+      "source": "Final paper results; contexts.csv; fresh_hit_timing.csv; summary.json",
+      "start": 2098.2999999999997,
+      "end": 2441.2666666666664,
+      "file": "chapter-08.mp4"
+    },
+    {
+      "number": 9,
+      "title": "Interpret controls, resource costs and limitations",
+      "source": "Final paper: controls, continuation-policy floor and evidence appendix",
+      "start": 2441.266666666667,
+      "end": 2731.566666666667,
+      "file": "chapter-09.mp4"
+    },
+    {
+      "number": 10,
+      "title": "Connect the mathematics to control-oriented world models",
+      "source": "Final mathematical audit and prior-art/history review",
+      "start": 2731.566666666667,
+      "end": 3044.8666666666672,
+      "file": "chapter-10.mp4"
+    }
+  ],
+  "scenes": 46,
+  "caption_cues": 617,
+  "voice": "am_michael",
+  "model_revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "frame_rate": 30,
+  "width": 1920,
+  "height": 1080,
+  "caption_timing": "Measured sentences; balanced phrase subdivisions inside sentences (minimum 1.2 seconds)",
+  "new_experiments": false
+}

@@ -1,0 +1,267 @@
+1
+00:00:00,500 --> 00:00:04,400
+The standard query proposes five model blocks.
+
+2
+00:00:04,600 --> 00:00:10,900
+Each block contains five native actions, and each native action has two coordinates.
+
+3
+00:00:11,100 --> 00:00:16,925
+That is ten numbers per block and fifty numbers per twenty-five-action sequence.
+
+4
+00:00:17,125 --> 00:00:22,475
+The shape is five by ten before reshaping into twenty-five by two.
+
+5
+00:00:23,275 --> 00:00:27,275
+The search operates in normalized action coordinates.
+
+6
+00:00:27,475 --> 00:00:30,828
+The fixed action scale and mean convert them back
+
+7
+00:00:30,828 --> 00:00:34,250
+to the native command range, followed by clipping.
+
+8
+00:00:34,450 --> 00:00:41,300
+The exact same effective commands must be used when evaluating or executing a candidate.
+
+9
+00:00:41,500 --> 00:00:47,200
+Otherwise an apparent planning improvement could be an action-interface mismatch.
+
+10
+00:00:49,500 --> 00:00:53,084
+The cross-entropy method maintains a sampling mean
+
+11
+00:00:53,084 --> 00:00:56,525
+and a separate scale for each action coordinate.
+
+12
+00:00:56,725 --> 00:01:00,998
+It samples standard normal noise, multiplies coordinate
+
+13
+00:01:00,998 --> 00:01:04,650
+by coordinate by the scales, and adds the mean.
+
+14
+00:01:04,850 --> 00:01:09,675
+This produces candidate sequences around the current proposal.
+
+15
+00:01:09,875 --> 00:01:15,825
+The search also includes the current mean itself among the evaluated candidates.
+
+16
+00:01:16,625 --> 00:01:20,925
+Score the candidates and retain the lowest-cost elite set E.
+
+17
+00:01:21,125 --> 00:01:25,500
+Average the elite action vectors to obtain the next mean.
+
+18
+00:01:25,700 --> 00:01:28,725
+Each coordinate is averaged separately.
+
+19
+00:01:28,925 --> 00:01:35,075
+The search optimizes the terminal score, not observed eventual task completion.
+
+20
+00:01:35,875 --> 00:01:40,388
+The implemented update uses the sample standard deviation
+
+21
+00:01:40,388 --> 00:01:44,425
+of the elites, with K minus one in the denominator.
+
+22
+00:01:44,625 --> 00:01:47,832
+This is a detail worth preserving: switching
+
+23
+00:01:47,832 --> 00:01:51,550
+silently to K would produce a different recurrence.
+
+24
+00:01:51,750 --> 00:01:55,725
+Sample, score, refit, and repeat is the basic loop.
+
+25
+00:01:58,033 --> 00:02:02,808
+Consider one coordinate from three illustrative elite sequences.
+
+26
+00:02:03,008 --> 00:02:06,758
+Its values are negative one, zero and two.
+
+27
+00:02:06,958 --> 00:02:09,758
+Add them and divide by three.
+
+28
+00:02:09,958 --> 00:02:12,358
+The new mean is one third.
+
+29
+00:02:12,558 --> 00:02:17,457
+This small example explains the coordinatewise calculation without
+
+30
+00:02:17,457 --> 00:02:22,133
+pretending that the real search has only one action coordinate.
+
+31
+00:02:22,933 --> 00:02:26,401
+Subtract one third from each value: negative
+
+32
+00:02:26,401 --> 00:02:30,183
+four thirds, negative one third and five thirds.
+
+33
+00:02:30,383 --> 00:02:32,233
+Square and add.
+
+34
+00:02:32,433 --> 00:02:37,608
+The total squared deviation is forty-two ninths, or fourteen thirds.
+
+35
+00:02:38,408 --> 00:02:43,133
+There are three elites, so the sample variance divides by two.
+
+36
+00:02:43,333 --> 00:02:46,757
+Its value is seven thirds, and the standard
+
+37
+00:02:46,757 --> 00:02:50,658
+deviation is about one point five two seven five.
+
+38
+00:02:50,858 --> 00:02:55,108
+The next sample is centered at one third with that scale.
+
+39
+00:02:55,308 --> 00:02:59,883
+The actual query repeats this over fifty coordinates.
+
+40
+00:03:02,200 --> 00:03:07,325
+A standard query uses thirty iterations and three hundred candidates
+
+41
+00:03:07,325 --> 00:03:12,375
+per iteration, followed by one evaluation of the final fitted mean.
+
+42
+00:03:12,575 --> 00:03:16,125
+This gives nine thousand and one sequence scores.
+
+43
+00:03:16,325 --> 00:03:22,650
+With a ten-percent elite fraction, each ordinary iteration retains thirty candidates.
+
+44
+00:03:23,450 --> 00:03:29,625
+Returning the final mean alone can discard a better candidate sampled earlier.
+
+45
+00:03:29,825 --> 00:03:36,250
+The frozen engine retains the best scored candidate and compares it with the final mean.
+
+46
+00:03:36,450 --> 00:03:43,000
+The returned plan minimizes the recorded alternatives under the specified tie rule.
+
+47
+00:03:43,200 --> 00:03:47,246
+This retention repair is an implementation property,
+
+48
+00:03:47,246 --> 00:03:50,825
+not proof that the score is physically useful.
+
+49
+00:03:51,625 --> 00:03:56,975
+Each standard sequence uses five model transitions, so its query budget
+
+50
+00:03:56,975 --> 00:04:02,250
+corresponds to forty-five thousand and five future latent transitions.
+
+51
+00:04:02,450 --> 00:04:07,750
+Sequence count and transition count diverge when the horizon changes.
+
+52
+00:04:07,950 --> 00:04:12,350
+We will preserve that distinction in the resource comparisons.
+
+53
+00:04:14,667 --> 00:04:18,442
+U starts from the unguided zero-mean proposal.
+
+54
+00:04:18,642 --> 00:04:23,349
+G initializes the mean using the released PRISM action prior,
+
+55
+00:04:23,349 --> 00:04:27,517
+while retaining unit initial scale in this adaptation.
+
+56
+00:04:27,717 --> 00:04:30,651
+This study does not apply PRISM’s full
+
+57
+00:04:30,651 --> 00:04:34,667
+uncertainty-weighted product-of-Gaussians mechanism.
+
+58
+00:04:34,867 --> 00:04:39,492
+Both controllers keep the same graph cost and query budget.
+
+59
+00:04:40,292 --> 00:04:47,042
+The chosen sequence is executed until its prefix ends or the native task succeeds.
+
+60
+00:04:47,242 --> 00:04:53,992
+The controller then uses the newly executed observations and actions to plan again.
+
+61
+00:04:54,192 --> 00:04:57,867
+This is closed-loop model predictive control.
+
+62
+00:04:58,067 --> 00:05:02,001
+Increasing lookahead and observing more frequently are
+
+63
+00:05:02,001 --> 00:05:06,592
+different interventions, and both can change total computation.
+
+64
+00:05:07,392 --> 00:05:11,717
+A controller that succeeds sooner makes fewer later queries.
+
+65
+00:05:11,917 --> 00:05:18,242
+Therefore matched computation per query does not imply matched total episode cost.
+
+66
+00:05:18,442 --> 00:05:23,265
+Likewise, executing only five actions before replanning can spend
+
+67
+00:05:23,265 --> 00:05:27,717
+far more queries during the same two-hundred-action episode.

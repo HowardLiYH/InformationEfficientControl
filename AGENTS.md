@@ -1,3 +1,9 @@
+# Current publication boundary — public repository and completed-study tutorial
+
+The user explicitly authorized public visibility and a detailed educational tutorial on 6 December 2026. The final study is complete at scientific/report snapshot `f15020048f5c7cea8de3d09df001a6875c7d7e4f`. Public documentation, tutorial production and GitHub publication are authorized. Historical private-only directions and active-campaign instructions below are preserved as provenance; they do not authorize restarting experiments. Preserve all scientific results and algorithms. No new model training, simulator campaign, planner experiment or research stage is part of this publication task.
+
+## Preserved prior instructions
+
 # Current authorization — execute integrated campaign after readiness
 
 The user explicitly answered: “Authorize execution up to 180 CPU hours after readiness checks pass.” This supersedes the earlier launch ambiguity. Preserve the frozen revised contract and original cohort. Execute the principal campaign continuously after a verified READINESS_READY.json, one worker/thread, cumulative648000CPU-second cap and unchanged5GiB raw-space guard. No additional launch approval is required. Read research/IntegratedStudy/Campaign/CONTRACT.md and governance/INTEGRATED_CAMPAIGN_LAUNCH.json. Finish all core comparisons despite negative efficacy; preserve failures/interruptions and stop for the final integrated scientific review, not after implementation checks. No automatic new intervention, allocator or architecture.

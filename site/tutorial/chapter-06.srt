@@ -1,0 +1,175 @@
+1
+00:00:00,500 --> 00:00:06,100
+The continuation schedule named twenty-four sources before evaluation.
+
+2
+00:00:06,300 --> 00:00:12,275
+Four reference episodes had already succeeded before the action-fifty intervention.
+
+3
+00:00:12,475 --> 00:00:15,575
+The remaining twenty contexts were active.
+
+4
+00:00:15,775 --> 00:00:20,081
+The four absorbed cases are retained when reporting the effect of
+
+5
+00:00:20,081 --> 00:00:25,050
+scheduling the intervention, but there is no new decision to apply to them.
+
+6
+00:00:25,850 --> 00:00:29,731
+These contexts come specifically from the reference U
+
+7
+00:00:29,731 --> 00:00:34,125
+controller with seed four hundred forty-two at action fifty.
+
+8
+00:00:34,325 --> 00:00:37,875
+They are not a random sample of every state that
+
+9
+00:00:37,875 --> 00:00:41,425
+a guided controller or a real robot might visit.
+
+10
+00:00:41,625 --> 00:00:45,700
+That conditioning must remain attached to the conclusion.
+
+11
+00:00:48,000 --> 00:00:54,200
+The evaluator combines an eight-plan shortlist from U and an eight-plan shortlist from G.
+
+12
+00:00:54,400 --> 00:00:59,348
+It nominates the U return, the G return, the lowest realized
+
+13
+00:00:59,348 --> 00:01:04,625
+encoded graph cost E, and the lowest terminal physical margin J.
+
+14
+00:01:04,825 --> 00:01:08,263
+These are at most four labelled choices, not a
+
+15
+00:01:08,263 --> 00:01:11,775
+search over every physically possible sequence.
+
+16
+00:01:12,575 --> 00:01:17,450
+The ordinary planners do not see future simulator outcomes.
+
+17
+00:01:17,650 --> 00:01:21,150
+E and J require evaluator replay.
+
+18
+00:01:21,350 --> 00:01:27,325
+The subsequent continuation labels are also expensive privileged information.
+
+19
+00:01:27,525 --> 00:01:34,225
+This experiment measures an evaluator’s opportunity and the effect of its selected action.
+
+20
+00:01:34,425 --> 00:01:40,800
+It does not produce a causal, deployable router that knows those outcomes in advance.
+
+21
+00:01:43,100 --> 00:01:47,092
+For every distinct nominated prefix, run sixteen
+
+22
+00:01:47,092 --> 00:01:51,000
+U continuations using the estimation seed bank.
+
+23
+00:01:51,200 --> 00:01:55,225
+Count native successes and divide by sixteen.
+
+24
+00:01:55,425 --> 00:01:59,532
+This is an estimate of policy-conditioned completion
+
+25
+00:01:59,532 --> 00:02:03,875
+probability for that prefix in that particular context.
+
+26
+00:02:04,675 --> 00:02:10,700
+Choose the largest estimated hit fraction, with a stable label order for ties.
+
+27
+00:02:10,900 --> 00:02:15,600
+The rule is frozen before the assessment results are examined.
+
+28
+00:02:15,800 --> 00:02:19,787
+U is first on ties, so a choice changes only when the
+
+29
+00:02:19,787 --> 00:02:23,925
+later-labelled candidate has a larger estimation count.
+
+30
+00:02:24,725 --> 00:02:28,974
+Now hold that chosen prefix fixed and execute the chosen
+
+31
+00:02:28,974 --> 00:02:33,375
+and reference prefixes on the independent assessment bank.
+
+32
+00:02:33,575 --> 00:02:36,200
+U continues after both.
+
+33
+00:02:36,400 --> 00:02:41,075
+Within each comparison the same suffix seed provides pairing.
+
+34
+00:02:41,275 --> 00:02:45,579
+Independence here means independence from the selection bank;
+
+35
+00:02:45,579 --> 00:02:50,025
+it does not mean that the two arms or all rows are independent.
+
+36
+00:02:52,333 --> 00:02:58,683
+The main effect averages the paired source means equally across twenty active contexts.
+
+37
+00:02:58,883 --> 00:03:03,365
+Repeating sixteen seeds improves information about a given
+
+38
+00:03:03,365 --> 00:03:08,233
+context, but does not create sixteen new source configurations.
+
+39
+00:03:08,433 --> 00:03:14,583
+The distinction matters when quantifying uncertainty or generalizing to new tasks.
+
+40
+00:03:15,383 --> 00:03:20,229
+Because every context has sixteen assessment seeds, pooled arithmetic
+
+41
+00:03:20,229 --> 00:03:24,933
+gives the same point estimate as averaging the twenty source means.
+
+42
+00:03:25,133 --> 00:03:30,558
+Equal arithmetic does not imply equal statistical assumptions.
+
+43
+00:03:30,758 --> 00:03:34,590
+Treating all three hundred twenty rows as independent
+
+44
+00:03:34,590 --> 00:03:38,133
+sources would erase the shared context structure.
