@@ -1,0 +1,80 @@
+[
+  {
+    "input_sha256": "320453afae84feff20485a036d9d4be1b6665d01f8a836d9af1ca0e9536f8cb6",
+    "horizon": 25,
+    "budget": 9001,
+    "mode": "G",
+    "objective": "P",
+    "iterations": 30,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "target": null,
+    "best_score": 27.98637580871582,
+    "mean_score": 37.27056121826172,
+    "winner_source_index": 3416,
+    "cpu_seconds": 2.6789416959998107,
+    "prior": {
+      "cpu_seconds": 0.017561577999913425,
+      "image_encodings": 2,
+      "head_inferences": 1
+    },
+    "new_cpu_seconds": 0.06944700400003967,
+    "chosen_shortlist_index": 0,
+    "query": 0,
+    "at_action": 0,
+    "executed": 25
+  },
+  {
+    "input_sha256": "828e8e01bc499d085bbd352bf3c2ebc2bfb7f498ab1cdf686c6376267fb5767d",
+    "horizon": 25,
+    "budget": 9001,
+    "mode": "G",
+    "objective": "P",
+    "iterations": 30,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "target": null,
+    "best_score": 62.246925354003906,
+    "mean_score": 62.46641540527344,
+    "winner_source_index": 8797,
+    "cpu_seconds": 3.0931469560002824,
+    "prior": {
+      "cpu_seconds": 0.009556187000043792,
+      "image_encodings": 1,
+      "head_inferences": 1
+    },
+    "new_cpu_seconds": 0.042239485999971293,
+    "chosen_shortlist_index": 0,
+    "query": 1,
+    "at_action": 25,
+    "executed": 25
+  },
+  {
+    "input_sha256": "2789e2a231095fabb00b7eb8d655b5154db8ecd45d6217259a7d2b03b08f3b3d",
+    "horizon": 25,
+    "budget": 9001,
+    "mode": "G",
+    "objective": "P",
+    "iterations": 30,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "target": null,
+    "best_score": 1.1369293928146362,
+    "mean_score": 1.1415728330612183,
+    "winner_source_index": 8958,
+    "cpu_seconds": 3.0923008399995524,
+    "prior": {
+      "cpu_seconds": 0.00958834800007935,
+      "image_encodings": 1,
+      "head_inferences": 1
+    },
+    "new_cpu_seconds": 0.05514548700011801,
+    "chosen_shortlist_index": 0,
+    "query": 2,
+    "at_action": 50,
+    "executed": 24
+  }
+]
