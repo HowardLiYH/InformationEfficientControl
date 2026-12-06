@@ -1,0 +1,22 @@
+{
+  "input_sha256": "9dc644fdea6a80e14f080751f0185c23adb100262a3d4f33080292cbfbc5793f",
+  "horizon": 25,
+  "budget": 9001,
+  "mode": "G",
+  "objective": "P",
+  "iterations": 30,
+  "sequence_scores": 9001,
+  "future_latent_transitions": 45005,
+  "physics_candidate_actions": 0,
+  "target": null,
+  "best_score": 4.969761848449707,
+  "mean_score": 4.998244285583496,
+  "winner_source_index": 8880,
+  "cpu_seconds": 3.184287839000717,
+  "prior": {
+    "cpu_seconds": 0.009517305999906966,
+    "image_encodings": 1,
+    "head_inferences": 1
+  },
+  "new_cpu_seconds": 0.05136379799932911
+}
