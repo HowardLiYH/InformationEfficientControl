@@ -1,0 +1,28 @@
+{
+  "completed_jobs": [
+    "e13091-E-442",
+    "e13091-J-442",
+    "e13091-r5-full-443",
+    "e13091-r5-capped-443",
+    "e13091-H50-443",
+    "e13091-H75-443",
+    "e13091-H75-transition-443",
+    "e13091-E-443",
+    "e13091-J-443",
+    "e12529-r5-full-442",
+    "e12529-r5-capped-442",
+    "e12529-H50-442"
+  ],
+  "pending_jobs": [],
+  "episodes": 12,
+  "queries": 216,
+  "cem_updates_reconstructed": 6480,
+  "artifact_hashes_checked": 1020,
+  "charged_cpu_before_current_audit": 205553.06066004912,
+  "qualifications": [
+    "Archive arithmetic and actual execution-prefix audit, not a new outcome experiment.",
+    "Unchanged native hit rule verified independently from stored physical states.",
+    "The global ledger includes previous attempts; current audit CPU is appended by its supervisor.",
+    "Source portfolios are reconstructed from episode seeds, independent-start recurrence, all saved actions/scores and final RNG states."
+  ]
+}
