@@ -1,0 +1,43 @@
+{
+  "cpu_seconds": 4.2694906939977955,
+  "model_scoring_sequences": 9001,
+  "ngc_or_l2_objective_scores": 9001,
+  "start_scoring_budgets": [
+    4501,
+    4500
+  ],
+  "start_seeds": [
+    42,
+    43
+  ],
+  "start_mean_scores": [
+    65.40115356445312,
+    65.34949493408203
+  ],
+  "winning_start": 1,
+  "winning_proposal": "U",
+  "best_score": 65.32360076904297,
+  "best_index": 0,
+  "optimization_residual": 0.0,
+  "source_indices": [
+    8837,
+    8782,
+    8438,
+    8700,
+    8824,
+    8277,
+    8475,
+    8532,
+    -1,
+    -2,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "history_frames": 3,
+  "input_sha256": "237a891c26ad6d7eff7137b89ab4ed01af70f7a31295646074f458a418291ac5",
+  "independent_distributions": true
+}
