@@ -1,6 +1,6 @@
 # InformationEfficientControl
 
-**The focused T4 campaign is complete.** All 1,656 primary jobs passed the execution and archive audit. The GPU was released on 6 December 2026. The original declaration, supplemental evidence and 99 historical Mac jobs are preserved. The scientific effect estimates and manuscript are pending. [Production closeout, costs and evidence for analysis](research/IntegratedStudy/T4Production/PRODUCTION_CLOSEOUT.md)
+**Final scientific report.** The 1,656-job focused study and its independent numerical closeout are complete. The fresh-seed intervention gained 6.56 percentage points on 20 active contexts, with a conservative 95% interval from −6.26 to +14.36. The paper, editable sources, two PhD presentations, and claim audit are available in the [final research package](research/FinalStudy/README.md). [Audited production handoff](research/IntegratedStudy/T4Production/PRODUCTION_CLOSEOUT.md).
 
 **Control-relevant latent representations for reliable physical decisions, supported by performance certification and information-efficient control.**
 

@@ -402,3 +402,7 @@ Accept AB4 at `47bbc9e25ba28aff628a8d771c65a9f86ecc14b9`; close TwoRoom. The use
 4. Post-hoc visual/native-state review finds that the published workload proxy is nonzero at the exact goal. Realized-NGC selection slightly improves native error means. Preserve this mixed result and the original gate; do not manufacture a positive or a decisive negative conclusion.
 5. Do not execute the conditional fit/calibration/evaluation path. No contribution is validated. The specific remaining evidence requirement is native-goal-aligned prospective closed-loop headroom, subject to scientific review.
 6. Close19 retained runs at398.814955 CPU seconds. Preserve external storage-event evidence, all failed attempts and all historical results. Commit/push private main and stop; no implicit new phase.
+
+## 6 December 2026 — conclude the focused investigation
+
+The fresh intervention gained 21 net hits in 320 matched assessments distributed across 20 active sources. Two changed prefixes gained after further replanning, one succeeded during the prefix, and one lost a hit. The finite-cohort interval includes zero. Retain a bounded empirical mechanism study as the defensible contribution. The existing prior-guided baseline improved broad physical completion. No next experimental phase is authorized. [Findings and limitations](FinalStudy/CLAIMS_AND_REVIEW.md)

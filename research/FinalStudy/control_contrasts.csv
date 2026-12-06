@@ -1,0 +1,13 @@
+arm,reference,sources,n,arm_hits,ref_hits,difference,conditional_source_lo,conditional_source_hi,degenerate
+UG,UU,16,32,11,6,0.15625,0.0,0.34375,False
+UG,G,16,32,11,9,0.0625,-0.09375,0.25,False
+UU,U,16,32,6,7,-0.03125,-0.125,0.0625,False
+H50,U,8,16,8,4,0.25,0.0625,0.5,False
+H75,U,8,16,4,4,0.0,-0.25,0.25,False
+H75-transition,U,8,16,9,4,0.3125,0.0,0.625,False
+r5-full,U,8,16,9,4,0.3125,-0.125,0.75,False
+r5-capped,U,8,16,5,4,0.0625,-0.1875,0.375,False
+r5-full,r5-capped,8,16,9,5,0.25,-0.0625,0.625,False
+E,U,8,16,3,4,-0.0625,-0.1875,0.0,False
+J,U,8,16,4,4,0.0,-0.1875,0.1875,False
+E,J,8,16,3,4,-0.0625,-0.1875,0.0,False

@@ -1,0 +1,98 @@
+[
+  [
+    "The decision after the prediction",
+    "Can a short-horizon latent planner leave a physical task recoverable?",
+    "Yuhao Li\\\\[1.2em] PushT manipulation under repeated replanning",
+    "Open with a physical decision: if a push puts the block closer to the pictured goal but leaves the robot on the wrong side, would you execute it? The answer depends on the robot that must finish. I studied that distinction with a frozen world model, using the simulator only to evaluate interventions. The study ends with a heterogeneous result; three contexts improve under independent assessment and one worsens."
+  ],
+  [
+    "What the planner can see",
+    "A camera history and goal image feed a frozen predictor.",
+    "\\begin{center}\\begin{tikzpicture}[every node/.style={font=\\small,align=center},box/.style={draw=accent,rounded corners,minimum width=2.6cm,minimum height=.9cm}]\n\\node[box] (h) at (0,0) {Executed history\\\\and goal image};\n\\node[box] (m) at (3.6,0) {Frozen model\\\\predicts endpoints};\n\\node[box] (s) at (7.2,0) {NGC ranks\\\\CEM proposals};\n\\draw[->,thick] (h)--(m);\\draw[->,thick] (m)--(s);\n\\node[box] (x) at (7.2,-1.6) {Execute prefix\\\\in native physics};\n\\draw[->,thick] (s)--(x);\\draw[->,thick] (x.west)-|(h.south);\n\\end{tikzpicture}\\end{center}",
+    "Explain how the first imagined trajectory ceases to be the actual future once new observations arrive. U initializes search without a prior. G seeds the mean with a pretrained goal-conditioned policy. Both use identical action transformations, retained-best selection and NGC readout. The proposed diagnostic changes an executable prefix once; it gives the suffix planner no access to future observations."
+  ],
+  [
+    "Six quantities at one decision",
+    "The goal predicate is physical and time limited.",
+    "Predicted endpoint score and realized encoded score measure the same readout on different trajectories. Native terminal margin measures geometry. Native success is a first hit. Continuation value averages future success under a policy. Optimal reachability allows policy optimization.",
+    "A predicted endpoint can be wrong while its ranking is correct. An exact endpoint can be ranked poorly by the task readout. Even a correct physical margin only describes the end of a candidate. Define the native hit using joint position and orientation requirements. A path can cross the goal before its endpoint. This is why the first-hit label matters for the engineering definition as well as for the mathematics."
+  ],
+  [
+    "Define what it means to recover",
+    "Fix the complete context, remaining time and suffix policy.",
+    "\\[Q_t^\\pi(y,a)=\\Pr(\\tau\\le200\\mid y,\\ \\text{execute }a,\\ \\text{then follow }\\pi).\\]The planner stream varies. Contact state, observed history and the goal are held fixed.",
+    "Read this as a conditional probability. The randomness is in the planner's sampling rather than injected physical noise. If success occurs during the prefix, every suffix receives credit. Otherwise the state and the controller at the end of the prefix decide the remaining probability. A privileged successful suffix gives a witness that this particular configuration can recover in the simulator. A failed suffix provides much less information."
+  ],
+  [
+    "Two banks answer different questions",
+    "Choose with one bank and assess the choice with another.",
+    "\\begin{tabular}{rl}24 & scheduled evaluation sources\\\\4 & reached the native goal before action 50\\\\20 & restored decision contexts\\\\[.7em]16 & paired streams to estimate each distinct prefix\\\\16 & independent streams to test the chosen prefix versus U\\end{tabular}",
+    "At action 50 restore the reference U trajectory including the contact and observation history. E chooses the lowest realized encoded score, J the lowest terminal native margin. They are evaluator-only. If two actions are identical after transformation they share a trajectory. Ties go to U, G, E, then J. Fresh assessment executes the prescribed prefix physically, then U observes and replans through success or deadline. It tests a decision, not a cached terminal prediction."
+  ],
+  [
+    "Why the empirical maximum is optimistic",
+    "Taking a maximum can select favorable estimation noise.",
+    "\\[\\mathbb E[\\max_a\\widehat Q_a]\\geq\\max_a\\mathbb E[\\widehat Q_a].\\] A true tie can produce an apparent winner. The independent bank estimates the performance of the already-chosen action.",
+    "This follows from convexity, or from the pointwise fact that a maximum is at least any component. Taking expectations and then maximizing the right side gives the inequality without assuming independent candidates. Conditional on the estimation bank the choice is fixed. Fresh paired assessment now targets the chance of completion for that choice relative to U. It still has Monte Carlo variation."
+  ],
+  [
+    "Most decisions stayed the same",
+    "16 of 20 active contexts returned U.",
+    "\\begin{center}\\begin{tabular}{lrrr}\\toprule Source & Choice & Chosen hits & U hits\\\\\\midrule 10422&E&11/16&1/16\\\\12224&G&7/16&0/16\\\\12529&J&0/16&1/16\\\\13660&G&16/16&11/16\\\\\\bottomrule\\end{tabular}\\end{center}",
+    "Walk the audience down the four changed decisions. The changes give ten, seven, minus one, and five net hits. The 16 unchanged choices remain in the denominator because this is the effect of applying the specified selector to the whole cohort. Thirteen active contexts had tied empirical maxima; some had multiple different actions with zero observed hits. Neither a tie nor zero hits proves equal physical value. Source 13660 completes in the chosen prefix. At 10422 and 12224 both choices still need a suffix: these two gains genuinely survived subsequent planning."
+  ],
+  [
+    "Fresh gains concentrate in three sources",
+    "Fresh effect $+6.56$ points. Finite-cohort 95\\% interval $[-6.26,14.36]$.",
+    "\\begin{center}\\includegraphics[width=.84\\linewidth,height=.49\\textheight,keepaspectratio]{source_effects.pdf}\\end{center}",
+    "The orange squares show selection-bank gains and the circles show fresh differences. The overall fresh effect is 6.56 percentage points. The simultaneous finite-cohort interval spans minus 6.26 to plus 14.36. The two banks happened to give similar means, but this does not remove selection bias as a design issue. The results support case-level evidence of misranking and do not pin down the sign of the expected average effect."
+  ],
+  [
+    "Two uncertainty questions",
+    "Stream uncertainty and source variation have different targets.",
+    "Fixed 20-source cohort, fresh streams: $+6.56$ points, conservative 95\\% interval $[-6.26,14.36]$. Source bootstrap with fixed seeds: $[-0.31,15.00]$. Scheduled 24-source effect including absorption: $+5.47$ points.",
+    "For each changed decision, invert two binomial intervals at a family-adjusted level. Difference opposite endpoints, then average paired source bounds. Identical actions cancel exactly. This protects against unknown cross-source dependence induced by shared streams. Resampling entire sources instead asks how the observed result would vary across exchangeable sources conditional on these same seeds. Neither interpretation certifies a new task distribution."
+  ],
+  [
+    "A broader test of proposal guidance",
+    "77/240 guided versus 48/240 unguided. Paired gain $+12.08$ points.",
+    "\\begin{center}\\includegraphics[width=.83\\linewidth,height=.49\\textheight,keepaspectratio]{first_hit.pdf}\\end{center}",
+    "U reached the goal in 48 of 240 episodes; G reached it in 77. Across the two fixed seeds the 12.08-point gain has a source-bootstrap interval of 5.83 to 18.33 points. The CDF includes failures at every time. Conditional first-hit medians among successes alone are misleading here because G succeeds on a different set. Prior fitting or model-training exposure prevents calling these independent training holdouts."
+  ],
+  [
+    "Exact endpoints have limited explanatory power",
+    "Twenty restored contexts supplied a direct ranking check.",
+    "Among value-tested prefix pairs, predicted NGC agreed with empirical continuation order on 13, reversed on 10 and tied on 64. Realized NGC gave 12 agreements and 11 reversals. The count of sources is 20.",
+    "The 87 comparisons are correlated and rely on noisy estimates. They are a diagnostic, not an inferential sample of 87 tasks. Across complete replay pools, the median rank correlation between predicted and realized NGC was 0.631. Thus correlated immediate scores can coexist with poor evidence of continuation alignment. We have no representation-sufficiency test that would prove the encoder discarded the relevant information."
+  ],
+  [
+    "Recovery depends on the suffix controller",
+    "True-physics planning supplies constructive witnesses.",
+    "FN achieved four hits missed by U on matched prefixes and streams; U achieved one missed by FN. FE achieved two hits missed by U. FN optimizes a native hit-compatible objective. FE retains the encoded terminal score.",
+    "The units here are distinct matched prefix trajectories. FN and FE share some but not all sources; their aggregate rates cannot be directly ranked. The focused post-launch amendment cut 80 physical controller jobs to 32 while retaining the assigned sources. That lets us identify concrete recovery witnesses, but it limits precision for their frequency. Neither failure under U nor failure under FN proves physical impossibility."
+  ],
+  [
+    "Longer lookahead and faster feedback",
+    "The small matched subsets show competing explanations.",
+    "\\begin{center}\\begin{tabular}{lr}\\toprule Control & Hits in 16 runs\\\\\\midrule U, horizon 25 &4\\\\Horizon 50 / horizon 75, full query&8 / 4\\\\Horizon 75, transition budget&9\\\\Execute five, full / capped&9 / 5\\\\\\bottomrule\\end{tabular}\\end{center}",
+    "Each comparison uses the same eight sources and two seeds. The full shorter-prefix controller spent about 335 thousand scores per episode, versus roughly 70 thousand when capped. A fixed per-query budget is different from fixed episode computation. Horizon changes search dimensionality, truncation near the deadline and model depth together. These experiments weaken an isolated monotonic-horizon story and motivate treating cadence and compute as coupled."
+  ],
+  [
+    "What earlier approaches already establish",
+    "Rollout values, geometric costs and outcome supervision all have prior art.",
+    "Bertsekas formalizes base-policy rollout. NGC changes geometry. SoRB learns directed goal-conditioned distances. StopTheDream learns to compare candidates using execution labels. Our evidence follows independently assessed decisions in a frozen physical task.",
+    "Explain the strongest competing explanation first: an existing terminal-cost or success-value idea could already motivate the experiment. The contribution here lies in the measurement design and actual counts rather than ownership of that idea. The StopTheDream author discussion documents candidate success supervision and bounded extra search; the exact training-label suffix is unresolved. Avoid claiming priority over that manuscript or the unresolved workshop attribution paper."
+  ],
+  [
+    "What belongs to this study",
+    "A bounded empirical mechanism study on PushT.",
+    "The strongest finding is source dependence: a terminal choice can lose measurable recoverability under later replanning. A positive mean intervention effect remains uncertain. A learned replacement objective and controller superiority beyond this cohort remain open.",
+    "Close by distinguishing personal research decisions from inherited techniques. I revised the hypothesis when allocation pilots showed little exploitable signal. I fixed a policy, restoration history and seed split so that a decision could be falsified. I retained a source where the intervention hurt. Independent validation of an observable continuation estimator on another task would be interesting future work; the present evidence cannot promise that such a method will generalize."
+  ],
+  [
+    "What pressure tests change the conclusion?",
+    "The strongest objections concern selection and transport.",
+    "A different suffix policy changes the estimand. A different visited state changes the attainable pool. More seeds at a single state cannot replace independent sources. The smaller privileged bank widens uncertainty.",
+    "Ask whether the study would still matter if the expected average effect were zero. Yes: it identifies concrete states where the terminal decision and restored physical outcomes disagree and quantifies the evidence against broad generalization. For a paper, provide all source rows, prespecified comparisons and the exact post-launch disclosure. For the next question, look for an observable signal at a state where the discrepancy actually matters."
+  ]
+]

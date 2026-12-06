@@ -295,3 +295,9 @@ ApplicationBridge: three retained audit runs, 5.727948 scientific CPU seconds, f
 - [x] Verify preservation/resources/private delivery; commit and stop for review.
 
 R3B: C* locally proved through rank-one state-cost quasiconvexity; originality unresolved. Six runs,16.623390 scientific CPU seconds,12 final tests. The numerical search alone is inconclusive. Permanent provenance register maintained. ApplicationBridge is a separately authorized branch and ledger.
+
+## Final scientific closeout, 6 December 2026
+
+- [x] Reconcile the 1,656 primary T4 jobs and separate all supplemental, partial and historical evidence.
+- [x] Estimate and independently check the finite-pool and fresh-stream endpoints, the 120-source U/G contrast and targeted controls.
+- [x] Compile the manuscript and both interview presentations, publish the numerical and originality review, and close the scientific investigation. [Complete package](FinalStudy/README.md)

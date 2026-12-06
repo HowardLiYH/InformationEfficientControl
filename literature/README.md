@@ -145,3 +145,5 @@ LGP4 completed: no new optimizer/theorem claim; fixed portfolio outcomes are mix
 [Targeted audit](LGP5_TARGETED_VERIFICATION.md) covers value of computation, maximum-reward search allocation, learned dynamic portfolios and AdaReP. Distinguish predicted-objective progress from native physical utility. StopTheDream primary access remains blocked, so contemporary originality remains unresolved. No novel theorem or allocator claimed.
 
 LGP5 implementation and evaluation are complete. See the scientific report and provenance LGP5-E1. Standard metareasoning/portfolio principles are reused, no new guarantee is claimed, and primary-access limits still prevent a completed contemporary originality assessment. Negative allocation results do not reject the broader question.
+
+The [final originality and mathematical assessment](../research/FinalStudy/PRIOR_ART_AND_HISTORY.md) compares classical rollout, terminal MPC, goal-conditioned reachability, value equivalence and contemporary action-ranking work, including the outcome-supervision overlap and unresolved access limits.

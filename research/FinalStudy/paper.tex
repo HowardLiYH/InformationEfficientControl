@@ -1,0 +1,68 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.94in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype,hyperref,xcolor}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal}
+\title{Can a Latent Planner Leave the Task Recoverable?\\A Paired Continuation Study on PushT}
+\author{Yuhao Li}\date{6 December 2026}
+\begin{document}\maketitle
+\begin{abstract}
+A terminal latent score guides the next action, while physical success can depend on many later replans. We estimate the probability of eventual native completion after substituting an executable prefix and then holding the suffix policy fixed. Of 24 designated PushT sources, 20 remained active after 50 actions. Sixteen estimation streams per prefix identified a mean empirical gain of 7.19 percentage points over the original selected prefix. On 16 independent assessment streams the chosen prefixes produced 55 hits versus 34 in 320 paired comparisons, a source-averaged difference of 6.56 points. The conservative 95\% finite-cohort interval was $[-6.26,14.36]$ points. The intervention changed four decisions, improving three sources and worsening one. Separately, across 120 sources and two fixed seeds, an established prior-guided planner completed 77 of 240 trials versus 48 for unguided planning. Privileged physics supplied recovery witnesses, while exact encoded terminal scoring did not consistently resolve the failures. The evidence supports heterogeneous decision consequences and substantial uncertainty about the average benefit of selecting prefixes by estimated continuation value.
+\end{abstract}
+\input{methods}
+\section{Results}
+\paragraph{Selection and fresh assessment.}
+Four of the 24 designated U reference episodes had already reached the goal by action 50. All 20 remaining contexts completed both 16-stream banks. Their four labelled choices collapsed to 69 distinct executable prefixes. Native completion under U had zero observed estimation hits for every candidate in 11 of the 20 contexts. Thirteen contexts tied on their largest count over physically distinct prefixes. The stable tie rule and unique maxima together returned U on 16 sources. The four changed choices and the matched assessment counts are shown below. A tie between physically different prefixes can hide a genuine value difference.
+
+\begin{center}\begin{tabular}{lrcrrr}\toprule
+Source & Chosen & Estimation gain & Fresh chosen & Fresh U & Difference\\\midrule
+10422&E&7/16&11/16&1/16&+10/16\\
+12224&G&9/16&7/16&0/16&+7/16\\
+12529&J&1/16&0/16&1/16&$-1/16$\\
+13660&G&6/16&16/16&11/16&+5/16\\\bottomrule
+\end{tabular}\end{center}
+Source 13660 accounts for five net hits, but the G prefix itself reached the goal on all 16 chosen streams. The alternatives on sources 10422 and 12224 both required further replanning, and their fresh gains of ten and seven hits therefore concern genuine suffix completion. On 12529 the net loss of one also arose after replanning. Across all active contexts, 32 of the 55 chosen hits and 16 of the 34 reference hits occurred during the fixed prefix. The other 23 and 18 hits occurred after at least one new query. These timing counts describe pathways to success. Conditioning on surviving the prefix would select different groups in the two arms.
+
+Across the active cohort the empirical maximum gained 23 hits per 320 reference comparisons (7.19 points). The simultaneous finite-pool interval for mean true regret is $[0,50.61]$ points. The independent effect was $21/320$ (6.56 points), with 22 chosen-only and one U-only hit. Conditional on the chosen intervention, 16 differences are structurally zero. Among active sources the finite-cohort seed interval is $[-6.26,14.36]$ points; the source-resampling interval conditional on this seed bank is $[-0.31,15.00]$. Neither supports a general claim of positive expected improvement. Counting the four already-absorbed cases as zero intervention effects gives $21/384=5.47$ points on the scheduled cohort, with finite-cohort interval $[-5.22,11.97]$ obtained by multiplying the active bounds by $20/24$. Conditioning retrospectively on the four changes would magnify the effect and change the estimand.
+\begin{figure}[ht]\centering\includegraphics[width=.94\linewidth]{source_effects.pdf}\caption{All 20 active evaluation configurations. Squares compare the estimation-bank maximum to the original prefix; circles compare the independently executed trajectories. Overlap at zero often reflects identical choices. Source identifiers are ordered by realized fresh effect for display only.}\end{figure}
+
+The four development sources yielded a 12.50-point apparent gain and a 9.38-point fresh difference ($7/32$ versus $4/32$), with finite-cohort interval $[-11.84,21.17]$ points. These action-zero cases did not contribute to the evaluation estimates.
+
+\paragraph{Terminal ranking and available actions.}
+Within the 20 pools, there were 87 unordered pairs among the deduplicated value-tested choices. Against the ordering of empirical U continuation values, predicted NGC agreed on 13, reversed on 10 and tied on at least one quantity on 64. Realized NGC gave 12 agreements and 11 reversals; terminal margin also gave 12 and 11. These counts describe dependent comparisons and use noisy hit estimates. They cannot identify the frequency of true reversals. Across the full replay pools, median within-context Spearman correlations were 0.631 between predicted and realized NGC and 0.727 between realized NGC and terminal native margin. These immediate associations coexist with weak agreement on completion ordering. The median context mean absolute score error was 3.616 in NGC units. Of the larger replay pools, only two had a terminal margin strictly below one for any inspected trajectory. This endpoint measure misses earlier hits; a useful prefix can also succeed through its suffix. A poor best immediate endpoint and a poor best continuation value are different failures. U was the global predicted-score minimum of the \emph{combined} pool in eight contexts: it optimized only its own search. Pool comparisons do not identify physical performance over unsearched controls.
+
+\paragraph{Broad controller reference.}
+All 120 reserved evaluation sources were eligible for the paired broad comparison. U succeeded on 48/240 and G on 77/240 ($20.0\%$ and $32.1\%$). Forty-one source--seed pairs favored G and 12 favored U. Averaging both seeds per source, 34 sources favored G, 10 favored U and 76 tied. The overall gain was 12.08 points with a stratum-preserving 95\% source-bootstrap interval $[5.83,18.33]$. Of 33 published-pair sources the gain was 10.61 points ($23/66$ versus $16/66$, interval $[0.00,21.25]$). Of 87 extended-task sources it was 12.64 points ($54/174$ versus $32/174$, interval $[5.17,20.11]$). These source intervals condition on two seeds. Under the published prior recipe 115 sources fall in the fitting range and five in the validation range; the training membership of the actual released checkpoint is uncertified.
+
+U and G averaged 172.44 and 157.27 actions to hit or deadline, respectively. Among successes alone, median first hit occurred at 49 and 51 actions. Conditioning on success changes the contributing sources. By action 100 the respective hit counts were 42 and 65. Mean minimum margins were 4.50 and 3.05; mean terminal margins were 6.17 and 4.82. U averaged 62,557 sequence scores and 22.63 recorded episode CPU seconds, G 57,269 and 20.65. Per-query score budgets matched; earlier absorption changed episode costs. (Figure~\ref{fig:hit}).
+\begin{figure}[ht]\centering\includegraphics[width=.79\linewidth]{first_hit.pdf}\caption{Fraction of all 240 trials per controller reaching native success by each action. Both curves include all eligible source--seed pairs and retain failures through action 200.}\label{fig:hit}\end{figure}
+
+\paragraph{Paired mechanism controls.}
+Table~\ref{controls} compares every control with U on its own sources and seeds. Full five-action replanning and the transition-budgeted long-horizon arm both achieved nine hits, with very different costs. Capping the feedback arm reduced its count to five. Horizon 50 produced eight hits and full-budget horizon 75 produced four. The results weaken a monotone horizon explanation. The comparisons cannot separate search dimensionality from all changes in query distribution. Shortlist replay with exact encoding or terminal physical margin did not increase aggregate hits over the matched U reference. This finding concerns decision rules applied throughout an episode; it is compatible with a useful alternative prefix at a particular visited state. These small, overlapping contrasts carry descriptive weight; no multiplicity-adjusted family of controller superiority claims is made.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lrrrrr}\toprule
+Arm & Sources & Hits/runs & U hits & Mean scores & CPU s/episode\\\midrule
+H25, execute 5, full &8&9/16&4&334725&115.7\\
+H25, execute 5, capped &8&5/16&4&69983&51.8\\
+H50, execute 25 &8&8/16&4&69195&41.2\\
+H75, execute 25 &8&4/16&4&66945&54.0\\
+H75, transition budget &8&9/16&4&30095&27.2\\
+Repeated realized NGC (E) &8&3/16&4&61882&24.5\\
+Repeated terminal margin (J) &8&4/16&4&59632&23.8\\
+Two unguided starts (UU) &16&6/32&7&62444&29.6\\
+Unguided and guided (UG) &16&11/32&7&57663&27.1\\\bottomrule
+\end{tabular}\caption{Actual closed-loop outcomes. Scores count model sequence evaluations. Exact shortlist replay and simulation also cost CPU. Detailed paired counts, local intervals and transition counts accompany the source tables.}\label{controls}\end{table}
+
+\paragraph{Continuation-policy floor.}
+Compare distinct prefix trajectories with U from the same prefix and seed. FN yielded six hits on 34 such trajectories from 14 active sources, including four FN-only hits on two sources and one U-only hit. FE yielded five hits on 20 trajectories from seven sources, including two FE-only hits on two sources and zero U-only hits. G yielded 23/80 from three sources (two G-only and five U-only); GW yielded 12/56 from seven sources (six GW-only and three U-only). Source sets and seed counts differ. Some successes occurred during the shared prefix; every discordant success demonstrates an effect after that prefix under the declared controller. For example, FE succeeded where U failed on source 13091, for which U had zero estimation hits throughout its small pool. This witnesses feasible recovery from a state where a U-only experiment would have given a misleading floor. The 34 FN and 20 FE evaluation trajectories consumed 33,078,675 and 19,352,150 candidate physics actions, respectively, excluding history restoration and deployed execution. Their recorded episode CPU costs averaged 1,603 and 1,835 seconds per retained trajectory, versus 15.1 seconds for the U estimation trajectories. These cohorts differ in source and prefix coverage. Privileged information and altered optimization affect these contrasts. Sparse repetitions do not identify which controller is generally optimal.
+
+\input{related}
+\section{Discussion and conclusion}
+The strongest empirical distinction is between an observed decision reversal, the value an evaluator estimates by maximizing over a few prefixes, and the effect of executing its choice independently. Three source-level gains persisted; a fourth changed sign. Most contexts yielded no change in selected action. This concentration matters more to the scientific interpretation than the total number of simulations. An established proposal prior also raised aggregate task completion on the broad reference set. The resource-allocation pilots therefore need no additional mechanism to explain all improvements.
+
+The intervention conditions on surviving action 50 under U and observes no counterfactual contexts induced by earlier G decisions. Prefix labels depend on both shortlists. Sparse successes, single-task contact physics, exposure to source trajectories, and finite seeds restrict external validity. We cannot distinguish a lossy encoder from a misused sufficient embedding, equate geometric distance with policy-conditioned hitting probability, or infer physical impossibility from finite search. The research contribution is a reproducible empirical comparison of local surrogate ranking with independently measured remaining-task success under a strong existing planner. It provides an informative technical report and a potential workshop submission. It does not establish a new control law, prove general failure of latent planning, or presently justify a broad efficacy claim. An eventual investigation could study whether observable histories support out-of-source estimation of this value under matched supervision. Its deployment and validation remain future questions.
+
+\appendix\section{Evidence, costs and reproducibility}
+Use the exact scientific snapshot \texttt{8e098d4533722aacd49ffc5efee8d3240053a632}. The archived audit verified 139 batches comprising 71,651 artifact hashes and reconstructed 419,880 CEM updates. The ledger closed at 57.193 cumulative scientific CPU hours, 10.288 CUDA-stream hours and 55.073 T4 wall hours. Its conservative compute-unit estimate was 88.180 of 170; this is not an itemized bill. Historical charges are included in the CPU ledger. Local postprocessing is documented separately. Source-level outcomes, simultaneous prefix intervals, paired wins and losses, analysis scripts, validation and reproducibility instructions accompany this paper. Every summary uses archived physical executions. No replays, fitting or new experiments were run for this analysis.
+\input{refs}
+\end{document}
