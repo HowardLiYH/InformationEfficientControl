@@ -1,0 +1,63 @@
+{
+  "job": {
+    "id": "e9677-assessment-10004",
+    "kind": "assessment",
+    "episode": 9677,
+    "policy": "U",
+    "seed": 10004,
+    "cpu_reservation": 900
+  },
+  "status": "complete",
+  "result": {
+    "policy": "U",
+    "seed": 10004,
+    "outcomes": {
+      "U": {
+        "selector": "P",
+        "context": "e9677",
+        "mode": "U",
+        "seed": 10004,
+        "horizon": 25,
+        "prefix": 25,
+        "budget_mode": "query",
+        "objective": "P",
+        "budget_override": null,
+        "history_sha": "05a8f1daffcade32d23fc8a5121aacb32bea903515c10ac2d878e3b9b9c6a835",
+        "prefix_sha": "8fdaa2a8536795ebd3dd3f9c59d32a39b94978b5b8286b6cf68cf4d0fb7f976e",
+        "starting_action": 50,
+        "fixed_prefix_actions": 25,
+        "native_success": true,
+        "first_hit": 98,
+        "actions": 98,
+        "queries": 1,
+        "terminal_margin": 0.7769235687315569,
+        "minimum_margin": 0.7769235687315569,
+        "minimum_margin_from_context": 0.7769235687315569,
+        "minimum_margin_after_prefix": 0.7769235687315569,
+        "sequence_scores": 9001,
+        "future_latent_transitions": 45005,
+        "physics_candidate_actions": 0,
+        "cpu_seconds": 3.5064029680000317,
+        "attempt_cpu_seconds": 3.506407778000039,
+        "path": "results/ColabProduction/tasks/e9677-assessment-10004/prefix-U",
+        "canonical": "U"
+      }
+    },
+    "source_replications": 1,
+    "unique_executed_prefixes": 1
+  },
+  "worker_body_cpu": 3.5114325010000016,
+  "inputs_sha256": "ab646899365724c33c9da5b6aaf2af9892de0b8ec71eefddb45bd3c4112ab855",
+  "calibration_accessed": false,
+  "sha256": {
+    "prefix-U/EPISODE_COMPLETE.json": "442611d8edfd1a23ee5b20f3ab198a863dfc23b3de2a8da9b68ee31c57b7c286",
+    "prefix-U/episode-journal.pkl": "5b9afa56771b1addba43dba665b2415f98d263b4516bcf269ec13340db451c5b",
+    "prefix-U/episode.json": "e4ab67771ef5cd5da0ddcad43997de29a541f638f943286d1466e5b0ad4565a9",
+    "prefix-U/q00/COMPLETE.json": "ccb7537c1af9b6b03c0223656e4d6551a2f69c436b1f6c280873d2e570feeaed",
+    "prefix-U/q00/search.json": "52004e0c3cf53988aacb7342723705fbf9c7141b6104ed4c5718d7cb96531e12",
+    "prefix-U/q00/search.npz": "bc0da90e9473309b2a72781831a3c3003d1943e9e446d06ee57f476c5c7bff51",
+    "prefix-U/q00/shortlist.npz": "abbf7a5b55c27f8a766438172b8c28b110cd5aaea41dd4d1e199b7d8f3519170",
+    "prefix-U/queries.json": "cfe68d799b72601f85ae63771d6bcc212bbedd8163c359912b5acd46767cd4a4",
+    "prefix-U/trajectory.npz": "a250dae167072e160f1e9e5514d52cea0db7c270195c0918db5e91c0b1edb940"
+  }
+}
