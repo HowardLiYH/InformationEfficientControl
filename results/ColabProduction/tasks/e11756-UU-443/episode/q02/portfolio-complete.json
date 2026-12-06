@@ -1,0 +1,58 @@
+{
+  "identity": {
+    "method": "UU",
+    "input_sha256": "37abc0c8fdda33c8e857e0355af6dd4c8930e93ae177ee2897ec9ee4f2ac3fb8"
+  },
+  "record": {
+    "cpu_seconds": 4.083829082999728,
+    "model_scoring_sequences": 9001,
+    "ngc_or_l2_objective_scores": 9001,
+    "start_scoring_budgets": [
+      4501,
+      4500
+    ],
+    "start_seeds": "persistent generator states; initial episode seed and seed+1",
+    "start_mean_scores": [
+      60.93500900268555,
+      65.33914184570312
+    ],
+    "winning_start": 0,
+    "winning_proposal": "U",
+    "best_score": 58.795875549316406,
+    "best_index": 0,
+    "optimization_residual": 0.0,
+    "source_indices": [
+      3183,
+      1865,
+      7341,
+      2230,
+      2655,
+      3923,
+      4448,
+      8184,
+      -1,
+      -2,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "history_frames": 3,
+    "input_sha256": "37abc0c8fdda33c8e857e0355af6dd4c8930e93ae177ee2897ec9ee4f2ac3fb8",
+    "independent_distributions": true,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "prior": null,
+    "original_source_best_index": 0,
+    "objective": "P",
+    "source_report_seed_annotation": "Unmodified historical source labels seeds42/43; actual supplied generators and archived RNG states govern this wrapper."
+  },
+  "sha256": {
+    "source/search.npz": "42aa536668c118059e9a124586cd3f5df8f8dd449945dcb8a6810fe4b0ebfbd0",
+    "source/shortlist.npz": "c061b1564afd6d2294be1070cf99b2af8e282801b267efc7f533940e9acd6d54",
+    "source/search.json": "408724ab736335f97c0d1fa0775017c485f6b732e78695b340780092df7e8efe"
+  }
+}
