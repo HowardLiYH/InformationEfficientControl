@@ -1,0 +1,256 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.625
+Take a deliberately tiny example with two equally good candidates.
+
+00:00:05.825 --> 00:00:09.689
+Each has true success probability one half, and we
+
+00:00:09.689 --> 00:00:13.475
+observe only one independent trial per candidate.
+
+00:00:13.675 --> 00:00:17.300
+The observed estimate is either zero or one.
+
+00:00:17.500 --> 00:00:21.750
+We then select whichever observed estimate is larger.
+
+00:00:22.550 --> 00:00:26.725
+The maximum is zero only when both candidates fail.
+
+00:00:26.925 --> 00:00:30.892
+Under the independence assumption of this toy example,
+
+00:00:30.892 --> 00:00:35.300
+that probability is one half times one half, or one quarter.
+
+00:00:35.500 --> 00:00:41.375
+In the other three equally likely outcome combinations, the maximum is one.
+
+00:00:42.175 --> 00:00:46.088
+The expected best observed estimate is three quarters,
+
+00:00:46.088 --> 00:00:50.000
+even though both true probabilities are only one half.
+
+00:00:50.200 --> 00:00:54.900
+Selecting a maximum rewards favorable estimation noise.
+
+00:00:55.100 --> 00:00:59.039
+The actual study shares streams across candidates, so
+
+00:00:59.039 --> 00:01:03.275
+this toy numerical calculation is not its sampling model.
+
+00:01:03.475 --> 00:01:09.750
+The broader optimism inequality still does not require candidate independence.
+
+00:01:12.067 --> 00:01:15.292
+Start from the definition of a maximum.
+
+00:01:15.492 --> 00:01:20.102
+For each particular candidate a, the maximum observed estimate
+
+00:01:20.102 --> 00:01:24.192
+is at least that candidate’s estimate on every outcome.
+
+00:01:24.392 --> 00:01:29.217
+This statement is pointwise and makes no independence assumption.
+
+00:01:30.017 --> 00:01:35.117
+Expectation preserves an inequality that holds on every outcome.
+
+00:01:35.317 --> 00:01:38.741
+Therefore the expected maximum is at least the
+
+00:01:38.741 --> 00:01:42.017
+expected estimate for every fixed candidate.
+
+00:01:42.217 --> 00:01:46.092
+We have not moved the maximum through the expectation.
+
+00:01:46.892 --> 00:01:50.817
+Now take the largest of the right-hand expectations.
+
+00:01:51.017 --> 00:01:56.392
+The last equality assumes each estimate is unbiased for its true value.
+
+00:01:56.592 --> 00:02:02.392
+Reusing the winning estimation outcomes does not remove this optimism.
+
+00:02:02.592 --> 00:02:09.167
+Independent assessment of the frozen winner avoids using the same favorable noise twice.
+
+00:02:11.500 --> 00:02:15.119
+Under independent trials with a common success
+
+00:02:15.119 --> 00:02:19.525
+probability p, each failure has probability one minus p.
+
+00:02:19.725 --> 00:02:25.750
+Multiplying over n trials gives the probability of observing zero hits.
+
+00:02:25.950 --> 00:02:30.641
+This is the binomial model used for the per-prefix interval, with
+
+00:02:30.641 --> 00:02:36.125
+independence across pseudorandom streams treated as a modeling idealization.
+
+00:02:36.925 --> 00:02:43.392
+For a conventional two-sided ninety-five-percent exact interval, the upper boundary
+
+00:02:43.392 --> 00:02:49.625
+at zero successes is found using a tail probability of zero point zero two five.
+
+00:02:49.825 --> 00:02:55.125
+Solve the equation by taking the sixteenth root, then subtract from one.
+
+00:02:55.925 --> 00:02:59.875
+The upper endpoint is about twenty point six percent.
+
+00:03:00.075 --> 00:03:04.100
+Zero observed hits in sixteen trials is therefore
+
+00:03:04.100 --> 00:03:08.125
+compatible with a nontrivial success probability.
+
+00:03:08.325 --> 00:03:12.832
+A one-sided interval uses a different tail probability, and
+
+00:03:12.832 --> 00:03:17.950
+simultaneous intervals use a smaller error budget and become wider.
+
+00:03:18.150 --> 00:03:21.225
+We must specify which interval we mean.
+
+00:03:23.533 --> 00:03:29.783
+Suppose intervals cover the alternative and baseline probabilities simultaneously.
+
+00:03:29.983 --> 00:03:34.846
+To make the alternative-minus-baseline difference as small as possible,
+
+00:03:34.846 --> 00:03:39.708
+use the alternative’s lower endpoint and the baseline’s upper endpoint.
+
+00:03:39.908 --> 00:03:43.283
+To make it large, use the opposite pair.
+
+00:03:44.083 --> 00:03:48.736
+Subtracting the upper baseline bound gives a valid lower bound,
+
+00:03:48.736 --> 00:03:53.683
+and subtracting the lower baseline bound gives a valid upper bound.
+
+00:03:53.883 --> 00:03:57.360
+This is interval arithmetic; it does not assume
+
+00:03:57.360 --> 00:04:01.133
+that the two probability estimates are independent.
+
+00:04:01.933 --> 00:04:05.958
+In this illustrative example, the point estimates could look
+
+00:04:05.958 --> 00:04:09.983
+favorable while the difference interval still includes zero.
+
+00:04:10.183 --> 00:04:16.408
+The lower difference is zero point four minus zero point five, or negative one tenth.
+
+00:04:16.608 --> 00:04:22.208
+The upper difference is zero point eight minus zero point two, or six tenths.
+
+00:04:24.533 --> 00:04:28.716
+For finite-pool regret, take the maximum over alternative
+
+00:04:28.716 --> 00:04:33.633
+differences and include zero for the baseline compared with itself.
+
+00:04:33.833 --> 00:04:40.133
+Do not treat that self-comparison as two independent uncertain probabilities.
+
+00:04:40.333 --> 00:04:46.258
+When the candidate intervals hold simultaneously, these regret bounds hold too.
+
+00:04:47.058 --> 00:04:52.304
+For the fresh cohort effect, the analysis allocates the total five-percent
+
+00:04:52.304 --> 00:04:57.408
+error budget over at most two marginal probabilities per active context.
+
+00:04:57.608 --> 00:05:02.308
+Each interval gets error zero point zero zero one two five.
+
+00:05:02.508 --> 00:05:06.506
+The union bound controls the chance that any required
+
+00:05:06.506 --> 00:05:11.183
+interval fails, without requiring independence across sources.
+
+00:05:11.983 --> 00:05:17.572
+Subtract opposite endpoints within each changed context, use the exact zero
+
+00:05:17.572 --> 00:05:23.383
+difference for unchanged choices, and then average the lower and upper bounds.
+
+00:05:23.583 --> 00:05:29.208
+This conservative interval concerns seed uncertainty for the fixed cohort.
+
+00:05:29.408 --> 00:05:33.211
+The separate source bootstrap resamples complete paired
+
+00:05:33.211 --> 00:05:37.083
+source records and conditions on the observed seed bank.
+
+00:05:37.283 --> 00:05:39.883
+They answer different questions.
+
+00:05:42.200 --> 00:05:46.070
+Assume a score q approximates every candidate’s
+
+00:05:46.070 --> 00:05:49.775
+true continuation probability within epsilon.
+
+00:05:49.975 --> 00:05:53.659
+Let a star maximize true value and b maximize
+
+00:05:53.659 --> 00:05:57.425
+the score over exactly the same candidate set.
+
+00:05:57.625 --> 00:06:01.325
+This is an assumption in probability units.
+
+00:06:01.525 --> 00:06:06.975
+No such bound has been established for the geometric graph cost in this study.
+
+00:06:07.775 --> 00:06:11.225
+Insert and subtract the two score values.
+
+00:06:11.425 --> 00:06:15.400
+The first and third terms are approximation errors.
+
+00:06:15.600 --> 00:06:20.225
+The middle term is nonpositive because b maximizes q.
+
+00:06:20.425 --> 00:06:25.000
+Writing all three terms exposes the exact argument instead of
+
+00:06:25.000 --> 00:06:29.800
+hiding it behind a claim that prediction accuracy is sufficient.
+
+00:06:30.600 --> 00:06:36.450
+Each error term is at most epsilon, so regret is at most twice epsilon.
+
+00:06:36.650 --> 00:06:40.603
+If epsilon were zero point zero five, the guaranteed
+
+00:06:40.603 --> 00:06:44.100
+regret would be at most ten percentage points.
+
+00:06:44.300 --> 00:06:47.687
+This standard inequality does not convert a
+
+00:06:47.687 --> 00:06:51.625
+latent mean-squared prediction error into epsilon.
+
+00:06:51.825 --> 00:06:55.750
+That conversion would require additional evidence.

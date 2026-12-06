@@ -1,0 +1,2467 @@
+1
+00:00:00,500 --> 00:00:03,827
+Welcome to Information Efficient Control, a
+
+2
+00:00:03,827 --> 00:00:07,850
+ground-up walkthrough of Yuhao Li’s completed study.
+
+3
+00:00:08,050 --> 00:00:11,750
+Imagine pushing a T-shaped block toward a target.
+
+4
+00:00:11,950 --> 00:00:17,475
+One push brings the block closer but leaves the pusher on an awkward side.
+
+5
+00:00:17,675 --> 00:00:23,075
+Another makes less immediate progress but allows a useful next contact.
+
+6
+00:00:23,275 --> 00:00:28,325
+Which action is better depends on what the controller can do afterward.
+
+7
+00:00:29,125 --> 00:00:33,830
+The main question is whether a planner’s score at the end of a short
+
+8
+00:00:33,830 --> 00:00:38,950
+imagined sequence agrees with the chance of completing the remaining task.
+
+9
+00:00:39,150 --> 00:00:44,075
+We will build every object carefully: the simulated task, the latent
+
+10
+00:00:44,075 --> 00:00:49,000
+model, the search, the continuation experiment, and the uncertainty.
+
+11
+00:00:49,200 --> 00:00:52,575
+The diagrams are explanatory schematics.
+
+12
+00:00:52,775 --> 00:00:57,350
+They are not newly generated robot or simulator trials.
+
+13
+00:00:59,667 --> 00:01:04,883
+The final research contribution is an empirical diagnosis using an
+
+14
+00:01:04,883 --> 00:01:09,942
+existing frozen world model and established planning components.
+
+15
+00:01:10,142 --> 00:01:15,917
+It is not a newly trained world model or a validated superior controller.
+
+16
+00:01:16,117 --> 00:01:21,295
+Keeping these components fixed makes a more focused question possible: what
+
+17
+00:01:21,295 --> 00:01:26,542
+consequence follows from changing one decision at the same physical context?
+
+18
+00:01:27,342 --> 00:01:32,842
+The completed study found useful alternative actions in several contexts.
+
+19
+00:01:33,042 --> 00:01:39,517
+Its average continuation-selector improvement remained statistically inconclusive.
+
+20
+00:01:39,717 --> 00:01:42,867
+That is part of the story, not a footnote.
+
+21
+00:01:43,067 --> 00:01:47,338
+We will reconstruct the positive point estimate and its interval
+
+22
+00:01:47,338 --> 00:01:51,342
+so that you can see why those two statements are consistent.
+
+23
+00:01:53,667 --> 00:01:59,167
+LeWorldModel supplies the visual encoder and predictive dynamics.
+
+24
+00:01:59,367 --> 00:02:05,317
+Neighborhood Graph Cost supplies a geometric way to score terminal embeddings.
+
+25
+00:02:05,517 --> 00:02:11,167
+PRISM supplies the released action prior used to initialize guided search.
+
+26
+00:02:11,367 --> 00:02:15,125
+The present project adapts those published components
+
+27
+00:02:15,125 --> 00:02:19,167
+and asks a separate question about later task completion.
+
+28
+00:02:19,367 --> 00:02:23,417
+It does not claim to have invented any of these components.
+
+29
+00:02:24,217 --> 00:02:29,618
+Model predictive control, rollout methods, probabilistic reachability,
+
+30
+00:02:29,618 --> 00:02:34,017
+and value equivalence provide the conceptual foundations.
+
+31
+00:02:34,217 --> 00:02:39,792
+They explain why the continuation policy and decision objective matter.
+
+32
+00:02:39,992 --> 00:02:43,829
+Their general theory does not automatically certify
+
+33
+00:02:43,829 --> 00:02:47,517
+this particular learned model or this experiment.
+
+34
+00:02:47,717 --> 00:02:51,688
+The transcript links the exact research snapshot,
+
+35
+00:02:51,688 --> 00:02:55,417
+code, papers, and existing mathematical audit.
+
+36
+00:02:57,733 --> 00:03:02,233
+The physical simulator has a state x at native time t.
+
+37
+00:03:02,433 --> 00:03:06,733
+It renders an image o that the controller can observe.
+
+38
+00:03:06,933 --> 00:03:11,508
+A native action u contains two bounded command coordinates.
+
+39
+00:03:11,708 --> 00:03:16,333
+The model’s input image is not the physical state itself.
+
+40
+00:03:16,533 --> 00:03:20,615
+Contact, motion history, and the simulator’s internal
+
+41
+00:03:20,615 --> 00:03:24,158
+state matter when we restore a counterfactual.
+
+42
+00:03:24,958 --> 00:03:29,318
+For evaluation, the visible pose summary contains the pusher’s
+
+43
+00:03:29,318 --> 00:03:33,958
+two coordinates, the block’s two coordinates, and the block angle.
+
+44
+00:03:34,158 --> 00:03:39,733
+This five-number summary is useful for defining the native success test.
+
+45
+00:03:39,933 --> 00:03:44,694
+Do not confuse it with every internal variable needed for exact
+
+46
+00:03:44,694 --> 00:03:49,833
+physical restoration, or with the much larger learned latent vector.
+
+47
+00:03:52,133 --> 00:03:56,065
+These are not independent Gaussian regression examples
+
+48
+00:03:56,065 --> 00:03:59,633
+like the synthetic Learning Allocation benchmark.
+
+49
+00:03:59,833 --> 00:04:03,783
+Tasks come from the released Push T trajectory data.
+
+50
+00:04:03,983 --> 00:04:08,828
+The published construction pairs a starting observation with a goal
+
+51
+00:04:08,828 --> 00:04:14,033
+observation one hundred native actions later in the same source episode.
+
+52
+00:04:14,233 --> 00:04:19,533
+The goal is the target configuration represented by that image.
+
+53
+00:04:20,333 --> 00:04:24,708
+The demonstration offset defines the start and goal pair.
+
+54
+00:04:24,908 --> 00:04:30,683
+It is not the controller’s planning horizon and not its evaluation deadline.
+
+55
+00:04:30,883 --> 00:04:35,633
+The controller gets up to two hundred native actions to reach the goal.
+
+56
+00:04:35,833 --> 00:04:40,039
+Extended sources use a predeclared random choice among
+
+57
+00:04:40,039 --> 00:04:44,633
+starts that pass the same nontrivial-task eligibility test.
+
+58
+00:04:45,433 --> 00:04:51,233
+The planner may receive the goal image, because this is a goal-conditioned task.
+
+59
+00:04:51,433 --> 00:04:56,908
+It does not receive the demonstrated future action sequence as an answer.
+
+60
+00:04:57,108 --> 00:05:03,133
+The encoder, graph, normalization and prior have historical training exposure.
+
+61
+00:05:03,333 --> 00:05:07,746
+Separating evaluation source roles here does not certify that the
+
+62
+00:05:07,746 --> 00:05:12,158
+released checkpoints never encountered these source trajectories.
+
+63
+00:05:14,467 --> 00:05:17,705
+The native position discrepancy combines four
+
+64
+00:05:17,705 --> 00:05:21,592
+coordinates: two for the pusher and two for the block.
+
+65
+00:05:21,792 --> 00:05:25,003
+Subtract their corresponding goal coordinates,
+
+66
+00:05:25,003 --> 00:05:28,842
+square each difference, add, then take the square root.
+
+67
+00:05:29,042 --> 00:05:34,017
+Measuring only the block center would be a different success definition.
+
+68
+00:05:34,817 --> 00:05:39,514
+For a small numerical example, suppose the pusher is displaced by
+
+69
+00:05:39,514 --> 00:05:44,067
+three and four pixels, while the block center matches its goal.
+
+70
+00:05:44,267 --> 00:05:48,892
+The four-coordinate Euclidean discrepancy is five pixels.
+
+71
+00:05:49,092 --> 00:05:53,792
+Dividing by the twenty-pixel threshold gives one quarter.
+
+72
+00:05:53,992 --> 00:05:58,817
+The position part passes, but we must also check orientation.
+
+73
+00:06:01,133 --> 00:06:03,608
+Angles live on a circle.
+
+74
+00:06:03,808 --> 00:06:10,133
+An angle of one hundred seventy-nine degrees and a goal of negative one hundred seventy-nine
+
+75
+00:06:10,133 --> 00:06:15,908
+degrees differ by two degrees around the shorter arc, not three hundred fifty-eight.
+
+76
+00:06:16,108 --> 00:06:20,793
+The wrapped subtraction maps the signed difference into the interval
+
+77
+00:06:20,793 --> 00:06:25,408
+from negative pi to pi, and the absolute value gives its magnitude.
+
+78
+00:06:26,208 --> 00:06:31,583
+The angle threshold is pi over nine radians, or twenty degrees.
+
+79
+00:06:31,783 --> 00:06:37,608
+The normalized margin is the larger of the position and angle ratios.
+
+80
+00:06:37,808 --> 00:06:43,508
+A strict margin below one means both tests pass at the same native step.
+
+81
+00:06:43,708 --> 00:06:47,918
+A position ratio below one at one time and an angle
+
+82
+00:06:47,918 --> 00:06:52,458
+ratio below one at another time do not establish a hit.
+
+83
+00:06:53,258 --> 00:06:57,484
+With our five-pixel position discrepancy and a ten-degree
+
+84
+00:06:57,484 --> 00:07:01,783
+angle error, the margin is one half and the task succeeds.
+
+85
+00:07:01,983 --> 00:07:07,608
+An exactly twenty-degree error gives margin one and fails the strict test.
+
+86
+00:07:07,808 --> 00:07:13,708
+This boundary matters when matching the mathematical explanation to the code.
+
+87
+00:07:16,033 --> 00:07:18,583
+There are four important clocks.
+
+88
+00:07:18,783 --> 00:07:23,683
+One hundred actions separate the source start and goal images.
+
+89
+00:07:23,883 --> 00:07:28,233
+A standard search imagines twenty-five native actions.
+
+90
+00:07:28,433 --> 00:07:34,283
+The main intervention is placed after fifty actions of the reference controller.
+
+91
+00:07:34,483 --> 00:07:38,708
+Two hundred actions is the total episode deadline.
+
+92
+00:07:38,908 --> 00:07:41,783
+These quantities play different roles.
+
+93
+00:07:42,583 --> 00:07:47,633
+At the intervention context, one hundred fifty actions remain.
+
+94
+00:07:47,833 --> 00:07:53,883
+A fixed twenty-five-action prefix normally leaves one hundred twenty-five afterward.
+
+95
+00:07:54,083 --> 00:07:58,318
+If the task succeeds during the prefix, the first-hit event
+
+96
+00:07:58,318 --> 00:08:02,408
+has already occurred and no further planning is required.
+
+97
+00:08:02,608 --> 00:08:06,358
+That absorption rule will later explain an important
+
+98
+00:08:06,358 --> 00:08:10,108
+difference between immediate and subsequent success.
+
+99
+00:08:12,433 --> 00:08:16,002
+The released visual encoder converts an image
+
+100
+00:08:16,002 --> 00:08:19,808
+into a vector of one hundred ninety-two numbers.
+
+101
+00:08:20,008 --> 00:08:23,283
+This is the latent representation z.
+
+102
+00:08:23,483 --> 00:08:27,133
+The goal image passes through the same encoder.
+
+103
+00:08:27,333 --> 00:08:32,434
+A coordinate of z is a learned feature; it is not automatically an
+
+104
+00:08:32,434 --> 00:08:37,458
+x position, an angle, or a human-interpretable physical quantity.
+
+105
+00:08:38,258 --> 00:08:44,359
+The frozen predictive model uses the permitted observation and action history h,
+
+106
+00:08:44,359 --> 00:08:50,383
+together with a proposed action sequence a, to imagine a future representation.
+
+107
+00:08:50,583 --> 00:08:55,783
+This notation abbreviates the model’s history-conditioned rollout.
+
+108
+00:08:55,983 --> 00:09:01,533
+We are not assuming a memoryless physical law on a single image embedding.
+
+109
+00:09:02,333 --> 00:09:06,137
+A predicted terminal embedding and the encoding of an
+
+110
+00:09:06,137 --> 00:09:10,083
+actually observed terminal image are different objects.
+
+111
+00:09:10,283 --> 00:09:13,983
+Their discrepancy can expose prediction error.
+
+112
+00:09:14,183 --> 00:09:19,708
+Even if they agree, we still need a scoring rule that makes useful decisions.
+
+113
+00:09:19,908 --> 00:09:26,383
+The tutorial uses the frozen model conceptually; it does not retrain or rerun it.
+
+114
+00:09:28,700 --> 00:09:34,050
+Use a two-coordinate illustration so that the arithmetic is visible.
+
+115
+00:09:34,250 --> 00:09:38,825
+The model’s prediction is one, two, and the goal is four, six.
+
+116
+00:09:39,025 --> 00:09:43,925
+This example is not a real latent extracted from the study.
+
+117
+00:09:44,125 --> 00:09:48,175
+Subtracting gives negative three, negative four.
+
+118
+00:09:48,975 --> 00:09:51,525
+Euclidean distance is five.
+
+119
+00:09:51,725 --> 00:09:55,175
+Squared Euclidean distance is twenty-five.
+
+120
+00:09:55,375 --> 00:09:59,618
+They give the same ordering on a fixed set because squaring is
+
+121
+00:09:59,618 --> 00:10:03,725
+increasing for nonnegative numbers, but their scales differ.
+
+122
+00:10:03,925 --> 00:10:07,196
+Neither number is automatically a number of
+
+123
+00:10:07,196 --> 00:10:11,000
+actions to success or a probability of completion.
+
+124
+00:10:13,300 --> 00:10:18,175
+The neighborhood graph stores encoded observations as nodes.
+
+125
+00:10:18,375 --> 00:10:24,150
+Nearby mutually connected nodes have edges weighted by Euclidean length.
+
+126
+00:10:24,350 --> 00:10:28,918
+The cost follows short local connections through this graph rather
+
+127
+00:10:28,918 --> 00:10:33,625
+than always drawing a straight line across the ambient latent space.
+
+128
+00:10:33,825 --> 00:10:40,075
+The curved diagram illustrates the idea; it is not a measured embedding of Push T.
+
+129
+00:10:40,875 --> 00:10:45,400
+D is the shortest total edge length between two graph nodes.
+
+130
+00:10:45,600 --> 00:10:50,525
+A path with edge lengths two, three and one has total length six.
+
+131
+00:10:50,725 --> 00:10:55,975
+If another valid path costs eight, the shortest-path routine chooses six.
+
+132
+00:10:56,175 --> 00:11:00,054
+A graph edge records geometric proximity, not a
+
+133
+00:11:00,054 --> 00:11:03,850
+demonstrated physically executable transition.
+
+134
+00:11:06,167 --> 00:11:09,716
+Outside a close local neighborhood, the cost tries
+
+135
+00:11:09,716 --> 00:11:14,117
+combinations of four nearby attachment nodes at each endpoint.
+
+136
+00:11:14,317 --> 00:11:19,172
+Each route adds three terms: the connection from the predicted point to the
+
+137
+00:11:19,172 --> 00:11:24,092
+graph, the graph path length, and the connection from the graph to the goal.
+
+138
+00:11:24,292 --> 00:11:29,117
+Taking the minimum chooses the cheapest available combination.
+
+139
+00:11:29,917 --> 00:11:35,292
+Suppose the two best attachment possibilities have these three-term sums.
+
+140
+00:11:35,492 --> 00:11:38,609
+The first totals nine and the second totals
+
+141
+00:11:38,609 --> 00:11:42,017
+seven, so the graph-based branch returns seven.
+
+142
+00:11:42,217 --> 00:11:48,242
+This is ordinary addition and minimization, not a learned success probability.
+
+143
+00:11:49,042 --> 00:11:54,617
+The actual implementation also has a local direct-distance branch.
+
+144
+00:11:54,817 --> 00:11:58,812
+When the endpoints are sufficiently close relative to their
+
+145
+00:11:58,812 --> 00:12:03,417
+fifteenth-neighbor radii, it uses their Euclidean distance directly.
+
+146
+00:12:03,617 --> 00:12:07,482
+That branch, the mutual neighborhood graph and the four
+
+147
+00:12:07,482 --> 00:12:11,417
+attachment nodes are part of the released cost contract.
+
+148
+00:12:13,733 --> 00:12:17,133
+P is the predicted terminal graph cost.
+
+149
+00:12:17,333 --> 00:12:23,758
+It asks how the imagined endpoint compares with the goal in the chosen latent geometry.
+
+150
+00:12:23,958 --> 00:12:27,305
+The normal controller can evaluate P without
+
+151
+00:12:27,305 --> 00:12:31,108
+executing the candidate in the physical simulator.
+
+152
+00:12:31,908 --> 00:12:39,183
+E uses the same cost on an actually rendered and encoded endpoint after evaluator replay.
+
+153
+00:12:39,383 --> 00:12:42,647
+Comparing P with E changes the prediction to
+
+154
+00:12:42,647 --> 00:12:46,058
+an observed outcome while keeping the readout.
+
+155
+00:12:46,258 --> 00:12:50,215
+E is privileged in this experiment because it requires
+
+156
+00:12:50,215 --> 00:12:53,658
+trying the candidate in the restored simulator.
+
+157
+00:12:54,458 --> 00:12:58,083
+J is the actual terminal native margin.
+
+158
+00:12:58,283 --> 00:13:03,933
+It asks a physical endpoint question instead of a latent geometry question.
+
+159
+00:13:04,133 --> 00:13:07,108
+All three are lower-is-better scores.
+
+160
+00:13:07,308 --> 00:13:12,323
+None includes the controller’s future observations and decisions, and a
+
+161
+00:13:12,323 --> 00:13:17,408
+terminal margin can miss a success that happened earlier along the path.
+
+162
+00:13:19,733 --> 00:13:23,633
+The standard query proposes five model blocks.
+
+163
+00:13:23,833 --> 00:13:30,133
+Each block contains five native actions, and each native action has two coordinates.
+
+164
+00:13:30,333 --> 00:13:36,158
+That is ten numbers per block and fifty numbers per twenty-five-action sequence.
+
+165
+00:13:36,358 --> 00:13:41,708
+The shape is five by ten before reshaping into twenty-five by two.
+
+166
+00:13:42,508 --> 00:13:46,508
+The search operates in normalized action coordinates.
+
+167
+00:13:46,708 --> 00:13:50,062
+The fixed action scale and mean convert them back
+
+168
+00:13:50,062 --> 00:13:53,483
+to the native command range, followed by clipping.
+
+169
+00:13:53,683 --> 00:14:00,533
+The exact same effective commands must be used when evaluating or executing a candidate.
+
+170
+00:14:00,733 --> 00:14:06,433
+Otherwise an apparent planning improvement could be an action-interface mismatch.
+
+171
+00:14:08,733 --> 00:14:12,318
+The cross-entropy method maintains a sampling mean
+
+172
+00:14:12,318 --> 00:14:15,758
+and a separate scale for each action coordinate.
+
+173
+00:14:15,958 --> 00:14:20,232
+It samples standard normal noise, multiplies coordinate
+
+174
+00:14:20,232 --> 00:14:23,883
+by coordinate by the scales, and adds the mean.
+
+175
+00:14:24,083 --> 00:14:28,908
+This produces candidate sequences around the current proposal.
+
+176
+00:14:29,108 --> 00:14:35,058
+The search also includes the current mean itself among the evaluated candidates.
+
+177
+00:14:35,858 --> 00:14:40,158
+Score the candidates and retain the lowest-cost elite set E.
+
+178
+00:14:40,358 --> 00:14:44,733
+Average the elite action vectors to obtain the next mean.
+
+179
+00:14:44,933 --> 00:14:47,958
+Each coordinate is averaged separately.
+
+180
+00:14:48,158 --> 00:14:54,308
+The search optimizes the terminal score, not observed eventual task completion.
+
+181
+00:14:55,108 --> 00:14:59,621
+The implemented update uses the sample standard deviation
+
+182
+00:14:59,621 --> 00:15:03,658
+of the elites, with K minus one in the denominator.
+
+183
+00:15:03,858 --> 00:15:07,066
+This is a detail worth preserving: switching
+
+184
+00:15:07,066 --> 00:15:10,783
+silently to K would produce a different recurrence.
+
+185
+00:15:10,983 --> 00:15:14,958
+Sample, score, refit, and repeat is the basic loop.
+
+186
+00:15:17,267 --> 00:15:22,042
+Consider one coordinate from three illustrative elite sequences.
+
+187
+00:15:22,242 --> 00:15:25,992
+Its values are negative one, zero and two.
+
+188
+00:15:26,192 --> 00:15:28,992
+Add them and divide by three.
+
+189
+00:15:29,192 --> 00:15:31,592
+The new mean is one third.
+
+190
+00:15:31,792 --> 00:15:36,691
+This small example explains the coordinatewise calculation without
+
+191
+00:15:36,691 --> 00:15:41,367
+pretending that the real search has only one action coordinate.
+
+192
+00:15:42,167 --> 00:15:45,634
+Subtract one third from each value: negative
+
+193
+00:15:45,634 --> 00:15:49,417
+four thirds, negative one third and five thirds.
+
+194
+00:15:49,617 --> 00:15:51,467
+Square and add.
+
+195
+00:15:51,667 --> 00:15:56,842
+The total squared deviation is forty-two ninths, or fourteen thirds.
+
+196
+00:15:57,642 --> 00:16:02,367
+There are three elites, so the sample variance divides by two.
+
+197
+00:16:02,567 --> 00:16:05,990
+Its value is seven thirds, and the standard
+
+198
+00:16:05,990 --> 00:16:09,892
+deviation is about one point five two seven five.
+
+199
+00:16:10,092 --> 00:16:14,342
+The next sample is centered at one third with that scale.
+
+200
+00:16:14,542 --> 00:16:19,117
+The actual query repeats this over fifty coordinates.
+
+201
+00:16:21,433 --> 00:16:26,559
+A standard query uses thirty iterations and three hundred candidates
+
+202
+00:16:26,559 --> 00:16:31,608
+per iteration, followed by one evaluation of the final fitted mean.
+
+203
+00:16:31,808 --> 00:16:35,358
+This gives nine thousand and one sequence scores.
+
+204
+00:16:35,558 --> 00:16:41,883
+With a ten-percent elite fraction, each ordinary iteration retains thirty candidates.
+
+205
+00:16:42,683 --> 00:16:48,858
+Returning the final mean alone can discard a better candidate sampled earlier.
+
+206
+00:16:49,058 --> 00:16:55,483
+The frozen engine retains the best scored candidate and compares it with the final mean.
+
+207
+00:16:55,683 --> 00:17:02,233
+The returned plan minimizes the recorded alternatives under the specified tie rule.
+
+208
+00:17:02,433 --> 00:17:06,479
+This retention repair is an implementation property,
+
+209
+00:17:06,479 --> 00:17:10,058
+not proof that the score is physically useful.
+
+210
+00:17:10,858 --> 00:17:16,209
+Each standard sequence uses five model transitions, so its query budget
+
+211
+00:17:16,209 --> 00:17:21,483
+corresponds to forty-five thousand and five future latent transitions.
+
+212
+00:17:21,683 --> 00:17:26,983
+Sequence count and transition count diverge when the horizon changes.
+
+213
+00:17:27,183 --> 00:17:31,583
+We will preserve that distinction in the resource comparisons.
+
+214
+00:17:33,900 --> 00:17:37,675
+U starts from the unguided zero-mean proposal.
+
+215
+00:17:37,875 --> 00:17:42,583
+G initializes the mean using the released PRISM action prior,
+
+216
+00:17:42,583 --> 00:17:46,750
+while retaining unit initial scale in this adaptation.
+
+217
+00:17:46,950 --> 00:17:49,884
+This study does not apply PRISM’s full
+
+218
+00:17:49,884 --> 00:17:53,900
+uncertainty-weighted product-of-Gaussians mechanism.
+
+219
+00:17:54,100 --> 00:17:58,725
+Both controllers keep the same graph cost and query budget.
+
+220
+00:17:59,525 --> 00:18:06,275
+The chosen sequence is executed until its prefix ends or the native task succeeds.
+
+221
+00:18:06,475 --> 00:18:13,225
+The controller then uses the newly executed observations and actions to plan again.
+
+222
+00:18:13,425 --> 00:18:17,100
+This is closed-loop model predictive control.
+
+223
+00:18:17,300 --> 00:18:21,235
+Increasing lookahead and observing more frequently are
+
+224
+00:18:21,235 --> 00:18:25,825
+different interventions, and both can change total computation.
+
+225
+00:18:26,625 --> 00:18:30,950
+A controller that succeeds sooner makes fewer later queries.
+
+226
+00:18:31,150 --> 00:18:37,475
+Therefore matched computation per query does not imply matched total episode cost.
+
+227
+00:18:37,675 --> 00:18:42,498
+Likewise, executing only five actions before replanning can spend
+
+228
+00:18:42,498 --> 00:18:46,950
+far more queries during the same two-hundred-action episode.
+
+229
+00:18:49,267 --> 00:18:53,992
+To compare two actions fairly, freeze the decision context.
+
+230
+00:18:54,192 --> 00:18:59,038
+It includes the simulator state x, the executed observation
+
+231
+00:18:59,038 --> 00:19:03,392
+and action history h, the goal g, and elapsed time t.
+
+232
+00:19:03,592 --> 00:19:07,842
+The deployed controller sees only its permitted inputs.
+
+233
+00:19:08,042 --> 00:19:11,491
+The evaluator uses the full state and replay
+
+234
+00:19:11,491 --> 00:19:15,567
+history to restore the same physical counterfactual.
+
+235
+00:19:16,367 --> 00:19:20,395
+A pose with one hundred fifty actions left and the same
+
+236
+00:19:20,395 --> 00:19:24,717
+pose with ten actions left are different decision problems.
+
+237
+00:19:24,917 --> 00:19:28,993
+Similarly, two histories that look identical in the final
+
+238
+00:19:28,993 --> 00:19:33,142
+image may give a history-dependent model different inputs.
+
+239
+00:19:33,342 --> 00:19:36,797
+A faithful comparison must not reset only the
+
+240
+00:19:36,797 --> 00:19:40,867
+visible pose and silently discard those distinctions.
+
+241
+00:19:43,167 --> 00:19:50,342
+For a fixed context and fixed executable prefix, the restored simulator is deterministic.
+
+242
+00:19:50,542 --> 00:19:54,245
+The remaining source of randomness is the planner’s
+
+243
+00:19:54,245 --> 00:19:57,367
+subsequent search draws, represented by xi.
+
+244
+00:19:57,567 --> 00:20:01,326
+Let X equal one if the task first reaches native
+
+245
+00:20:01,326 --> 00:20:05,242
+success by action two hundred, and zero otherwise.
+
+246
+00:20:06,042 --> 00:20:09,317
+An indicator takes only zero or one.
+
+247
+00:20:09,517 --> 00:20:13,324
+Its expectation is one times the probability
+
+248
+00:20:13,324 --> 00:20:17,392
+of one plus zero times the probability of zero.
+
+249
+00:20:17,592 --> 00:20:22,042
+Therefore its mean is exactly a success probability.
+
+250
+00:20:22,242 --> 00:20:26,415
+This elementary identity is why counting successful
+
+251
+00:20:26,415 --> 00:20:30,917
+continuation runs estimates the quantity we care about.
+
+252
+00:20:31,717 --> 00:20:36,728
+Q is the chance of success after executing prefix a from context
+
+253
+00:20:36,728 --> 00:20:41,192
+y and then following the particular replanning policy pi.
+
+254
+00:20:41,392 --> 00:20:43,967
+The superscript pi matters.
+
+255
+00:20:44,167 --> 00:20:50,117
+A more capable continuation controller could change the value of the same prefix.
+
+256
+00:20:50,317 --> 00:20:56,267
+This is not a universal measure of whether a state is physically recoverable.
+
+257
+00:20:58,567 --> 00:21:02,142
+There are two disjoint ways to complete the task.
+
+258
+00:21:02,342 --> 00:21:05,549
+The fixed prefix can already hit the goal, or
+
+259
+00:21:05,549 --> 00:21:09,042
+the task can remain active and be finished later.
+
+260
+00:21:09,242 --> 00:21:15,217
+Because those events cannot both be the first-hit category, their probabilities add.
+
+261
+00:21:15,417 --> 00:21:19,042
+Let I be the indicator of a prefix hit.
+
+262
+00:21:19,842 --> 00:21:24,592
+On a prefix hit, I is one and the expression equals one.
+
+263
+00:21:24,792 --> 00:21:29,488
+Without a prefix hit, I is zero and the expression equals the
+
+264
+00:21:29,488 --> 00:21:34,492
+remaining success value at the reached augmented context Y prime.
+
+265
+00:21:34,692 --> 00:21:38,842
+Conditional expectation averages these two cases.
+
+266
+00:21:39,042 --> 00:21:45,092
+The context must retain everything needed by the future controller and deadline.
+
+267
+00:21:45,892 --> 00:21:49,193
+For the fixed deterministic prefix used here,
+
+268
+00:21:49,193 --> 00:21:52,642
+the immediate hit is fixed across suffix seeds.
+
+269
+00:21:52,842 --> 00:21:58,267
+If that prefix succeeds, all suffix trials are already successes.
+
+270
+00:21:58,467 --> 00:22:04,642
+Otherwise they estimate how the continuation controller performs from the reached context.
+
+271
+00:22:04,842 --> 00:22:09,282
+A broader stochastic model would retain the full expectation,
+
+272
+00:22:09,282 --> 00:22:13,067
+but this experiment does not assume random friction.
+
+273
+00:22:15,367 --> 00:22:18,667
+Imagine two illustrative prefixes.
+
+274
+00:22:18,867 --> 00:22:23,392
+The terminal score prefers a because two is smaller than three.
+
+275
+00:22:23,592 --> 00:22:26,753
+Yet U completes only twenty percent of its
+
+276
+00:22:26,753 --> 00:22:30,442
+continuations after a and eighty percent after b.
+
+277
+00:22:30,642 --> 00:22:34,642
+These invented numbers show a ranking reversal.
+
+278
+00:22:34,842 --> 00:22:38,517
+They are not an extra result from the simulator.
+
+279
+00:22:39,317 --> 00:22:43,801
+Finite-pool regret is the best continuation value among
+
+280
+00:22:43,801 --> 00:22:48,367
+the eligible prefixes minus the baseline prefix’s value.
+
+281
+00:22:48,567 --> 00:22:52,292
+In this example it is sixty percentage points.
+
+282
+00:22:52,492 --> 00:22:57,292
+It is nonnegative because the baseline itself belongs to the set.
+
+283
+00:22:57,492 --> 00:23:02,992
+It says nothing about unsearched actions or a different suffix controller.
+
+284
+00:23:03,792 --> 00:23:07,867
+Changing the subsequent policy changes the question.
+
+285
+00:23:08,067 --> 00:23:12,939
+U’s continuation probability, G’s continuation probability, and
+
+286
+00:23:12,939 --> 00:23:17,967
+the best value achievable by any controller are separate objects.
+
+287
+00:23:18,167 --> 00:23:23,492
+One successful privileged rollout establishes a recovery witness.
+
+288
+00:23:23,692 --> 00:23:28,917
+A few failed policies cannot prove that recovery is impossible.
+
+289
+00:23:31,233 --> 00:23:36,083
+U, G, E and J are labels for ways of selecting a plan.
+
+290
+00:23:36,283 --> 00:23:42,258
+Two labels may identify exactly the same executable command sequence.
+
+291
+00:23:42,458 --> 00:23:47,883
+The study deduplicates these sequences after the action transformation.
+
+292
+00:23:48,083 --> 00:23:53,758
+Similar predictions alone do not make two physical prefixes identical.
+
+293
+00:23:54,558 --> 00:23:59,310
+At the same restored context, identical commands followed by the
+
+294
+00:23:59,310 --> 00:24:04,358
+same controller and the same random stream give the same trajectory.
+
+295
+00:24:04,558 --> 00:24:07,858
+Their paired difference is exactly zero.
+
+296
+00:24:08,058 --> 00:24:13,683
+This does not mean the individual success probability is known exactly.
+
+297
+00:24:13,883 --> 00:24:18,983
+It means the intervention did not change anything in that comparison.
+
+298
+00:24:21,300 --> 00:24:26,900
+The continuation schedule named twenty-four sources before evaluation.
+
+299
+00:24:27,100 --> 00:24:33,075
+Four reference episodes had already succeeded before the action-fifty intervention.
+
+300
+00:24:33,275 --> 00:24:36,375
+The remaining twenty contexts were active.
+
+301
+00:24:36,575 --> 00:24:40,881
+The four absorbed cases are retained when reporting the effect of
+
+302
+00:24:40,881 --> 00:24:45,850
+scheduling the intervention, but there is no new decision to apply to them.
+
+303
+00:24:46,650 --> 00:24:50,531
+These contexts come specifically from the reference U
+
+304
+00:24:50,531 --> 00:24:54,925
+controller with seed four hundred forty-two at action fifty.
+
+305
+00:24:55,125 --> 00:24:58,675
+They are not a random sample of every state that
+
+306
+00:24:58,675 --> 00:25:02,225
+a guided controller or a real robot might visit.
+
+307
+00:25:02,425 --> 00:25:06,500
+That conditioning must remain attached to the conclusion.
+
+308
+00:25:08,800 --> 00:25:15,000
+The evaluator combines an eight-plan shortlist from U and an eight-plan shortlist from G.
+
+309
+00:25:15,200 --> 00:25:20,148
+It nominates the U return, the G return, the lowest realized
+
+310
+00:25:20,148 --> 00:25:25,425
+encoded graph cost E, and the lowest terminal physical margin J.
+
+311
+00:25:25,625 --> 00:25:29,063
+These are at most four labelled choices, not a
+
+312
+00:25:29,063 --> 00:25:32,575
+search over every physically possible sequence.
+
+313
+00:25:33,375 --> 00:25:38,250
+The ordinary planners do not see future simulator outcomes.
+
+314
+00:25:38,450 --> 00:25:41,950
+E and J require evaluator replay.
+
+315
+00:25:42,150 --> 00:25:48,125
+The subsequent continuation labels are also expensive privileged information.
+
+316
+00:25:48,325 --> 00:25:55,025
+This experiment measures an evaluator’s opportunity and the effect of its selected action.
+
+317
+00:25:55,225 --> 00:26:01,600
+It does not produce a causal, deployable router that knows those outcomes in advance.
+
+318
+00:26:03,900 --> 00:26:07,892
+For every distinct nominated prefix, run sixteen
+
+319
+00:26:07,892 --> 00:26:11,800
+U continuations using the estimation seed bank.
+
+320
+00:26:12,000 --> 00:26:16,025
+Count native successes and divide by sixteen.
+
+321
+00:26:16,225 --> 00:26:20,332
+This is an estimate of policy-conditioned completion
+
+322
+00:26:20,332 --> 00:26:24,675
+probability for that prefix in that particular context.
+
+323
+00:26:25,475 --> 00:26:31,500
+Choose the largest estimated hit fraction, with a stable label order for ties.
+
+324
+00:26:31,700 --> 00:26:36,400
+The rule is frozen before the assessment results are examined.
+
+325
+00:26:36,600 --> 00:26:40,587
+U is first on ties, so a choice changes only when the
+
+326
+00:26:40,587 --> 00:26:44,725
+later-labelled candidate has a larger estimation count.
+
+327
+00:26:45,525 --> 00:26:49,774
+Now hold that chosen prefix fixed and execute the chosen
+
+328
+00:26:49,774 --> 00:26:54,175
+and reference prefixes on the independent assessment bank.
+
+329
+00:26:54,375 --> 00:26:57,000
+U continues after both.
+
+330
+00:26:57,200 --> 00:27:01,875
+Within each comparison the same suffix seed provides pairing.
+
+331
+00:27:02,075 --> 00:27:06,379
+Independence here means independence from the selection bank;
+
+332
+00:27:06,379 --> 00:27:10,825
+it does not mean that the two arms or all rows are independent.
+
+333
+00:27:13,133 --> 00:27:19,483
+The main effect averages the paired source means equally across twenty active contexts.
+
+334
+00:27:19,683 --> 00:27:24,165
+Repeating sixteen seeds improves information about a given
+
+335
+00:27:24,165 --> 00:27:29,033
+context, but does not create sixteen new source configurations.
+
+336
+00:27:29,233 --> 00:27:35,383
+The distinction matters when quantifying uncertainty or generalizing to new tasks.
+
+337
+00:27:36,183 --> 00:27:41,029
+Because every context has sixteen assessment seeds, pooled arithmetic
+
+338
+00:27:41,029 --> 00:27:45,733
+gives the same point estimate as averaging the twenty source means.
+
+339
+00:27:45,933 --> 00:27:51,358
+Equal arithmetic does not imply equal statistical assumptions.
+
+340
+00:27:51,558 --> 00:27:55,390
+Treating all three hundred twenty rows as independent
+
+341
+00:27:55,390 --> 00:27:58,933
+sources would erase the shared context structure.
+
+342
+00:28:01,233 --> 00:28:06,358
+Take a deliberately tiny example with two equally good candidates.
+
+343
+00:28:06,558 --> 00:28:10,422
+Each has true success probability one half, and we
+
+344
+00:28:10,422 --> 00:28:14,208
+observe only one independent trial per candidate.
+
+345
+00:28:14,408 --> 00:28:18,033
+The observed estimate is either zero or one.
+
+346
+00:28:18,233 --> 00:28:22,483
+We then select whichever observed estimate is larger.
+
+347
+00:28:23,283 --> 00:28:27,458
+The maximum is zero only when both candidates fail.
+
+348
+00:28:27,658 --> 00:28:31,625
+Under the independence assumption of this toy example,
+
+349
+00:28:31,625 --> 00:28:36,033
+that probability is one half times one half, or one quarter.
+
+350
+00:28:36,233 --> 00:28:42,108
+In the other three equally likely outcome combinations, the maximum is one.
+
+351
+00:28:42,908 --> 00:28:46,821
+The expected best observed estimate is three quarters,
+
+352
+00:28:46,821 --> 00:28:50,733
+even though both true probabilities are only one half.
+
+353
+00:28:50,933 --> 00:28:55,633
+Selecting a maximum rewards favorable estimation noise.
+
+354
+00:28:55,833 --> 00:28:59,772
+The actual study shares streams across candidates, so
+
+355
+00:28:59,772 --> 00:29:04,008
+this toy numerical calculation is not its sampling model.
+
+356
+00:29:04,208 --> 00:29:10,483
+The broader optimism inequality still does not require candidate independence.
+
+357
+00:29:12,800 --> 00:29:16,025
+Start from the definition of a maximum.
+
+358
+00:29:16,225 --> 00:29:20,835
+For each particular candidate a, the maximum observed estimate
+
+359
+00:29:20,835 --> 00:29:24,925
+is at least that candidate’s estimate on every outcome.
+
+360
+00:29:25,125 --> 00:29:29,950
+This statement is pointwise and makes no independence assumption.
+
+361
+00:29:30,750 --> 00:29:35,850
+Expectation preserves an inequality that holds on every outcome.
+
+362
+00:29:36,050 --> 00:29:39,474
+Therefore the expected maximum is at least the
+
+363
+00:29:39,474 --> 00:29:42,750
+expected estimate for every fixed candidate.
+
+364
+00:29:42,950 --> 00:29:46,825
+We have not moved the maximum through the expectation.
+
+365
+00:29:47,625 --> 00:29:51,550
+Now take the largest of the right-hand expectations.
+
+366
+00:29:51,750 --> 00:29:57,125
+The last equality assumes each estimate is unbiased for its true value.
+
+367
+00:29:57,325 --> 00:30:03,125
+Reusing the winning estimation outcomes does not remove this optimism.
+
+368
+00:30:03,325 --> 00:30:09,900
+Independent assessment of the frozen winner avoids using the same favorable noise twice.
+
+369
+00:30:12,233 --> 00:30:15,852
+Under independent trials with a common success
+
+370
+00:30:15,852 --> 00:30:20,258
+probability p, each failure has probability one minus p.
+
+371
+00:30:20,458 --> 00:30:26,483
+Multiplying over n trials gives the probability of observing zero hits.
+
+372
+00:30:26,683 --> 00:30:31,374
+This is the binomial model used for the per-prefix interval, with
+
+373
+00:30:31,374 --> 00:30:36,858
+independence across pseudorandom streams treated as a modeling idealization.
+
+374
+00:30:37,658 --> 00:30:44,125
+For a conventional two-sided ninety-five-percent exact interval, the upper boundary
+
+375
+00:30:44,125 --> 00:30:50,358
+at zero successes is found using a tail probability of zero point zero two five.
+
+376
+00:30:50,558 --> 00:30:55,858
+Solve the equation by taking the sixteenth root, then subtract from one.
+
+377
+00:30:56,658 --> 00:31:00,608
+The upper endpoint is about twenty point six percent.
+
+378
+00:31:00,808 --> 00:31:04,833
+Zero observed hits in sixteen trials is therefore
+
+379
+00:31:04,833 --> 00:31:08,858
+compatible with a nontrivial success probability.
+
+380
+00:31:09,058 --> 00:31:13,565
+A one-sided interval uses a different tail probability, and
+
+381
+00:31:13,565 --> 00:31:18,683
+simultaneous intervals use a smaller error budget and become wider.
+
+382
+00:31:18,883 --> 00:31:21,958
+We must specify which interval we mean.
+
+383
+00:31:24,267 --> 00:31:30,517
+Suppose intervals cover the alternative and baseline probabilities simultaneously.
+
+384
+00:31:30,717 --> 00:31:35,579
+To make the alternative-minus-baseline difference as small as possible,
+
+385
+00:31:35,579 --> 00:31:40,442
+use the alternative’s lower endpoint and the baseline’s upper endpoint.
+
+386
+00:31:40,642 --> 00:31:44,017
+To make it large, use the opposite pair.
+
+387
+00:31:44,817 --> 00:31:49,469
+Subtracting the upper baseline bound gives a valid lower bound,
+
+388
+00:31:49,469 --> 00:31:54,417
+and subtracting the lower baseline bound gives a valid upper bound.
+
+389
+00:31:54,617 --> 00:31:58,094
+This is interval arithmetic; it does not assume
+
+390
+00:31:58,094 --> 00:32:01,867
+that the two probability estimates are independent.
+
+391
+00:32:02,667 --> 00:32:06,692
+In this illustrative example, the point estimates could look
+
+392
+00:32:06,692 --> 00:32:10,717
+favorable while the difference interval still includes zero.
+
+393
+00:32:10,917 --> 00:32:17,142
+The lower difference is zero point four minus zero point five, or negative one tenth.
+
+394
+00:32:17,342 --> 00:32:22,942
+The upper difference is zero point eight minus zero point two, or six tenths.
+
+395
+00:32:25,267 --> 00:32:29,450
+For finite-pool regret, take the maximum over alternative
+
+396
+00:32:29,450 --> 00:32:34,367
+differences and include zero for the baseline compared with itself.
+
+397
+00:32:34,567 --> 00:32:40,867
+Do not treat that self-comparison as two independent uncertain probabilities.
+
+398
+00:32:41,067 --> 00:32:46,992
+When the candidate intervals hold simultaneously, these regret bounds hold too.
+
+399
+00:32:47,792 --> 00:32:53,038
+For the fresh cohort effect, the analysis allocates the total five-percent
+
+400
+00:32:53,038 --> 00:32:58,142
+error budget over at most two marginal probabilities per active context.
+
+401
+00:32:58,342 --> 00:33:03,042
+Each interval gets error zero point zero zero one two five.
+
+402
+00:33:03,242 --> 00:33:07,240
+The union bound controls the chance that any required
+
+403
+00:33:07,240 --> 00:33:11,917
+interval fails, without requiring independence across sources.
+
+404
+00:33:12,717 --> 00:33:18,305
+Subtract opposite endpoints within each changed context, use the exact zero
+
+405
+00:33:18,305 --> 00:33:24,117
+difference for unchanged choices, and then average the lower and upper bounds.
+
+406
+00:33:24,317 --> 00:33:29,942
+This conservative interval concerns seed uncertainty for the fixed cohort.
+
+407
+00:33:30,142 --> 00:33:33,945
+The separate source bootstrap resamples complete paired
+
+408
+00:33:33,945 --> 00:33:37,817
+source records and conditions on the observed seed bank.
+
+409
+00:33:38,017 --> 00:33:40,617
+They answer different questions.
+
+410
+00:33:42,933 --> 00:33:46,803
+Assume a score q approximates every candidate’s
+
+411
+00:33:46,803 --> 00:33:50,508
+true continuation probability within epsilon.
+
+412
+00:33:50,708 --> 00:33:54,392
+Let a star maximize true value and b maximize
+
+413
+00:33:54,392 --> 00:33:58,158
+the score over exactly the same candidate set.
+
+414
+00:33:58,358 --> 00:34:02,058
+This is an assumption in probability units.
+
+415
+00:34:02,258 --> 00:34:07,708
+No such bound has been established for the geometric graph cost in this study.
+
+416
+00:34:08,508 --> 00:34:11,958
+Insert and subtract the two score values.
+
+417
+00:34:12,158 --> 00:34:16,133
+The first and third terms are approximation errors.
+
+418
+00:34:16,333 --> 00:34:20,958
+The middle term is nonpositive because b maximizes q.
+
+419
+00:34:21,158 --> 00:34:25,733
+Writing all three terms exposes the exact argument instead of
+
+420
+00:34:25,733 --> 00:34:30,533
+hiding it behind a claim that prediction accuracy is sufficient.
+
+421
+00:34:31,333 --> 00:34:37,183
+Each error term is at most epsilon, so regret is at most twice epsilon.
+
+422
+00:34:37,383 --> 00:34:41,336
+If epsilon were zero point zero five, the guaranteed
+
+423
+00:34:41,336 --> 00:34:44,833
+regret would be at most ten percentage points.
+
+424
+00:34:45,033 --> 00:34:48,420
+This standard inequality does not convert a
+
+425
+00:34:48,420 --> 00:34:52,358
+latent mean-squared prediction error into epsilon.
+
+426
+00:34:52,558 --> 00:34:56,483
+That conversion would require additional evidence.
+
+427
+00:34:58,800 --> 00:35:02,736
+Across the twenty active contexts, the four labels
+
+428
+00:35:02,736 --> 00:35:06,750
+reduced to sixty-nine distinct executable prefixes.
+
+429
+00:35:06,950 --> 00:35:13,775
+Eleven contexts had zero observed estimation hits for every nominated candidate.
+
+430
+00:35:13,975 --> 00:35:19,575
+Thirteen tied on the largest count across physically distinct prefixes.
+
+431
+00:35:19,775 --> 00:35:25,750
+These are observed finite-sample properties, not proofs of equal true values.
+
+432
+00:35:26,550 --> 00:35:30,213
+The stable tie rule and unique maxima together
+
+433
+00:35:30,213 --> 00:35:34,275
+returned the original U prefix in sixteen contexts.
+
+434
+00:35:34,475 --> 00:35:37,150
+Only four decisions changed.
+
+435
+00:35:37,350 --> 00:35:40,787
+Those sixteen unchanged choices belong in the
+
+436
+00:35:40,787 --> 00:35:44,300
+overall effect of applying the selection rule.
+
+437
+00:35:44,500 --> 00:35:47,937
+Reporting only the four changes would answer a
+
+438
+00:35:47,937 --> 00:35:51,300
+different, retrospectively selected question.
+
+439
+00:35:53,633 --> 00:35:59,356
+At source ten thousand four hundred twenty-two, the selected E prefix succeeded
+
+440
+00:35:59,356 --> 00:36:04,933
+on eleven of sixteen fresh streams, compared with one success for U’s prefix.
+
+441
+00:36:05,133 --> 00:36:09,162
+The difference is ten sixteenths, or sixty-two point five
+
+442
+00:36:09,162 --> 00:36:12,908
+percentage points for this particular source context.
+
+443
+00:36:13,708 --> 00:36:17,731
+The other changed sources contributed seven additional
+
+444
+00:36:17,731 --> 00:36:21,158
+hits, one fewer hit, and five additional hits.
+
+445
+00:36:21,358 --> 00:36:27,558
+The negative source matters: an estimation-bank improvement did not transfer there.
+
+446
+00:36:27,758 --> 00:36:31,243
+These source effects are heterogeneous, and none
+
+447
+00:36:31,243 --> 00:36:34,583
+by itself describes an average over new tasks.
+
+448
+00:36:35,383 --> 00:36:39,558
+Add the four net hit differences to obtain twenty-one.
+
+449
+00:36:39,758 --> 00:36:43,371
+Divide by sixteen seeds and then by all twenty
+
+450
+00:36:43,371 --> 00:36:46,983
+active contexts, including the unchanged ones.
+
+451
+00:36:47,183 --> 00:36:51,193
+The result is zero point zero six five six two five,
+
+452
+00:36:51,193 --> 00:36:55,433
+or six point five six percentage points after rounding.
+
+453
+00:36:57,733 --> 00:37:01,522
+Across the assessment bank, the selected-prefix arm
+
+454
+00:37:01,522 --> 00:37:05,533
+had fifty-five hits and the reference arm thirty-four.
+
+455
+00:37:05,733 --> 00:37:09,308
+Their difference gives the same twenty-one net hits.
+
+456
+00:37:09,508 --> 00:37:12,783
+This is a positive observed point estimate.
+
+457
+00:37:12,983 --> 00:37:17,858
+It is not yet a guarantee that the expected effect is positive.
+
+458
+00:37:18,658 --> 00:37:23,424
+The conservative finite-cohort interval extends from negative six
+
+459
+00:37:23,424 --> 00:37:28,483
+point two six to positive fourteen point three six percentage points.
+
+460
+00:37:28,683 --> 00:37:32,796
+Since it includes zero and negative effects, the data
+
+461
+00:37:32,796 --> 00:37:36,908
+do not establish a reliably positive average benefit.
+
+462
+00:37:37,108 --> 00:37:41,627
+Inconclusive means the estimate remains insufficiently precise
+
+463
+00:37:41,627 --> 00:37:45,708
+for that claim, not that the true effect is proven zero.
+
+464
+00:37:46,508 --> 00:37:51,592
+If the question concerns scheduling the intervention for all twenty-four
+
+465
+00:37:51,592 --> 00:37:56,958
+reserved sources, add the four already-successful contexts with zero effect.
+
+466
+00:37:57,158 --> 00:38:01,733
+The point estimate becomes five point four seven percentage points.
+
+467
+00:38:01,933 --> 00:38:05,789
+Changing the denominator changes the estimand; neither
+
+468
+00:38:05,789 --> 00:38:09,858
+denominator should be silently substituted for the other.
+
+469
+00:38:12,167 --> 00:38:17,167
+In the chosen arm, thirty-two of the fifty-five successes happened during
+
+470
+00:38:17,167 --> 00:38:22,167
+the fixed prefix, while twenty-three occurred after a new planning query.
+
+471
+00:38:22,367 --> 00:38:25,496
+In the reference arm, sixteen of thirty-four
+
+472
+00:38:25,496 --> 00:38:28,767
+were prefix hits and eighteen were later hits.
+
+473
+00:38:28,967 --> 00:38:32,492
+These counts distinguish pathways to completion.
+
+474
+00:38:33,292 --> 00:38:37,712
+At source thirteen thousand six hundred sixty, the chosen
+
+475
+00:38:37,712 --> 00:38:41,667
+G prefix itself hit the goal on every fresh stream.
+
+476
+00:38:41,867 --> 00:38:45,469
+Its gain is real, but it is not evidence that the
+
+477
+00:38:45,469 --> 00:38:49,292
+suffix controller rescued those chosen trajectories.
+
+478
+00:38:49,492 --> 00:38:54,582
+The large positive effects at sources ten thousand four hundred twenty-two
+
+479
+00:38:54,582 --> 00:38:59,742
+and twelve thousand two hundred twenty-four required subsequent replanning.
+
+480
+00:39:00,542 --> 00:39:06,242
+It is tempting to remove prefix successes and compare only survivors.
+
+481
+00:39:06,442 --> 00:39:10,292
+That would select different subsets under the two actions.
+
+482
+00:39:10,492 --> 00:39:16,342
+The paper therefore keeps the full first-hit event and reports timing descriptively.
+
+483
+00:39:16,542 --> 00:39:23,617
+It does not relabel every extra success as a pure improvement in long-horizon recovery.
+
+484
+00:39:25,933 --> 00:39:29,461
+The broader controller reference uses one hundred
+
+485
+00:39:29,461 --> 00:39:33,133
+twenty source episodes and two fixed planner seeds.
+
+486
+00:39:33,333 --> 00:39:36,985
+U succeeded forty-eight times out of two hundred
+
+487
+00:39:36,985 --> 00:39:40,408
+forty, while G succeeded seventy-seven times.
+
+488
+00:39:40,608 --> 00:39:44,333
+This is a different cohort and a different comparison
+
+489
+00:39:44,333 --> 00:39:48,058
+from the twenty-context single-decision intervention.
+
+490
+00:39:48,858 --> 00:39:54,883
+The observed guided-planning advantage is twelve point zero eight percentage points.
+
+491
+00:39:55,083 --> 00:40:01,058
+The stratum-preserving source bootstrap interval is positive in this evaluation.
+
+492
+00:40:01,258 --> 00:40:07,608
+That supports the existing prior-guided baseline on the stated source and seed contract.
+
+493
+00:40:07,808 --> 00:40:11,483
+It does not establish novelty for this project or
+
+494
+00:40:11,483 --> 00:40:15,083
+certify unseen-checkpoint training independence.
+
+495
+00:40:15,883 --> 00:40:19,584
+The broad result cannot be added to the continuation
+
+496
+00:40:19,584 --> 00:40:22,858
+denominator to make its interval more precise.
+
+497
+00:40:23,058 --> 00:40:27,551
+Also, first-hit time among successes and actions until
+
+498
+00:40:27,551 --> 00:40:32,708
+success or deadline across all runs use different populations.
+
+499
+00:40:32,908 --> 00:40:36,363
+A controller can look slower among its successes
+
+500
+00:40:36,363 --> 00:40:39,458
+while succeeding on more difficult sources.
+
+501
+00:40:41,767 --> 00:40:46,831
+In the matched small control cohort, repeatedly selecting by actual
+
+502
+00:40:46,831 --> 00:40:51,517
+encoded terminal cost produced three successes out of sixteen.
+
+503
+00:40:51,717 --> 00:40:55,467
+Selecting by terminal physical margin produced four,
+
+504
+00:40:55,467 --> 00:40:59,217
+the same aggregate count as the matched U reference.
+
+505
+00:40:59,417 --> 00:41:06,042
+Exact information at an endpoint did not automatically improve these complete episodes.
+
+506
+00:41:06,842 --> 00:41:13,567
+These observations help separate possible failure sources, but the interventions overlap.
+
+507
+00:41:13,767 --> 00:41:17,742
+They do not uniquely identify a damaged encoder.
+
+508
+00:41:17,942 --> 00:41:23,250
+An adequate representation with an unsuitable objective, insufficient
+
+509
+00:41:23,250 --> 00:41:27,867
+search, or weak subsequent control can also produce failure.
+
+510
+00:41:28,067 --> 00:41:31,253
+The control counts are descriptive, not a
+
+511
+00:41:31,253 --> 00:41:35,217
+multiplicity-adjusted family of superiority claims.
+
+512
+00:41:37,533 --> 00:41:42,286
+Replanning every five executed actions achieved nine hits out of
+
+513
+00:41:42,286 --> 00:41:47,483
+sixteen under its full query budget, compared with four for matched U.
+
+514
+00:41:47,683 --> 00:41:52,558
+But it averaged about three hundred thirty-five thousand sequence scores.
+
+515
+00:41:52,758 --> 00:41:56,233
+Capping its budget reduced the count to five.
+
+516
+00:41:56,433 --> 00:42:00,858
+More feedback changed both decisions and computation.
+
+517
+00:42:01,658 --> 00:42:07,083
+The longer-horizon controls also did not improve monotonically.
+
+518
+00:42:07,283 --> 00:42:12,441
+Fifty-action lookahead had eight hits, full-budget seventy-five had four,
+
+519
+00:42:12,441 --> 00:42:17,033
+and the transition-budgeted seventy-five-action variant had nine.
+
+520
+00:42:17,233 --> 00:42:21,458
+Different search coverage and query distributions matter.
+
+521
+00:42:21,658 --> 00:42:27,333
+These small counts do not establish one generally optimal horizon.
+
+522
+00:42:28,133 --> 00:42:32,808
+A longer imagined sequence costs more model transitions.
+
+523
+00:42:33,008 --> 00:42:38,533
+A physical search costs simulator actions instead of only neural scoring.
+
+524
+00:42:38,733 --> 00:42:43,983
+We must report actual work, memory and runtime alongside success.
+
+525
+00:42:44,183 --> 00:42:49,508
+Calling a variant cheaper from one count alone would hide these distinctions.
+
+526
+00:42:51,833 --> 00:42:55,933
+A successful exact-physics rollout gives a constructive
+
+527
+00:42:55,933 --> 00:42:59,883
+witness that recovery was possible under its actions.
+
+528
+00:43:00,083 --> 00:43:04,983
+FN optimizes minimum native margin through physical search.
+
+529
+00:43:05,183 --> 00:43:10,533
+FE physically simulates candidates but scores their encoded endpoints.
+
+530
+00:43:10,733 --> 00:43:17,058
+They use information and computation unavailable to the ordinary latent planner.
+
+531
+00:43:17,858 --> 00:43:21,199
+A finite collection of failed continuations
+
+532
+00:43:21,199 --> 00:43:25,083
+cannot rule out another action sequence or policy.
+
+533
+00:43:25,283 --> 00:43:29,972
+In the reported cohorts, privileged physical search was orders
+
+534
+00:43:29,972 --> 00:43:34,358
+of magnitude more expensive than an ordinary continuation.
+
+535
+00:43:34,558 --> 00:43:37,942
+Sparse and uneven coverage also prevents a
+
+536
+00:43:37,942 --> 00:43:41,808
+clean general ranking of all suffix controllers.
+
+537
+00:43:42,608 --> 00:43:48,488
+The study is simulator-based, uses a frozen model and a narrow contact-task
+
+538
+00:43:48,488 --> 00:43:53,583
+distribution, and has uncertified historical checkpoint exposure.
+
+539
+00:43:53,783 --> 00:44:01,208
+No hardware transfer or broadly deployable continuation-value estimator was established.
+
+540
+00:44:01,408 --> 00:44:06,108
+Those boundaries are part of an accurate research conclusion.
+
+541
+00:44:08,433 --> 00:44:11,642
+The completed production record contains one
+
+542
+00:44:11,642 --> 00:44:15,433
+thousand six hundred fifty-six primary job receipts.
+
+543
+00:44:15,633 --> 00:44:21,083
+Some record absorption or ineligibility rather than a new trajectory.
+
+544
+00:44:21,283 --> 00:44:24,908
+The scientific units remain the source contexts,
+
+545
+00:44:24,908 --> 00:44:28,758
+prefixes and paired search streams defined earlier.
+
+546
+00:44:28,958 --> 00:44:34,483
+A large job count is an accounting fact, not an effective sample size.
+
+547
+00:44:35,283 --> 00:44:40,947
+A resource-driven amendment reduced the primary exact-physics repetitions after
+
+548
+00:44:40,947 --> 00:44:46,683
+launch, preserving the selected sources and a predetermined seed-retention rule.
+
+549
+00:44:46,883 --> 00:44:51,515
+Five completed excluded repetitions remain supplemental, one
+
+550
+00:44:51,515 --> 00:44:56,533
+partial is archived, and forty-two exclusions were never started.
+
+551
+00:44:56,733 --> 00:45:01,883
+The change reduces precision and remains visible in the evidence.
+
+552
+00:45:02,683 --> 00:45:06,689
+Historical Mac runs and T4 production outcomes were
+
+553
+00:45:06,689 --> 00:45:11,008
+kept separate after platform differences were observed.
+
+554
+00:45:11,208 --> 00:45:14,883
+No pooled result erases that distinction.
+
+555
+00:45:15,083 --> 00:45:20,408
+The original paper reports the scientific resource ledger and audit.
+
+556
+00:45:20,608 --> 00:45:25,134
+Producing this tutorial only reads saved evidence and performs
+
+557
+00:45:25,134 --> 00:45:29,733
+illustrative arithmetic; it does not restart those experiments.
+
+558
+00:45:32,067 --> 00:45:38,492
+A simple linear system helps explain what control-relevant representation means.
+
+559
+00:45:38,692 --> 00:45:43,728
+The physical state x has n coordinates, the action u has m, and a
+
+560
+00:45:43,728 --> 00:45:48,842
+fixed projection L maps state to a d-dimensional representation z.
+
+561
+00:45:49,042 --> 00:45:53,467
+A is n by n, B is n by m, and L is d by n.
+
+562
+00:45:53,667 --> 00:45:58,892
+This is a teaching example, not an asserted linear model of Push T.
+
+563
+00:45:59,692 --> 00:46:04,042
+Substitute the physical transition into the projection.
+
+564
+00:46:04,242 --> 00:46:08,767
+Distribute L over the sum while preserving matrix order.
+
+565
+00:46:08,967 --> 00:46:13,442
+The next representation contains L A x and L B u.
+
+566
+00:46:13,642 --> 00:46:17,777
+Knowing z alone is enough for the first term only if
+
+567
+00:46:17,777 --> 00:46:21,992
+states merged by L have compatible projected futures.
+
+568
+00:46:22,792 --> 00:46:27,483
+If a d-by-d matrix A sub z exists with L A equal
+
+569
+00:46:27,483 --> 00:46:32,467
+to A sub z L, replace L A x with A sub z times L x.
+
+570
+00:46:32,667 --> 00:46:37,267
+Then the next representation can be computed from z and u.
+
+571
+00:46:37,467 --> 00:46:40,842
+This is a closure condition on dynamics.
+
+572
+00:46:41,042 --> 00:46:47,142
+It is not yet a guarantee that costs or task constraints can be evaluated from z.
+
+573
+00:46:49,467 --> 00:46:54,167
+Take a two-dimensional state and keep only its first coordinate.
+
+574
+00:46:54,367 --> 00:46:59,567
+Let the next first coordinate be the current first coordinate plus the second.
+
+575
+00:46:59,767 --> 00:47:05,517
+Then the discarded variable directly affects the next retained coordinate.
+
+576
+00:47:05,717 --> 00:47:09,267
+We set input aside for this demonstration.
+
+577
+00:47:10,067 --> 00:47:14,112
+These two physical states have the same first coordinate,
+
+578
+00:47:14,112 --> 00:47:18,442
+zero, so the projection maps both to the same representation.
+
+579
+00:47:18,642 --> 00:47:23,367
+But their second coordinates are positive one and negative one.
+
+580
+00:47:23,567 --> 00:47:27,967
+We should check what happens after one physical transition.
+
+581
+00:47:28,767 --> 00:47:31,567
+Their next projected states differ.
+
+582
+00:47:31,767 --> 00:47:35,803
+A single deterministic transition rule receiving
+
+583
+00:47:35,803 --> 00:47:40,092
+only z equal to zero could not output both answers.
+
+584
+00:47:40,292 --> 00:47:45,817
+This explicitly demonstrates a representation collision in the toy system.
+
+585
+00:47:46,017 --> 00:47:49,687
+The empirical Push T results do not demonstrate
+
+586
+00:47:49,687 --> 00:47:53,592
+such a collision for its nonlinear visual encoder.
+
+587
+00:47:55,900 --> 00:48:00,523
+A representation that predicts its own future may still omit
+
+588
+00:48:00,523 --> 00:48:05,300
+information needed to evaluate a goal, a cost or a constraint.
+
+589
+00:48:05,500 --> 00:48:09,173
+Conversely, preserving every visible detail is
+
+590
+00:48:09,173 --> 00:48:12,925
+not always necessary for a particular decision.
+
+591
+00:48:13,125 --> 00:48:17,177
+A control-oriented claim must specify the objective,
+
+592
+00:48:17,177 --> 00:48:21,775
+allowed controller and uncertainty as well as the dynamics.
+
+593
+00:48:22,575 --> 00:48:29,650
+An earlier mathematical investigation in the repository illustrates another distinction.
+
+594
+00:48:29,850 --> 00:48:36,804
+If the drift A is known, the actuator b is unknown, the transition is exact and the
+
+595
+00:48:36,804 --> 00:48:43,925
+input u is a nonzero scalar, one transition identifies b by subtraction and division.
+
+596
+00:48:44,125 --> 00:48:47,950
+With zero input it reveals nothing about b.
+
+597
+00:48:48,150 --> 00:48:54,550
+Information efficiency depends on what is unknown and what measurements are allowed.
+
+598
+00:48:55,350 --> 00:49:00,399
+A robust-control result about deploying under uncertainty therefore
+
+599
+00:49:00,399 --> 00:49:05,675
+does not automatically establish a difficult data-acquisition problem.
+
+600
+00:49:05,875 --> 00:49:11,300
+The repository preserves that correction and earlier negative findings.
+
+601
+00:49:11,500 --> 00:49:17,243
+The final Push T paper has a separate empirical target: the remaining task
+
+602
+00:49:17,243 --> 00:49:22,675
+success associated with a decision under a stated continuation policy.
+
+603
+00:49:25,000 --> 00:49:30,425
+We have followed the full chain from a physical task to a representation,
+
+604
+00:49:30,425 --> 00:49:35,775
+an imagined endpoint, a score, an executed action, and later replanning.
+
+605
+00:49:35,975 --> 00:49:41,950
+A failure somewhere in this chain should not be automatically blamed on the encoder.
+
+606
+00:49:42,150 --> 00:49:45,825
+The experimental controls and assumptions tell us
+
+607
+00:49:45,825 --> 00:49:49,125
+which distinctions the evidence can support.
+
+608
+00:49:49,925 --> 00:49:56,675
+The study found heterogeneous local consequences and a strong existing guided baseline.
+
+609
+00:49:56,875 --> 00:50:00,677
+It did not establish a reliably positive average
+
+610
+00:50:00,677 --> 00:50:05,350
+continuation-selector effect or a new deployable algorithm.
+
+611
+00:50:05,550 --> 00:50:11,716
+Those findings motivate a more precise research question about observable information
+
+612
+00:50:11,716 --> 00:50:17,375
+and future decisions, rather than a claim that all world-model planning fails.
+
+613
+00:50:18,175 --> 00:50:23,070
+The key takeaway is to evaluate what remains possible after acting,
+
+614
+00:50:23,070 --> 00:50:27,600
+under the controller and resources that will actually be used.
+
+615
+00:50:27,800 --> 00:50:32,437
+The project page provides the paper, source-linked transcript,
+
+616
+00:50:32,437 --> 00:50:37,000
+chapters, captions, worked examples and verification records.
+
+617
+00:50:37,200 --> 00:50:43,050
+You can pause at each equation and trace the result back to the completed research.

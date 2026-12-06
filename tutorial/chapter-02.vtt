@@ -1,0 +1,190 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.000
+The physical simulator has a state x at native time t.
+
+00:00:05.200 --> 00:00:09.500
+It renders an image o that the controller can observe.
+
+00:00:09.700 --> 00:00:14.275
+A native action u contains two bounded command coordinates.
+
+00:00:14.475 --> 00:00:19.100
+The model’s input image is not the physical state itself.
+
+00:00:19.300 --> 00:00:23.382
+Contact, motion history, and the simulator’s internal
+
+00:00:23.382 --> 00:00:26.925
+state matter when we restore a counterfactual.
+
+00:00:27.725 --> 00:00:32.084
+For evaluation, the visible pose summary contains the pusher’s
+
+00:00:32.084 --> 00:00:36.725
+two coordinates, the block’s two coordinates, and the block angle.
+
+00:00:36.925 --> 00:00:42.500
+This five-number summary is useful for defining the native success test.
+
+00:00:42.700 --> 00:00:47.461
+Do not confuse it with every internal variable needed for exact
+
+00:00:47.461 --> 00:00:52.600
+physical restoration, or with the much larger learned latent vector.
+
+00:00:54.900 --> 00:00:58.832
+These are not independent Gaussian regression examples
+
+00:00:58.832 --> 00:01:02.400
+like the synthetic Learning Allocation benchmark.
+
+00:01:02.600 --> 00:01:06.550
+Tasks come from the released Push T trajectory data.
+
+00:01:06.750 --> 00:01:11.594
+The published construction pairs a starting observation with a goal
+
+00:01:11.594 --> 00:01:16.800
+observation one hundred native actions later in the same source episode.
+
+00:01:17.000 --> 00:01:22.300
+The goal is the target configuration represented by that image.
+
+00:01:23.100 --> 00:01:27.475
+The demonstration offset defines the start and goal pair.
+
+00:01:27.675 --> 00:01:33.450
+It is not the controller’s planning horizon and not its evaluation deadline.
+
+00:01:33.650 --> 00:01:38.400
+The controller gets up to two hundred native actions to reach the goal.
+
+00:01:38.600 --> 00:01:42.805
+Extended sources use a predeclared random choice among
+
+00:01:42.805 --> 00:01:47.400
+starts that pass the same nontrivial-task eligibility test.
+
+00:01:48.200 --> 00:01:54.000
+The planner may receive the goal image, because this is a goal-conditioned task.
+
+00:01:54.200 --> 00:01:59.675
+It does not receive the demonstrated future action sequence as an answer.
+
+00:01:59.875 --> 00:02:05.900
+The encoder, graph, normalization and prior have historical training exposure.
+
+00:02:06.100 --> 00:02:10.512
+Separating evaluation source roles here does not certify that the
+
+00:02:10.512 --> 00:02:14.925
+released checkpoints never encountered these source trajectories.
+
+00:02:17.233 --> 00:02:20.472
+The native position discrepancy combines four
+
+00:02:20.472 --> 00:02:24.358
+coordinates: two for the pusher and two for the block.
+
+00:02:24.558 --> 00:02:27.769
+Subtract their corresponding goal coordinates,
+
+00:02:27.769 --> 00:02:31.608
+square each difference, add, then take the square root.
+
+00:02:31.808 --> 00:02:36.783
+Measuring only the block center would be a different success definition.
+
+00:02:37.583 --> 00:02:42.281
+For a small numerical example, suppose the pusher is displaced by
+
+00:02:42.281 --> 00:02:46.833
+three and four pixels, while the block center matches its goal.
+
+00:02:47.033 --> 00:02:51.658
+The four-coordinate Euclidean discrepancy is five pixels.
+
+00:02:51.858 --> 00:02:56.558
+Dividing by the twenty-pixel threshold gives one quarter.
+
+00:02:56.758 --> 00:03:01.583
+The position part passes, but we must also check orientation.
+
+00:03:03.900 --> 00:03:06.375
+Angles live on a circle.
+
+00:03:06.575 --> 00:03:12.900
+An angle of one hundred seventy-nine degrees and a goal of negative one hundred seventy-nine
+
+00:03:12.900 --> 00:03:18.675
+degrees differ by two degrees around the shorter arc, not three hundred fifty-eight.
+
+00:03:18.875 --> 00:03:23.559
+The wrapped subtraction maps the signed difference into the interval
+
+00:03:23.559 --> 00:03:28.175
+from negative pi to pi, and the absolute value gives its magnitude.
+
+00:03:28.975 --> 00:03:34.350
+The angle threshold is pi over nine radians, or twenty degrees.
+
+00:03:34.550 --> 00:03:40.375
+The normalized margin is the larger of the position and angle ratios.
+
+00:03:40.575 --> 00:03:46.275
+A strict margin below one means both tests pass at the same native step.
+
+00:03:46.475 --> 00:03:50.685
+A position ratio below one at one time and an angle
+
+00:03:50.685 --> 00:03:55.225
+ratio below one at another time do not establish a hit.
+
+00:03:56.025 --> 00:04:00.250
+With our five-pixel position discrepancy and a ten-degree
+
+00:04:00.250 --> 00:04:04.550
+angle error, the margin is one half and the task succeeds.
+
+00:04:04.750 --> 00:04:10.375
+An exactly twenty-degree error gives margin one and fails the strict test.
+
+00:04:10.575 --> 00:04:16.475
+This boundary matters when matching the mathematical explanation to the code.
+
+00:04:18.800 --> 00:04:21.350
+There are four important clocks.
+
+00:04:21.550 --> 00:04:26.450
+One hundred actions separate the source start and goal images.
+
+00:04:26.650 --> 00:04:31.000
+A standard search imagines twenty-five native actions.
+
+00:04:31.200 --> 00:04:37.050
+The main intervention is placed after fifty actions of the reference controller.
+
+00:04:37.250 --> 00:04:41.475
+Two hundred actions is the total episode deadline.
+
+00:04:41.675 --> 00:04:44.550
+These quantities play different roles.
+
+00:04:45.350 --> 00:04:50.400
+At the intervention context, one hundred fifty actions remain.
+
+00:04:50.600 --> 00:04:56.650
+A fixed twenty-five-action prefix normally leaves one hundred twenty-five afterward.
+
+00:04:56.850 --> 00:05:01.084
+If the task succeeds during the prefix, the first-hit event
+
+00:05:01.084 --> 00:05:05.175
+has already occurred and no further planning is required.
+
+00:05:05.375 --> 00:05:09.125
+That absorption rule will later explain an important
+
+00:05:09.125 --> 00:05:12.875
+difference between immediate and subsequent success.

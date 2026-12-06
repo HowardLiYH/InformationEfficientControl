@@ -1,0 +1,181 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:06.925
+A simple linear system helps explain what control-relevant representation means.
+
+00:00:07.125 --> 00:00:12.161
+The physical state x has n coordinates, the action u has m, and a
+
+00:00:12.161 --> 00:00:17.275
+fixed projection L maps state to a d-dimensional representation z.
+
+00:00:17.475 --> 00:00:21.900
+A is n by n, B is n by m, and L is d by n.
+
+00:00:22.100 --> 00:00:27.325
+This is a teaching example, not an asserted linear model of Push T.
+
+00:00:28.125 --> 00:00:32.475
+Substitute the physical transition into the projection.
+
+00:00:32.675 --> 00:00:37.200
+Distribute L over the sum while preserving matrix order.
+
+00:00:37.400 --> 00:00:41.875
+The next representation contains L A x and L B u.
+
+00:00:42.075 --> 00:00:46.210
+Knowing z alone is enough for the first term only if
+
+00:00:46.210 --> 00:00:50.425
+states merged by L have compatible projected futures.
+
+00:00:51.225 --> 00:00:55.916
+If a d-by-d matrix A sub z exists with L A equal
+
+00:00:55.916 --> 00:01:00.900
+to A sub z L, replace L A x with A sub z times L x.
+
+00:01:01.100 --> 00:01:05.700
+Then the next representation can be computed from z and u.
+
+00:01:05.900 --> 00:01:09.275
+This is a closure condition on dynamics.
+
+00:01:09.475 --> 00:01:15.575
+It is not yet a guarantee that costs or task constraints can be evaluated from z.
+
+00:01:17.900 --> 00:01:22.600
+Take a two-dimensional state and keep only its first coordinate.
+
+00:01:22.800 --> 00:01:28.000
+Let the next first coordinate be the current first coordinate plus the second.
+
+00:01:28.200 --> 00:01:33.950
+Then the discarded variable directly affects the next retained coordinate.
+
+00:01:34.150 --> 00:01:37.700
+We set input aside for this demonstration.
+
+00:01:38.500 --> 00:01:42.546
+These two physical states have the same first coordinate,
+
+00:01:42.546 --> 00:01:46.875
+zero, so the projection maps both to the same representation.
+
+00:01:47.075 --> 00:01:51.800
+But their second coordinates are positive one and negative one.
+
+00:01:52.000 --> 00:01:56.400
+We should check what happens after one physical transition.
+
+00:01:57.200 --> 00:02:00.000
+Their next projected states differ.
+
+00:02:00.200 --> 00:02:04.236
+A single deterministic transition rule receiving
+
+00:02:04.236 --> 00:02:08.525
+only z equal to zero could not output both answers.
+
+00:02:08.725 --> 00:02:14.250
+This explicitly demonstrates a representation collision in the toy system.
+
+00:02:14.450 --> 00:02:18.120
+The empirical Push T results do not demonstrate
+
+00:02:18.120 --> 00:02:22.025
+such a collision for its nonlinear visual encoder.
+
+00:02:24.333 --> 00:02:28.956
+A representation that predicts its own future may still omit
+
+00:02:28.956 --> 00:02:33.733
+information needed to evaluate a goal, a cost or a constraint.
+
+00:02:33.933 --> 00:02:37.606
+Conversely, preserving every visible detail is
+
+00:02:37.606 --> 00:02:41.358
+not always necessary for a particular decision.
+
+00:02:41.558 --> 00:02:45.611
+A control-oriented claim must specify the objective,
+
+00:02:45.611 --> 00:02:50.208
+allowed controller and uncertainty as well as the dynamics.
+
+00:02:51.008 --> 00:02:58.083
+An earlier mathematical investigation in the repository illustrates another distinction.
+
+00:02:58.283 --> 00:03:05.237
+If the drift A is known, the actuator b is unknown, the transition is exact and the
+
+00:03:05.237 --> 00:03:12.358
+input u is a nonzero scalar, one transition identifies b by subtraction and division.
+
+00:03:12.558 --> 00:03:16.383
+With zero input it reveals nothing about b.
+
+00:03:16.583 --> 00:03:22.983
+Information efficiency depends on what is unknown and what measurements are allowed.
+
+00:03:23.783 --> 00:03:28.833
+A robust-control result about deploying under uncertainty therefore
+
+00:03:28.833 --> 00:03:34.108
+does not automatically establish a difficult data-acquisition problem.
+
+00:03:34.308 --> 00:03:39.733
+The repository preserves that correction and earlier negative findings.
+
+00:03:39.933 --> 00:03:45.676
+The final Push T paper has a separate empirical target: the remaining task
+
+00:03:45.676 --> 00:03:51.108
+success associated with a decision under a stated continuation policy.
+
+00:03:53.433 --> 00:03:58.858
+We have followed the full chain from a physical task to a representation,
+
+00:03:58.858 --> 00:04:04.208
+an imagined endpoint, a score, an executed action, and later replanning.
+
+00:04:04.408 --> 00:04:10.383
+A failure somewhere in this chain should not be automatically blamed on the encoder.
+
+00:04:10.583 --> 00:04:14.258
+The experimental controls and assumptions tell us
+
+00:04:14.258 --> 00:04:17.558
+which distinctions the evidence can support.
+
+00:04:18.358 --> 00:04:25.108
+The study found heterogeneous local consequences and a strong existing guided baseline.
+
+00:04:25.308 --> 00:04:29.110
+It did not establish a reliably positive average
+
+00:04:29.110 --> 00:04:33.783
+continuation-selector effect or a new deployable algorithm.
+
+00:04:33.983 --> 00:04:40.150
+Those findings motivate a more precise research question about observable information
+
+00:04:40.150 --> 00:04:45.808
+and future decisions, rather than a claim that all world-model planning fails.
+
+00:04:46.608 --> 00:04:51.503
+The key takeaway is to evaluate what remains possible after acting,
+
+00:04:51.503 --> 00:04:56.033
+under the controller and resources that will actually be used.
+
+00:04:56.233 --> 00:05:00.871
+The project page provides the paper, source-linked transcript,
+
+00:05:00.871 --> 00:05:05.433
+chapters, captions, worked examples and verification records.
+
+00:05:05.633 --> 00:05:11.483
+You can pause at each equation and trace the result back to the completed research.
