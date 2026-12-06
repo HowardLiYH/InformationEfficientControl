@@ -1,10 +1,12 @@
 # InformationEfficientControl
 
-The complete 1,704-job integrated campaign is authorized on the validated Tesla T4. Private-main receipts track readiness, completed jobs, resource use and recovery. The 99 Mac jobs remain a separate historical series. [Production contract and resume instructions](research/IntegratedStudy/T4Production/EXECUTION.md) · [T4 benchmark and cold-recovery evidence](research/IntegratedStudy/Colab/T4_RECOVERY.md)
+**The focused T4 campaign is complete.** All 1,656 primary jobs passed the execution and archive audit. The GPU was released on 6 December 2026. The original declaration, supplemental evidence and 99 historical Mac jobs are preserved. The scientific effect estimates and manuscript are pending. [Production closeout, costs and evidence for analysis](research/IntegratedStudy/T4Production/PRODUCTION_CLOSEOUT.md)
 
 **Control-relevant latent representations for reliable physical decisions, supported by performance certification and information-efficient control.**
 
 Principal research workspace for Yuhao Li's doctoral research on control-oriented world models for physical dynamical systems. We study whether learned physical world models support reliable downstream control, separating representation, prediction, readout and planning failures. Performance certification supports this investigation; information acquisition remains conditional on a demonstrated bottleneck.
+
+## Earlier platform decisions
 
 [Full remote migration decision](research/IntegratedStudy/Campaign/Migration/FULL_REMOTE_DECISION.md) — Linux-only reconstruction and resource forecast for review before either host restarts.
 
