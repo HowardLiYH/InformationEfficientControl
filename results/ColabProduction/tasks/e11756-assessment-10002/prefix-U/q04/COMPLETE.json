@@ -1,0 +1,17 @@
+{
+  "identity": {
+    "input_sha256": "08fcc3a35132fb3447106992176ad414c088316f7b46183998e0887612b03deb",
+    "horizon": 25,
+    "budget": 9001,
+    "mode": "U",
+    "objective": "P",
+    "iterations": 30
+  },
+  "sha256": {
+    "search.npz": "9d66cb986e6ff86359f4bd2219b4b4ac3e635cc428fc7ce65dca0a18147aa645",
+    "shortlist.npz": "b2e71e49fea7360da01a33bfc95435b02e6faa706a79bc471dc4517a8e36ad63",
+    "search.json": "545009fae5a1634053ce02af1ba42d1a5849e0bac15532cc5afc724e44c8e8ff"
+  },
+  "temporary_journal_sha256": "97485951ae58eef1c262245e60ab5db26470422374ba05a9185e19aed5c29f8a",
+  "cleanup": "Only this completed-query temporary restart journal; audited scientific archives remain"
+}
