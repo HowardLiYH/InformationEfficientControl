@@ -1,0 +1,31 @@
+{
+  "episode_id": 17438,
+  "source_length": 102,
+  "original_pair_id": null,
+  "start_step": 1,
+  "goal_offset": 100,
+  "start_rule": "pending: uniform over source-predicate-kept starts with frozen per-episode seed",
+  "start_seed": 864320674,
+  "prior_recipe": "validation/checkpoint selection",
+  "role": "evaluation",
+  "eligible": true,
+  "goal_step": 101,
+  "goal_is_episode_end": true,
+  "context": "e17438",
+  "source_rows": [
+    1972066,
+    1972166
+  ],
+  "mirror_split": "train",
+  "mirror_revision": "6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a",
+  "graph_excluded": true,
+  "eligibility": {
+    "kept_starts": [
+      0,
+      1
+    ],
+    "source_state_sha256": "c430c0bfc5b23e058cf9b95408149374ad830404778e4e2212eb849c9823f26f"
+  },
+  "sha256": "2c752703dcffaf48a0b18fa666ab3548fef0f70f928389eaa21895e76218dba7",
+  "certified_checkpoint_holdout": false
+}
