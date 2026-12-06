@@ -1,0 +1,62 @@
+{
+  "identity": {
+    "method": "UG",
+    "input_sha256": "4e9f05d22bf38dc29b439602edf90b254e35b07b27f345e3e4ec6bdfb4046538"
+  },
+  "record": {
+    "cpu_seconds": 4.077766353999323,
+    "model_scoring_sequences": 9001,
+    "ngc_or_l2_objective_scores": 9001,
+    "start_scoring_budgets": [
+      4501,
+      4500
+    ],
+    "start_seeds": "persistent generator states; initial episode seed and seed+1",
+    "start_mean_scores": [
+      74.36439514160156,
+      75.85584259033203
+    ],
+    "winning_start": 0,
+    "winning_proposal": "U",
+    "best_score": 59.12269973754883,
+    "best_index": 0,
+    "optimization_residual": 0.0,
+    "source_indices": [
+      4453,
+      4488,
+      4148,
+      4256,
+      4222,
+      4316,
+      3913,
+      4327,
+      -1,
+      -2,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "history_frames": 3,
+    "input_sha256": "4e9f05d22bf38dc29b439602edf90b254e35b07b27f345e3e4ec6bdfb4046538",
+    "independent_distributions": true,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "prior": {
+      "cpu_seconds": 0.009758749001775868,
+      "image_encodings": 1,
+      "head_inferences": 1
+    },
+    "original_source_best_index": 0,
+    "objective": "P",
+    "source_report_seed_annotation": "Unmodified historical source labels seeds42/43; actual supplied generators and archived RNG states govern this wrapper."
+  },
+  "sha256": {
+    "source/search.npz": "183b4cfe0297ec083b48b6a4f5dd52fb4efbc49d5028b86b536f0af657522c90",
+    "source/shortlist.npz": "a3a101d2fa90fa8523783d84cfc52e066e10b47de6e27872247842d97c9f4295",
+    "source/search.json": "1b5bfeff7d3dfaaa0f131100ad28ba6d7877800570778b9def8c6eff09720ad1"
+  }
+}
