@@ -1,0 +1,35 @@
+{
+  "job": {
+    "id": "e13176-selection",
+    "kind": "selection",
+    "episode": 13176,
+    "estimation_seeds": [
+      9000,
+      9001,
+      9002,
+      9003,
+      9004,
+      9005,
+      9006,
+      9007,
+      9008,
+      9009,
+      9010,
+      9011,
+      9012,
+      9013,
+      9014,
+      9015
+    ],
+    "cpu_reservation": 30
+  },
+  "status": "complete",
+  "result": {
+    "absorbed_before_context": true,
+    "context_action": 50
+  },
+  "worker_body_cpu": 0.00013411300005827798,
+  "inputs_sha256": "5a085d7639bdabd54c1bc47a5648ca945ec5ad4960b2115c3cbda94f8454e27c",
+  "calibration_accessed": false,
+  "sha256": {}
+}
