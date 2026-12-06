@@ -1,0 +1,58 @@
+{
+  "job": {
+    "id": "e8647-assessment-10013",
+    "kind": "assessment",
+    "episode": 8647,
+    "policy": "U",
+    "seed": 10013,
+    "cpu_reservation": 900
+  },
+  "status": "complete",
+  "result": {
+    "policy": "U",
+    "seed": 10013,
+    "outcomes": {
+      "U": {
+        "selector": "P",
+        "context": "e8647",
+        "mode": "U",
+        "seed": 10013,
+        "horizon": 25,
+        "prefix": 25,
+        "budget_mode": "query",
+        "objective": "P",
+        "budget_override": null,
+        "history_sha": "17faaeead952be7707eaa53be14510b412ce902f86ee4a986070235471cb2966",
+        "prefix_sha": "312633cf2fc5e0895b3ed0e18ab8f17a8cc8daecce107d01fd5a78c8bb0c81fd",
+        "starting_action": 50,
+        "fixed_prefix_actions": 22,
+        "native_success": true,
+        "first_hit": 72,
+        "actions": 72,
+        "queries": 0,
+        "terminal_margin": 0.8857464312261326,
+        "minimum_margin": 0.8857464312261326,
+        "minimum_margin_from_context": 0.8857464312261326,
+        "minimum_margin_after_prefix": 0.8857464312261326,
+        "sequence_scores": 0,
+        "future_latent_transitions": 0,
+        "physics_candidate_actions": 0,
+        "cpu_seconds": 0.24464215000000422,
+        "attempt_cpu_seconds": 0.24464456699996617,
+        "path": "results/ColabProduction/tasks/e8647-assessment-10013/prefix-U",
+        "canonical": "U"
+      }
+    },
+    "source_replications": 1,
+    "unique_executed_prefixes": 1
+  },
+  "worker_body_cpu": 0.2481150960000491,
+  "inputs_sha256": "c59a606ea6450980ad5a26a52230ea8cf9e3d48c56cca4cdfb9aca50e6ad4772",
+  "calibration_accessed": false,
+  "sha256": {
+    "prefix-U/EPISODE_COMPLETE.json": "f1256d62a13b0d8e6e3270f817967d5e9e64bcf7c812bf8b55ba41cb6932ba93",
+    "prefix-U/episode.json": "3ab64a253b28505dfb6c79eb8e599996cb1a3f99e6d297a696e3ddb922e0daa6",
+    "prefix-U/queries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "prefix-U/trajectory.npz": "31923de8f1dc293ee27f3774bd601e5b38cf137863284a094ef5ccb7823dc797"
+  }
+}
