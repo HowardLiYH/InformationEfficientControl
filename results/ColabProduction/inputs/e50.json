@@ -1,0 +1,38 @@
+{
+  "episode_id": 50,
+  "source_length": 109,
+  "original_pair_id": null,
+  "start_step": 5,
+  "goal_offset": 100,
+  "start_rule": "pending: uniform over source-predicate-kept starts with frozen per-episode seed",
+  "start_seed": 333070727,
+  "prior_recipe": "gradient fitting",
+  "role": "evaluation",
+  "eligible": true,
+  "goal_step": 105,
+  "goal_is_episode_end": false,
+  "context": "e50",
+  "source_rows": [
+    4801,
+    4901
+  ],
+  "mirror_split": "train",
+  "mirror_revision": "6ea3ba8f4614b9741cea10e7c12b7ea95f691b1a",
+  "graph_excluded": true,
+  "eligibility": {
+    "kept_starts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "source_state_sha256": "83ed1c1720c7d7d5b0f5fd6be34ab4ff267de7309b345840c383d7ab2ccdeccd"
+  },
+  "sha256": "be1a86d3b73c68afd36de086e3d09cdb8a503b01cfc85ed1aa3bb515227a6a6d",
+  "certified_checkpoint_holdout": false
+}
