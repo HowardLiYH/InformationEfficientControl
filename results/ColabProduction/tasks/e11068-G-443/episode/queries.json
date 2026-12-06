@@ -1,0 +1,54 @@
+[
+  {
+    "input_sha256": "67449c6b1a43ec2e7271ea710e40f1303633a7df844e17188b9963ccaaba8cac",
+    "horizon": 25,
+    "budget": 9001,
+    "mode": "G",
+    "objective": "P",
+    "iterations": 30,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "target": null,
+    "best_score": 2.335517644882202,
+    "mean_score": 2.413222074508667,
+    "winner_source_index": 8702,
+    "cpu_seconds": 2.66683426200143,
+    "prior": {
+      "cpu_seconds": 0.01904933900004835,
+      "image_encodings": 2,
+      "head_inferences": 1
+    },
+    "new_cpu_seconds": 0.04197137699884479,
+    "chosen_shortlist_index": 0,
+    "query": 0,
+    "at_action": 0,
+    "executed": 25
+  },
+  {
+    "input_sha256": "6c4ec6dae7b92c7cf32e9200fed98d9940a52ac62005542a7817a10c611c2c19",
+    "horizon": 25,
+    "budget": 9001,
+    "mode": "G",
+    "objective": "P",
+    "iterations": 30,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "target": null,
+    "best_score": 1.423105001449585,
+    "mean_score": 1.4420275688171387,
+    "winner_source_index": 7370,
+    "cpu_seconds": 3.1373182559946144,
+    "prior": {
+      "cpu_seconds": 0.009535713999866857,
+      "image_encodings": 1,
+      "head_inferences": 1
+    },
+    "new_cpu_seconds": 0.05990384600045218,
+    "chosen_shortlist_index": 0,
+    "query": 1,
+    "at_action": 25,
+    "executed": 1
+  }
+]
