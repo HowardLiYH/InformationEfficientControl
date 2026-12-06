@@ -1,0 +1,167 @@
+[
+  {
+    "cpu_seconds": 3.167065850000654,
+    "model_scoring_sequences": 9001,
+    "ngc_or_l2_objective_scores": 9001,
+    "start_scoring_budgets": [
+      4501,
+      4500
+    ],
+    "start_seeds": "persistent generator states; initial episode seed and seed+1",
+    "start_mean_scores": [
+      88.08251190185547,
+      63.2078742980957
+    ],
+    "winning_start": 1,
+    "winning_proposal": "G",
+    "best_score": 62.80270004272461,
+    "best_index": 0,
+    "optimization_residual": 0.0,
+    "source_indices": [
+      8542,
+      8114,
+      7899,
+      7941,
+      7892,
+      8683,
+      7140,
+      7865,
+      -1,
+      -2,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "history_frames": 1,
+    "input_sha256": "cd1e00e037f8df95b2c4161ec577460849d57880c6a9573fa9d87b1df3d5ec30",
+    "independent_distributions": true,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "prior": {
+      "cpu_seconds": 0.01925120899977628,
+      "image_encodings": 2,
+      "head_inferences": 1
+    },
+    "original_source_best_index": 0,
+    "objective": "P",
+    "source_report_seed_annotation": "Unmodified historical source labels seeds42/43; actual supplied generators and archived RNG states govern this wrapper.",
+    "chosen_shortlist_index": 0,
+    "query": 0,
+    "at_action": 0,
+    "executed": 25
+  },
+  {
+    "cpu_seconds": 4.099561700000777,
+    "model_scoring_sequences": 9001,
+    "ngc_or_l2_objective_scores": 9001,
+    "start_scoring_budgets": [
+      4501,
+      4500
+    ],
+    "start_seeds": "persistent generator states; initial episode seed and seed+1",
+    "start_mean_scores": [
+      59.606868743896484,
+      53.18035125732422
+    ],
+    "winning_start": 1,
+    "winning_proposal": "G",
+    "best_score": 52.59954833984375,
+    "best_index": 0,
+    "optimization_residual": 0.0,
+    "source_indices": [
+      8489,
+      8148,
+      8700,
+      8707,
+      8812,
+      7036,
+      7739,
+      8400,
+      -1,
+      -2,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "history_frames": 3,
+    "input_sha256": "d6aea4e67373c311d13941e5df6deb24fd69775811bd602011216c633f9477fd",
+    "independent_distributions": true,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "prior": {
+      "cpu_seconds": 0.009652548000303796,
+      "image_encodings": 1,
+      "head_inferences": 1
+    },
+    "original_source_best_index": 0,
+    "objective": "P",
+    "source_report_seed_annotation": "Unmodified historical source labels seeds42/43; actual supplied generators and archived RNG states govern this wrapper.",
+    "chosen_shortlist_index": 0,
+    "query": 1,
+    "at_action": 25,
+    "executed": 25
+  },
+  {
+    "cpu_seconds": 4.288180871997611,
+    "model_scoring_sequences": 9001,
+    "ngc_or_l2_objective_scores": 9001,
+    "start_scoring_budgets": [
+      4501,
+      4500
+    ],
+    "start_seeds": "persistent generator states; initial episode seed and seed+1",
+    "start_mean_scores": [
+      20.398473739624023,
+      20.504528045654297
+    ],
+    "winning_start": 0,
+    "winning_proposal": "U",
+    "best_score": 9.682289123535156,
+    "best_index": 0,
+    "optimization_residual": 0.0,
+    "source_indices": [
+      1635,
+      5482,
+      5810,
+      4200,
+      3941,
+      4044,
+      4348,
+      3900,
+      -1,
+      -2,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "history_frames": 3,
+    "input_sha256": "7dc6878eb92a07b2783c17392cd45117e6209ea8f7662760aa02a40417de9ce7",
+    "independent_distributions": true,
+    "sequence_scores": 9001,
+    "future_latent_transitions": 45005,
+    "physics_candidate_actions": 0,
+    "prior": {
+      "cpu_seconds": 0.009547123001539148,
+      "image_encodings": 1,
+      "head_inferences": 1
+    },
+    "original_source_best_index": 0,
+    "objective": "P",
+    "source_report_seed_annotation": "Unmodified historical source labels seeds42/43; actual supplied generators and archived RNG states govern this wrapper.",
+    "chosen_shortlist_index": 0,
+    "query": 2,
+    "at_action": 50,
+    "executed": 24
+  }
+]
