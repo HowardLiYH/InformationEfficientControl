@@ -6,6 +6,8 @@
 
 [Project page](https://howardliyh.github.io/InformationEfficientControl/) · [Paper](research/FinalStudy/paper.pdf) · [Final research package](research/FinalStudy/README.md) · [Full tutorial](https://howardliyh.github.io/InformationEfficientControl/tutorial/)
 
+**Paper updated 6 December 2026.** [Read the revised paper](research/FinalStudy/paper.pdf) · [Revision details and previous version](research/FinalStudy/EDITORIAL_REVISION_20261206.md). The completed evidence and scientific conclusions are unchanged.
+
 **Research status: complete.** This repository preserves the completed investigation of control-relevant representations, latent planning and policy-conditioned continuation. The final evidence supports heterogeneous consequences of changing a short-horizon decision. It does not establish a new deployable algorithm or a reliably positive average benefit of the continuation selector.
 
 ## Watch the full ground-up tutorial

@@ -1,5 +1,7 @@
 # Can a Latent Planner Leave the Task Recoverable?
 
+[Revision details and previous paper](EDITORIAL_REVISION_20261206.md)
+
 Final research package, 6 December 2026. The focused PushT study is complete. The evidence supports an empirical account of when a short-horizon choice costs subsequent recoverability. It supplies neither a new deployable algorithm nor a statistically resolved positive average effect of the continuation selector.
 
 ## Read and present
